@@ -1,0 +1,56 @@
+{
+  "Id": 154056,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۳۳ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۳۳ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh433",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش پیری پارسا و احتمالاً از سادات است. شاعر او را سحرخیز و پاک‌دامن و اهل نیاز می‌خواند. سپس می‌گوید که او به پیروی از سنت جدّش، عمری دراز را در یک مسجد به عبادت گذرانده است، چنان‌که گویی همراه فرشتگان نماز می‌گزارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "از",
+      "PlainText": "پیری نفسش بصبح صادق همراز\r\nدامانش نمازی چو گریبان نیاز\r\nبر سنت جد خویش یک عمر دراز\r\nدر یک مسجد بقدسیان کرده نماز",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیری نفسش بصبح صادق همراز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدامانش نمازی چو گریبان نیاز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر سنت جد خویش یک عمر دراز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر یک مسجد بقدسیان کرده نماز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "پیری نفسش بصبح صادق همراز",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: پیری است که نفسش با صبح صادق هم‌راز است؛ یعنی سحرخیز است و نفسی پاک و روشن چون سپیدهٔ صبح دارد. دامنش پاک و شایستهٔ نماز است، همان‌گونه که گریبانِ نیاز و خضوع پاک است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "دامانش نمازی چو گریبان نیاز",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بر سنت جد خویش یک عمر دراز",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: او به پیروی از سنت جدّ خود، که به احتمال زیاد پیامبر است و او را سید نشان می‌دهد، عمری دراز در یک مسجد همراه فرشتگان و پاکان عالم بالا نماز گزارده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "در یک مسجد بقدسیان کرده نماز",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

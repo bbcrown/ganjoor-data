@@ -1,0 +1,56 @@
+{
+  "Id": 153897,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۷۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۷۴",
+  "FullUrl": "/taleb/divan/robaee/sh274",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی می‌گوید که عاشق نباید به آرایش تن بپردازد. کفن ساختن از خرقهٔ آبرو بر قبایی از پر طاووس برتری دارد. شاعر عاشق را به عزاداری مانند می‌کند که آراستن فانوس از او زشت است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وسکند",
+      "PlainText": "گرتن کفن از خرقه ناموس کند\r\nبه زانکه قبا از پر طاوس کند\r\nآرایش تن زشت بود عاشق را\r\nچون ماتمیی که زیب فانوس کند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرتن کفن از خرقهٔ ناموس کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه زانکه قبا از پر طاوس کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآرایش تن زشت بود عاشق را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون ماتمئی که زیب فانوس کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گرتن کفن از خرقهٔ ناموس کند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر تن (عاشق) از خرقهٔ آبرو و ناموس برای خود کفن بسازد، بهتر از آن است که از پر طاووس قبا بدوزد و خود را بیاراید. یعنی برای عاشق مردن با آبرو و پوشش ساده از خودآرایی پرزرق‌وبرق بهتر است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "به زانکه قبا از پر طاوس کند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "آرایش تن زشت بود عاشق را",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آراستن تن برای عاشق زشت و ناپسند است، همان‌گونه که صاحب‌عزا اگر فانوس و چراغ را زینت کند کارش ناشایست است. حال عاشق مانند عزاداری است و آرایش با آن سازگار نیست."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چون ماتمئی که زیب فانوس کند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

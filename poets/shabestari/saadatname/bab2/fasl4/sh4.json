@@ -6,7 +6,7 @@
   "FullUrl": "/shabestari/saadatname/bab2/fasl4/sh4",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: در این شعر، شیخ الاسلام به ما یادآوری می‌کند که می‌بایست در قضاوت خود نسبت به خیر و شر دقت کنیم. او می‌گوید که همواره بین نیک و بد تفاوت قائل شویم و بدی‌ها را به بدی و خوبی‌ها را به خوبی بشناسیم. همچنین او اشاره می‌کند که شر به تنهایی وجود ندارد و نمی‌توان آن را به عنوان یک حقیقت مستقل شناخت. در نهایت، او از ما می‌خواهد جمع و جور باشیم و از پراکندگی فکری دوری کنیم و به اصل وجود و عدم توجه کنیم.",
+  "PoemSummary": "هوش مصنوعی: شبستری با نقل سخنی از شیخ‌الاسلام به مسئلهٔ خیر و شر می‌پردازد. او می‌گوید شر محض یا شری که بر خیر غلبه کند در آفرینش نیست و باید همه چیز را نیک دید، و برای این سخن به آیهٔ «هل تری من فطور» استناد می‌کند. در پایان نتیجه می‌گیرد که خیر وجودی و شر عدمی است و فهم این حقیقت با سلوک به دست می‌آید، نه با قلم و نوشته.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "شیخ الاسلام چون اشارت کرد\r\nسوی این سر بدین عبارت کرد\r\nنیک نیک است بد بد است ولیک\r\nبه بدی بد نگر به نیکی نیک\r\nمحض شر یا نه خود کثیرالشر\r\nنیست و نبود تو جمله نیک شمر\r\nهل تری من فطور می​خوانی\r\nجمع شو چیست این پریشانی\r\nخیر و شر این وجودی آن عدمی است\r\nقلمی نیست این سخن قدمی است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشیخ الاسلام چون اشارت کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسوی این سر بدین عبارت کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیک نیک است، بد بد است ولیک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه بدی بد نگر، به نیکی نیک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمحض شر یا نه خود کثیرالشر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیست و نبود تو جمله نیک شمر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«هل تری من فطور» می​خوانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجمع شو چیست این پریشانی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخیر و شر، این وجودی آن عدمی است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقلمی نیست این سخن قدمی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ارتکرد",
       "PlainText": "شیخ الاسلام چون اشارت کرد\r\nسوی این سر بدین عبارت کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشیخ الاسلام چون اشارت کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسوی این سر بدین عبارت کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "یک",
       "PlainText": "نیک نیک است بد بد است ولیک\r\nبه بدی بد نگر به نیکی نیک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیک نیک است، بد بد است ولیک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه بدی بد نگر، به نیکی نیک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ر",
       "PlainText": "محض شر یا نه خود کثیرالشر\r\nنیست و نبود تو جمله نیک شمر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمحض شر یا نه خود کثیرالشر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیست و نبود تو جمله نیک شمر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "انی",
       "PlainText": "هل تری من فطور می​خوانی\r\nجمع شو چیست این پریشانی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«هل تری من فطور» می​خوانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجمع شو چیست این پریشانی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "دمیاست",
       "PlainText": "خیر و شر این وجودی آن عدمی است\r\nقلمی نیست این سخن قدمی است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخیر و شر، این وجودی آن عدمی است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقلمی نیست این سخن قدمی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: شیخ الاسلام وقتی به این موضوع اشاره کرد، با این جملات سخن گفت."
+      "CoupletSummary": "هوش مصنوعی: شیخ‌الاسلام هنگامی که به این راز اشاره کرد، آن را با این سخن بیان کرد."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: کارهای خوب خوب هستند و کارهای بد بد، اما در مورد کارهای بد قضاوت نکن، بلکه در مورد کارهای خوب قضاوت کن."
+      "CoupletSummary": "هوش مصنوعی: نیکی نیک است و بدی بد است، اما بدی را باید با نگاه بد دید و نیکی را با نگاه نیک؛ یعنی بد یا نیک دیدن چیزها تا اندازه‌ای به نگاه بیننده بستگی دارد."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: محض شر بودن یا نه، خود به خود به معنی کثرت شر نیست و نبودن تو باید به عنوان چیزی خوب در نظر گرفته شود."
+      "CoupletSummary": "هوش مصنوعی: چیزی که سراسر شر باشد یا شرش بیشتر از خیرش باشد، نه وجود دارد و نه وجود خواهد داشت؛ پس تو همهٔ آفرینش را نیک بشمار."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: آیا می‌بینی که اختلالی در کارهایم پیش آمده است؟ بیا و بگو چه چیزی باعث این آشفتگی شده است."
+      "CoupletSummary": "هوش مصنوعی: تو آیهٔ «آیا هیچ شکاف و نقصی در آفرینش می‌بینی؟» را می‌خوانی؛ پس دل و خاطرت را جمع کن، این پراکندگی و تردید برای چیست؟"
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: خیر و شر، دو جنبه از وجود هستند که یکی وجود دارد و دیگری وجود ندارد. این گفته به قدری عمیق و مهم است که نمی‌توان آن را به سادگی نوشت یا گفت."
+      "CoupletSummary": "هوش مصنوعی: خیر امری وجودی است و شر امری عدمی و نبودنی؛ این سخن از گونهٔ نوشته و دانش کتابی نیست، بلکه با گام نهادن در راه سلوک و تجربه فهمیده می‌شود."
     },
     {
       "VOrder": 10,

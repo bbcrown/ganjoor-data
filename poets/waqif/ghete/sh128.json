@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghete/sh128",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ دوبیتی دربارهٔ وفاداری به معشوق است. شاعر می‌گوید نمی‌تواند از کوی یار سفر کند و او را ترک گوید، و هرچه عشق نیرنگ و دشواری پیش آورد، راهی جز عشق برنمی‌گزیند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "سفر از کوی یار نتوان کرد\r\nترک یار و دیار نتوان کرد\r\nعشق اگر صد هزار حیله کند\r\nغیر عشق اختیار نتوان کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسفر از کوی یار نتوان کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eترک یار و دیار نتوان کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق اگر صد هزار حیله کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغیر عشق اختیار نتوان کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "سفر از کوی یار نتوان کرد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نمی‌توان از کوی معشوق به سفر رفت و دور شد؛ نمی‌توان یار و سرزمین او را رها کرد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "عشق اگر صد هزار حیله کند",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: حتی اگر عشق صدهزار نیرنگ به کار گیرد و رنج و فریب پیش آورد، باز هم جز عشق را نمی‌توان برگزید."
     },
     {
       "VOrder": 4,

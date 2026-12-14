@@ -6,7 +6,7 @@
   "FullUrl": "/attar/elahiname/ebkhsh20/sh14",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: مجنون یک روز در حالتی شاد و سرحال در کنار دیواری نشسته و دربارهٔ لیلی و خود فکر می‌کند. او ابراز می‌کند که اگرچه عمرش را در جست‌وجوی لیلی گذرانده، اکنون به آرامش رسیده و هر دو را در کنار هم می‌بیند. این تصویر برای او آن‌قدر خوشایند است که نمی‌تواند باور کند که در واقعیت نشسته است و از خداوند می‌خواهد که او را در این شادی و دیدار یاری کند.",
+  "PoemSummary": "هوش مصنوعی: مجنون روزی در برابر کاروان‌سرایی بر دیواری گچ‌اندود تصویر خود و لیلی را کنار هم می‌بیند. او که عمری در آرزوی وصال دویده، از دیدن همین نقش چنان شاد می‌شود که گمان می‌کند خواب می‌بیند. سپس این دیدار را عزتی بی‌مانند می‌شمارد. حکایت نشان می‌دهد که عاشق محروم حتی به نقش و سایه‌ای از وصال خرسند می‌شود.",
   "Metre": {
     "Id": 12,
     "Rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)"
@@ -21,7 +21,8 @@
       "PlainText": "مگر یک روز مجنون در نشاطی\r\nنشسته بود در پیش رباطی\r\nیکی دیوار بود از گج ببسته\r\nدر آنجا لیلی ومجنون نشسته\r\nخوشی می گفت اگر عمری دویدم\r\nهم آخر هر دو را با هم بدیدم\r\nمگر در خواب می بینم من اکنون\r\nنشسته پیش هم لیلی و مجنون\r\nبهم این هر دو را هرگز که دیدست\r\nخدایا در جهان این عز که دیدست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمگر یک روز مجنون در نشاطی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنشسته بود در پیش رباطی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی دیوار بود از گج ببسته\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر آنجا لیلی ومجنون نشسته\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخوشی می‌گفت اگر عمری دویدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهم آخر هر دو را با هم بدیدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمگر در خواب می‌بینم من اکنون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنشسته پیش هم لیلی و مجنون\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبهم این هر دو را هرگز که دیدست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخدایا در جهان این عز که دیدست؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "اطی",
       "PlainText": "مگر یک روز مجنون در نشاطی\r\nنشسته بود در پیش رباطی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمگر یک روز مجنون در نشاطی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنشسته بود در پیش رباطی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "سته",
       "PlainText": "یکی دیوار بود از گج ببسته\r\nدر آنجا لیلی ومجنون نشسته",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی دیوار بود از گج ببسته\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر آنجا لیلی ومجنون نشسته\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "یدم",
       "PlainText": "خوشی می گفت اگر عمری دویدم\r\nهم آخر هر دو را با هم بدیدم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخوشی می‌گفت اگر عمری دویدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهم آخر هر دو را با هم بدیدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "نون",
       "PlainText": "مگر در خواب می بینم من اکنون\r\nنشسته پیش هم لیلی و مجنون",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمگر در خواب می‌بینم من اکنون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنشسته پیش هم لیلی و مجنون\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "زکهدیدست",
       "PlainText": "بهم این هر دو را هرگز که دیدست\r\nخدایا در جهان این عز که دیدست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبهم این هر دو را هرگز که دیدست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخدایا در جهان این عز که دیدست؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: یک روز مجنون در شادی و سرور نشسته بود و در برابر خانه‌ای باصفا، به تماشا مشغول بود."
+      "CoupletSummary": "هوش مصنوعی: روزی مجنون با حالی شاد و سرخوش در برابر کاروان‌سرایی نشسته بود."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: در آن مکان دیواری ساخته شده بود و لیلی و مجنون در کنار هم نشسته بودند."
+      "CoupletSummary": "هوش مصنوعی: آنجا دیواری گچ‌اندود بود که بر آن نقش لیلی و مجنون، نشسته در کنار هم، کشیده شده بود."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: خوشی می‌گفت که اگر در تمام عمرم با شتاب دویده‌ام، در نهایت هر دو چیز را همزمان خواهم دید."
+      "CoupletSummary": "هوش مصنوعی: مجنون با شادمانی می‌گفت: هرچند عمری در پی وصال دویدم، سرانجام هر دو را در کنار هم دیدم."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: آیا من خواب می‌بینم که هم اکنون لیلی و مجنون کنار هم نشسته‌اند؟"
+      "CoupletSummary": "هوش مصنوعی: گویی اکنون خواب می‌بینم که لیلی و مجنون پیش یکدیگر نشسته‌اند."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: خدايا، در جهان چه نعمتی وجود دارد که کسی هرگز مانند آن را مشاهده نکرده باشد؟"
+      "CoupletSummary": "هوش مصنوعی: چه کسی هرگز این دو را با هم دیده است؟ خدایا، چه کسی در جهان چنین سعادت و عزتی دیده است؟"
     },
     {
       "VOrder": 10,

@@ -1,0 +1,101 @@
+{
+  "Id": 152660,
+  "CatId": 3496,
+  "Title": "شمارهٔ  ۷۳۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » غزلیات » شمارهٔ  ۷۳۱",
+  "FullUrl": "/taleb/divan/ghazal/sh731",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این غزل پندی دربارهٔ شیوهٔ درست زیستن است: چنان باید زیست که مردم خواهان ماندن آدمی باشند و او را سرور خود بدانند. شاعر همت را در کوشش برای آسودگی مردم و پرهیز از شرمنده کردن دیگران می‌داند، هرچند دیگران بدخواه باشند. در بیت پایانی خود را آتشی می‌خواند که ارزشش در سوختن است، نه چراغی که تنها روشنی دهد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ندگیتراطلبند",
+      "PlainText": "آنچنان زی که جهان زندگیت را طلبند\r\nنه که چون شمع سرافکندگیت را طلبند\r\nبرخداوندیت این نکته گواهست که خلق\r\nبدعاها ز خدا بندگیت را طلبند\r\nهمت آنست که باشی پی جمعیت خلق\r\nگو جهان جمله پراکندگیت را طلبند\r\nتو کسی را خجل از روی کسی نپسندی\r\nشرم آن قوم که شرمندگیت را طلبند\r\nآتشی طالب و سوزندگیت مطلوبست\r\nنه چراغی که فروزندگیت را طلبند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنچنان زی که جهان زندگیت را طلبند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه که چون شمع سرافکندگیت را طلبند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرخداوندیت این نکته گواهست که خلق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدعاها ز خدا بندگیت را طلبند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمت آنست که باشی پی جمعیت خلق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگو جهان جمله پراکندگیت را طلبند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو کسی را خجل از روی کسی نپسندی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشرم آن قوم که شرمندگیت را طلبند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآتشی «طالب» و سوزندگیت مطلوبست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه چراغی که فروزندگیت را طلبند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghazal",
+      "CoupletsCount": 5,
+      "MetreId": 7
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنچنان زی که جهان زندگیت را طلبند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چنان زندگی کن که مردم جهان خواهان زنده ماندن تو باشند، نه مانند شمع که سرش را می‌زنند و سرافکنده و خوارش می‌خواهند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "نه که چون شمع سرافکندگیت را طلبند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "برخداوندیت این نکته گواهست که خلق",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گواه بزرگی و سروری تو همین است که مردم در دعاهایشان از خدا می‌خواهند که بندهٔ تو باشند و در خدمتت درآیند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بدعاها ز خدا بندگیت را طلبند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 5,
+      "Position": "Right",
+      "Text": "همت آنست که باشی پی جمعیت خلق",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همت والا آن است که در پی آرامش و آسودگی و گردآمدن کار مردم باشی، هرچند همهٔ جهان پریشانی و پراکندگی تو را بخواهند."
+    },
+    {
+      "VOrder": 6,
+      "Position": "Left",
+      "Text": "گو جهان جمله پراکندگیت را طلبند",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 7,
+      "Position": "Right",
+      "Text": "تو کسی را خجل از روی کسی نپسندی",
+      "CoupletIndex": 3,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو روا نمی‌داری که کسی پیش دیگری شرمنده شود؛ پس شرم بر آن گروهی باد که شرمساری و خواری تو را می‌خواهند."
+    },
+    {
+      "VOrder": 8,
+      "Position": "Left",
+      "Text": "شرم آن قوم که شرمندگیت را طلبند",
+      "CoupletIndex": 3,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 9,
+      "Position": "Right",
+      "Text": "آتشی «طالب» و سوزندگیت مطلوبست",
+      "CoupletIndex": 4,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای طالب، تو آتشی هستی و آنچه از تو خواسته‌اند سوختن است، نه چراغی که تنها روشنی دادنش را بخواهند؛ یعنی ارزش تو در سوز و گداز است."
+    },
+    {
+      "VOrder": 10,
+      "Position": "Left",
+      "Text": "نه چراغی که فروزندگیت را طلبند",
+      "CoupletIndex": 4,
+      "SectionIndex1": 0
+    }
+  ]
+}

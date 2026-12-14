@@ -6,7 +6,7 @@
   "FullUrl": "/rhedayat/riazolarefin/rowze2/sh86",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: سعید، معروف به ملک سعید، از فضلای خلخال و شاعران برجسته‌ای است که علوم عقلی و نقلی را با تصوف ترکیب کرده و به مرحله‌ای از حال و معرفت رسیده است. او مدتی در شیراز زندگی کرد و بیشتر به تنهایی و ذکر خداوند پرداخت. اشعار او شامل ابیات زیبا و رباعیاتی است که در آنها به معانی عمیق عرفانی و انسانی می‌پردازد. در یکی از اشعارش به ناله‌ای شبیه به ناله فرشتگان اشاره می‌کند و در رباعیاتی دیگر به رازهای زندگی و حقیقت خداوند پرداخته است. او در اشعارش به اهمیت نام علی به عنوان معلم و مذهبش اشاره می‌کند و به تذکر نکاتی در مورد حیات و معرفت می‌پردازد.",
+  "PoemSummary": "هوش مصنوعی: این بخش شرح حال کوتاه کامل خلخالی است: دانشمندی صوفی که علوم عقلی و نقلی را با عرفان جمع کرد و در شیراز گوشه‌نشین شد و همان‌جا درگذشت. سپس یک دوبیتی از غزل و چند رباعی از او آمده که از خاموشی خاصان، فراگیری ذات و صفات حق، بزرگی عفو و رحمت خدا، کم‌ظرفیتی در برابر بادهٔ وصل و ارادت به علی سخن می‌گوید. رباعی پایانی پاسخ «لن ترانی» به موسی را نتیجهٔ خواستن دیدار با وجود هستی خود می‌داند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "کروبیان چو ناله من گوش می کنند\r\nتسبیح ذکر خویش فراموش می کنند\r\nکامل زبان ببند که خاصان بزم خاص\r\nعرض مراد از لب خاموش می کنند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکرّوبیان چو نالهٔ من گوش می‌کنند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتسبیح ذکر خویش فراموش می‌کنند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکامل زبان ببند که خاصان بزم خاص\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعرض مراد از لب خاموش می‌کنند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 1
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "وشمیکنند",
       "PlainText": "کروبیان چو ناله من گوش می کنند\r\nتسبیح ذکر خویش فراموش می کنند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکرّوبیان چو نالهٔ من گوش می‌کنند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتسبیح ذکر خویش فراموش می‌کنند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "د",
       "PlainText": "کامل زبان ببند که خاصان بزم خاص\r\nعرض مراد از لب خاموش می کنند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکامل زبان ببند که خاصان بزم خاص\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعرض مراد از لب خاموش می‌کنند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "اتهمهکس",
       "PlainText": "ای آینه ذات تو ذات همه کس\r\nمرآت صفات تو صفات همه کس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای آینهٔ ذات تو ذات همه کس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرآت صفات تو صفاتِ همه کس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 14,
+      "MetreRefSectionIndex": 21
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "اتهمهکس",
       "PlainText": "ضامن شدم ازبهر نجات همه کس\r\nبر من بنویس سییات همه کس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eضامن شدم ازبهر نجات همه کس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر من بنویس سیئات همه کس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 14,
+      "MetreRefSectionIndex": 21
     },
     {
       "Index": 6,
@@ -67,7 +76,9 @@
       "RhymeLetters": "ارایدل",
       "PlainText": "زنهار ای دل هزار زنهار ای دل\r\nپندی دهمت نیک نگهدار ای دل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزنهار ای دل هزار زنهار ای دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپندی دهمت نیک نگهدار ای دل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 20
     },
     {
       "Index": 7,
@@ -77,7 +88,9 @@
       "RhymeLetters": "ل",
       "PlainText": "فردا که کند رحمت او جلوه گری\r\nخود را برسان به خیل کفار ای دل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفردا که کند رحمت او جلوه‌گری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخود را برسان به خیل کفار ای دل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 20
     },
     {
       "Index": 8,
@@ -87,7 +100,9 @@
       "RhymeLetters": "امیکردم",
       "PlainText": "گر من نه ز شرع تو حیا می کردم\r\nخود می دانی که تا چه ها می کردم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر من نه ز شرع تو حیا می‌کردم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخود می‌دانی که تا چه‌ها می‌کردم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 19
     },
     {
       "Index": 9,
@@ -97,7 +112,9 @@
       "RhymeLetters": "م",
       "PlainText": "گر قدرت من به قدر عفوت می بود\r\nمقدار عطای تو خطا می کردم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر قدرت من به قدر عفوت می‌بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمقدار عطایِ تو خطا می‌کردم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 19
     },
     {
       "Index": 10,
@@ -107,7 +124,9 @@
       "RhymeLetters": "ستیکردیم",
       "PlainText": "ما طی بساط ملک هستی کردیم\r\nبی نقص خودی خداپرستی کردیم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما طیّ بساط ملک هستی کردیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی نقص خودی خداپرستی کردیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 18
     },
     {
       "Index": 11,
@@ -117,7 +136,9 @@
       "RhymeLetters": "م",
       "PlainText": "بر ما می وصل نیک می پیمودند\r\nتف بر رخ ما که زود مستی کردیم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر ما می وصل نیک می‌پیمودند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتف بر رخ ما که زود مستی کردیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 18
     },
     {
       "Index": 12,
@@ -127,7 +148,9 @@
       "RhymeLetters": "بمن",
       "PlainText": "ننوشت برای ورد روز وشب من\r\nجز ذکر علی معلم مکتب من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eننوشت برای ورد روز وشب من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز ذکر علی معلّم مکتب من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 17
     },
     {
       "Index": 13,
@@ -137,7 +160,9 @@
       "RhymeLetters": "بمن",
       "PlainText": "گر غیر علی کسی بود مطلب من\r\nای وای من و کیش من و مذهب من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر غیر علی کسی بود مطلب من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای وای من و کیش من و مذهب من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 17
     },
     {
       "Index": 14,
@@ -147,7 +172,9 @@
       "RhymeLetters": "انیگفتی",
       "PlainText": "یا رب به دلم راز نهانی گفتی\r\nاسرار بقای جاودانی گفتی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا رب به دلم راز نهانی گفتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاسرار بقای جاودانی گفتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 16
     },
     {
       "Index": 15,
@@ -157,7 +184,9 @@
       "RhymeLetters": "ی",
       "PlainText": "با هستی خود مگر لقایت طلبید\r\nموسی که جواب لن ترانی گفتی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا هستی خود مگر لقایت طلبید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eموسی که جواب لن ترانی گفتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 16
     },
     {
       "Index": 16,
@@ -168,7 +197,8 @@
       "PlainText": "یا رب به دلم راز نهانی گفتی\r\nاسرار بقای جاودانی گفتی\r\nبا هستی خود مگر لقایت طلبید\r\nموسی که جواب لن ترانی گفتی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا رب به دلم راز نهانی گفتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاسرار بقای جاودانی گفتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا هستی خود مگر لقایت طلبید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eموسی که جواب لن ترانی گفتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 17,
@@ -179,7 +209,8 @@
       "PlainText": "ننوشت برای ورد روز وشب من\r\nجز ذکر علی معلم مکتب من\r\nگر غیر علی کسی بود مطلب من\r\nای وای من و کیش من و مذهب من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eننوشت برای ورد روز وشب من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز ذکر علی معلّم مکتب من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر غیر علی کسی بود مطلب من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای وای من و کیش من و مذهب من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 18,
@@ -190,7 +221,8 @@
       "PlainText": "ما طی بساط ملک هستی کردیم\r\nبی نقص خودی خداپرستی کردیم\r\nبر ما می وصل نیک می پیمودند\r\nتف بر رخ ما که زود مستی کردیم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما طیّ بساط ملک هستی کردیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی نقص خودی خداپرستی کردیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر ما می وصل نیک می‌پیمودند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتف بر رخ ما که زود مستی کردیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 19,
@@ -201,7 +233,8 @@
       "PlainText": "گر من نه ز شرع تو حیا می کردم\r\nخود می دانی که تا چه ها می کردم\r\nگر قدرت من به قدر عفوت می بود\r\nمقدار عطای تو خطا می کردم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر من نه ز شرع تو حیا می‌کردم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخود می‌دانی که تا چه‌ها می‌کردم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر قدرت من به قدر عفوت می‌بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمقدار عطایِ تو خطا می‌کردم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 20,
@@ -212,7 +245,8 @@
       "PlainText": "زنهار ای دل هزار زنهار ای دل\r\nپندی دهمت نیک نگهدار ای دل\r\nفردا که کند رحمت او جلوه گری\r\nخود را برسان به خیل کفار ای دل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزنهار ای دل هزار زنهار ای دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپندی دهمت نیک نگهدار ای دل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفردا که کند رحمت او جلوه‌گری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخود را برسان به خیل کفار ای دل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 21,
@@ -223,7 +257,8 @@
       "PlainText": "ای آینه ذات تو ذات همه کس\r\nمرآت صفات تو صفات همه کس\r\nضامن شدم ازبهر نجات همه کس\r\nبر من بنویس سییات همه کس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای آینهٔ ذات تو ذات همه کس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرآت صفات تو صفاتِ همه کس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eضامن شدم ازبهر نجات همه کس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر من بنویس سیئات همه کس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 14
     }
   ],
   "Verses": [
@@ -232,7 +267,7 @@
       "Position": "Paragraph",
       "Text": "اسم سعیدش ملک سعید. از فضلای خلخال و از شعرای صاحب حال، علوم عقلی و نقلی را با تصوف جمع کرده. از قال به حال رسیده و شراب معرفت چشیده. مدتها در شیراز از خلق انزوا گزیده و به ذکر حق آرمیده. اوقات را صرف کتب عرفانیه و حکمیّه می‌نمود و در همانا رحلت فرموده. این دو بیت و رباعیات از او نوشته شد:",
       "CoupletIndex": 0,
-      "CoupletSummary": "هوش مصنوعی: سعید یک فرد برجسته در خلخال است که با استعداد و شایستگی در زمینه‌های مختلف از جمله شعر و علوم دینی شناخته شده است. او توانسته است علوم عقلی و نقلی را با تجربه‌های صوفیانه ترکیب کند و به درک عمیق‌تری از معارف بپردازد. او مدتی را در شیراز به دور از مردم زندگی کرده و به عبادت و یاد خدا مشغول بوده است. او وقت خود را به مطالعه کتاب‌های عرفانی و فلسفی اختصاص می‌داد و سرانجام از دنیا رفت. آثار شعر او، همچون دو بیت و چند رباعی، باقی مانده است."
+      "CoupletSummary": "هوش مصنوعی: نام او ملک سعید است. از دانشمندان خلخال و از شاعران اهل حال بود و دانش‌های عقلی و نقلی را با تصوف همراه کرد. از گفتار به حال و تجربهٔ درونی رسید و معرفت را چشید. مدت‌ها در شیراز از مردم کناره گرفت و به ذکر خدا آرام یافت و وقتش را به خواندن کتاب‌های عرفانی و فلسفی گذراند و ظاهراً همان‌جا درگذشت. این دو بیت و چند رباعی از او نقل شد."
     },
     {
       "VOrder": 2,
@@ -241,7 +276,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: وقتی فرشتگان ناله‌ی من را می‌شنوند، راز و ذکر خاص خود را از یاد می‌برند."
+      "CoupletSummary": "هوش مصنوعی: فرشتگان مقرّب وقتی نالهٔ مرا می‌شنوند، تسبیح و ذکر خودشان را از یاد می‌برند."
     },
     {
       "VOrder": 3,
@@ -258,7 +293,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: زبانت را ببند و خاموش باش، زیرا فقط افراد ویژه در جمع‌های خاص می‌توانند خواسته‌هایشان را بدون گفتن بیان کنند."
+      "CoupletSummary": "هوش مصنوعی: شاعر به خودش (کامل) می‌گوید: خاموش باش، زیرا برگزیدگانِ مجلس خاص خواستهٔ خود را با لب بسته و در سکوت عرضه می‌کنند."
     },
     {
       "VOrder": 5,
@@ -280,7 +315,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 21,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: ای آینه، ذات تو نمایانگر ذات تمام انسان‌هاست و ویژگی‌های تو، ویژگی‌های همه را نشان می‌دهد."
+      "CoupletSummary": "هوش مصنوعی: خطاب به خدا: ای که ذات همهٔ موجودات آینهٔ ذات توست و صفات همه، آینه‌ای است که صفات تو در آن جلوه می‌کند."
     },
     {
       "VOrder": 8,
@@ -297,7 +332,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 21,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: من مسئول شدم تا به خاطر نجات همه افراد، گناهان همه را بر عهده بگیرم و به یادگار بنویسم."
+      "CoupletSummary": "هوش مصنوعی: من ضامن رستگاری همهٔ مردم شده‌ام؛ پس گناهان همه را به حساب من بنویس."
     },
     {
       "VOrder": 10,
@@ -314,7 +349,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 20,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: ای دل، هوشیار باش، هزار بار هوشیار باش. به تو نصیحتی می‌کنم: خوب مراقب خودت باش."
+      "CoupletSummary": "هوش مصنوعی: ای دل، بسیار برحذر و هوشیار باش؛ پندی به تو می‌دهم، آن را خوب نگه دار."
     },
     {
       "VOrder": 12,
@@ -331,7 +366,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 20,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: فردا که خداوند رحمتش را به نمایش می‌گذارد، ای دل، از بین کسانی که به او کفر ورزیده‌اند، خودت را جدا کن و به آنها نپیوند."
+      "CoupletSummary": "هوش مصنوعی: فردای قیامت که رحمت خدا آشکار می‌شود، خودت را به جمع کافران برسان؛ یعنی رحمت او در حق گنهکارترین‌ها بیشتر جلوه می‌کند و آن‌جا جای امید به رحمت است."
     },
     {
       "VOrder": 14,
@@ -348,7 +383,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 19,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: اگر من از قانون تو شرم نمی‌کردم، خود می‌دانی که چه کارهایی می‌کردم."
+      "CoupletSummary": "هوش مصنوعی: خطاب به خدا: اگر از شریعت تو شرم نمی‌کردم، خودت می‌دانی چه کارها که نمی‌کردم."
     },
     {
       "VOrder": 16,
@@ -365,7 +400,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 19,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: اگر توان من به اندازه عفو و بخشش تو بود، مطمئناً میزان بخشش تو را اشتباه می‌گرفتم."
+      "CoupletSummary": "هوش مصنوعی: اگر توانایی من به اندازهٔ بخشایش تو بود، به اندازهٔ بخشش تو گناه می‌کردم؛ یعنی عفو تو از هر گناهی بزرگ‌تر است."
     },
     {
       "VOrder": 18,
@@ -382,7 +417,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 18,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: ما با تلاش و کوشش خود، مسیر زندگی و سلطنت را به زیبایی و کمال طی کردیم و با اعتقاد به خداوند، به درست‌کاری و نیک‌پرستی پرداختیم."
+      "CoupletSummary": "هوش مصنوعی: ما گسترهٔ عالم هستی را پیمودیم و بی‌آنکه عیبِ خودبینی در کار باشد، خدا را پرستیدیم."
     },
     {
       "VOrder": 20,
@@ -399,7 +434,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 18,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: بر ما می‌نوشیدند و به زیبایی ما را تحسین می‌کردند، اما برخی به ما اعتراض می‌کردند که خیلی زود مست شدیم."
+      "CoupletSummary": "هوش مصنوعی: به ما بادهٔ وصال را فراوان می‌دادند، اما ننگ بر ما که زود مست شدیم؛ یعنی ظرفیت ما کم بود و از کمال وصل بی‌بهره ماندیم."
     },
     {
       "VOrder": 22,
@@ -416,7 +451,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 17,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: تنها چیزی که در روز و شب من نوشته شده، ذکر نام علی است که آموزگار و راهنمای من بود."
+      "CoupletSummary": "هوش مصنوعی: معلم مکتب من برای ورد شب و روزم چیزی جز ذکر علی ننوشت."
     },
     {
       "VOrder": 24,
@@ -433,7 +468,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 17,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: اگر غیر از علی کسی باشد که منظور من را درک کند، وای بر من و بر اعتقادات و مذهب من."
+      "CoupletSummary": "هوش مصنوعی: اگر مقصودم کسی جز علی باشد، وای بر من و بر آیین و مذهبم."
     },
     {
       "VOrder": 26,
@@ -450,7 +485,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 16,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: خداوندا، در دل من رازی پنهانی را بیان کردی و از اسرار ماندگاری ابدی سخن گفتی."
+      "CoupletSummary": "هوش مصنوعی: خدایا، رازهای پنهان را به دلم گفتی و اسرار بقای جاودان را بر من آشکار کردی."
     },
     {
       "VOrder": 28,
@@ -467,7 +502,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 16,
       "SectionIndex2": 15,
-      "CoupletSummary": "هوش مصنوعی: موسی تنها به خاطر وجود خود و درخواست دیدار خداوند، به این جواب رسید که نمی‌تواند او را ببیند."
+      "CoupletSummary": "هوش مصنوعی: شاید موسی با وجود خودی و هستی خود دیدار تو را خواست که به او پاسخ «لن ترانی» (هرگز مرا نخواهی دید) دادی؛ یعنی دیدار در گرو نیستی از خود است."
     },
     {
       "VOrder": 30,

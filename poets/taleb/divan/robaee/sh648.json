@@ -1,0 +1,56 @@
+{
+  "Id": 154271,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۴۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۴۸",
+  "FullUrl": "/taleb/divan/robaee/sh648",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف لاغری و ناتوانی شاعر است و با اغراق، ضعف تن را به تصویر می‌کشد. شاعر می‌گوید چنان نحیف شده که در نگاهی گم می‌شود و چون کلمه‌ای بر زبان می‌آید. در پایان تنش را چنان خشک و خاکی می‌خواند که تیمم بر آن شرعاً رواست.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "مکردن",
+      "PlainText": "از ضعف توان در نگهم گم کردن\r\nبستن بزبانم و تکلم کردن\r\nآن خشک تیم که جایز آمد در شرح\r\nبر پیکر خاکیم تیمم کردن",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز ضعف توان در نگهم گم کردن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبستن بزبانم و تکلم کردن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن خشک‌تیم که جایز آمد در شرح\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر پیکر خاکیم تیمم کردن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "از ضعف توان در نگهم گم کردن",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از شدت لاغری و ناتوانی چنان باریک و ناچیز شده‌ام که می‌توان مرا در یک نگاه گم کرد. نیز می‌توان مرا مانند کلمه‌ای بر زبان بست و به سخن آورد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بستن بزبانم و تکلم کردن",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "آن خشک‌تیم که جایز آمد در شرح",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تنم چنان خشک و بی‌رطوبت شده که در حکم شرع رواست بر این پیکر خاکی‌ام تیمم کنند، گویی بدنم یکسره خاک خشک شده است. «خشک‌تیم» احتمالاً «خشک‌تنم» و «شرح» احتمالاً «شرع» بوده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بر پیکر خاکیم تیمم کردن",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "Id": 154674,
+  "CatId": 3507,
+  "Title": "شمارهٔ  ۸",
+  "FullTitle": "افضل‌الدین کرمانی » دیوانچهٔ اشعار » رباعیات » شمارهٔ  ۸",
+  "FullUrl": "/afzal/divanche/robaee/sh8",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی در قالب نامه‌ای کوتاه به محبوب یا دوستی دور سروده شده است. شاعر می‌گوید حتی هزار سال نوشتن هم برای بیان اشتیاقش کافی نیست و قلم و کاغذ از عهدهٔ این کار برنمی‌آیند. در پایان نتیجه می‌گیرد که دلش که نزد محبوب است، خود شرح این اشتیاق را بی‌واسطه با او در میان می‌گذارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یرکند",
+      "PlainText": "گر خامه هزار سال تحریر کند\r\nدر قصه اشتیاق تقصیر کند\r\nاین شرح به کاغذ و قلم ناید راست\r\nدل در بر توست با تو تقریر کند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر خامه هزار سال تحریر کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر قصه اشتیاق تقصیر کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین شرح به کاغذ و قلم ناید راست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل در بر توست با تو تقریر کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گر خامه هزار سال تحریر کند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر قلم هزار سال هم بنویسد، باز در بیان داستان اشتیاق من به تو کوتاهی می‌کند و نمی‌تواند آن را کامل بگوید."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در قصه اشتیاق تقصیر کند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "این شرح به کاغذ و قلم ناید راست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شرح این اشتیاق با کاغذ و قلم درست ادا نمی‌شود. دلم نزد توست و خودش آن را برایت بازگو خواهد کرد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "دل در بر توست با تو تقریر کند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

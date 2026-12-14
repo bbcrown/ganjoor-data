@@ -1,0 +1,56 @@
+{
+  "Id": 154039,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۱۶ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۱۶ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh416",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: عاشق در این رباعی از تلخی زندگی در دوری از معشوق می‌نالد و مانند ابر به اندازهٔ دریا می‌گرید. در پایان می‌گوید زندگی بی معشوق چنان تلخ است که مرگ با شمشیر در کامش شیرین می‌آید و همین شیرینی گواه تلخی عمر اوست.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یغبرتلخیعمر",
+      "PlainText": "دور از تو خورم دریغ بر تلخی عمر\r\nدریا گریم چو میغ بر تلخی عمر\r\nدر کام دلم بی تو گواهست گواه\r\nشیرینی آب تیغ بر تلخی عمر",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدور از تو خورم دریغ بر تلخی عمر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدریا گریم چو میغ بر تلخی عمر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر کام دلم بی تو گواهست گواه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشیرینی آب تیغ بر تلخی عمر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دور از تو خورم دریغ بر تلخی عمر",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در دوری از تو بر تلخی زندگی‌ام افسوس می‌خورم و مانند ابر، به اندازهٔ دریا بر این تلخی عمر اشک می‌ریزم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "دریا گریم چو میغ بر تلخی عمر",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "در کام دلم بی تو گواهست گواه",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بی تو، شیرینی آب شمشیر (یعنی مرگ) در کام دلم گواهی روشن بر تلخی زندگی است؛ زندگی بی تو چنان تلخ است که مرگ در کامم شیرین می‌نماید."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "شیرینی آب تیغ بر تلخی عمر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

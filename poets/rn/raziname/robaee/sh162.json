@@ -1,0 +1,56 @@
+{
+  "Id": 155291,
+  "CatId": 3534,
+  "Title": "شماره ۱۶۲",
+  "FullTitle": "رضی‌الدین نیشابوری » رضی نامه (اشعار نویافته) » رباعیات » شماره ۱۶۲",
+  "FullUrl": "/rn/raziname/robaee/sh162",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: گوینده در این رباعی از معشوق یا دوستی گله می‌کند که نخست با سخنان فریبنده او را مطمئن ساخت و خود را مانند جان و دل او خواند. اما اکنون چنان رفتار کرده که دیگر نمی‌توان از او سخن گفت. مصراع پایانی با طعنه می‌گوید که «راستی که همهٔ مردمی را به‌جا آوردی» و مقصودش سرزنش بی‌وفایی اوست.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وردی",
+      "PlainText": "اول به دروغ و زرقم ایمن کردی\r\nگفتی که مرا چو جان و دل درخوردی\r\nواکنون سخن تو خود که یارد گفتن\r\nالحق همه مردمی به جای آوردی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاول به دروغ و زرقم ایمن کردی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفتی که مرا چو جان و دل درخوردی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eواکنون سخن تو خود که یارد گفتن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالحق همه مردمی به جای آوردی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "اول به دروغ و زرقم ایمن کردی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نخست با دروغ و فریب و نیرنگ مرا آسوده‌خاطر و مطمئن ساختی و گفتی که تو برای من مانند جان و دل شایسته و عزیزی."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "گفتی که مرا چو جان و دل درخوردی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "واکنون سخن تو خود که یارد گفتن",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اما اکنون کسی جرئت ندارد حتی نام تو را بر زبان آورد؛ راستی که همهٔ جوانمردی و وفاداری را به‌جا آوردی! این سخن به طعنه است و مقصود آن است که معشوق بی‌وفایی و نامردمی کرده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "الحق همه مردمی به جای آوردی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh128",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این رباعی مناجاتی کوتاه با خداوند است. شاعر از تباه شدن حال خود بر اثر گناه شکایت می‌کند و بر درگاه الهی می‌نالد. سپس از مهر و لطف خدا می‌خواهد که خرمن گناهانش را بسوزاند و نامهٔ اعمالش را از گناه پاک کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "یا رب از معصیب تبه شد حالم\r\nزین درد بر آستانه ات می نالم\r\nاز مهر بسوز خرمن عصیانم\r\nوز لطف بشری نامه اعمالم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا رب از معصیب تبه شد حالم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزین درد بر آستانه‌ات می‌نالم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز مهر بسوز خرمن عصیانم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز لطف بشری نامهٔ اعمالم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "یا رب از معصیب تبه شد حالم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خدایا، حال من از گناه تباه و پریشان شده است و از این درد بر درگاه تو ناله و زاری می‌کنم. («معصیب» ظاهراً همان «معصیت» است.)"
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "از مهر بسوز خرمن عصیانم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از روی مهربانی‌ات انبوه گناهان مرا، که چون خرمنی روی هم انباشته شده، بسوزان و نابود کن. از روی لطف نیز نامهٔ اعمالم را بشوی و پاک کن («بشری» احتمالاً «بشوی» است)."
     },
     {
       "VOrder": 4,

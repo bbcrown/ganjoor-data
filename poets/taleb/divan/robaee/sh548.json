@@ -1,0 +1,56 @@
+{
+  "Id": 154171,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۴۸ - ۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۴۸ - ۳",
+  "FullUrl": "/taleb/divan/robaee/sh548",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی شکوه از دوری و محرومیت از آستانهٔ محبوب یا درگاهی مقدس است. شاعر می‌گوید لب و پیشانی‌اش که عادت به بوسیدن و سجده بر آن خاک داشتند، اکنون از آن دور مانده‌اند. در پایان با «غبنا» و «دردا» بر برچیده شدن بساط سجده و ترک شدن عادت آستان‌بوسی افسوس می‌خورد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "بم",
+      "PlainText": "دور است ز آستانه لب صبح و شم\r\nبر خاک نمیرسد جبین ادبم\r\nغبنا که بساط سجده طی کرد سرم\r\nدردا که ز مشق گوشه افتاد لبم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدور است ز آستانه لب صبح و شم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر خاک نمیرسد جبین ادبم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغبنا که بساط سجده طی کرد سرم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدردا که ز مشق گوشه افتاد لبم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دور است ز آستانه لب صبح و شم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: لبم در صبح و شام از آستانهٔ معشوق (یا درگاه مقدس) دور مانده است و پیشانیِ ادب‌ورزم به خاکِ آن درگاه نمی‌رسد. یعنی از بوسیدن آستان و سجده بر آن محروم شده‌ام."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بر خاک نمیرسد جبین ادبم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "غبنا که بساط سجده طی کرد سرم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: افسوس که سرم بساط سجده را برچید و دیگر سجده‌ای بر آن درگاه ندارد. دریغ که لبم از تمرینِ همیشگیِ بوسیدن گوشهٔ آن آستان بازمانده و از آن عادت جدا افتاده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "دردا که ز مشق گوشه افتاد لبم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

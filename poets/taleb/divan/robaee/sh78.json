@@ -1,0 +1,56 @@
+{
+  "Id": 153701,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۷۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۷۸",
+  "FullUrl": "/taleb/divan/robaee/sh78",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از اندوه دیرینهٔ خود می‌نالد: سینه‌اش مدت‌ها جای غم بوده و دلِ گوهرمانندش از غصه سیاه شده است. در بیت دوم می‌گوید دلش سال‌ها پیش سوخته و خاکسترش بر باد رفته، اما همان خاکستر چون سرمه هنوز چشم بختش را سیاه نگه داشته است. نکتهٔ اصلی این است که با از میان رفتن دل، سیه‌بختی تمام نشده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "هست",
+      "PlainText": "دیریست که سینه غصه را جلوه گهست\r\nوین گوهر دل زغم شبیه شبهست\r\nعمریست که خاکستر دل رفته بیاد\r\nز آن سرمه هنوز چشم بختم سیهست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدیریست که سینه غصه را جلوه‌گهست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین گوهر دل زغم شبیه شبهست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعمریست که خاکستر دل رفته بیاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز آن سرمه هنوز چشم بختم سیهست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دیریست که سینه غصه را جلوه‌گهست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مدت‌هاست که سینه‌ام جایگاه نمایش اندوه شده است و دلم که گوهری روشن بود، از غم مانند شَبَه (سنگ سیاه) تیره گشته است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وین گوهر دل زغم شبیه شبهست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "عمریست که خاکستر دل رفته بیاد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عمری است که دلم سوخته و خاکسترش بر باد رفته است، اما هنوز چشم بختم از آن خاکستر، که چون سرمه است، سیاه مانده است؛ یعنی دل از میان رفته ولی سیه‌روزی و بدبختی هنوز باقی است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "ز آن سرمه هنوز چشم بختم سیهست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

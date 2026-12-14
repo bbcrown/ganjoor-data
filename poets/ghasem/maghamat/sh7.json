@@ -6,7 +6,7 @@
   "FullUrl": "/ghasem/maghamat/sh7",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این متن به ویژگی‌های اخلاقی که نشانه صفات خداوند است اشاره دارد. برخی از این ویژگی‌ها شامل صبر، رضا، شکر، حیا، صداقت و ایثار در راه خدا می‌باشد. همچنین، خلق نیکو و تواضع نیز از دیگر صفات پسندیده ذکر شده است. در نهایت، به دوستی و گشاده‌رویی نیز اشاره شده است.",
+  "PoemSummary": "هوش مصنوعی: این بخش از «مقامات العارفین» گروه «اخلاق» را در میان منزل‌های سلوک معرفی می‌کند، گروهی که پس از «معاملات» می‌آید. شاعر آن را نشانهٔ صفات خداوند می‌داند و منزل‌هایش را به ترتیب برمی‌شمارد: صبر، رضا، شکر، حیا، صدق، ایثار، خوش‌خویی، تواضع، فتوت و انبساط. این ترتیب بر پایهٔ طبقه‌بندی صوفیانهٔ منازل سائرین است.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "بعد ازان منزلات اخلاقست\r\nکه نشان صفات خلاقست\r\nصبر و آنگه رضا و شکر و حیا\r\nصدق و ایثار از برای خدا\r\nخلق و آنگه تواضع نیکوست\r\nپس فتوتپس انبساطای دوست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبعد ازان منزلات اخلاقست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه نشان صفات خلاقست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصبر و آنگه رضا و شکر و حیا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصدق و ایثار از برای خدا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخلق و آنگه تواضع نیکوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپس فتوت،پس انبساط،ای دوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "خلاقست",
       "PlainText": "بعد ازان منزلات اخلاقست\r\nکه نشان صفات خلاقست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبعد ازان منزلات اخلاقست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه نشان صفات خلاقست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ا",
       "PlainText": "صبر و آنگه رضا و شکر و حیا\r\nصدق و ایثار از برای خدا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصبر و آنگه رضا و شکر و حیا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصدق و ایثار از برای خدا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "وست",
       "PlainText": "خلق و آنگه تواضع نیکوست\r\nپس فتوتپس انبساطای دوست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخلق و آنگه تواضع نیکوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپس فتوت،پس انبساط،ای دوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -58,7 +65,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: پس از آن مراحل و محلات، ویژگی‌های اخلاقی وجود دارد که نشانه‌های صفات خالق است."
+      "CoupletSummary": "هوش مصنوعی: پس از منزل‌های «معاملات»، نوبت منزل‌های «اخلاق» است؛ منزل‌هایی که نشانه و جلوهٔ صفات خداوندِ آفریننده در سالک‌اند."
     },
     {
       "VOrder": 2,
@@ -75,7 +82,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: بردباری و سپس راضی بودن و شکرگزاری و حیا، صداقت و فداکاری را برای خدا به کار ببر."
+      "CoupletSummary": "هوش مصنوعی: این منزل‌ها عبارت‌اند از صبر، سپس رضا، شکر و حیا، و نیز صدق و ایثار؛ همه به خاطر خدا و برای رضای او."
     },
     {
       "VOrder": 4,
@@ -92,7 +99,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: طبیعت انسانی و تواضع، هر دو صفات خوبی هستند. پس باید به بزرگ‌منشی و گشاده‌رویی پرداخت، ای دوست."
+      "CoupletSummary": "هوش مصنوعی: سپس خوش‌خویی و پس از آن فروتنی که پسندیده است، و بعد جوانمردی و در پایان گشاده‌رویی و بی‌تکلفی؛ ای دوست."
     },
     {
       "VOrder": 6,

@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh79",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل شکوهٔ عاشقی از درد هجران است. او می‌گوید بی معشوق جانی در تن ندارد، به دردی بی‌درمان خو گرفته و دلش در فرمان او نیست. از معشوق می‌خواهد در جان و دلش جای بگیرد. در بیت پایانی، خاقان با سینه‌ای چاک‌خورده از فراق، خود را تنها یار معشوق می‌شمارد و وصال را طلب می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "مرا بی تو به عالم جان نباشد\r\nدلم را طاقت هجران نباشد\r\nبه دردی کرده ‎ام خو ای عزیزان\r\nکه هیچش در جهان درمان نباشد\r\nسرم را همچو گو جانان به زلفت\r\nتوانی زد اگر چوگان نباشد\r\nنمی بینم به عالم دیده ای را\r\nکه از هجران تو گریان نباشد\r\nبیا منزل میان جان و دل کن\r\nمرا رازی ز تو پنهان نباشد\r\nگریزد هر زمان از من به جایی\r\nدلی دارم که در فرمان نباشد\r\nز هجرت سینه چاکم وقت یاری ست\r\nتو را یاری به جز خاقان نباشد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرا بی‌تو به عالم جان نباشد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدلم را طاقت هجران نباشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه دردی کرده‌‎ام خو ای عزیزان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه هیچش در جهان درمان نباشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرم را همچو گو جانان به زلفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتوانی زد اگر چوگان نباشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنمی‌بینم به عالم دیده‌ای را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه از هجران تو گریان نباشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبیا منزل میان جان و دل کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرا رازی ز تو پنهان نباشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگریزد هر زمان از من به جایی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدلی دارم که در فرمان نباشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز هجرت سینه چاکم وقت یاری‌ست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو را یاری به جز خاقان نباشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "مرا بی‌تو به عالم جان نباشد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بدون تو در این جهان جانی در تن من نمی‌ماند و دلم تاب تحمل جدایی از تو را ندارد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "به دردی کرده‌‎ام خو ای عزیزان",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دوستان، به دردی عادت کرده‌ام که در تمام جهان هیچ درمانی برای آن نیست."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "سرم را همچو گو جانان به زلفت",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای محبوب، اگر چوگانی در دست نداشته باشی، می‌توانی با زلف خمیده‌ات سر مرا مانند گوی بزنی. زلف خمیده به چوگان و سر عاشق به گوی تشبیه شده است."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "نمی‌بینم به عالم دیده‌ای را",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در جهان چشمی نمی‌بینم که از دوری تو گریان نباشد. یعنی همه عاشق تو هستند و در فراقت می‌گریند."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "بیا منزل میان جان و دل کن",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بیا و در میان جان و دل من جای بگیر، زیرا هیچ رازی را از تو پنهان نمی‌کنم."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "گریزد هر زمان از من به جایی",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلی دارم که فرمان مرا نمی‌برد و هر لحظه از من می‌گریزد و به جایی می‌رود؛ یعنی دلم در اختیار من نیست و پیوسته به سوی معشوق می‌رود."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "ز هجرت سینه چاکم وقت یاری‌ست",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از دوری تو سینه‌ام چاک‌چاک شده و اکنون هنگام یاری کردن و وصال است. تو یاری جز خاقان نداری؛ یعنی شاعر خود را تنها یار وفادار معشوق می‌داند."
     },
     {
       "VOrder": 14,

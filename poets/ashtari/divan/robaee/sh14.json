@@ -6,6 +6,7 @@
   "FullUrl": "/ashtari/divan/robaee/sh14",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
+  "PoemSummary": "هوش مصنوعی: این رباعی دربارهٔ آرزوهای بسیار دل است که مایهٔ دشواری و رنج شاعر بوده‌اند. شاعر پس از شناختن خوب و بد جهان به این نتیجه می‌رسد که از همهٔ آن‌ها تنها عشق و شراب ارزش دارد و باقی بی‌حاصل است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ما را دو هزار آرزو در دل بود\r\nکارم همه ز آرزوی دل مشکل بود\r\nدیدم چو بد و نیک جهان دانستم\r\nجز عشق و شراب جمله بی حاصل بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما را دو هزار آرزو در دل بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکارم همه ز آرزوی دل مشکل بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدیدم چو بد و نیک جهان دانستم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز عشق و شراب جمله بی حاصل بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ما را دو هزار آرزو در دل بود",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در دلم هزاران آرزو داشتم و همهٔ گرفتاری‌ها و دشواری‌های کارم از همین آرزوهای دل بود."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "دیدم چو بد و نیک جهان دانستم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی خوب و بد جهان را شناختم و آزمودم، دیدم که جز عشق و شراب، همه چیز بی‌ثمر و بیهوده است."
     },
     {
       "VOrder": 4,

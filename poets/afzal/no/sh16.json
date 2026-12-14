@@ -1,0 +1,71 @@
+{
+  "Id": 154703,
+  "CatId": 3508,
+  "Title": "شمارهٔ  ۱۶",
+  "FullTitle": "افضل‌الدین کرمانی » اشعار نویافته » شمارهٔ  ۱۶",
+  "FullUrl": "/afzal/no/sh16",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه گلایه‌ای است از کسی که پیش‌تر بخشنده و بلندهمت بود و اکنون از آن خوی دست کشیده است. شاعر نخست بخشش گذشتهٔ او را یاد می‌کند که با آن به مردم آبرو می‌داد، و سپس او را به باز شکاری بلندهمت مانند می‌کند و می‌پرسد آن سروری و چالاکی کجا رفت. در پایان، با زبانی پزشکانه، بخل را بیماری دیگران می‌شمارد و از مخاطب می‌خواهد که در جوانمردی همچنان تندرست بماند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ستی",
+      "PlainText": "تو خود بودی که روی مردم دهر\r\nبه آب مردمی می باز شستی\r\nتو بودی جره باز همت آخر\r\nکجا شد آن کله داری و چستی\r\nگرفتم دیگران بیمار بخلند\r\nتو باری در مروت تندرستی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو خود بودی که روی مردم دهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه آب مردمی می باز شستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو بودی جره‌باز همت آخر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکجا شد آن کله داری و چستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرفتم دیگران بیمار بخلند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو باری در مروت تندرستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Generic",
+      "CoupletsCount": 3,
+      "MetreId": 12
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "تو خود بودی که روی مردم دهر",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو همان کسی بودی که با آب جوانمردی و نیکوکاری، چهرهٔ مردم روزگار را می‌شستی؛ یعنی با بخشش خود به آنان آبرو و سرافرازی می‌دادی."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "به آب مردمی می باز شستی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "تو بودی جره‌باز همت آخر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو در بلندهمتی چون باز شکاری نری بودی؛ پس آن سروری و سربلندی و آن چالاکی و زرنگی‌ات کجا رفت؟ شاعر از دگرگون شدن رفتار ممدوح گله می‌کند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "کجا شد آن کله داری و چستی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 5,
+      "Position": "Right",
+      "Text": "گرفتم دیگران بیمار بخلند",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: فرض کنیم دیگران به بیماری بخل گرفتارند، اما تو دست‌کم در جوانمردی و بخشندگی سالم و تندرستی؛ پس نباید مانند آنان رفتار کنی."
+    },
+    {
+      "VOrder": 6,
+      "Position": "Left",
+      "Text": "تو باری در مروت تندرستی",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0
+    }
+  ]
+}

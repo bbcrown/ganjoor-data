@@ -1,0 +1,56 @@
+{
+  "Id": 154828,
+  "CatId": 3519,
+  "Title": "شمارهٔ  ۹",
+  "FullTitle": "عایشهٔ مقریه » رباعیات » شمارهٔ  ۹",
+  "FullUrl": "/ayeshe/robaee/sh9",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: گوینده به معشوق می‌گوید که دیشب تا صبح بدگویانش از بدعهدی او حکایت می‌کردند. او آنان را نفرین می‌کند، ولی در پایان اعتراف می‌کند که دل خودش هم سخنشان را تأیید می‌کرد. نکتهٔ رباعی همین است که شکایت از بی‌وفایی معشوق را از زبان دیگران می‌گوید و با گواهی دل خود آن را تأیید می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اد",
+      "PlainText": "دوشم همه شب ای به غمت جانم شاد\r\nبدگویانت که روزشان نیک مباد\r\nاز عهد بدت حکایتی می کردند\r\nوآنگه چه دلم نیز گوایی می داد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدوشم همه شب ای به غمت جانم شاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدگویانت که روزشان نیک مباد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز عهد بدت حکایتی می‌کردند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوآنگه چه دلم نیز گوایی می‌داد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دوشم همه شب ای به غمت جانم شاد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که جانم با غم تو شاد است، دیشب تمام شب بدگویان تو (که روزشان خوش مباد) پیش من بودند و سخن می‌گفتند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بدگویانت که روزشان نیک مباد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "از عهد بدت حکایتی می‌کردند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آنان از پیمان‌شکنی و بدعهدی تو داستان‌ها می‌گفتند، و بدتر آنکه دل خودم هم بر درستی حرفشان گواهی می‌داد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "وآنگه چه دلم نیز گوایی می‌داد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

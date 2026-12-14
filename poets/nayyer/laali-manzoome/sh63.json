@@ -6,7 +6,7 @@
   "FullUrl": "/nayyer/laali-manzoome/sh63",
   "SourceName": "سید محمدرضا شهیم",
   "SourceUrlSlug": "smrs",
-  "PoemSummary": "هوش مصنوعی: این متن شعر یا نثر ادبی به زبان عربی است که به بررسی مسائل انسانی، اجتماعی و تاریخی می‌پردازد. شاعر اشاره می‌کند که در میان تغییرات زمان، افراد با فضیلت و شجاعت به تدریج ناپدید می‌شوند و تنها افرادی بی‌خود و بی‌ارزش باقی می‌مانند. او به نقد اوضاع اجتماعی و سیاسی می‌پردازد و وضعیت افراد بخصوص یاران و پیروان یک مکتب یا رهبر را به تصویر می‌کشد.\n\nشاعر به مصائب و جاودانگی بعضی شخصیت‌های بزرگ تاریخی اشاره دارد و از لحظات پر احساس و پُربار زندگی یاد می‌کند. در نهایت، وقت ثابت می‌کند که انسان‌ها باید بر مشکلات غلبه کنند و به تلاش و کوشش خود ادامه دهند. مضمون کلی شعر، تأمل در زندگی، ارزش‌ها و تلاش برای شناخت بهتر انسانیت و تقدیر از شخصیت‌های زنده و تاریخ‌ساز است. \n\nدر کنار این مضامین، به بحث‌هایی درباره آخرت و کمبودهایی که انسان‌ها ممکن است در زندگی خود با آن مواجه شوند نیز اشاره شده است. شعر در کل احساسی عمیق و تفکر برانگیز را منتقل می‌کند و می‌کوشد تا مخاطب را به تأمل در زندگی و ارزش‌های انسانی دعوت کند.",
+  "PoemSummary": "هوش مصنوعی: شعر نیر تبریزی در مدح حضرت حجت (عج) به بیان وضعیت کنونی و غیبت او می‌پردازد. شاعر از دل‌تنگی خود برای غیبت امام و مشکلات جامعه سخن می‌گوید و تنهایی و عدم وجود مردان شریف را احساسی می‌کند. او خطاب به حضرت اشاره می‌کند که با آمدن او، زمین پر از عدالت و نور خواهد شد و اشاره به عبرت‌ها و تاریخ گذشته، به بیداری وجدان جامعه دعوت می‌کند. نیر همچنین بر تداوم عشق و ارادت به امام تأکید دارد و به دعا و امید به ظهور او می‌پردازد.",
   "Sections": [
     {
       "Index": 0,
@@ -28,7 +28,8 @@
       "RhymeLetters": "لل",
       "PlainText": "عج للمسیر و سرفی البیدو القلل\r\nان العلی فی ستون الانیق الذلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعج للمسیر و سرفی البیدو القلل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eان العلی فی ستون الانیق الذلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -38,7 +39,8 @@
       "RhymeLetters": "ل",
       "PlainText": "خض فی الفلاو اصحبت الاسادفی اجم\r\nو اترک مغازله الغزلان للغزل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخض فی الفلاو اصحبت الاسادفی اجم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو اترک مغازله الغزلان للغزل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -48,7 +50,8 @@
       "RhymeLetters": "ل",
       "PlainText": "او کان للمرومن عز و مکرمه\r\nفی دارولم یهاجر سیدالرسل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاو کان للمرومن عز و مکرمه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفی دارولم یهاجر سیدالرسل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -58,7 +61,8 @@
       "RhymeLetters": "ل",
       "PlainText": "لم یبق فی الدارممن کنت تعهدهم\r\nالا لفیف من الانذال و السفل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلم یبق فی الدارممن کنت تعهدهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالا لفیف من الانذال و السفل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -68,7 +72,8 @@
       "RhymeLetters": "ل",
       "PlainText": "فاربی بنفسک ان تفتاد شمیتهم\r\nوع المعاطن الا نعام و اعتزل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفاربی بنفسک ان تفتاد شمیتهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوع المعاطن الا نعام و اعتزل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -78,7 +83,8 @@
       "RhymeLetters": "ل",
       "PlainText": "مهما نزلت بارض فایت نادیها\r\nواقر سلاما علی الادآب و ارتحل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمهما نزلت بارض فائت نادیها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eواقر سلاماً علی الادآب و ارتحل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -88,7 +94,8 @@
       "RhymeLetters": "ل",
       "PlainText": "ما ان لفیف اخابوس بمسغبه\r\nفاعطف علیه وکن هنه علی وجل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما ان لفیف اخابوس بمسغبه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفاعطف علیه وکن هنه علی وجل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -98,7 +105,8 @@
       "RhymeLetters": "ل",
       "PlainText": "و ان اردت قری قوم تسامر هم\r\nفات القبور فمافی الحی من رجل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو ان اردت قری قوم تسامر هم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفات القبور فمافی الحی من رجل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 10,
@@ -108,7 +116,8 @@
       "RhymeLetters": "ل",
       "PlainText": "خلت ربوع العلی ابلها فعذت\r\nتبکی علیه الصدی بالویل والهبل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخلت ربوع العلی ابلها فعذت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتبکی علیه الصدی بالویل والهبل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 11,
@@ -118,7 +127,8 @@
       "RhymeLetters": "ل",
       "PlainText": "خان الزمان رجالا یبخلون علی\r\nعز القیاد و ما القوم من بخل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخان الزمان رجالا یبخلون علی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعز القیاد و ما القوم من بخل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 12,
@@ -128,7 +138,8 @@
       "RhymeLetters": "ل",
       "PlainText": "قضوا فلالفضایا ما ابوحسن\r\nولا لهیجایها من فارس بطل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقضوا فلالفضایا ما ابوحسن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eولا لهیجائها من فارس بطل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 13,
@@ -138,7 +149,8 @@
       "RhymeLetters": "ل",
       "PlainText": "توازتهم اناس لا خلاق لهم\r\nارث الثعاب الاسادنی الا کل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتوازتهم اناس لا خلاق لهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eارث الثعاب الاسادنی الا کل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 14,
@@ -148,7 +160,8 @@
       "RhymeLetters": "ل",
       "PlainText": "قوما اذا اسجر ذالود رو سهم\r\nواستغفر والله من قول بلاعمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقوماً اذا اسجر ذالود رو سهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eواستغفر والله من قول بلاعمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 15,
@@ -158,7 +171,8 @@
       "RhymeLetters": "ل",
       "PlainText": "طیر اذا حملوا جمل اذا اقتضوا\r\nیا بدع ولد زناه الطیر بالجمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطیر اذا حملوا جمل اذا اقتضوا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا بدع ولد زناه الطیر بالجمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 16,
@@ -168,7 +182,8 @@
       "RhymeLetters": "ل",
       "PlainText": "یشیهون بمن سادو املا بسهم\r\nو رزقه العین لا نحور بالکحل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیشیهون بمن سادو املا بسهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو رزقه العین لا نحور بالکحل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 17,
@@ -178,7 +193,8 @@
       "RhymeLetters": "ل",
       "PlainText": "تقلد العلم قوم من ذونی سفه\r\nیفوتهم باقل فی حلبته الجدل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتقلد العلم قوم من ذونی سفه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیفوتهم باقل فی حلبته الجدل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 18,
@@ -188,7 +204,8 @@
       "RhymeLetters": "مثل",
       "PlainText": "فخامل جهله بین الوری مثل\r\nیرزی مقاله افلاطون فی المثل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفخامل جهله بین الوری مثل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیرزی مقاله افلاطون فی المثل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 19,
@@ -198,7 +215,8 @@
       "RhymeLetters": "ل",
       "PlainText": "تعمر الدهر حتی کل ناظره\r\nفاحذر نعامه ان تکوی مع الابل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتعمر الدهر حتی کل ناظره\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفاحذر نعامه ان تکوی مع الابل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 20,
@@ -208,7 +226,8 @@
       "RhymeLetters": "ل",
       "PlainText": "سر فی بطون الثری یا خارمقتحما\r\nوقف علی کل رسم دارس عطل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسر فی بطون الثری یا خارمقتحما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوقف علی کل رسم دارس عطل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 21,
@@ -218,7 +237,8 @@
       "RhymeLetters": "ل",
       "PlainText": "و انع المکارم ثم اقصد مآتها\r\nو عزایتا مهابا الفادح الجلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو انع المکارم ثم اقصد مآتها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو عزایتا مهابا الفادح الجلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 22,
@@ -228,7 +248,8 @@
       "RhymeLetters": "ل",
       "PlainText": "ما اوحش الدار لولا فرحته الحول\r\nما انکدالعیش لولا سرعه الاجل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما اوحش الدار لولا فرحته الحول\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eما انکدالعیش لولا سرعه الاجل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 23,
@@ -238,7 +259,8 @@
       "RhymeLetters": "ل",
       "PlainText": "القی المکارم نفسی فی غیابتها\r\nکانی یوسف فی اخوه جهل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eالقی المکارم نفسی فی غیابتها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکانی یوسف فی اخوه جهل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 24,
@@ -248,7 +270,8 @@
       "RhymeLetters": "ل",
       "PlainText": "واستجهل المجد مقداری فغادرتی\r\nتعلو ملابس عزمی غبره العطل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eواستجهل المجد مقداری فغادرتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتعلو ملابس عزمی غبره العطل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 25,
@@ -258,7 +281,8 @@
       "RhymeLetters": "ل",
       "PlainText": "کافی کحله فی عین ذی کمه\r\nلواننی صارم فی کف ذیشیلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکافی کحله فی عین ذی کمه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلواننی صارم فی کف ذیشیلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 26,
@@ -268,7 +292,8 @@
       "RhymeLetters": "ل",
       "PlainText": "الدهر انزلنی حتی قرنت الی\r\nغوغاء امثلهم عثمان فی المثل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eالدهر انزلنی حتی قرنت الی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغوغاء امثلهم عثمان فی المثل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 27,
@@ -278,7 +303,8 @@
       "RhymeLetters": "ل",
       "PlainText": "سموسنام العلی والمکرمات ولا\r\nمن ناقه لهم فیما ولا جبل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسموسنام العلی والمکرمات ولا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن ناقه لهم فیما ولا جبل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 28,
@@ -288,7 +314,8 @@
       "RhymeLetters": "ل",
       "PlainText": "صبوالی بیعه میشومه جعلت\r\nشوری یوصی بهالات الی هبل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصبوالی بیعه میشومه جعلت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشوری یوصی بهالات الی هبل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 29,
@@ -298,7 +325,8 @@
       "RhymeLetters": "ل",
       "PlainText": "اجبل قدحی بها والطرف فیه قذی\r\nمنها ولکن بسبق السیف للعدل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاجبل قدحی بها والطرف فیه قذی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمنها ولکن بسبق السیف للعدل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 30,
@@ -308,7 +336,8 @@
       "RhymeLetters": "ل",
       "PlainText": "یا دار تبریز لاحییت من وطن\r\nالیک عنی فمالی فیک من علل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا دار تبریز لاحییت من وطن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالیک عنی فمالی فیک من علل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 31,
@@ -318,7 +347,8 @@
       "RhymeLetters": "ل",
       "PlainText": "ان کت جنه فردوس فطب نزلا\r\nفقد و هبتک مالی فیک من ازل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eان کت جنه فردوس فطب نزلا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفقد و هبتک مالی فیک من ازل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 32,
@@ -328,7 +358,8 @@
       "RhymeLetters": "ل",
       "PlainText": "دعنی و رحلی و خلامی و راحلتی\r\nواربع علیک رضینا منک بالنقل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدعنی و رحلی و خلامی و راحلتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eواربع علیک رضینا منک بالنقل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 33,
@@ -338,7 +369,8 @@
       "RhymeLetters": "ل",
       "PlainText": "فیما الوقوف بدار الهون غربها\r\nالا مکاشره الاذناب و العکل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفیما الوقوف بدار الهون غربها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالا مکاشره الاذناب و العکل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 34,
@@ -348,7 +380,8 @@
       "RhymeLetters": "ل",
       "PlainText": "یاحبذا موقفی فی الربع من اضم\r\nفی صفو عیش بلاغول ولا کسل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیاحبذا موقفی فی الربع من اضم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفی صفو عیش بلاغول ولا کسل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 35,
@@ -358,7 +391,8 @@
       "RhymeLetters": "ل",
       "PlainText": "کم من لیال به ضحیاء مقمره\r\nمذیر کاس المنی فیما بلاد غل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکم من لیال به ضحیاء مقمره\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمذیر کاس المنی فیما بلاد غل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 36,
@@ -368,7 +402,8 @@
       "RhymeLetters": "ل",
       "PlainText": "یوما علی دجله الزور اعلی سرر\r\nیوما علی هور کوفان علی کلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیوماً علی دجله الزور اعلی سرر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیوما علی هور کوفان علی کلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 37,
@@ -378,7 +413,8 @@
       "RhymeLetters": "ل",
       "PlainText": "یوما بسامره اکرم بها سکنا\r\nتحمی العظام بها من رفته الشمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیوماً بسامره اکرم بها سکناً\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتحمی العظام بها من رفته الشمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 38,
@@ -388,7 +424,8 @@
       "RhymeLetters": "ل",
       "PlainText": "اخری بخیر سقاه الله من حرم\r\nفی طیب ترهنه برد من العلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاخری بخیر سقاه الله من حرم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفی طیب ترهنه برد من العلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 39,
@@ -398,7 +435,8 @@
       "RhymeLetters": "ل",
       "PlainText": "خبات عدن بها من کل فاکهته\r\nقطوفها ذللت من کف مجترل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخبات عدن بها من کل فاکهته\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقطوفها ذلّلت من کف مجترل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 40,
@@ -408,7 +446,8 @@
       "RhymeLetters": "ل",
       "PlainText": "و باسقات نخیل کاالعروس اذا\r\nقامت وقد اسدلست للفاحم الرجل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو باسقات نخیل کاالعروس اذا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقامت وقد اسدلست للفاحم الرجل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 41,
@@ -418,7 +457,8 @@
       "RhymeLetters": "ل",
       "PlainText": "تحکی زوارقها برجا علی فلک\r\nتقل سیاره تفتر بالاصل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتحکی زوارقها برجا علی فلک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتقل سیاره تفتر بالاصل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 42,
@@ -428,7 +468,8 @@
       "RhymeLetters": "ل",
       "PlainText": "یا نفس صبرا علی ریب الزمان فلا\r\nتخطی السلامه الا خلفه الحلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا نفس صبراً علی ریب الزمان فلا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتخطی السلامه الا خلفه الحلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 43,
@@ -438,7 +479,8 @@
       "RhymeLetters": "ل",
       "PlainText": "هل تشهق العین الاکل و یخطر\r\nان العبون لفی شغل عن الحمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهل تشهق العین الاکل و یخطر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eان العبون لفی شغل عن الحمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 44,
@@ -448,7 +490,8 @@
       "RhymeLetters": "ل",
       "PlainText": "ماللرجال نصیب فی مغانمه\r\nالدهرقن ذوات القنج والشهل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eماللّرجال نصیب فی مغانمه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالدّهرقن ذوات القنج والشهل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 45,
@@ -458,7 +501,8 @@
       "RhymeLetters": "ل",
       "PlainText": "هونی و مونی علی حر الظماء جدعا\r\nاجل شانک آن ترضین بالسمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهونی و مونی علی حر الظماء جدعاً\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاجل شانک آن ترضین بالسمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 46,
@@ -468,7 +512,8 @@
       "RhymeLetters": "ل",
       "PlainText": "ان ادبرت عنی الدنیا فلا بطر\r\nفی جوهر السیف ما یغنی عن الخلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eان ادبرت عنی الدّنیا فلا بطر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفی جوهر السیف ما یغنی عن الخلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 47,
@@ -478,7 +523,8 @@
       "RhymeLetters": "ل",
       "PlainText": "حملت اوقار عز لاتقوم علی\r\nاقلالها یعملات السبعته الذلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحملّت اوقار عز لاتقوم علی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاقلالها یعملات السبعته الذلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 48,
@@ -488,7 +534,8 @@
       "RhymeLetters": "ل",
       "PlainText": "وخرت اعراق مجد وصلها حکم\r\nوفرعها همم باالنلو متصل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوخرت اعراق مجد وصلها حکم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوفرعها همم باالنلو متصل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 49,
@@ -498,7 +545,8 @@
       "RhymeLetters": "ل",
       "PlainText": "و هدو نفس فلانی العیل من جزع\r\nولا غداه الغنی والنیل من خیل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو هدو نفس فلانی العیل من جزع\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eولا غداه الغنی والنیل من خیل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 50,
@@ -508,7 +556,8 @@
       "RhymeLetters": "ل",
       "PlainText": "وزانیی حیم علم قد جبلت بها\r\nلو زالت الراسیات الصلد لم ازل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوزانئی حیم علم قد جبلت بها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلو زالت الراسیات الصلّد لم ازل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 51,
@@ -518,7 +567,8 @@
       "RhymeLetters": "ل",
       "PlainText": "وزید لی بسطه سبحان و اهیها\r\nفی العلم لوعال من فی الارض لم اعل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوزید لی بسطه سبحان و اهیها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفی العلم لوعال من فی الارض لم اعل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 52,
@@ -528,7 +578,8 @@
       "RhymeLetters": "ل",
       "PlainText": "فکم حللت رموزا طالما قصرت\r\nعن حلها حکماء الا عصر الاول",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفکم حللت رموزاً طالماً قصرت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعن حلّها حکماء الا عصر الاول\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 53,
@@ -538,7 +589,8 @@
       "RhymeLetters": "ل",
       "PlainText": "و کم ملکت کنوزا شد ما جهدت\r\nفی نیلها طلب العلیا ولم تنل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو کم ملکت کنوزاً شدّ ما جهدت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفی نیلها طلّب العلیا ولم تنل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 54,
@@ -548,7 +600,8 @@
       "RhymeLetters": "ل",
       "PlainText": "راطنت وصیحی بهادهرا فما انتبهت\r\nلها فکفکفت عنها کف معتقل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eراطنت وصیحی بهادهراً فما انتبهت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلها فکفکفت عنها کف معتقل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 55,
@@ -558,7 +611,8 @@
       "RhymeLetters": "ل",
       "PlainText": "لا یوهن الدهر عزمی من بلابله\r\nالبحر من صیحان الرعد فی شغل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلا یوهن الدّهر عزمی من بلابله\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالبحر من صیحان الرعد فی شغل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 56,
@@ -568,7 +622,8 @@
       "RhymeLetters": "ی",
       "PlainText": "بین الجوانح منی ما یخلانی\r\nمن ان یکون لذی فضل ید قبلی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبین الجوانح منی ما یخلانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن ان یکون لذی فضل ید قبلی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 57,
@@ -578,7 +633,8 @@
       "RhymeLetters": "ل",
       "PlainText": "لو کنت استاثر الدنیا و زهرتها\r\nحرصا علی صعته فی اللیس والاکل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلو کنت استاثر الدّنیا و زهرتها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحرصاً علی صعته فی اللّیس والاکل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 58,
@@ -588,7 +644,8 @@
       "RhymeLetters": "ل",
       "PlainText": "مکان یحخرنی من طعمها جشب\r\nو من ملا بسهاطم من الحلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمکان یحخرنی من طعمها جشب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو من ملا بسهاطم من الحلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 59,
@@ -598,7 +655,8 @@
       "RhymeLetters": "ل",
       "PlainText": "لکنه لسماح لایسا محسنی\r\nالا بانفاق ما فیها بلا مهل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلکنه لسماح لایسا محسنی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالا بانفاق ما فیها بلا مهل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 60,
@@ -608,7 +666,8 @@
       "RhymeLetters": "ل",
       "PlainText": "فلو وری البوس ما قدفاته لحکی\r\nتحب الجور لاصفا مدی الاول",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفلو وری البوس ما قدفاته لحکی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتحب الجور لاصفا مدی الاوّل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 61,
@@ -618,7 +677,8 @@
       "RhymeLetters": "ل",
       "PlainText": "ولو دری الجود ماقدنا به لبکی\r\nمرالدهور لا عوازی بکایل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eولو دری الجود ماقدنا به لبکی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرّالدهور لا عوازی بکائل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 62,
@@ -628,7 +688,8 @@
       "RhymeLetters": "ل",
       "PlainText": "ولو تکن للعلی عینان لا منتبهت\r\nو ما شرتنی بنجس غیر محتفل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eولو تکن للعلی عینان لا منتبهت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو ما شرتنی بنجس غیر محتفل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 63,
@@ -638,7 +699,8 @@
       "RhymeLetters": "ل",
       "PlainText": "لین حوت شخصی الدنیا فلاعجب\r\nکم لف من دره فی مطرف سمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلئن حوت شخصی الدنیا فلاعجب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکم لف من دُره فی مطرف سمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 64,
@@ -648,7 +710,8 @@
       "RhymeLetters": "ل",
       "PlainText": "و ان زهانی اضدادی فلا ضجر\r\nمن هزوذ یحول من عین ذیکحل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو ان زهانی اضدادی فلا ضجر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن هزوذ یحول من عین ذیکحل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 65,
@@ -658,7 +721,8 @@
       "RhymeLetters": "ل",
       "PlainText": "و ان تخاذلنی صبحی فلا و عز\r\nفی منعه النفس ما یکفی عن الحول",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو ان تخاذلنی صبحی فلا و عز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفی منعه النفس ما یکفی عن الحول\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 66,
@@ -668,7 +732,8 @@
       "RhymeLetters": "ل",
       "PlainText": "لله در عمید فی مقالته\r\nحباه رب العلی من اهناء النزل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلله در عمید فی مقالته\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحباه رب العلی من اهناء النزل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 67,
@@ -678,7 +743,8 @@
       "RhymeLetters": "ل",
       "PlainText": "و انما رجل الدنیا و واحدها\r\nمن لا یعول فی الدنیا علی رجل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو انما رجل الدنیا و واحدها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن لا یعوّل فی الدنیا علی رجل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 68,
@@ -688,7 +754,8 @@
       "RhymeLetters": "ل",
       "PlainText": "سهرت حتی حلیت الدهر اشطره\r\nیا نومته الموت زورینی علی ملل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسهرت حتی حلیت الدهر اشطره\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا نومته الموت زورینی علی ملل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 69,
@@ -698,7 +765,8 @@
       "RhymeLetters": "ل",
       "PlainText": "فان اصاب السها من ضجوتی رمد\r\nمهلا فقد قربت شمسی من الطفل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفان اصاب السها من ضجوتی رمد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمهلا فقد قربت شمسی من الطفل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 70,
@@ -708,7 +776,8 @@
       "RhymeLetters": "ل",
       "PlainText": "لانرج یا صاح فی الدنیا بلوغ منی\r\nالا لکل خفیف المقل محنقبل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلانرج یا صاح فی الدنیا بلوغ منی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالا لکل خفیف المقل محنقبل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 71,
@@ -718,7 +787,8 @@
       "RhymeLetters": "ا",
       "PlainText": "انکان یاتی علی تغییر عادتها\r\nفسیف سبط امیرالمؤمنین منی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eانکان یاتی علی تغییر عادتها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفسیف سبط امیرالمؤمنین منی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 72,
@@ -728,7 +798,8 @@
       "RhymeLetters": "ل",
       "PlainText": "الحجه القایم بن العسکری الحسن\r\nالهادی سلاله طه ناسخ المثل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eالحجه القائم بن العسکری الحسن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالهادی سلاله طه ناسخ المثل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 73,
@@ -738,7 +809,8 @@
       "RhymeLetters": "الاروعالبطلبنالاروعالبطل",
       "PlainText": "الاروع البطل بن الاروع البطل\r\nبن الاروع البطل بن الاروع البطل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eالاروع البطل بن الاروع البطل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبن الاروع البطل بن الاروع البطل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 74,
@@ -748,7 +820,8 @@
       "RhymeLetters": "ل",
       "PlainText": "فتاک لامنها فلاق هامتها\r\nفضاض عامتها فی غیهب الجلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفتاک لامنها فلّاق هامتها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفضاض عامتها فی غیهب الجلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 75,
@@ -758,7 +831,8 @@
       "RhymeLetters": "ل",
       "PlainText": "خلیفه الله فیما بین لابتسی\r\nالدنیا علی الخلق من خاف و مستمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخلیفه الله فیما بین لابتسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالدنیا علی الخلق من خاف و مستمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 76,
@@ -768,7 +842,8 @@
       "RhymeLetters": "ل",
       "PlainText": "لولاه فی الارض ما قامت قوامها\r\nالا وساخت بمن فی السهل والجبل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلولاه فی الارض ما قامت قوامها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالا وساخت بمن فی السهل والجبل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 77,
@@ -778,7 +853,8 @@
       "RhymeLetters": "ل",
       "PlainText": "ولا اسقامت مجاری هذا الا کر\r\nالسبع الشداد علی قطب بلامیل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eولا اسقامت مجاری هذا الا کر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالسبع الشداد علی قطب بلامیل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 78,
@@ -788,7 +864,8 @@
       "RhymeLetters": "ل",
       "PlainText": "ولا استدارت لها شمس علی قمر\r\nولا استتارت دراری تلکم الشعل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eولا استدارت لها شمس علی قمر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eولا استتارت دراری تلکم الشعل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 79,
@@ -798,7 +875,8 @@
       "RhymeLetters": "ل",
       "PlainText": "وجه المهیمن فما بین اظهرنا\r\nوصفوه الرسل الها دین للسبل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوجه المهیمن فما بین اظهرنا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوصفوه الرسل الها دین للسبل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 80,
@@ -808,7 +886,8 @@
       "RhymeLetters": "ل",
       "PlainText": "حلاحل لوزعی حجفل بذخ\r\nسمیدع اریحی سحج بدل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحلاحل لوزعی حجفل بذخ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسمیدع اریحی سحج بدل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 81,
@@ -818,7 +897,8 @@
       "RhymeLetters": "ل",
       "PlainText": "وقدراه ابنی الله حین سری\r\nالی مقام باوج الدس متصل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوقدراه ابنی الله حین سری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالی مقام باوج الدس متصل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 82,
@@ -828,7 +908,8 @@
       "RhymeLetters": "ل",
       "PlainText": "مصلیا وجهه کالبدر ملتمع\r\nونوره بعد فی الاصلاب منتقل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمصلیاً وجهه کالبدر ملتمع\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eونوره بعد فی الاصلاب منتقل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 83,
@@ -838,7 +919,8 @@
       "RhymeLetters": "ل",
       "PlainText": "یا باحثا عن ذری علیاه معذره\r\nقدسد دون الثر یا اوجه الحیل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا باحثا عن ذری علیاه معذره\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقدسد دون الثر یا اوجه الحیل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 84,
@@ -848,7 +930,8 @@
       "RhymeLetters": "ل",
       "PlainText": "ان قال لافمبیت الکون فی عدم\r\nکما تمثل عنه الکون من آجل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eان قال لافمبیت الکون فی عدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکما تمثل عنه الکون من آجل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 85,
@@ -858,7 +941,8 @@
       "RhymeLetters": "ل",
       "PlainText": "یزاحمون علی استیطاف کعبته\r\nملایک السبع من راع و مبتهل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیزاحمون علی استیطاف کعبته\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eملائک السبع من راع و مبتهل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 86,
@@ -868,7 +952,8 @@
       "RhymeLetters": "ل",
       "PlainText": "شمس غدت من سحاب القدس فی کلکل\r\nلو انها کشفت یوما لذی بخل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشمس غدت من سحاب القدس فی کلکل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلو انها کشفت یوماً لذی بخل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 87,
@@ -878,7 +963,8 @@
       "RhymeLetters": "ل",
       "PlainText": "لصاح وجهت وجهی للذی فطر\r\nالسماوالارض عن تشریک ذی الحول",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلصاح وجهت وجهی للذی فطر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالسماوالارض عن تشریک ذی الحول\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 88,
@@ -888,7 +974,8 @@
       "RhymeLetters": "ل",
       "PlainText": "انصهصه الغمر عن قولی فقل عذرا\r\nابا الغریق فلا اخشی من البلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eانصهصه الغمر عن قولی فقل عذرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eابا الغریق فلا اخشی من البلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 89,
@@ -898,7 +985,8 @@
       "RhymeLetters": "ل",
       "PlainText": "قد حیرالملا الا علی تهلله\r\nلولم یهلل لباهت منه فی ضلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقد حیرالملا الا علی تهلله\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلولم یهلل لباهت منه فی ضلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 90,
@@ -908,7 +996,8 @@
       "RhymeLetters": "ل",
       "PlainText": "هذا اعتذاری فان بالغت فی بکری\r\nالیک عنی فماصب بمعتذل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهذا اعتذاری فان بالغت فی بکری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالیک عنی فماصب بمعتذل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 91,
@@ -918,7 +1007,8 @@
       "RhymeLetters": "ل",
       "PlainText": "لا تدعونه الها اجل عن کفو\r\nقل فیه ما شیت من وصف ولن تصل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلا تدعونه الهاً اجل عن کفو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقل فیه ما شئت من وصف ولن تصل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 92,
@@ -928,7 +1018,8 @@
       "RhymeLetters": "ل",
       "PlainText": "و کیف توصف او تدری حقیقتها\r\nذات تعالت عن الاضداد والمثل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو کیف توصف او تدری حقیقتها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eذات تعالت عن الاضداد والمثل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 93,
@@ -938,7 +1029,8 @@
       "RhymeLetters": "ل",
       "PlainText": "اعزه الله من اعضا و عزته\r\nبفیلق مابها للدهر من قبیل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاعزه الله من اعضا و عزته\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبفیلق مابها للدهر من قبیل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 94,
@@ -948,7 +1040,8 @@
       "RhymeLetters": "شل",
       "PlainText": "ان کفه قصبت فاالدهر فی فشل\r\nمنها و ان بسطت فالبحر فی وشل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eان کفه قصبت فاالدهر فی فشل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمنها و ان بسطت فالبحر فی وشل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 95,
@@ -958,7 +1051,8 @@
       "RhymeLetters": "ل",
       "PlainText": "اختصه الله مراتا لطلعته\r\nاذصیغ عنصره من آیه الازل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاختصه الله مراتاً لطلعته\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاذصیغ عنصره من آیه الازل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 96,
@@ -968,7 +1062,8 @@
       "RhymeLetters": "ل",
       "PlainText": "تسوی السما وجهه بالشمس حین عات\r\nو حین زالت عرتها حمره الخجل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتسوی السما وجهه بالشمس حین عات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو حین زالت عرتها حمره الخجل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 97,
@@ -978,7 +1073,8 @@
       "RhymeLetters": "ل",
       "PlainText": "یا نقطه فصرت عن حل معجمها\r\nمفاتح صورت من احرف الجمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا نقطه فصرت عن حل معجمها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمفاتح صورت من احرف الجمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 98,
@@ -988,7 +1084,8 @@
       "RhymeLetters": "ل",
       "PlainText": "الیک فی العود رجعیها ولا عجب\r\nاذانت فی مبتدیعها عله العلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eالیک فی العود رجعیها ولا عجب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاذانت فی مبتدیعها عله العلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 99,
@@ -998,7 +1095,8 @@
       "RhymeLetters": "ل",
       "PlainText": "للجرمد وجزر فی طلاطمه\r\nافیض کیفک مدغیر منفصل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eللجرمد وجزر فی طلاطمه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eافیض کیفک مدّغیر منفصل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 100,
@@ -1008,7 +1106,8 @@
       "RhymeLetters": "ل",
       "PlainText": "ماالدهر الا کانسان و انت له\r\nعین بمستحه نور الله بکتحل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eماالدهر الا کانسان و انت له\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعین بمستحه نور الله بکتحل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 101,
@@ -1018,7 +1117,8 @@
       "RhymeLetters": "ل",
       "PlainText": "ان انکرتک اناس من بنی عمه\r\nفقد کبرت علا من طوق ذی لجل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eان انکرتک اناس من بنی عمه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفقد کبرت علا من طوق ذی لجل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 102,
@@ -1028,7 +1128,8 @@
       "RhymeLetters": "ل",
       "PlainText": "للشمس فی الارض آیات لجاحندها\r\nو ان غدت من غمام الجوی فی ظلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eللشمس فی الارض آیات لجاحندها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو ان غدت من غمام الجوی فی ظلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 103,
@@ -1038,7 +1139,8 @@
       "RhymeLetters": "ل",
       "PlainText": "ارض بلا حجه سبحان خالقها\r\nعن ترک اعنامه ترعی مع الحمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eارض بلا حجه سبحان خالقها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعن ترک اعنامه ترعی مع الحمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 104,
@@ -1048,7 +1150,8 @@
       "RhymeLetters": "ل",
       "PlainText": "و لیس غیتبه عنهم بصایره\r\nفانه ان رناهم غیر منعزل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو لیس غیتبه عنهم بصائره\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفانه ان رناهم غیر منعزل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 105,
@@ -1058,7 +1161,8 @@
       "RhymeLetters": "ل",
       "PlainText": "یذود هذا و یسقی ذاعلی قدر\r\nمن حیث لم یشعر وافی العل والنهل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیذود هذا و یسقی ذاعلی قدر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن حیث لم یشعر وافی العل والنهل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 106,
@@ -1068,7 +1172,8 @@
       "RhymeLetters": "ل",
       "PlainText": "فاالشمس طالعه لیست بکاسفه\r\nلکن عری الدهر عنها عشوه المقل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفاالشمس طالعه لیست بکاسفه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلکن عری الدهر عنها عشوه المقل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 107,
@@ -1078,7 +1183,8 @@
       "RhymeLetters": "ل",
       "PlainText": "من غبره قد اثارت فی سقیفتها\r\nانباء علاتها فی اثر مرتحل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن غبره قد اثارت فی سقیفتها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eانباء علاتها فی اثر مرتحل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 108,
@@ -1088,7 +1194,8 @@
       "RhymeLetters": "ل",
       "PlainText": "غداه اشتغلو عن موت صاحبهم\r\nلم یشهدوه لتکفین دلاعثل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغداه اشتغلو عن موت صاحبهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلم یشهدوه لتکفین دلاعثل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 109,
@@ -1098,7 +1205,8 @@
       "RhymeLetters": "ل",
       "PlainText": "و نا یعواسنته الماضین قبلهم\r\nبعد النبیین حذو النعل بالنعل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو نا یعواسنته الماضین قبلهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبعد النبیین حذو النعل بالنعل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 110,
@@ -1108,7 +1216,8 @@
       "RhymeLetters": "ل",
       "PlainText": "فابد عوابدعه لم یخطیو قدما\r\nفیها التخاذ بنی اسراییل للعجل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفابد عوابدعه لم یخطئو قدما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفیها التخاذ بنی اسرائیل للعجل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 111,
@@ -1118,7 +1227,8 @@
       "RhymeLetters": "ی",
       "PlainText": "وانکره والاحیه الطهر بیعه\r\nوقد اهیبوبنص فی الغدیر جلی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوانکره والاحیه الطهر بیعه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوقد اهیبوبنص فی الغدیر جلی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 112,
@@ -1128,7 +1238,8 @@
       "RhymeLetters": "ل",
       "PlainText": "واستغفروا امهم عن بیت عصمتها\r\nیوما علی بغلته یوما علی جمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eواستغفروا امهم عن بیت عصمتها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیوماً علی بغلته یوماً علی جمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 113,
@@ -1138,7 +1249,8 @@
       "RhymeLetters": "ل",
       "PlainText": "تباهیته لم یفد نصح الکتاب ولا\r\nنبح الکلاب لها یا شده الثمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتباهیته لم یفد نصح الکتاب ولا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنبح الکلاب لها یا شده الثمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 114,
@@ -1148,7 +1260,8 @@
       "RhymeLetters": "ل",
       "PlainText": "و بایعوا خالهم من بعد ما قتلو\r\nبامر هانعثلا با الغی مشتغل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو بایعوا خالهم من بعد ما قتلو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبامر هانعثلا با الغی مشتغل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 115,
@@ -1158,7 +1271,8 @@
       "RhymeLetters": "ل",
       "PlainText": "فاستنهضوه الی حرب الوصی علی\r\nایوء قاتله یا صیحه الخیل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفاستنهضوه الی حرب الوصی علی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eایوء قاتله یا صیحه الخیل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 116,
@@ -1168,7 +1282,8 @@
       "RhymeLetters": "ل",
       "PlainText": "فعسکر الرجس فی صفین فی قلل\r\nمن حزب ابلیس من خیل و من رجل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفعسکر الرجس فی صفین فی قلل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن حزب ابلیس من خیل و من رجل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 117,
@@ -1178,7 +1293,8 @@
       "RhymeLetters": "ل",
       "PlainText": "فشب نار الوغی بین الکماه من\r\nالحربین وانهلت الانبال کالویل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفشب نار الوغی بین الکماه من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالحربین وانهلت الانبال کالویل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 118,
@@ -1188,7 +1304,8 @@
       "RhymeLetters": "ی",
       "PlainText": "فغمهم آیته الجبار فی ظلل\r\nمن الغمام بصوت کالقصیف علی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفغمهم آیته الجبار فی ظلل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن الغمام بصوت کالقصیف علی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 119,
@@ -1198,7 +1315,8 @@
       "RhymeLetters": "ل",
       "PlainText": "لا یلتقی شاطیا الا واتبعه\r\nبرمیه من شهاب الغصب مشتعل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلا یلتقی شاطئا الا واتبعه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرمیه من شهاب الغصب مشتعل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 120,
@@ -1208,7 +1326,8 @@
       "RhymeLetters": "ل",
       "PlainText": "لوان ما بین قربنها لهم لفدوا\r\nلوکان تفیع سیف الله بالبدل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلوان ما بین قربنها لهم لفدوا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلوکان تفیع سیف الله بالبدل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 121,
@@ -1218,7 +1337,8 @@
       "RhymeLetters": "ل",
       "PlainText": "قدکان یفنی شلا هم برق صارمه\r\nلولا اعتراض دم کالویل منهمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقدکان یفنی شلا هم برق صارمه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلولا اعتراض دم کالویل منهمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 122,
@@ -1228,7 +1348,8 @@
       "RhymeLetters": "ل",
       "PlainText": "یحوط حجفر شوس کانهم\r\nملایک حول عرش الله محتفل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیحوط حجفر شوس کانهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eملائک حول عرش الله محتفل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 123,
@@ -1238,7 +1359,8 @@
       "RhymeLetters": "ل",
       "PlainText": "کان ارماحهم فی کفهم کنس\r\nلها ذوایب تنعی القوم باالیلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکان ارماحهم فی کفهم کنس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلها ذوائب تنعی القوم باالئلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 124,
@@ -1248,7 +1370,8 @@
       "RhymeLetters": "ل",
       "PlainText": "کم رکبو من بنی صخر رحی قلل\r\nعلی سوی محور العساله الذبل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکم رکبو من بنی صخر رحی قلل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعلی سوی محور العساله الذبل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 125,
@@ -1258,7 +1381,8 @@
       "RhymeLetters": "ل",
       "PlainText": "کم کبوا خیولا فی مکافحه\r\nعلی رکوب لها فی الترب منجدل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکم کبوا خیولا فی مکافحه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعلی رکوب لها فی الترب منجدل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 126,
@@ -1268,7 +1392,8 @@
       "RhymeLetters": "ل",
       "PlainText": "کانها سفن مددت بر اکبها\r\nیغشاه موج ظلال السیف کالقلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکانها سفن مددت بر اکبها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیغشاه موج ظلال السیف کالقلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 127,
@@ -1278,7 +1403,8 @@
       "RhymeLetters": "ل",
       "PlainText": "و لم تنل اولیاء نثار مآربه\r\nسوی عتاق سه من رمح معتقل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو لم تنل اولیاء نثار مآربه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسوی عتاق سه من رمح معتقل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 128,
@@ -1288,7 +1414,8 @@
       "RhymeLetters": "ل",
       "PlainText": "فاستر هقیتم صفاح الخافضات علی\r\nرفع المصاحف یالله من دخل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفاستر هقیتم صفاح الخافضات علی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرفع المصاحف یالله من دخل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 129,
@@ -1298,7 +1425,8 @@
       "RhymeLetters": "ل",
       "PlainText": "و سیف اشترها باللبین یحصدهم\r\nوالقوم ما بین مجدول و منجفل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو سیف اشترها باللبین یحصدهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوالقوم ما بین مجدول و منجفل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 130,
@@ -1308,7 +1436,8 @@
       "RhymeLetters": "ل",
       "PlainText": "حتی تشایع رای الما رقبن علی\r\nترک القتال فیاللخذل والفشل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحتی تشایع رای الما رقبن علی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eترک القتال فیاللخذل والفشل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 131,
@@ -1318,7 +1447,8 @@
       "RhymeLetters": "ل",
       "PlainText": "فحلوه علی التحکیم و اقتنعوا\r\nمن الغنیمه بعد الکد بالقفل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفحلوه علی التحکیم و اقتنعوا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن الغنیمه بعد الکد بالقفل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 132,
@@ -1328,7 +1458,8 @@
       "RhymeLetters": "ل",
       "PlainText": "ثم انتضوا سیف بقی عمدوه علی\r\nامیر هم یالها من نکث مغترل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eثم انتضوا سیف بقی عمدوه علی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eامیر هم یالها من نکث مغترل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 133,
@@ -1338,7 +1469,8 @@
       "RhymeLetters": "ل",
       "PlainText": "اصلاح ما شیعوا فی الصیف من لبن\r\nلواجتنی برق ما سل من عمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاصلاح ما شیعوا فی الصیف من لبن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلواجتنی برق ما سل من عمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 134,
@@ -1348,7 +1480,8 @@
       "RhymeLetters": "ل",
       "PlainText": "هیهات للقید ما قدفت من قرء\r\nهیهات للقوس ما قدزل من اسل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهیهات للقید ما قدفت من قرء\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهیهات للقوس ما قدزل من اسل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 135,
@@ -1358,7 +1491,8 @@
       "RhymeLetters": "ل",
       "PlainText": "فانقض فیهم ضحی کالصغر بلقطهم\r\nبمخلب السیف بعد النصح والعذل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفانقض فیهم ضحی کالصغر بلقطهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبمخلب السیف بعد النصح والعذل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 136,
@@ -1368,7 +1502,8 @@
       "RhymeLetters": "ل",
       "PlainText": "فلم یغدر لهم فی الارض من اثر\r\nفی غمض دیوسن اولمح ذی سبل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفلم یغدر لهم فی الارض من اثر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفی غمض دیوسن اولمح ذی سبل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 137,
@@ -1378,7 +1513,8 @@
       "RhymeLetters": "ل",
       "PlainText": "هذا وکم هنوات بعدها بضوی\r\nوالرممتینن و دور من بنی سمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهذا وکم هنوات بعدها بضوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوالرممتینن و دور من بنی سمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 138,
@@ -1388,7 +1524,8 @@
       "RhymeLetters": "ل",
       "PlainText": "لا یستجیب لسانی ان یفوه بها\r\nفاکتف بوقعه عاشورا ولاتسل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلا یستجیب لسانی ان یفوه بها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفاکتف بوقعه عاشورا ولاتسل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 139,
@@ -1398,7 +1535,8 @@
       "RhymeLetters": "ل",
       "PlainText": "هذا الذی حجب الانصار فنقلبت\r\nمن نور طلعه وجه الله فی عطل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهذا الذی حجب الانصار فنقلبت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن نور طلعه وجه الله فی عطل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 140,
@@ -1408,7 +1546,8 @@
       "RhymeLetters": "ل",
       "PlainText": "لله یوم نیادی فی السماء صحی\r\nباسمه و صماخ القوم فی غفل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلله یوم نیادی فی السماء صحی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباسمه و صماخ القوم فی غفل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 141,
@@ -1418,7 +1557,8 @@
       "RhymeLetters": "ل",
       "PlainText": "تهتز ام القری بشری ابن بجعتها\r\nو زلزلت شرف الادیان والنحل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتهتز ام القری بشری ابن بجعتها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو زلزلت شرف الادیان والنحل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 142,
@@ -1428,7 +1568,8 @@
       "RhymeLetters": "ل",
       "PlainText": "والارض قد اشرقت من نور فاطرها\r\nو ظلمه اللیل قدولت ولم قول",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوالارض قد اشرقت من نور فاطرها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو ظلمه اللیل قدولت ولم قول\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 143,
@@ -1438,7 +1579,8 @@
       "RhymeLetters": "ل",
       "PlainText": "یا مومنه کلسا فدرمت غایتها\r\nوقعت من حیرتی فی زیت الخطل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا مومنه کلسا فدرمت غایتها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوقعت من حیرتی فی زیت الخطل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 144,
@@ -1448,7 +1590,8 @@
       "RhymeLetters": "ل",
       "PlainText": "فطانت نهتفنی صرعی مفاوزها\r\nارجع لاترک یا هذا ولا تغل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفطانت نهتفنی صرعی مفاوزها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eارجع لاترک یا هذا ولا تغل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 145,
@@ -1458,7 +1601,8 @@
       "RhymeLetters": "ل",
       "PlainText": "قدرمت سهبا عریضا ظالما عقرت\r\nفیه المطایا و قد انت من الجزل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقدرمت سهباً عریضاً ظالما عقرت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفیه المطایا و قد انت من الجزل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 146,
@@ -1468,7 +1612,8 @@
       "RhymeLetters": "ل",
       "PlainText": "یا سایرا نحو سامرا یوما بها\r\nصرحا بنور جلال الله مشتمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا سائراً نحو سامرا یوما بها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصرحاً بنور جلال الله مشتمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 147,
@@ -1478,7 +1623,8 @@
       "RhymeLetters": "ل",
       "PlainText": "احمل لسدته العلیاء قافیته\r\nمن ماحض فی هواهم غیر منتحل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاحمل لسدّته العلیاء قافیته\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن ماحض فی هواهم غیر منتحل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 148,
@@ -1488,7 +1634,8 @@
       "RhymeLetters": "ل",
       "PlainText": "حال الجریض له دون القریض فلا\r\nنوق الی هزج منه ولا رمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحال الجریض له دون القریض فلا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنوق الی هزج منه ولا رمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 149,
@@ -1498,7 +1645,8 @@
       "RhymeLetters": "ل",
       "PlainText": "لکنها نقشه من صدر ذی قلق\r\nبین الحشی منه جرح غیر مندمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلکنها نقشه من صدر ذی قلق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبین الحشی منه جرح غیر مندمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 150,
@@ -1508,7 +1656,8 @@
       "RhymeLetters": "ل",
       "PlainText": "قدجاش صدرا بها والحلق فیه شجی\r\nمما دهنه من الاوصاب والفصل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقدجاش صدراً بها والحلق فیه شجی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمما دهنه من الاوصاب والفصل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 151,
@@ -1518,7 +1667,8 @@
       "RhymeLetters": "ل",
       "PlainText": "و اذ وقفت علی باب لناحیته\r\nظل بن عمران فیها غیر منتعل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو اذ وقفت علی باب لناحیته\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eظل بن عمران فیها غیر منتعل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 152,
@@ -1528,7 +1678,8 @@
       "RhymeLetters": "ل",
       "PlainText": "انزل علی هدوء واهتف لقاطنها\r\nو اندبه عنه و قل یا کعبه الامل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eانزل علی هدوء واهتف لقاطنها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو اندبه عنه و قل یا کعبه الامل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 153,
@@ -1538,7 +1689,8 @@
       "RhymeLetters": "ل",
       "PlainText": "غر العزاء و جل الخطب وانفصمت\r\nعری الرجاء وسدت اوجه الحیل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغر العزاء و جل الخطب وانفصمت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعری الرجاء وسدت اوجه الحیل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 154,
@@ -1548,7 +1700,8 @@
       "RhymeLetters": "ل",
       "PlainText": "صبت علی هموم شیبت لممی\r\nلا یستطیع لها رضوی من الثل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصبت علی هموم شیبت لممی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلا یستطیع لها رضوی من الثل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 155,
@@ -1558,7 +1711,8 @@
       "RhymeLetters": "ل",
       "PlainText": "و طاف بی ضاریات من نوازلها\r\nتتری کسرب ذیاب طاب بالجمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو طاف بی ضاریات من نوازلها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتتری کسرب ذئاب طاب بالجمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 156,
@@ -1568,7 +1722,8 @@
       "RhymeLetters": "ل",
       "PlainText": "عجل فدیتک فی تنفیس ازمیتها\r\nعنی فقد خلق الانسان من عجل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعجل فدیتک فی تنفیس ازمیتها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعنی فقد خلق الانسان من عجل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 157,
@@ -1578,7 +1733,8 @@
       "RhymeLetters": "ی",
       "PlainText": "ولا تکلنی الی انفسی فتخذلنی\r\nیا من علیه لدی الاهوال متکلی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eولا تکلنی الی انفسی فتخذلنی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا من علیه لدی الاهوال متکلی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 158,
@@ -1588,7 +1744,8 @@
       "RhymeLetters": "ل",
       "PlainText": "من حاد عنک فقد اعیت مذاهبه\r\nدهل سراب للفلا یروی من الفلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن حاد عنک فقد اعیت مذاهبه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدهل سراب للفلا یروی من الفلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 159,
@@ -1598,7 +1755,8 @@
       "RhymeLetters": "ل",
       "PlainText": "صلی علیک منیث لعرش ما سلکت\r\nبالوحی سبل الهدی محل الخبا الذال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصلی علیک منیث لعرش ما سلکت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبالوحی سبل الهدی محل الخبا الذال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -1609,7 +1767,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: برای سرعت بخشیدن به مسیر و عبور از کوه‌های صاف، بدان که بلندی و عظمت در ستون‌های زیبا و در فرودست‌ها قرار دارد."
+      "CoupletSummary": "هوش مصنوعی: آهنگ سفر کن و در بیابان‌ها و بر سر کوه‌ها راه بپیما، زیرا بلندی و بزرگی بر پشت شتران رام سفر به دست می‌آید."
     },
     {
       "VOrder": 2,
@@ -1626,7 +1784,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: به دل جنگل برو و با شیرها همراه شو، و بگذار که شکار غزال‌ها را برای عاشقانه‌هایشان رها کنند."
+      "CoupletSummary": "هوش مصنوعی: در بیابان‌ها فرو رو و در بیشه‌ها همراه شیران باش، و عشق‌بازی با آهوان را به اهل عشق‌بازی واگذار."
     },
     {
       "VOrder": 4,
@@ -1643,7 +1801,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: او در دیاری زندگی می‌کند که عزت و بزرگی دارد و شرف و مقام او بر همه مشخص است و حتی در این دیار، پیامبر بزرگوار نیز هجرت نکرده است."
+      "CoupletSummary": "هوش مصنوعی: اگر انسان در شهر و خانهٔ خود عزت و بزرگواری داشت، سرور پیامبران از زادگاهش هجرت نمی‌کرد."
     },
     {
       "VOrder": 6,
@@ -1660,7 +1818,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: در خانه هیچ کس از کسانی که به آنها علاقه داشتم نمانده است، جز تعدادی اندک از افراد پست و فرومایه."
+      "CoupletSummary": "هوش مصنوعی: از کسانی که پیش‌تر می‌شناختی، در این دیار جز گروهی فرومایه و پست کسی نمانده است."
     },
     {
       "VOrder": 8,
@@ -1677,7 +1835,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: خود را چنان تربیت کن که در برابر مشکلات و ناملایمات، با شجاعت و آرامش واکنش نشان دهی و از چیزهایی که تو را اذیت می‌کند، دوری گزین."
+      "CoupletSummary": "هوش مصنوعی: خود را برتر از آن بدان که از خوی آنان پیروی کنی؛ آبشخور و آغل چارپایان را رها کن و کناره بگیر."
     },
     {
       "VOrder": 10,
@@ -1694,7 +1852,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: هر جا که بروی، آن مکان را صدا بزن و به آداب آن جا احترام بگذار و با نیکی از آنجا خداحافظی کن."
+      "CoupletSummary": "هوش مصنوعی: هرگاه به سرزمینی رسیدی، به انجمن مردمش برو و بر آیین و ادب بدرود بگو و از آنجا کوچ کن؛ یعنی در آنجا ادبی نمانده است."
     },
     {
       "VOrder": 12,
@@ -1711,7 +1869,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: اگر بر سر دوراهی قرار گرفتی و در شرایط سخت و دشواری به سر بردی، به آن شخص کمک کن و بر آرامش او بیفزای."
+      "CoupletSummary": "هوش مصنوعی: اگر به تهیدستی گرسنه برخوردی، بر او مهربانی کن، اما از او نیز بر حذر باش."
     },
     {
       "VOrder": 14,
@@ -1728,7 +1886,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: اگر بخواهی به قری (روستایی) بروی که مردمش با هم گفتگو کنند، باید به قبرها بروی چون در میان زنده‌ها مردی برای صحبت کردن نیست."
+      "CoupletSummary": "هوش مصنوعی: اگر مهمانی و هم‌سخنی مردمی را می‌خواهی، به سراغ گورها برو، زیرا در میان زندگان مردی نمانده است."
     },
     {
       "VOrder": 16,
@@ -1745,7 +1903,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: در این بیت، شاعر به یک مکان بلند و زیبا اشاره می‌کند که یادآور زمان‌های خوش گذشته است. او ابراز حسرت می‌کند که آن مکان اکنون خالی است و یادآوری آن به او اندوه و افسوس می‌آورد. شاعر از حسرت و درد خود می‌گوید که او را به یاد خاطرات تلخ و دست‌نیافتنی می‌اندازد."
+      "CoupletSummary": "هوش مصنوعی: سرزمین‌های بزرگی از اهلشان خالی شده و جغد و پژواک با ناله و سوگ بر آنان می‌گرید."
     },
     {
       "VOrder": 18,
@@ -1762,7 +1920,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: در این دنیا، مردانی وجود دارند که از بخشش و گران‌مایگی در رهبری و هدایت خودداری می‌کنند، و در واقع، این افراد از بخل و تنگ‌نظری برخوردارند."
+      "CoupletSummary": "هوش مصنوعی: روزگار به مردانی خیانت کرد که تنها در واگذاشتن زمام عزت خود بخل می‌ورزیدند و جز در این، اهل بخل نبودند."
     },
     {
       "VOrder": 20,
@@ -1779,7 +1937,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 0,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: این بیت بیانگر این است که در میان فضایی که به آن اشاره می‌شود، هیچ نشانی از ابوحسن نیست و همچنین از هیاهوی آن منطقه نیز خبری نیست. در واقع، شاعر به طور غیرمستقیم به غیبت یا عدم حضور ابوحسن در یک موقعیت خاص اشاره می‌کند و در عین حال به شجاعت یا ویژگی‌های یک قهرمان از فارس اشاره می‌کند."
+      "CoupletSummary": "هوش مصنوعی: آنان درگذشتند؛ اکنون نه ابوالحسنی (علی) برای داوری‌ها هست و نه سوار دلاوری برای میدان‌های نبرد."
     },
     {
       "VOrder": 22,
@@ -1796,7 +1954,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 0,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: این بیت به این معناست که افرادی که در این دنیا هیچ بهره‌ای از خوبی‌ها و فضائل ندارند، مانند کسانی هستند که تنها به ارث و میراث ناچیز وابسته‌اند و در واقع هیچ دستاوردی ندارند. آنها فقط به چیزهایی که به‌راحتی به دست آمده، تکیه می‌کنند و از تلاش و شایستگی‌های واقعی بی‌بهره‌اند."
+      "CoupletSummary": "هوش مصنوعی: مردمی بی‌بهره از فضیلت جای آنان را به میراث بردند، چنان‌که روباهان جای شیران را بگیرند."
     },
     {
       "VOrder": 24,
@@ -1813,7 +1971,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 0,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: مردمی که فقط در حرف و سخن می‌چرخند و عمل خاصی ندارند، باید از گفتن سخنان بی‌عملی خود عذرخواهی کنند."
+      "CoupletSummary": "هوش مصنوعی: گروهی‌اند که به ظاهر سر تکان می‌دهند و از گفتار بی‌کردار به خدا استغفار می‌کنند، اما خود چنین‌اند."
     },
     {
       "VOrder": 26,
@@ -1830,7 +1988,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 0,
       "SectionIndex2": 15,
-      "CoupletSummary": "هوش مصنوعی: پرنده‌ای که در پرواز است، وقتی تاثیر می‌گذارند، مانند شتری است که هنگام باربری به دوش می‌کشد. آیا این درست است که زاده‌ی زنا به درد و رنج بیفتد؟"
+      "CoupletSummary": "هوش مصنوعی: چون بار بر آنان نهند، پرنده‌اند و چون پرواز از آنان خواهند، شترند؛ همچون شترمرغ، زادهٔ شگفت پرنده و شتر. یعنی از هر کاری به بهانه‌ای می‌گریزند."
     },
     {
       "VOrder": 28,
@@ -1847,7 +2005,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 0,
       "SectionIndex2": 16,
-      "CoupletSummary": "هوش مصنوعی: به نظر می‌رسد که در این بیت به موضوعی مرتبط با تقدیر و روزی اشاره شده است؛ به طوری که فردی بر اساس شرایط خاصی به اقبال و سرنوشت خود نگاه می‌کند. تشبیه‌هایی از پرتاب تیر یا سهم و همچنین نوشیدن عرق بر می‌خورند که نشان‌دهنده جنبه‌های خوشی یا رنج در زندگی هستند. به طور کلی، این بیت تصویری از تلاش و سرنوشت انسان در مواجهه با شرایط مختلف را به تصویر می‌کشد."
+      "CoupletSummary": "هوش مصنوعی: به امید شباهت، خود را مانند بزرگان می‌سازند، اما سیاهی سرمه‌کشیده مانند سیاهی طبیعی چشم نیست."
     },
     {
       "VOrder": 30,
@@ -1864,7 +2022,7 @@
       "CoupletIndex": 15,
       "SectionIndex1": 0,
       "SectionIndex2": 17,
-      "CoupletSummary": "هوش مصنوعی: افرادی که به علم دست می‌یابند، اما از درک عمیق مسائل بی‌بهره‌اند، در برابر مناظرات و مباحثات دچار مشکل می‌شوند و نمی‌توانند بهتر از دیگران عمل کنند."
+      "CoupletSummary": "هوش مصنوعی: نادانانی سبک‌مغز دانش را بر عهده گرفته‌اند که حتی باقل، نماد درماندگی در سخن، در میدان جدل بر آنان پیشی می‌گیرد."
     },
     {
       "VOrder": 32,
@@ -1881,7 +2039,7 @@
       "CoupletIndex": 16,
       "SectionIndex1": 0,
       "SectionIndex2": 18,
-      "CoupletSummary": "هوش مصنوعی: در میان مردم، نادانی به چشم می‌خورد که مانند گفتار افلاطون در مورد مثل‌هاست."
+      "CoupletSummary": "هوش مصنوعی: گمنامی که نادانی‌اش در میان مردم زبانزد است، سخن افلاطون را دربارهٔ مُثُل خوار می‌شمارد."
     },
     {
       "VOrder": 34,
@@ -1898,7 +2056,7 @@
       "CoupletIndex": 17,
       "SectionIndex1": 0,
       "SectionIndex2": 19,
-      "CoupletSummary": "هوش مصنوعی: زمانی طولانی می‌گذرد تا چهره‌ها تغییر کنند، پس مواظب باش که برخی را بر اسب می‌نشانی که ممکن است دچار سوختگی شوند."
+      "CoupletSummary": "هوش مصنوعی: روزگار چنان کهنه و فرسوده شد که هر بیننده‌ای خسته گشت؛ بر حذر باش که شترمرغ را با شتران داغ کنند، یعنی ناشایست را با شایسته یکی نکنند."
     },
     {
       "VOrder": 36,
@@ -1915,7 +2073,7 @@
       "CoupletIndex": 18,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: در دل خاک، نشانه‌هایی از زندگی گذشته وجود دارد. به هر نشانی که از زندگی در اینجا باقی مانده، توجه کن و بر آن تامل کن."
+      "CoupletSummary": "هوش مصنوعی: ای سرگردان، بی‌پروا در دل خاک و ویرانه‌ها سیر کن و بر هر نشانهٔ کهنه و ویران‌شده‌ای بایست."
     },
     {
       "VOrder": 38,
@@ -1932,7 +2090,7 @@
       "CoupletIndex": 19,
       "SectionIndex1": 0,
       "SectionIndex2": 21,
-      "CoupletSummary": "هوش مصنوعی: نیکویی‌ها را گردآوری کن و به سمت آن‌ها برو، زیرا جایگاه آن‌ها با عظمت و شگفتی همراه است."
+      "CoupletSummary": "هوش مصنوعی: خبر مرگ بزرگواری‌ها را بده، سپس به سوگ‌گاه آنها برو و برای این مصیبت بزرگ و سنگین تسلیت بگو."
     },
     {
       "VOrder": 40,
@@ -1949,7 +2107,7 @@
       "CoupletIndex": 20,
       "SectionIndex1": 0,
       "SectionIndex2": 22,
-      "CoupletSummary": "هوش مصنوعی: اگر نبود شادابی سال، اشتیاق و شوق زندگی در خانه از بین می‌رفت و اگر سرعت پایان عمر نبود، زندگی آنچنان سخت و دشوار می‌شد که غیرقابل تحمل می‌گردید."
+      "CoupletSummary": "هوش مصنوعی: اگر شادی کوچ و رفتن نبود، این سرا چه ترسناک بود؛ و اگر شتاب مرگ نبود، زندگی چه تیره و ناگوار بود."
     },
     {
       "VOrder": 42,
@@ -1966,7 +2124,7 @@
       "CoupletIndex": 21,
       "SectionIndex1": 0,
       "SectionIndex2": 23,
-      "CoupletSummary": "هوش مصنوعی: من در دوری و غیبت، نیات و آرزوهای بزرگ و نیک را به خود القا می‌کنم، گویی یوسف در برابر برادرانش در جهل و نادانی آن‌ها قرار دارد."
+      "CoupletSummary": "هوش مصنوعی: بزرگواری‌ها مرا در ژرفای چاه خود افکندند؛ گویی یوسفم در میان برادرانی نادان."
     },
     {
       "VOrder": 44,
@@ -1983,7 +2141,7 @@
       "CoupletIndex": 22,
       "SectionIndex1": 0,
       "SectionIndex2": 24,
-      "CoupletSummary": "هوش مصنوعی: تو به بزرگی و عظمت خود بی‌توجهی کردی، بنابراین رهایت کردم تا بر اندازه‌های اراده‌ام که تحت تأثیر وقایع و چالش‌هاست، بایستی."
+      "CoupletSummary": "هوش مصنوعی: بزرگی قدر مرا نشناخت و مرا رها کرد، چنان‌که غبار بیکاری بر جامهٔ همت من نشسته است."
     },
     {
       "VOrder": 46,
@@ -2000,7 +2158,7 @@
       "CoupletIndex": 23,
       "SectionIndex1": 0,
       "SectionIndex2": 25,
-      "CoupletSummary": "هوش مصنوعی: کافیه که رد چشمان کسی که قصد پنهان کردن دارد، مانند خطی باشد، تا من در دست او شمشیر تیز باشم."
+      "CoupletSummary": "هوش مصنوعی: گویی سرمه‌ای در چشم کور مادرزادم، یا شمشیری برّان در دست کسی که دستش فلج است؛ یعنی ارزشم در جای نادرست هدر رفته است."
     },
     {
       "VOrder": 48,
@@ -2017,7 +2175,7 @@
       "CoupletIndex": 24,
       "SectionIndex1": 0,
       "SectionIndex2": 26,
-      "CoupletSummary": "هوش مصنوعی: زمانه مرا به جایی رساند که در میان شلوغی‌ها و سر و صداها، به مثالی از دیگران، عثمان، پیوستم."
+      "CoupletSummary": "هوش مصنوعی: روزگار مرا چنان فرود آورد که با گروهی از عوام همنشین شدم که بهترینشان در نادانی زبانزد است."
     },
     {
       "VOrder": 50,
@@ -2034,7 +2192,7 @@
       "CoupletIndex": 25,
       "SectionIndex1": 0,
       "SectionIndex2": 27,
-      "CoupletSummary": "هوش مصنوعی: آن‌قدر نام بلند و والایی دارند که نه زنی برای آن‌ها متولد شده و نه کوهی برایشان شکل گرفته است."
+      "CoupletSummary": "هوش مصنوعی: آنان آهنگ کوهان بلندی و بزرگواری‌ها دارند، در حالی که در این کار نه ماده‌شتری دارند و نه شتری؛ یعنی هیچ بهره و سهمی ندارند."
     },
     {
       "VOrder": 52,
@@ -2051,7 +2209,7 @@
       "CoupletIndex": 26,
       "SectionIndex1": 0,
       "SectionIndex2": 28,
-      "CoupletSummary": "هوش مصنوعی: در صبح به کار تازه‌ای وارد می‌شوم که مرا به شور و هیجان می‌اندازد و می‌خواهم آن را به معبودم تقدیم کنم."
+      "CoupletSummary": "هوش مصنوعی: آنان به بیعتی شوم روی آوردند که آن را به شورایی بدل کردند؛ شورایی که در آن بت «لات» جانشینی را به بت «هبل» وصیت می‌کند. این کنایه از دست‌به‌دست شدن ناحق خلافت میان غاصبان است."
     },
     {
       "VOrder": 54,
@@ -2068,7 +2226,7 @@
       "CoupletIndex": 27,
       "SectionIndex1": 0,
       "SectionIndex2": 29,
-      "CoupletSummary": "هوش مصنوعی: چشم‌ها را در شرابی غرق کرده‌ام که در آن سرخی وجود دارد، اما در دل این سرخی، عدالت بر پیروزی شمشیر می‌چربد."
+      "CoupletSummary": "هوش مصنوعی: من نیز ناچار تیرِ قرعه‌ام را در این کار گرداندم، درحالی‌که از آن خاری در چشم داشتم. اما کار از کار گذشته بود، چنان‌که در مثل گویند: شمشیر بر سرزنش پیشی گرفت."
     },
     {
       "VOrder": 56,
@@ -2085,7 +2243,7 @@
       "CoupletIndex": 28,
       "SectionIndex1": 0,
       "SectionIndex2": 30,
-      "CoupletSummary": "هوش مصنوعی: یا دار تبریز، تو برای من مانند وطن هستی و من به تو وابسته‌ام، پس چه چیزی در تو وجود دارد که می‌تواند برای من مشکل‌ساز باشد؟"
+      "CoupletSummary": "هوش مصنوعی: ای سرزمین تبریز، به‌عنوان وطن بر تو درود مباد. از من دور شو که مرا در تو هیچ دلبستگی و انگیزه‌ای نیست."
     },
     {
       "VOrder": 58,
@@ -2102,7 +2260,7 @@
       "CoupletIndex": 29,
       "SectionIndex1": 0,
       "SectionIndex2": 31,
-      "CoupletSummary": "هوش مصنوعی: اگر بهشت فردوس جایی باشد، پس منزلت تو در آنجا است، چون من از روزگاران گذشته، ثروتم را در اختیارت قرار داده‌ام."
+      "CoupletSummary": "هوش مصنوعی: اگر بهشت فردوس هم باشی، منزلت بر خودت خوش باد. هرچه از دیرباز در تو داشتم به تو بخشیدم."
     },
     {
       "VOrder": 60,
@@ -2119,7 +2277,7 @@
       "CoupletIndex": 30,
       "SectionIndex1": 0,
       "SectionIndex2": 32,
-      "CoupletSummary": "هوش مصنوعی: در این بیت، شاعر به مهارت و هنر خود اشاره می‌کند، و درباره حالتی از سفر و حرکت صحبت می‌کند. او به آرامش و رضایت از انتقال و جابجایی اشاره کرده و بر این نکته تأکید می‌کند که ما از این سفر و تغییر راضی هستیم."
+      "CoupletSummary": "هوش مصنوعی: مرا با بار و راه و مرکبم رها کن و تو بر جای خود بمان؛ ما از تو تنها به کوچ کردن خشنودیم."
     },
     {
       "VOrder": 62,
@@ -2136,7 +2294,7 @@
       "CoupletIndex": 31,
       "SectionIndex1": 0,
       "SectionIndex2": 33,
-      "CoupletSummary": "هوش مصنوعی: در حالتی که در سرزمین ذلت و تنگی ایستاده‌ایم، جز چرخش و در حال حاضر مجازات‌ها و ننگ‌ها، چیز دیگری در دسترس نیست."
+      "CoupletSummary": "هوش مصنوعی: ماندن در این خانهٔ خواری چه سودی دارد، جز آنکه با فرومایگان و نادانان دندان‌نما و همنشین شوی؟"
     },
     {
       "VOrder": 64,
@@ -2153,7 +2311,7 @@
       "CoupletIndex": 32,
       "SectionIndex1": 0,
       "SectionIndex2": 34,
-      "CoupletSummary": "هوش مصنوعی: آه که چه خوب است جایگاه من در میان دوستان، در جایی که زندگی آرام و بدون تنش است و هیچ گونه کسالت و خستگی وجود ندارد."
+      "CoupletSummary": "هوش مصنوعی: چه خوش بود روزگار ماندنم در آن منزلگاهِ «اضم»، در زندگی‌ای صاف و بی‌آفت و بی‌سستی."
     },
     {
       "VOrder": 66,
@@ -2170,7 +2328,7 @@
       "CoupletIndex": 33,
       "SectionIndex1": 0,
       "SectionIndex2": 35,
-      "CoupletSummary": "هوش مصنوعی: بسیاری از شب‌ها را در نور ماه سپری کردم، در حالی که امیدهایم مانند جامی پر از آرزو در سرزمین غم دیده می‌شد."
+      "CoupletSummary": "هوش مصنوعی: چه بسیار شب‌های روشن و مهتابی که در آنجا جام آرزوها را می‌گرداندم، در سرزمینی آسوده از کینه و رنج."
     },
     {
       "VOrder": 68,
@@ -2187,7 +2345,7 @@
       "CoupletIndex": 34,
       "SectionIndex1": 0,
       "SectionIndex2": 36,
-      "CoupletSummary": "هوش مصنوعی: روزی بر روی دجله‌های زیبا، بر سر تخت‌هایی فرح‌بخش تکیه خواهیم زد و روزی دیگر، در کنار هور کوفه، در زیر سایه‌ درختان آرام خواهیم گرفت."
+      "CoupletSummary": "هوش مصنوعی: روزی بر کنار دجلهٔ بغداد بر تخت‌های بلند می‌نشستم و روزی دیگر در کنار تالاب‌های کوفه زیر سراپرده‌ها بودم."
     },
     {
       "VOrder": 70,
@@ -2204,7 +2362,7 @@
       "CoupletIndex": 35,
       "SectionIndex1": 0,
       "SectionIndex2": 37,
-      "CoupletSummary": "هوش مصنوعی: روزی در دارایی و ثروتت، به قدری افزوده خواهد شد که سختی و رنج‌ها را از دوش کسانی که از تو دور شده‌اند، برطرف کنی."
+      "CoupletSummary": "هوش مصنوعی: و روزی در سامرا بودم؛ چه جایگاه گرامی‌ای است برای ماندن، سرزمینی که استخوان‌های پوسیده در آن پناه می‌یابند. گویا اشاره به آرامگاه امامان در آنجاست."
     },
     {
       "VOrder": 72,
@@ -2221,7 +2379,7 @@
       "CoupletIndex": 36,
       "SectionIndex1": 0,
       "SectionIndex2": 38,
-      "CoupletSummary": "هوش مصنوعی: در پایان همه چیز به خیر خواهد بود، خداوند به وی از حرم امنی نعمت دهد که در آن هیچ گونه مشکلی وجود ندارد."
+      "CoupletSummary": "هوش مصنوعی: و روزی دیگر در حرمی نیکو بودم که خدا سیرابش کند؛ در خوشیِ گردش در آن، درمان دردها بود."
     },
     {
       "VOrder": 74,
@@ -2238,7 +2396,7 @@
       "CoupletIndex": 37,
       "SectionIndex1": 0,
       "SectionIndex2": 39,
-      "CoupletSummary": "هوش مصنوعی: در باغ عدن، میوه‌های مختلف به آسانی در دسترس هستند و به راحتی از درختان چیده می‌شوند."
+      "CoupletSummary": "هوش مصنوعی: آنجا باغ‌هایی همچون بهشت عدن بود با هر گونه میوه، که خوشه‌هایش برای دست چیننده فرود آمده و در دسترس بود."
     },
     {
       "VOrder": 76,
@@ -2255,7 +2413,7 @@
       "CoupletIndex": 38,
       "SectionIndex1": 0,
       "SectionIndex2": 40,
-      "CoupletSummary": "هوش مصنوعی: و درختان نخل مانند عروسی زیبا هستند که وقتی برمی‌خیزد، برای مردی خوش‌چهره زینت می‌بخشد."
+      "CoupletSummary": "هوش مصنوعی: و نخل‌های بلندبالا که به عروسی می‌مانند که برخاسته و گیسوان سیاه و پیچیده‌اش را فروهشته است."
     },
     {
       "VOrder": 78,
@@ -2272,7 +2430,7 @@
       "CoupletIndex": 39,
       "SectionIndex1": 0,
       "SectionIndex2": 41,
-      "CoupletSummary": "هوش مصنوعی: کشتی‌ها بر روی آب به آرامی حرکت می‌کنند و ستاره‌ها با فاصله مشخص بر روی آسمان قرار دارند و در فاصله‌ای دور در حال چرخش هستند."
+      "CoupletSummary": "هوش مصنوعی: قایق‌های آنجا به برج‌هایی بر گردون می‌مانند که ستارگانی را با خود می‌برند و در شامگاه می‌درخشند."
     },
     {
       "VOrder": 80,
@@ -2289,7 +2447,7 @@
       "CoupletIndex": 40,
       "SectionIndex1": 0,
       "SectionIndex2": 42,
-      "CoupletSummary": "هوش مصنوعی: ای جان، در برابر ناملایمات زمان شکیبا باش، زیرا جز بعد از بحران‌ها، آرامش و سلامت به دست نمی‌آید."
+      "CoupletSummary": "هوش مصنوعی: ای نفس، بر پیشامدهای روزگار شکیبا باش، زیرا سلامت و آسودگی جز از پی سختی و آسیب نمی‌آید."
     },
     {
       "VOrder": 82,
@@ -2306,7 +2464,7 @@
       "CoupletIndex": 41,
       "SectionIndex1": 0,
       "SectionIndex2": 43,
-      "CoupletSummary": "هوش مصنوعی: چشمانت به دنبال غذاست و ذهن‌تان مشغول بازی است؛ در حالی که از بار زندگی غافل شده‌اید."
+      "CoupletSummary": "هوش مصنوعی: چشم جز به بلندی‌ها نمی‌نگرد و دیدگان بلندنظر به چیزهای پست و ناچیز نمی‌پردازند."
     },
     {
       "VOrder": 84,
@@ -2323,7 +2481,7 @@
       "CoupletIndex": 42,
       "SectionIndex1": 0,
       "SectionIndex2": 44,
-      "CoupletSummary": "هوش مصنوعی: برای مردان، سهمی در غنایم روزگار هست، همانطور که دل‌های تنگ و نازک از آن بهره‌مند می‌شوند."
+      "CoupletSummary": "هوش مصنوعی: مردان از غنیمت‌های روزگار بهره‌ای ندارند؛ روزگار از آنِ صاحبان ناز و عشوه است. یعنی بخت با نالایقان یار است."
     },
     {
       "VOrder": 86,
@@ -2340,7 +2498,7 @@
       "CoupletIndex": 43,
       "SectionIndex1": 0,
       "SectionIndex2": 45,
-      "CoupletSummary": "هوش مصنوعی: ای کسی که در سختی‌ها و مشکلات صبر و استقامت نشان می‌دهی، ای علی! تو در این وضعیت، به خاطر مقام و جایگاهت شایسته‌ای که با کمال و زیبایی در دل‌ها نشسته‌ای، در برابر افکار ناامیدکننده و بی‌معنا، هیچ‌گاه رضایت نخواهی داد."
+      "CoupletSummary": "هوش مصنوعی: خواری را آسان بگیر و در گرمای تشنگی بمیر؛ شأن تو برتر از آن است که به ته‌ماندهٔ اندک آب خشنود شوی."
     },
     {
       "VOrder": 88,
@@ -2357,7 +2515,7 @@
       "CoupletIndex": 44,
       "SectionIndex1": 0,
       "SectionIndex2": 46,
-      "CoupletSummary": "هوش مصنوعی: اگر دنیا از من دور شده باشد، برتری در کیفیت شمشیر نمی‌تواند نسبت به نقص آن جبران کند."
+      "CoupletSummary": "هوش مصنوعی: اگر دنیا از من روی برگرداند، باکی نیست؛ گوهر شمشیر خود به اندازهٔ کافی ارزش دارد و نیازی به آرایش نیام ندارد."
     },
     {
       "VOrder": 90,
@@ -2374,7 +2532,7 @@
       "CoupletIndex": 45,
       "SectionIndex1": 0,
       "SectionIndex2": 47,
-      "CoupletSummary": "هوش مصنوعی: این بیت به مفهوم این است که بار سنگین مقام و بزرگی، بر دوش کسی نمی‌تواند قرار بگیرد که توانایی تحمل آن را نداشته باشد. بیان می‌کند که تنها افرادی که قدرت و لیاقت لازم را دارند، می‌توانند با این بار سنگین دست و پنجه نرم کنند. به عبارت دیگر، مسئولیت‌های سنگین بر دوش کسانی می‌نشیند که از پس آن برمی‌آیند، و دیگران که توانایی کمتری دارند، نمی‌توانند این بار را به دوش بکشند."
+      "CoupletSummary": "هوش مصنوعی: بارهای سنگین عزت و بزرگی بر دوش من نهاده شده که شتران تندرو و رام هم توان برداشتنش را ندارند."
     },
     {
       "VOrder": 92,
@@ -2391,7 +2549,7 @@
       "CoupletIndex": 46,
       "SectionIndex1": 0,
       "SectionIndex2": 48,
-      "CoupletSummary": "هوش مصنوعی: وضعیت و اصالت سرزمین و میراث بزرگ آن به گونه‌ای است که به راحتی و با شایستگی به ارتباط و پیوندهای ارزشمند متصل می‌شود و شاخه‌های آن با اراده و انگیزه‌های بلند به این ارتباط ادامه می‌دهند."
+      "CoupletSummary": "هوش مصنوعی: مرا ریشه‌هایی از بزرگواری است که بنیانش حکمت است و شاخه‌هایش همت‌هایی است که به بلندی پیوسته‌اند."
     },
     {
       "VOrder": 94,
@@ -2408,7 +2566,7 @@
       "CoupletIndex": 47,
       "SectionIndex1": 0,
       "SectionIndex2": 49,
-      "CoupletSummary": "هوش مصنوعی: این بیت به این معناست که شخصی در آرامش و سکون به سر می‌برد و به ثروت و رفاه مانند اسب‌های نیکو دست یافته است. او نه به خاطر فقر و ناتوانی دچار ناراحتی شده و نه صبحگاهی با امید و آرزوی ثروت بیدار می‌شود."
+      "CoupletSummary": "هوش مصنوعی: و نفسی آرام دارم؛ نه در تنگدستی بی‌تابی می‌کنم و نه در روزگار توانگری و کامیابی دچار خودپسندی می‌شوم."
     },
     {
       "VOrder": 96,
@@ -2425,7 +2583,7 @@
       "CoupletIndex": 48,
       "SectionIndex1": 0,
       "SectionIndex2": 50,
-      "CoupletSummary": "هوش مصنوعی: اگر بدانی که دانایی چگونه باید باشد، باید آن را به خاطر بسپاری و همیشه در ذهن داشته باشی. حتی اگر پایه‌ها و اصول ثابت از بین بروند، علم و آگاهی تو باقی خواهد ماند و از بین نخواهد رفت."
+      "CoupletSummary": "هوش مصنوعی: کوه‌هایی از دانش که با آن سرشته شده‌ام زینت من است؛ اگر کوه‌های استوار هم از جا کنده شوند، من از جای خود نمی‌جنبم."
     },
     {
       "VOrder": 98,
@@ -2442,7 +2600,7 @@
       "CoupletIndex": 49,
       "SectionIndex1": 0,
       "SectionIndex2": 51,
-      "CoupletSummary": "هوش مصنوعی: اگر به من بگویید که فضا را پر کنم و دانش را گسترش دهم، حتی اگر همه‌ی مردمان زمین بخواهند، نمی‌توانم این کار را انجام دهم."
+      "CoupletSummary": "هوش مصنوعی: و پاک است خدایی که به من فراخیِ دانش افزود؛ چنان‌که اگر همهٔ مردم زمین هم بالا روند، کسی بر من برتری نیابد."
     },
     {
       "VOrder": 100,
@@ -2459,7 +2617,7 @@
       "CoupletIndex": 50,
       "SectionIndex1": 0,
       "SectionIndex2": 52,
-      "CoupletSummary": "هوش مصنوعی: شما معماهایی را حل کرده‌اید که حکیمان در طول تاریخ، از حل آن‌ها ناتوان مانده بودند، جز در دوران اول."
+      "CoupletSummary": "هوش مصنوعی: چه بسیار رازهایی را گشودم که حکیمان روزگاران پیشین از گشودنش ناتوان مانده بودند."
     },
     {
       "VOrder": 102,
@@ -2476,7 +2634,7 @@
       "CoupletIndex": 51,
       "SectionIndex1": 0,
       "SectionIndex2": 53,
-      "CoupletSummary": "هوش مصنوعی: با وجود تلاش‌های زیادی که برای رسیدن به اوج و دستیابی به ثروت انجام دادی، نتوانستی به آنچه می‌خواستی برسدی."
+      "CoupletSummary": "هوش مصنوعی: و چه بسیار گنج‌هایی را به دست آوردم که جویندگان بلندی سخت در رسیدن به آن کوشیدند و به آن نرسیدند."
     },
     {
       "VOrder": 104,
@@ -2493,7 +2651,7 @@
       "CoupletIndex": 52,
       "SectionIndex1": 0,
       "SectionIndex2": 54,
-      "CoupletSummary": "هوش مصنوعی: این بیت به این معناست که به نظر می‌رسد فردی از یک حقیقت یا درس مهم غافل مانده و با وجود این که این موضوع به او گوشزد شده، متوجه نشده است. او همچنان در دلش یا در ذهنش با آن حقیقت درگیری دارد و نمی‌تواند از آن رها شود. در واقع، این تصویر به ما می‌گوید که بعضی مسائلی که باید به آن‌ها توجه کنیم، به راحتی از ما دور نمی‌شوند، حتی اگر آن‌ها را نادیده بگیریم."
+      "CoupletSummary": "هوش مصنوعی: روزگاری با یارانم دربارهٔ آن گنج‌ها سخن گفتم اما آنان آگاه نشدند؛ پس مانند کسی که دستش بسته است، دست از آن کشیدم."
     },
     {
       "VOrder": 106,
@@ -2510,7 +2668,7 @@
       "CoupletIndex": 53,
       "SectionIndex1": 0,
       "SectionIndex2": 55,
-      "CoupletSummary": "هوش مصنوعی: زمانه نمی‌تواند اراده و عزم مرا تضعیف کند، همان‌طور که طوفان دریا از صدای رعد درگیر نمی‌شود."
+      "CoupletSummary": "هوش مصنوعی: بلاها و آشوب‌های روزگار عزم مرا سست نمی‌کند؛ همان‌گونه که دریا از غرش تندر پروایی ندارد و به کار خود مشغول است."
     },
     {
       "VOrder": 108,
@@ -2527,7 +2685,7 @@
       "CoupletIndex": 54,
       "SectionIndex1": 0,
       "SectionIndex2": 56,
-      "CoupletSummary": "هوش مصنوعی: در دل من چیزی وجود دارد که مانع می‌شود از اینکه کسی که بر من برتری دارد، به من بی‌اعتنایی کند."
+      "CoupletSummary": "هوش مصنوعی: در سینه‌ام همتی است که نمی‌گذارد هیچ صاحب‌بخششی بر من منت و حق نعمتی داشته باشد."
     },
     {
       "VOrder": 110,
@@ -2544,7 +2702,7 @@
       "CoupletIndex": 55,
       "SectionIndex1": 0,
       "SectionIndex2": 57,
-      "CoupletSummary": "هوش مصنوعی: اگر من دنیا و زیبایی‌های آن را تنها به خاطر حرص و ولع به کسب مال و خوردن آن می‌خواستم، به هیچ وجه به اندازه‌ای از آن دست نمی‌یافتم که ارزشش را داشته باشد."
+      "CoupletSummary": "هوش مصنوعی: اگر من دنیا و زیور آن را برمی‌گزیدم و برای فراوانی پوشاک و خوراک آن حرص می‌زدم،"
     },
     {
       "VOrder": 112,
@@ -2561,7 +2719,7 @@
       "CoupletIndex": 56,
       "SectionIndex1": 0,
       "SectionIndex2": 58,
-      "CoupletSummary": "هوش مصنوعی: این بیت اشاره به جایی دارد که انسان را با طعم‌های لذیذ و جامه‌های زیبا و دلربا آشنا می‌کند. مکان یاد شده، تجربه‌های خوشمزه و دلنشینی را به ارمغان می‌آورد و همچنین پوشش‌هایی زیبا و با سلیقه به افراد ارائه می‌دهد."
+      "CoupletSummary": "هوش مصنوعی: در آن صورت به خوراک ساده و درشت و به جامهٔ کهنه و ژنده بسنده نمی‌کردم."
     },
     {
       "VOrder": 114,
@@ -2578,7 +2736,7 @@
       "CoupletIndex": 57,
       "SectionIndex1": 0,
       "SectionIndex2": 59,
-      "CoupletSummary": "هوش مصنوعی: اما برای فضیلت و نیکی، هیچ کس جز با هزینه کردن آنچه در اختیار دارد، درنگی نخواهد داشت."
+      "CoupletSummary": "هوش مصنوعی: اما بخشندگی من رهایم نمی‌کند، مگر آنکه هرچه از دنیا دارم را بی‌درنگ ببخشم."
     },
     {
       "VOrder": 116,
@@ -2595,7 +2753,7 @@
       "CoupletIndex": 58,
       "SectionIndex1": 0,
       "SectionIndex2": 60,
-      "CoupletSummary": "هوش مصنوعی: حتی اگر لباس‌هایم را از تنم درآوری، نمی‌توانی از من خواسته‌ات را بگیری، زیرا عشق من به حقیقت و عدالت همچنان پابرجاست."
+      "CoupletSummary": "هوش مصنوعی: اگر تنگدستی می‌دانست از دست من چه چیزی بر او گذشته و از دستش رفته، از ستمی که دیده حکایت و شکایت می‌کرد."
     },
     {
       "VOrder": 118,
@@ -2612,7 +2770,7 @@
       "CoupletIndex": 59,
       "SectionIndex1": 0,
       "SectionIndex2": 61,
-      "CoupletSummary": "هوش مصنوعی: اگر درب سخاوتمندی را هم به روی ما باز کنند، ما نمی‌توانیم به اندازه اشک‌هایی که در طول زمان ریخته شده، جبران کنیم."
+      "CoupletSummary": "هوش مصنوعی: و اگر جود و بخشش می‌دانست ما چه بذل کرده‌ایم، در طول روزگاران از نبودِ همانندی برای ما می‌گریست."
     },
     {
       "VOrder": 120,
@@ -2629,7 +2787,7 @@
       "CoupletIndex": 60,
       "SectionIndex1": 0,
       "SectionIndex2": 62,
-      "CoupletSummary": "هوش مصنوعی: اگر چشمانی برای رسیدن به بلندی‌ها داشتم، بی‌تردید با من در ارتباط بودی و به من توجه می‌کردی، نه اینکه مرا به چیزی زشت و آلوده بی‌خبر بسپاری."
+      "CoupletSummary": "هوش مصنوعی: اگر بلندی و شرف چشمی داشت بیدار می‌شد و مرا بی‌اعتنا به بهای اندک نمی‌فروخت و قدرم را می‌شناخت."
     },
     {
       "VOrder": 122,
@@ -2646,7 +2804,7 @@
       "CoupletIndex": 61,
       "SectionIndex1": 0,
       "SectionIndex2": 63,
-      "CoupletSummary": "هوش مصنوعی: اگر کسی دنیا را در دست بگیرد، جای شگفتی نیست که مانند مرواریدی در گردنبند زیبا تاب بخورد."
+      "CoupletSummary": "هوش مصنوعی: اگر دنیا مرا در خود گرفته و پنهان کرده، شگفت نیست؛ چه بسیار مرواریدها که در جامه‌ای کهنه پیچیده شده‌اند."
     },
     {
       "VOrder": 124,
@@ -2663,7 +2821,7 @@
       "CoupletIndex": 62,
       "SectionIndex1": 0,
       "SectionIndex2": 64,
-      "CoupletSummary": "هوش مصنوعی: اگر دشمنانم به من آسیب بزنند، از این که به آن‌ها پاسخ بدهم یا به شوخی بگذرانم، خسته نخواهم شد."
+      "CoupletSummary": "هوش مصنوعی: اگر مخالفانم مرا ریشخند کنند دلتنگ نمی‌شوم؛ تمسخر آدم کج‌چشم به چشم سرمه‌کشیده آزاری ندارد."
     },
     {
       "VOrder": 126,
@@ -2680,7 +2838,7 @@
       "CoupletIndex": 63,
       "SectionIndex1": 0,
       "SectionIndex2": 65,
-      "CoupletSummary": "هوش مصنوعی: اگر صبح مرا تنها بگذاری، نه، در عزت خودم قدرتی دارم که از هر کمکی بی‌نیازم."
+      "CoupletSummary": "هوش مصنوعی: اگر یارانم مرا تنها بگذارند باکی نیست؛ زیرا در عزت و نیرومندی نفس چیزی هست که از یاری دیگران بی‌نیازم می‌کند."
     },
     {
       "VOrder": 128,
@@ -2697,7 +2855,7 @@
       "CoupletIndex": 64,
       "SectionIndex1": 0,
       "SectionIndex2": 66,
-      "CoupletSummary": "هوش مصنوعی: در این بیت بیان شده که خداوند در سخنانش، نعمت‌هایی به انسانی که به او نزدیک است عطا کرده و این نعمت‌ها به او آرامش و راحتی می‌دهد."
+      "CoupletSummary": "هوش مصنوعی: آفرین بر «عمید» (طغرایی، سرایندهٔ لامیة العجم) در این سخنش؛ خداوند بهترین جایگاه را نصیبش کند."
     },
     {
       "VOrder": 130,
@@ -2714,7 +2872,7 @@
       "CoupletIndex": 65,
       "SectionIndex1": 0,
       "SectionIndex2": 67,
-      "CoupletSummary": "هوش مصنوعی: تنها کسی که در زندگی به او تکیه نمی‌کند، در واقع تنها مرد دنیا است."
+      "CoupletSummary": "هوش مصنوعی: سخن او این است: مرد واقعی دنیا و یگانهٔ آن کسی است که در دنیا به هیچ‌کس تکیه نکند."
     },
     {
       "VOrder": 132,
@@ -2731,7 +2889,7 @@
       "CoupletIndex": 66,
       "SectionIndex1": 0,
       "SectionIndex2": 68,
-      "CoupletSummary": "هوش مصنوعی: خواب تو حتی خورشید را هم تحت تاثیر قرار داده است، ای خواب مرگ بر من منت گذار و به من نگاه کن."
+      "CoupletSummary": "هوش مصنوعی: آن‌قدر بیدار ماندم که خوب و بد روزگار را آزمودم؛ ای خواب مرگ، با همهٔ ملال به دیدارم بیا."
     },
     {
       "VOrder": 134,
@@ -2748,7 +2906,7 @@
       "CoupletIndex": 67,
       "SectionIndex1": 0,
       "SectionIndex2": 69,
-      "CoupletSummary": "هوش مصنوعی: اگر تیر غفلت از شوق من به چشمانم آسیب بزند، صبر کن، که خورشیدم به زودی از کودکیم نزدیک شده است."
+      "CoupletSummary": "هوش مصنوعی: اگر ستارهٔ کم‌نور سُها از روشنی من آزرده شده، اندکی صبر کند؛ که خورشید عمر من به غروب نزدیک شده است."
     },
     {
       "VOrder": 136,
@@ -2765,7 +2923,7 @@
       "CoupletIndex": 68,
       "SectionIndex1": 0,
       "SectionIndex2": 70,
-      "CoupletSummary": "هوش مصنوعی: در این دنیا چیزی جز مشکلات و چالش‌ها نصیب انسان نمی‌شود، مگر برای افرادی که در عمل و رفتارشان سبک‌سر هستند."
+      "CoupletSummary": "هوش مصنوعی: ای دوست، در دنیا امید رسیدن به آرزوها را نداشته باش، مگر برای کسی که سبک‌بار و شکیبا باشد."
     },
     {
       "VOrder": 138,
@@ -2782,7 +2940,7 @@
       "CoupletIndex": 69,
       "SectionIndex1": 0,
       "SectionIndex2": 71,
-      "CoupletSummary": "هوش مصنوعی: اگر زمانه به گونه‌ای تغییر کند که عادات مردم دگرگون شود، آنگاه نسل سبط امیرالمؤمنین بر من ظهور خواهد کرد."
+      "CoupletSummary": "هوش مصنوعی: اگر روزی دنیا عادت خود را دگرگون کند، به دست شمشیر نوادهٔ امیرالمؤمنین خواهد بود که آرزوی من است."
     },
     {
       "VOrder": 140,
@@ -2799,7 +2957,7 @@
       "CoupletIndex": 70,
       "SectionIndex1": 0,
       "SectionIndex2": 72,
-      "CoupletSummary": "هوش مصنوعی: حجه قائم از نسل حسن عسکری، نوه طه، کسی که الگوها را تغییر می‌دهد."
+      "CoupletSummary": "هوش مصنوعی: او حجت قائم، فرزند امام حسن عسکری، هدایتگر و از نسل پیامبر (طه) است که آیین‌های باطل را منسوخ می‌کند."
     },
     {
       "VOrder": 142,
@@ -2816,7 +2974,7 @@
       "CoupletIndex": 71,
       "SectionIndex1": 0,
       "SectionIndex2": 73,
-      "CoupletSummary": "هوش مصنوعی: به نظر می‌رسد که بزرگی و شجاعت این قهرمان، از نسل به نسل به ارث رسیده است و هر نسل قهرمانانی به همین اندازه شجاع و بزرگ را به دنیا آورده‌اند."
+      "CoupletSummary": "هوش مصنوعی: او دلاور پهلوانی است فرزند دلاور پهلوان، فرزند دلاور پهلوان، و همین‌گونه نسل اندر نسل."
     },
     {
       "VOrder": 144,
@@ -2833,7 +2991,7 @@
       "CoupletIndex": 72,
       "SectionIndex1": 0,
       "SectionIndex2": 74,
-      "CoupletSummary": "هوش مصنوعی: وقتی که به او حمله می‌شود، می‌تواند بلافاصله با قدرت و شجاعت خود پاسخ دهد و در شرایط سخت و تاریک، همچنان استقامت نشان می‌دهد."
+      "CoupletSummary": "هوش مصنوعی: هلاک‌کنندهٔ زره‌پوشان دشمن، شکافندهٔ سرهایشان و پراکنندهٔ انبوه آنان در تاریکی بلای بزرگ است."
     },
     {
       "VOrder": 146,
@@ -2850,7 +3008,7 @@
       "CoupletIndex": 73,
       "SectionIndex1": 0,
       "SectionIndex2": 75,
-      "CoupletSummary": "هوش مصنوعی: در این بیت گفته شده است که انسان به عنوان نماینده خداوند در زمین برآمده و در زندگی دنیا، از آنچه که بر خلق می‌گذرد نهراسیده و از آن بهره‌برداری می‌کند."
+      "CoupletSummary": "هوش مصنوعی: او جانشین خدا در سراسر دنیا بر همهٔ خلق است، چه بیمناک و چه جویای لطف."
     },
     {
       "VOrder": 148,
@@ -2867,7 +3025,7 @@
       "CoupletIndex": 74,
       "SectionIndex1": 0,
       "SectionIndex2": 76,
-      "CoupletSummary": "هوش مصنوعی: اگر او نبود، زمین برپا نمی‌ماند و همه در دشت و کوه در غرقاب فرو می‌رفتند."
+      "CoupletSummary": "هوش مصنوعی: اگر او نبود، زمین بر پایه‌هایش استوار نمی‌ماند و با ساکنان دشت و کوهش فرو می‌رفت."
     },
     {
       "VOrder": 150,
@@ -2884,7 +3042,7 @@
       "CoupletIndex": 75,
       "SectionIndex1": 0,
       "SectionIndex2": 77,
-      "CoupletSummary": "هوش مصنوعی: این عبارت به معنای این است که هیچ چیز نمی‌تواند به طور مستقیم و به راحتی در مسیر خود قرار گیرد، مگر آنکه نیرویی قوی و محکم مانند قدرت یک شیر در حالت ایستادگی بر روی محور بدون انحراف عمل کند."
+      "CoupletSummary": "هوش مصنوعی: و گردش این هفت فلک استوار بر محور خود بی‌انحراف درست نمی‌ماند."
     },
     {
       "VOrder": 152,
@@ -2901,7 +3059,7 @@
       "CoupletIndex": 76,
       "SectionIndex1": 0,
       "SectionIndex2": 78,
-      "CoupletSummary": "هوش مصنوعی: نه خورشید به دور ماه می‌چرخد نه ستاره‌ها به دور آن شعله می‌درخشند."
+      "CoupletSummary": "هوش مصنوعی: و نه خورشید و ماه در مدار خود می‌گشتند و نه این ستارگان درخشان نور می‌افشاندند."
     },
     {
       "VOrder": 154,
@@ -2918,7 +3076,7 @@
       "CoupletIndex": 77,
       "SectionIndex1": 0,
       "SectionIndex2": 79,
-      "CoupletSummary": "هوش مصنوعی: چهره‌ای سرشار از توانایی و قدرت، بین ما و نمایان کنندگان رسالت الهی وجود دارد که نشان‌دهنده راه‌های درست و هدایتگر می‌باشد."
+      "CoupletSummary": "هوش مصنوعی: او جلوهٔ خداوند نگهبان در میان ماست و برگزیدهٔ پیامبرانی است که راه‌ها را نشان می‌دهند."
     },
     {
       "VOrder": 156,
@@ -2935,7 +3093,7 @@
       "CoupletIndex": 78,
       "SectionIndex1": 0,
       "SectionIndex2": 80,
-      "CoupletSummary": "هوش مصنوعی: این بیت به نظر می‌رسد که به صورت تصادفی نوشته شده و معنی خاصی ندارد. اگر نیاز به توضیح یا معانی خاصی دارید، لطفاً اطلاعات بیشتری ارائه دهید تا بهتر بتوانم کمک کنم."
+      "CoupletSummary": "هوش مصنوعی: او سروری بزرگوار، فرماندهٔ لشکری انبوه، بلندمرتبه، بخشنده و جوانمرد است."
     },
     {
       "VOrder": 158,
@@ -2952,7 +3110,7 @@
       "CoupletIndex": 79,
       "SectionIndex1": 0,
       "SectionIndex2": 81,
-      "CoupletSummary": "هوش مصنوعی: خداوند در آن لحظه‌ای که به مقام والای خود رسید، قدرت و عظمت خود را به نمایش گذاشت."
+      "CoupletSummary": "هوش مصنوعی: پیامبر خدا او را در شب معراج، هنگامی که به مقامی پیوسته به اوج قدس رفت، دیده بود."
     },
     {
       "VOrder": 160,
@@ -2969,7 +3127,7 @@
       "CoupletIndex": 80,
       "SectionIndex1": 0,
       "SectionIndex2": 82,
-      "CoupletSummary": "هوش مصنوعی: چهره‌اش همچون ماه نورانی است و نورش از اصل و نسبش به ارث رسیده و منتقل شده است."
+      "CoupletSummary": "هوش مصنوعی: پیامبر در شب معراج او را در حال نماز دید که چهره‌اش مانند ماه شب چهارده می‌درخشید، در حالی که نورش هنوز در صلب پدران جابه‌جا می‌شد و او هنوز به دنیا نیامده بود."
     },
     {
       "VOrder": 162,
@@ -2986,7 +3144,7 @@
       "CoupletIndex": 81,
       "SectionIndex1": 0,
       "SectionIndex2": 83,
-      "CoupletSummary": "هوش مصنوعی: ای کسی که به جستجوی حقیقت و معنا هستی، نیازی نیست که در این مسیر به خاک و نشانه‌های بی‌اهمیت توجه کنی؛ تلاش کن تا به درک و بصیرت عمیق‌تری دست یابی."
+      "CoupletSummary": "هوش مصنوعی: ای کسی که در جست‌وجوی قله‌های بلندی مقام او هستی، عذر بخواه و دست بکش؛ زیرا همهٔ راه‌ها و چاره‌ها پیش از رسیدن به ثریا بسته شده است و کسی به آن پایه نمی‌رسد."
     },
     {
       "VOrder": 164,
@@ -3003,7 +3161,7 @@
       "CoupletIndex": 82,
       "SectionIndex1": 0,
       "SectionIndex2": 84,
-      "CoupletSummary": "هوش مصنوعی: اگر بگوید که این جهان نیست، یعنی هیچ چیز وجود ندارد، همانطور که جهان به ‌وجود آمده است."
+      "CoupletSummary": "هوش مصنوعی: اگر او «نه» بگوید، هستی در نیستی فرو می‌ماند؛ چنان‌که جهان هم به خاطر او صورت هستی یافته است."
     },
     {
       "VOrder": 166,
@@ -3020,7 +3178,7 @@
       "CoupletIndex": 83,
       "SectionIndex1": 0,
       "SectionIndex2": 85,
-      "CoupletSummary": "هوش مصنوعی: فرشتگان هفت‌گانه در دور کعبه گرد آمده‌اند و به خاطر عشق و امید به پروردگار، به دعا و نیایش مشغولند."
+      "CoupletSummary": "هوش مصنوعی: فرشتگان هفت آسمان، چه نگهبانان و چه نیایشگران، برای طواف کعبهٔ وجود او بر یکدیگر پیشی می‌گیرند و ازدحام می‌کنند."
     },
     {
       "VOrder": 168,
@@ -3037,7 +3195,7 @@
       "CoupletIndex": 84,
       "SectionIndex1": 0,
       "SectionIndex2": 86,
-      "CoupletSummary": "هوش مصنوعی: خورشید تو همچون ابرهای مقدس است و هر لحظه در حال تابیدن. اگر روزی خود را نمایان کند، به کسانی که بر خود بخل می‌ورزند، نشان خواهد داد."
+      "CoupletSummary": "هوش مصنوعی: او خورشیدی است که در پس ابر قدس پنهان مانده است؛ اگر روزی این پرده از روی او برای انسانی سست‌باور کنار برود..."
     },
     {
       "VOrder": 170,
@@ -3054,7 +3212,7 @@
       "CoupletIndex": 85,
       "SectionIndex1": 0,
       "SectionIndex2": 87,
-      "CoupletSummary": "هوش مصنوعی: من با تمام وجودم به سوی کسی که آسمان و زمین را خلق کرده است روی آورده‌ام و او را یگانه می‌دانم، در حالی که هیچ شریک و همتایی ندارد."
+      "CoupletSummary": "هوش مصنوعی: آن شخص از شدت حیرت فریاد می‌زند همان سخن ابراهیم را که «روی خود را به سوی کسی کردم که آسمان‌ها و زمین را آفرید» و خود را از شرک دوبین‌ها دور می‌کند؛ یعنی چنان مبهوت می‌شود که بیم دارد او را خدا بپندارد."
     },
     {
       "VOrder": 172,
@@ -3071,7 +3229,7 @@
       "CoupletIndex": 86,
       "SectionIndex1": 0,
       "SectionIndex2": 88,
-      "CoupletSummary": "هوش مصنوعی: اگر کسی به من ایراد گرفت، باید عذرخواهی کنم. ای پدر غرق شده، من از خیسی نمی‌ترسم."
+      "CoupletSummary": "هوش مصنوعی: اگر نادان با فریاد بخواهد مرا از این سخنان بازدارد، عذر من را چنین بگو: من غرق شده‌ام و غرق‌شده از تر شدن نمی‌ترسد؛ یعنی من سراپا در عشق او فرورفته‌ام و از سرزنش باکی ندارم."
     },
     {
       "VOrder": 174,
@@ -3088,7 +3246,7 @@
       "CoupletIndex": 87,
       "SectionIndex1": 0,
       "SectionIndex2": 89,
-      "CoupletSummary": "هوش مصنوعی: به نظر می‌رسد که شخصی از جمع با حیرت و شگفتی به فردی که خوشحال و با نشاط است، نگاه می‌کند. اگر این فرد خوشحال نبود، آن شخص به خاطر جذابیت و ویژگی‌هایش در سایه‌ها هم تحت تأثیر قرار می‌گرفت. \n\nدر واقع، این ابراز احساسات و جذابیت خاص فرد، نماد تأثیر عمیق او بر دیگران است."
+      "CoupletSummary": "هوش مصنوعی: فرشتگان عالم بالا از درخشش چهرهٔ او حیران شدند؛ اگر خودش «لا اله الا الله» نمی‌گفت، از شدت مبهوتی در گمراهی می‌افتادند و او را خدا می‌پنداشتند."
     },
     {
       "VOrder": 176,
@@ -3105,7 +3263,7 @@
       "CoupletIndex": 88,
       "SectionIndex1": 0,
       "SectionIndex2": 90,
-      "CoupletSummary": "هوش مصنوعی: این یک عذرخواهی از من است. اگر به شدت در مورد جوانی و گذشته‌ام به من انتقاد کنی، نه به تو بی‌احترامی می‌کنم و نه از این عذرخواهی خودداری می‌کنم."
+      "CoupletSummary": "هوش مصنوعی: این عذر من است؛ و اگر در سرزنش من زیاده‌روی کنی، از من دور شو، زیرا عاشق کسی نیست که سرزنش در او اثر کند."
     },
     {
       "VOrder": 178,
@@ -3122,7 +3280,7 @@
       "CoupletIndex": 89,
       "SectionIndex1": 0,
       "SectionIndex2": 91,
-      "CoupletSummary": "هوش مصنوعی: او را خدایی نپندارید که برابر و همتایی ندارد، هر چه بخواهید درباره‌اش بگویید، اما به حقیقت نخواهید رسید."
+      "CoupletSummary": "هوش مصنوعی: او را خدا نخوانید، که خداوند برتر از آن است که همتایی داشته باشد؛ اما هر وصفی که می‌خواهی دربارهٔ او بگو، که هرگز به حقیقت مقامش نخواهی رسید."
     },
     {
       "VOrder": 180,
@@ -3139,7 +3297,7 @@
       "CoupletIndex": 90,
       "SectionIndex1": 0,
       "SectionIndex2": 92,
-      "CoupletSummary": "هوش مصنوعی: چگونه می‌توان تو را توصیف کرد در حالی که حقیقت‌ها از صفات متضاد و مشابه بالاتر هستند؟"
+      "CoupletSummary": "هوش مصنوعی: چگونه می‌توان ذاتی را وصف کرد یا حقیقتش را دانست که از ضد و مانند برتر است؟"
     },
     {
       "VOrder": 182,
@@ -3156,7 +3314,7 @@
       "CoupletIndex": 91,
       "SectionIndex1": 0,
       "SectionIndex2": 93,
-      "CoupletSummary": "هوش مصنوعی: خداوند عزت و کرامت را به انسان‌ها اعطا کرده و این عزت در هیچ چیز دیگر به جز اعمال نیک و کارهای شایسته نمی‌تواند به دست آید."
+      "CoupletSummary": "هوش مصنوعی: خداوند او را با یاوران عزت بخشید و قدرتش را با سپاهی تأیید کرد که روزگار را در برابر آن هیچ توانی نیست."
     },
     {
       "VOrder": 184,
@@ -3173,7 +3331,7 @@
       "CoupletIndex": 92,
       "SectionIndex1": 0,
       "SectionIndex2": 94,
-      "CoupletSummary": "هوش مصنوعی: اگر زندگی‌ات دچار تنگنا و سختی است، به خاطر روزگار است که تو را به این حال رسانده، و اگر در زندگی‌ات گشایش و وسعتی وجود دارد، بدان که این وضعیت نیز ناپایدار است و ممکن است به زود برگردد."
+      "CoupletSummary": "هوش مصنوعی: اگر دستش را ببندد، روزگار درمانده و ناتوان می‌شود؛ و اگر به بخشش بگشاید، دریا در برابرش مانند آبی اندک است."
     },
     {
       "VOrder": 186,
@@ -3190,7 +3348,7 @@
       "CoupletIndex": 93,
       "SectionIndex1": 0,
       "SectionIndex2": 95,
-      "CoupletSummary": "هوش مصنوعی: خداوند برگزیده‌اش را بارها به مقام بلندش می‌داند، زیرا عنصر وجود او از نشانه‌های ازل شکل گرفته است."
+      "CoupletSummary": "هوش مصنوعی: خداوند او را آینهٔ جلوهٔ خود قرار داد، زیرا سرشت او از نشانهٔ ازلی ساخته شده بود."
     },
     {
       "VOrder": 188,
@@ -3207,7 +3365,7 @@
       "CoupletIndex": 94,
       "SectionIndex1": 0,
       "SectionIndex2": 96,
-      "CoupletSummary": "هوش مصنوعی: چهره آسمان در زیر نور خورشید، زمانی که به شدت می‌درخشد و زمانی که نورش کم رنگ می‌شود، رنگی از سرخ حیا و شرم به خود می‌گیرد."
+      "CoupletSummary": "هوش مصنوعی: آسمان هنگام برآمدن خورشید چهرهٔ او را با خورشید برابر می‌نهد، و هنگامی که خورشید فرومی‌رود سرخی شرم او را فرامی‌گیرد؛ یعنی سرخی غروب از شرمساری خورشید در برابر چهرهٔ اوست."
     },
     {
       "VOrder": 190,
@@ -3224,7 +3382,7 @@
       "CoupletIndex": 95,
       "SectionIndex1": 0,
       "SectionIndex2": 97,
-      "CoupletSummary": "هوش مصنوعی: این جمله به این معناست که شاید هر نقطه یا جزئی در عبارت موجب می‌شود که مفهوم آن به طور کامل بیان شود. در واقع، اینجا اشاره به این است که هر جزء کوچک از یک متن می‌تواند کلید فهم و باز کردن دروازه‌های معنی عمیق‌تر آن باشد. در نتیجه، هر حرف یا عنصر در جملات می‌تواند تأثیرگذار و مهم باشد."
+      "CoupletSummary": "هوش مصنوعی: ای نقطه‌ای که کلیدهای ساخته‌شده از حروف ابجد از گشودن رمز پیچیده‌اش ناتوان مانده‌اند."
     },
     {
       "VOrder": 192,
@@ -3241,7 +3399,7 @@
       "CoupletIndex": 96,
       "SectionIndex1": 0,
       "SectionIndex2": 98,
-      "CoupletSummary": "هوش مصنوعی: در بازگشت به گذشته، نشانه‌هایی از آن را می‌بینی و عجیب نیست، چرا که در آغاز این چرخه، ریشه‌های وجود دارد که به همه چیز مربوط می‌شود."
+      "CoupletSummary": "هوش مصنوعی: بازگشت همهٔ آفریده‌ها در پایان به سوی توست و این شگفت نیست، چون تو در آغاز آفرینش آنها سبب و واسطهٔ فیض بوده‌ای."
     },
     {
       "VOrder": 194,
@@ -3258,7 +3416,7 @@
       "CoupletIndex": 97,
       "SectionIndex1": 0,
       "SectionIndex2": 99,
-      "CoupletSummary": "هوش مصنوعی: در میان امواج خروشان، تنش و فروکش آن را به‌وضوح مشاهده کن و به تماشای تغییرات و ناپایداری‌های آن بپرداز."
+      "CoupletSummary": "هوش مصنوعی: دریا در تلاطم خود جزر و مد دارد، اما فیض تو مدی است که هرگز گسسته نمی‌شود."
     },
     {
       "VOrder": 196,
@@ -3275,7 +3433,7 @@
       "CoupletIndex": 98,
       "SectionIndex1": 0,
       "SectionIndex2": 100,
-      "CoupletSummary": "هوش مصنوعی: زمان تنها یک انسان است و تو برای او چشمی هستی که با حیا و عفت، نور خداوند را به خود می‌گیرد."
+      "CoupletSummary": "هوش مصنوعی: روزگار همچون انسانی است و تو چشم اویی که با سرمهٔ نور خدا روشن شده است."
     },
     {
       "VOrder": 198,
@@ -3292,7 +3450,7 @@
       "CoupletIndex": 99,
       "SectionIndex1": 0,
       "SectionIndex2": 101,
-      "CoupletSummary": "هوش مصنوعی: اگر که تو مرا از خود راندی و بی‌اعتنایی کردی، بدان که من بزرگ‌تر از آن هستم که به این رفتارها بی‌اعتنا باشم و خود را از آن‌ها دور کنم."
+      "CoupletSummary": "هوش مصنوعی: اگر گروهی از خویشان و هم‌تباران او تو را انکار کنند، تو بلندمرتبه‌تر از آنی که در توان فهم آدم یاوه‌گو بگنجی."
     },
     {
       "VOrder": 200,
@@ -3309,7 +3467,7 @@
       "CoupletIndex": 100,
       "SectionIndex1": 0,
       "SectionIndex2": 102,
-      "CoupletSummary": "هوش مصنوعی: برای خورشید در زمین نشانه‌هایی وجود دارد، حتی اگر در ابرهای آسمان پنهان شود."
+      "CoupletSummary": "هوش مصنوعی: خورشید حتی اگر در سایهٔ ابرهای آسمان پنهان شود، برای منکرش در زمین نشانه‌های آشکار دارد؛ امام غایب نیز چنین است."
     },
     {
       "VOrder": 202,
@@ -3326,7 +3484,7 @@
       "CoupletIndex": 101,
       "SectionIndex1": 0,
       "SectionIndex2": 103,
-      "CoupletSummary": "هوش مصنوعی: زمین بدون دلیل، خلق‌کننده‌اش را از ترک نعمت‌هایش نهی می‌کند، در حالی که بارها را به دوش دارد."
+      "CoupletSummary": "هوش مصنوعی: زمین بی‌حجت نمی‌ماند؛ آفریدگار آن پاک‌تر از آن است که گلهٔ خود را رها کند تا بی‌شبان بچرد."
     },
     {
       "VOrder": 204,
@@ -3343,7 +3501,7 @@
       "CoupletIndex": 102,
       "SectionIndex1": 0,
       "SectionIndex2": 104,
-      "CoupletSummary": "هوش مصنوعی: این بیت بیان می‌کند که هیچ چیز نمی‌تواند مانع از دیدن حقیقت و درک واقعیت‌ها شود، زیرا وقتی فرد به چیزی توجه کند، نمی‌تواند از آن جدا شود یا از آن دور بماند. در واقع، اگر کسی واقعاً به چیزی نگاه کند، دیگر نمی‌تواند از آن چشم‌پوشی کند."
+      "CoupletSummary": "هوش مصنوعی: غیبت او از مردم مانع آگاهی و نظارتش بر آنان نیست؛ او هرگاه به ایشان بنگرد، از آنان جدا و دور نیست."
     },
     {
       "VOrder": 206,
@@ -3360,7 +3518,7 @@
       "CoupletIndex": 103,
       "SectionIndex1": 0,
       "SectionIndex2": 105,
-      "CoupletSummary": "هوش مصنوعی: این شعر اشاره به تطابق و تناسب در کمک و خدمت به دیگران دارد. یکی شخصی را از خطر دور می‌کند و دیگری به او آب می‌دهد، هر یک به اندازه و با توجه به نیاز آن شخص، بدون آنکه خودشان متوجه باشند. این عمل نشان‌دهنده نوعی محبت و توجه غریزی است که انسان‌ها به یکدیگر دارند."
+      "CoupletSummary": "هوش مصنوعی: او یکی را بازمی‌دارد و دیگری را به اندازه سیراب می‌کند، از جایی که مردم آگاه نیستند، چه در نخستین نوشیدن و چه در نوشیدن دوباره."
     },
     {
       "VOrder": 208,
@@ -3377,7 +3535,7 @@
       "CoupletIndex": 104,
       "SectionIndex1": 0,
       "SectionIndex2": 106,
-      "CoupletSummary": "هوش مصنوعی: خورشید در حال طلوع است و تاریک نیست، اما زمان، زیبایی‌اش را به نمایش نمی‌گذارد."
+      "CoupletSummary": "هوش مصنوعی: پس خورشید برآمده است و گرفته نیست، ولی شب‌کوری چشم‌ها روزگار را از دیدن آن نابینا کرده است."
     },
     {
       "VOrder": 210,
@@ -3394,7 +3552,7 @@
       "CoupletIndex": 105,
       "SectionIndex1": 0,
       "SectionIndex2": 107,
-      "CoupletSummary": "هوش مصنوعی: من در جایی قرار دارم که طوفان غبارش، خبرهایی از گذشته و داستان‌هایی از سفرهای افراد را برمی‌انگیزد و به یاد می‌آورد."
+      "CoupletSummary": "هوش مصنوعی: این پنهانی از غباری است که در سقیفه برخاست؛ خبر علت‌های آن در پی رحلت پیامبر پدید آمد."
     },
     {
       "VOrder": 212,
@@ -3411,7 +3569,7 @@
       "CoupletIndex": 106,
       "SectionIndex1": 0,
       "SectionIndex2": 108,
-      "CoupletSummary": "هوش مصنوعی: در صبح روزی که دوستان از مرگ صاحب خود غافل بودند و آن را ندیدند، برایش در کار غسل و کفن او مشغول شدند."
+      "CoupletSummary": "هوش مصنوعی: در آن روزی که به جای پرداختن به مرگ پیامبر، سرگرم کار خود (ماجرای سقیفه) شدند و در کفن کردن و غسل دادن او حاضر نشدند."
     },
     {
       "VOrder": 214,
@@ -3428,7 +3586,7 @@
       "CoupletIndex": 107,
       "SectionIndex1": 0,
       "SectionIndex2": 109,
-      "CoupletSummary": "هوش مصنوعی: و هرگز نسل‌های قبل از آنها از آنچه پس از پیامبران آمده است، دور نخواهند شد و دقیقاً به مسیر آنها ادامه خواهند داد."
+      "CoupletSummary": "هوش مصنوعی: و از روش امت‌های پیشین، که پس از پیامبرانشان راه را گم کردند، گام به گام پیروی کردند."
     },
     {
       "VOrder": 216,
@@ -3445,7 +3603,7 @@
       "CoupletIndex": 108,
       "SectionIndex1": 0,
       "SectionIndex2": 110,
-      "CoupletSummary": "هوش مصنوعی: بنابراین حاکم بر عابدان در آن زمان (موسى) اشتباهی مرتکب نشدند، زیرا بنی‌اسرائیل در گذشته با انتخاب گوساله، راه نادرستی را در پیش گرفتند."
+      "CoupletSummary": "هوش مصنوعی: و بدعتی نهادند که در آن حتی یک گام هم از کار بنی‌اسرائیل در گوساله‌پرستی کم نداشت."
     },
     {
       "VOrder": 218,
@@ -3462,7 +3620,7 @@
       "CoupletIndex": 109,
       "SectionIndex1": 0,
       "SectionIndex2": 111,
-      "CoupletSummary": "هوش مصنوعی: در روز موعود، زنی پاک و با فضیلت در حاشیه کلام خداوند قرار می‌گیرد و به عظمت و جلال کارهایش اشاره می‌شود."
+      "CoupletSummary": "هوش مصنوعی: و بیعت را از برادر پاک پیامبر، یعنی علی، دریغ کردند، با آنکه در غدیر با سخنی آشکار از آن آگاه شده بودند."
     },
     {
       "VOrder": 220,
@@ -3479,7 +3637,7 @@
       "CoupletIndex": 110,
       "SectionIndex1": 0,
       "SectionIndex2": 112,
-      "CoupletSummary": "هوش مصنوعی: از خداوند طلب آمرزش کنید، زیرا روزی در خانه‌ای که پاکی و عصمت در آن حاکم است، بر شتری سوار خواهید شد."
+      "CoupletSummary": "هوش مصنوعی: و مادر مؤمنان (عایشه) را از خانهٔ پاکدامنی‌اش بیرون کشاندند؛ یک روز سوار بر استر و روزی سوار بر شتر."
     },
     {
       "VOrder": 222,
@@ -3496,7 +3654,7 @@
       "CoupletIndex": 111,
       "SectionIndex1": 0,
       "SectionIndex2": 113,
-      "CoupletSummary": "هوش مصنوعی: بدبختی آن است که نه پندی که در کتاب آمده، فایده‌ای دارد و نه صدای سگان به آن تأثیری می‌گذارد، تو ای کسی که در مستی به سر می‌بری."
+      "CoupletSummary": "هوش مصنوعی: او گمراه شد؛ نه اندرز قرآن به ماندن در خانه سودی بخشید و نه پارس سگان (حوأب) که به او هشدار داد؛ شگفتا از این‌همه سرمستی و بی‌خبری."
     },
     {
       "VOrder": 224,
@@ -3513,7 +3671,7 @@
       "CoupletIndex": 112,
       "SectionIndex1": 0,
       "SectionIndex2": 114,
-      "CoupletSummary": "هوش مصنوعی: و به نوعی برادرانشان را بعد از کشتن آنها، با فرمانی ارزشمند در امور بی‌ارزش مشغول کردند."
+      "CoupletSummary": "هوش مصنوعی: و پس از آنکه به فرمان او عثمان را، که سرگرم گمراهی بود، کشتند، با «خالِ» خود (معاویه) بیعت کردند."
     },
     {
       "VOrder": 226,
@@ -3530,7 +3688,7 @@
       "CoupletIndex": 113,
       "SectionIndex1": 0,
       "SectionIndex2": 115,
-      "CoupletSummary": "هوش مصنوعی: به او بگویید که برای جنگ با وفاداری برخیزد؛ ای صدای سواران، به خاطر قاتلانش!"
+      "CoupletSummary": "هوش مصنوعی: و او را به جنگ با وصی پیامبر، علی، برانگیختند، به بهانهٔ خونخواهی از قاتلش؛ دریغ از این فریاد و هیاهو."
     },
     {
       "VOrder": 228,
@@ -3547,7 +3705,7 @@
       "CoupletIndex": 114,
       "SectionIndex1": 0,
       "SectionIndex2": 116,
-      "CoupletSummary": "هوش مصنوعی: در جنگ صفین، گروهی از لشکر شیطان و پیروان او به میدان آمدند و این کارشان باعث شد که پلیدی و فساد در میان آنها انتشار یابد."
+      "CoupletSummary": "هوش مصنوعی: سپاه پلیدی در صفین با انبوهی از یاران ابلیس، از سوار و پیاده، گرد آمد."
     },
     {
       "VOrder": 230,
@@ -3564,7 +3722,7 @@
       "CoupletIndex": 115,
       "SectionIndex1": 0,
       "SectionIndex2": 117,
-      "CoupletSummary": "هوش مصنوعی: در شب نار و آتش، میان دو جنگ، زمین به شدت لرزید و سیلاب‌ها مانند هلاکت و نابودی سرازیر شدند."
+      "CoupletSummary": "هوش مصنوعی: آتش جنگ میان دلاوران دو سپاه زبانه کشید و تیرها همچون باران تند فرو ریخت."
     },
     {
       "VOrder": 232,
@@ -3581,7 +3739,7 @@
       "CoupletIndex": 116,
       "SectionIndex1": 0,
       "SectionIndex2": 118,
-      "CoupletSummary": "هوش مصنوعی: به نظر می‌رسد که آیه‌ای از قدرت خداوند در زیر ابرها با صدایی مانند رعد به تصویر کشیده شده است. از این تصویر، احساس عظمت و تسلط خداوند بر همه چیز و قدرتی که او دارد، به وضوح حس می‌شود."
+      "CoupletSummary": "هوش مصنوعی: آنگاه علی، نشانهٔ خداوند جبار، همچون سایه‌ای از ابر با بانگی چون غرش تندر آنان را فرو گرفت."
     },
     {
       "VOrder": 234,
@@ -3598,7 +3756,7 @@
       "CoupletIndex": 117,
       "SectionIndex1": 0,
       "SectionIndex2": 119,
-      "CoupletSummary": "هوش مصنوعی: هر ساحلی که به هم می‌رسد، همیشه دنباله‌ای از آتش و شهاب‌های سرکش دردناک را به همراه دارد."
+      "CoupletSummary": "هوش مصنوعی: به هیچ هماوردی نمی‌رسید مگر آنکه او را با تیری از شهاب سوزان خشم خود دنبال می‌کرد."
     },
     {
       "VOrder": 236,
@@ -3615,7 +3773,7 @@
       "CoupletIndex": 118,
       "SectionIndex1": 0,
       "SectionIndex2": 120,
-      "CoupletSummary": "هوش مصنوعی: اگر آن عده‌ای که به سوی خداوند قربانی می‌شوند، می‌توانستند خود را نجات دهند، قطعاً برای این کار با تمام وجود تلاش می‌کردند، حتی اگر مجبور به پرداخت هزینه‌ای سنگین مانند جان خود بودند."
+      "CoupletSummary": "هوش مصنوعی: اگر شمشیر خدا (علی) فدیه می‌پذیرفت، دشمنان هرچه داشتند فدای جان خود می‌کردند."
     },
     {
       "VOrder": 238,
@@ -3632,7 +3790,7 @@
       "CoupletIndex": 119,
       "SectionIndex1": 0,
       "SectionIndex2": 121,
-      "CoupletSummary": "هوش مصنوعی: قدهای بلند و باریک، مانند شمشیر برّاقی هستند که اگر نبود اعتراض، قطرات باران به آسانی از آن سرازیر می‌شوند."
+      "CoupletSummary": "هوش مصنوعی: برق شمشیر او باقی‌ماندهٔ آنان را نابود می‌کرد، اگر مانعی چون خون روان مانند باران در میان نمی‌آمد."
     },
     {
       "VOrder": 240,
@@ -3649,7 +3807,7 @@
       "CoupletIndex": 120,
       "SectionIndex1": 0,
       "SectionIndex2": 122,
-      "CoupletSummary": "هوش مصنوعی: در این بیت به تصویر افرادی اشاره شده است که با احترام و شوق فراوان در گرد یکدیگر قرار دارند، به‌گونه‌ای که گویی فرشتگان در حال دور هم جمع شدن در اطراف عرش الهی هستند. این تصویر حس روحانی و تقدس را تداعی می‌کند."
+      "CoupletSummary": "هوش مصنوعی: گرداگرد او سپاهی از دلاوران تندخو بود، گویی فرشتگانی بودند که پیرامون عرش خدا گرد آمده‌اند."
     },
     {
       "VOrder": 242,
@@ -3666,7 +3824,7 @@
       "CoupletIndex": 121,
       "SectionIndex1": 0,
       "SectionIndex2": 123,
-      "CoupletSummary": "هوش مصنوعی: این بیت به توصیف افرادی می‌پردازد که در هنگام نبرد، تیرهایشان را به خوبی می‌زنند و این توانایی باعث می‌شود که مانند حماسه‌ای بزرگ دیگران را به خود جذب کنند. آن‌ها به قدری ماهر هستند که مانند کسی که با دستکش‌ها به کار رزم مشغول است، سلاح‌هایشان را در دستانشان اداره می‌کنند. حضور این افراد به قدری برجسته و تاثیرگذار است که حس ترس و شجاعت در دل دیگران ایجاد می‌کند."
+      "CoupletSummary": "هوش مصنوعی: نیزه‌ها در دست آنان گویی با پرچم‌ها و گیسوان خود برای دشمن سوگواری و مرگ خبر می‌دادند."
     },
     {
       "VOrder": 244,
@@ -3683,7 +3841,7 @@
       "CoupletIndex": 122,
       "SectionIndex1": 0,
       "SectionIndex2": 124,
-      "CoupletSummary": "هوش مصنوعی: در این بیتی به توصیف قبیله‌ای به نام بنی صخر اشاره شده که در سختی‌ها و چالش‌ها مقاوم هستند. این افراد به نوعی به قله‌ها و جوامع بالاتر می‌رسند و در مسیر خود از موانع عبور می‌کنند. همچنین، به تلاش و پشتکار آنان در مواجهه با مشکلات تأکید می‌شود. به طور کلی، این متن به توانمندی و استقامت این قبیله در برابر چالش‌ها می‌پردازد."
+      "CoupletSummary": "هوش مصنوعی: چه بسیار از خاندان صخر (ابوسفیان) را بر نیزه‌های باریک و لرزان نشاندند و از پا درآوردند."
     },
     {
       "VOrder": 246,
@@ -3700,7 +3858,7 @@
       "CoupletIndex": 123,
       "SectionIndex1": 0,
       "SectionIndex2": 125,
-      "CoupletSummary": "هوش مصنوعی: هرگز در میدان نبرد بدون اسب نباشید، زیرا این اسب‌ها در برابر خاکستری بودن و فرورفتن در زمین کمک بزرگی هستند."
+      "CoupletSummary": "هوش مصنوعی: چه بسیار اسبان را در نبرد سرنگون کردند و سواران آنها در خاک افتادند."
     },
     {
       "VOrder": 248,
@@ -3717,7 +3875,7 @@
       "CoupletIndex": 124,
       "SectionIndex1": 0,
       "SectionIndex2": 126,
-      "CoupletSummary": "هوش مصنوعی: این بیت توصیف‌هایی از کشتی‌ها دارد که در روی آب، زیر سایه‌ی موج‌ها قرار گرفته‌اند. مشابهت‌هایی بین شکل و حالت این کشتی‌ها و قله‌های کوه وجود دارد که به زیبایی تصویر شده است."
+      "CoupletSummary": "هوش مصنوعی: گویی آن اسبان کشتی‌هایی بودند با سرنشینانشان که موج سایهٔ شمشیرها، چون کوه، آنها را فرو می‌گرفت."
     },
     {
       "VOrder": 250,
@@ -3734,7 +3892,7 @@
       "CoupletIndex": 125,
       "SectionIndex1": 0,
       "SectionIndex2": 127,
-      "CoupletSummary": "هوش مصنوعی: دوست‌داران او هرگز به خواسته‌هایشان نرسیدند، همچنان که سه نیزه به سمت مقتدر و آزاد پرتاب شده‌اند."
+      "CoupletSummary": "هوش مصنوعی: و یاران دوزخ به خواسته‌های خود نرسیدند جز آنکه از نیزهٔ آماده رهایی یابند."
     },
     {
       "VOrder": 252,
@@ -3751,7 +3909,7 @@
       "CoupletIndex": 126,
       "SectionIndex1": 0,
       "SectionIndex2": 128,
-      "CoupletSummary": "هوش مصنوعی: ای کسانی که حقیقت را درمی‌یابید، در دل شب‌زنبورهایی که ساکت می‌مانند، در حزن به خویش و در حالتی شگفت، از شما خواسته می‌شود که در کتاب‌هایی والا بنگرید. ای خدای بزرگ، هر کس که به این عالم وارد شود، راهی خواهد یافت."
+      "CoupletSummary": "هوش مصنوعی: آنگاه شمشیرها را فرو نهادند و قرآن‌ها را بر نیزه کردند؛ خدایا این چه نیرنگی بود."
     },
     {
       "VOrder": 254,
@@ -3768,7 +3926,7 @@
       "CoupletIndex": 127,
       "SectionIndex1": 0,
       "SectionIndex2": 129,
-      "CoupletSummary": "هوش مصنوعی: در این بیت، به توصیف صحنه‌ای پرداخته شده است که در آن اسبی زینت شده با لجام‌های آراسته در حال حمله است و افراد گروهی در وضعیت بین دو حالت در حال جابه‌جایی هستند؛ یکی حالت منظم و دیگری حالت در حال فرار. به طور کلی، تصویر یک درگیری یا نبرد را به نمایش می‌گذارد که در آن نیروهای مختلف در حال حرکت و تغییر وضعیت هستند."
+      "CoupletSummary": "هوش مصنوعی: و شمشیر مالک اشتر آنان را درو می‌کرد و دشمنان یا بر خاک افتاده بودند یا در گریز."
     },
     {
       "VOrder": 256,
@@ -3785,7 +3943,7 @@
       "CoupletIndex": 128,
       "SectionIndex1": 0,
       "SectionIndex2": 130,
-      "CoupletSummary": "هوش مصنوعی: حتی نظر عمومی در مورد ماندن در میدان جنگ دچار تردید شده و به ترک جنگ و شکست دلالت می‌کند."
+      "CoupletSummary": "هوش مصنوعی: تا آنکه رأی خوارج (مارقین) بر دست کشیدن از جنگ یکی شد؛ وای از این خواری و سستی."
     },
     {
       "VOrder": 258,
@@ -3802,7 +3960,7 @@
       "CoupletIndex": 129,
       "SectionIndex1": 0,
       "SectionIndex2": 131,
-      "CoupletSummary": "هوش مصنوعی: آن‌ها در موضوع قضاوت به موفقیت رسیدند و بعد از زحمت و تلاش، از غنائم به دست آمده راضی شدند و قناعت کردند."
+      "CoupletSummary": "هوش مصنوعی: علی را به پذیرفتن حکمیت واداشتند و پس از آن‌همه رنج، از غنیمت تنها به بازگشت بسنده کردند."
     },
     {
       "VOrder": 260,
@@ -3819,7 +3977,7 @@
       "CoupletIndex": 130,
       "SectionIndex1": 0,
       "SectionIndex2": 132,
-      "CoupletSummary": "هوش مصنوعی: سپس شمشیر خود را کشیدند و آن را بر دوش امیر قرار دادند، در حالی که او را به خاطر نافرمانی‌اش سرزنش می‌کردند."
+      "CoupletSummary": "هوش مصنوعی: سپس شمشیر سرکشی کشیدند و بر امیر خود شوریدند؛ شگفتا از این پیمان‌شکنیِ فریبکارانه."
     },
     {
       "VOrder": 262,
@@ -3836,7 +3994,7 @@
       "CoupletIndex": 131,
       "SectionIndex1": 0,
       "SectionIndex2": 133,
-      "CoupletSummary": "هوش مصنوعی: در روزهای تابستان، اگر از شیر تازه و خالص استفاده کنی، لذت بیشتری از آن می‌بری و از باران و نعمت‌های دیگری که به دست عمل‌های نیکو می‌آید، بهره‌مند می‌شوی."
+      "CoupletSummary": "هوش مصنوعی: اشاره به مثل «در تابستان شیر را تباه کردی»: جبران آنچه به دست خود از کف داده بودند دیگر ممکن نبود و از کار خود جز پشیمانی بهره‌ای نبردند."
     },
     {
       "VOrder": 264,
@@ -3853,7 +4011,7 @@
       "CoupletIndex": 132,
       "SectionIndex1": 0,
       "SectionIndex2": 134,
-      "CoupletSummary": "هوش مصنوعی: هرگز امکان ندارد که قید و بندها مرا به زمین اندازند، همان‌طور که همیشه در تیراندازی، تیر به سمت هدف رها می‌شود."
+      "CoupletSummary": "هوش مصنوعی: افسوس که شیری که از پستان رفته باز نمی‌گردد و تیری که از کمان رها شده برنمی‌گردد؛ یعنی کاری که آنان کردند دیگر جبران‌پذیر نبود."
     },
     {
       "VOrder": 266,
@@ -3870,7 +4028,7 @@
       "CoupletIndex": 133,
       "SectionIndex1": 0,
       "SectionIndex2": 135,
-      "CoupletSummary": "هوش مصنوعی: به خاطر دوستی و رحمت، دیگران را نصیحت کردی، اما وقتی که رفتار ناپسند آنان ادامه یافت، در نهایت دست به کار شدی و از آن‌ها فاصله گرفتی. این فاصله‌گیری مانند طلوع خورشید در صبح است که نشانه پایان شب و آغاز روز جدید است."
+      "CoupletSummary": "هوش مصنوعی: پس از اندرز و سرزنش، آن حضرت هنگام چاشت مانند شاهین بر آنان فرود آمد و با چنگال شمشیر یکایکشان را برگرفت."
     },
     {
       "VOrder": 268,
@@ -3887,7 +4045,7 @@
       "CoupletIndex": 134,
       "SectionIndex1": 0,
       "SectionIndex2": 136,
-      "CoupletSummary": "هوش مصنوعی: هیچ نشانه‌ای از آن‌ها در زمین باقی نمانده است، به‌طوری‌که در سکوت هم نمی‌توان به آن‌ها پی برد."
+      "CoupletSummary": "هوش مصنوعی: در یک چشم بر هم زدن هیچ اثری از آنان بر روی زمین باقی نگذاشت."
     },
     {
       "VOrder": 270,
@@ -3904,7 +4062,7 @@
       "CoupletIndex": 135,
       "SectionIndex1": 0,
       "SectionIndex2": 137,
-      "CoupletSummary": "هوش مصنوعی: این متن به توصیف مکان‌ها و ویژگی‌های آن‌ها اشاره دارد. در آن به تعداد مکان‌ها و دورانی که مربوط به یک منطقه خاص است، اشاره می‌شود. همچنین به نظر می‌رسد که در مورد ساختمانی یا بنایی صحبت می‌کند که مربوط به خانواده یا قومی خاص به نام \u0022بنی سمل\u0022 است."
+      "CoupletSummary": "هوش مصنوعی: این یک ماجرا بود؛ و پس از آن چه بسیار ناگواری‌ها و گردش‌های روزگار به دست ستمکاران پیش آمد."
     },
     {
       "VOrder": 272,
@@ -3921,7 +4079,7 @@
       "CoupletIndex": 136,
       "SectionIndex1": 0,
       "SectionIndex2": 138,
-      "CoupletSummary": "هوش مصنوعی: زبانم قادر نیست این موضوع را بیان کند، بنابراین به واقعه عاشورا اشاره می‌کنم و بیشتر از آن نپرس."
+      "CoupletSummary": "هوش مصنوعی: زبانم یارای گفتن آن مصیبت‌ها را ندارد؛ به واقعهٔ عاشورا بسنده کن و بیش از این مپرس."
     },
     {
       "VOrder": 274,
@@ -3938,7 +4096,7 @@
       "CoupletIndex": 137,
       "SectionIndex1": 0,
       "SectionIndex2": 139,
-      "CoupletSummary": "هوش مصنوعی: این شخص است که مانع از پیشرفت یاری‌دهندگان شد و وقتی که نور چهره خدا را مشاهده کردند، به حالت غفلت درآمدند."
+      "CoupletSummary": "هوش مصنوعی: همین ستم‌ها بود که دیدگان را در پرده کرد و آنها از نور چهرهٔ «وجه‌الله» یعنی امام زمان بی‌بهره ماندند؛ اشاره به غیبت امام."
     },
     {
       "VOrder": 276,
@@ -3955,7 +4113,7 @@
       "CoupletIndex": 138,
       "SectionIndex1": 0,
       "SectionIndex2": 140,
-      "CoupletSummary": "هوش مصنوعی: در روز قیامت، آسمان به صدا در می‌آید و نام خداوند زمزمه می‌شود، در حالی که مردم غافل از آنچه در حال وقوع است، بی‌خبر هستند."
+      "CoupletSummary": "هوش مصنوعی: خوشا آن روزی که بانگ‌زننده‌ای هنگام چاشت در آسمان نام او را ندا می‌دهد، در حالی که گوش مردم در غفلت است؛ اشاره به ندای آسمانی ظهور."
     },
     {
       "VOrder": 278,
@@ -3972,7 +4130,7 @@
       "CoupletIndex": 139,
       "SectionIndex1": 0,
       "SectionIndex2": 141,
-      "CoupletSummary": "هوش مصنوعی: شهر اصلی و معتبر با خبر خوشی به لرزه درآمد و شرافت دین‌ها و ملل به شدت دچار تغییر و تحول شد."
+      "CoupletSummary": "هوش مصنوعی: مکه از مژدهٔ ظهور فرزند سرزمینش به لرزه می‌افتد و شکوه دین‌ها و کیش‌ها متزلزل می‌شود."
     },
     {
       "VOrder": 280,
@@ -3989,7 +4147,7 @@
       "CoupletIndex": 140,
       "SectionIndex1": 0,
       "SectionIndex2": 142,
-      "CoupletSummary": "هوش مصنوعی: زمین از نور آفریدگارش روشن شده و تاریکی شب از بین رفته و ناپدید شده است."
+      "CoupletSummary": "هوش مصنوعی: زمین از نور پروردگارش روشن می‌شود و تاریکی شب روی برمی‌گرداند و دیگر باز نمی‌گردد."
     },
     {
       "VOrder": 282,
@@ -4006,7 +4164,7 @@
       "CoupletIndex": 141,
       "SectionIndex1": 0,
       "SectionIndex2": 143,
-      "CoupletSummary": "هوش مصنوعی: ای زن مؤمنه، به مانند ستاره‌ای در آسمان، وقتی اوج می‌گیری، در حیرتی عمیق از زیبایی‌ها و ظرافت‌های خود غرق می‌شوی."
+      "CoupletSummary": "هوش مصنوعی: ای ستایش، هرگاه خواستم به نهایت تو برسم، از سرگشتگی در دام لغزش و نارسایی افتادم."
     },
     {
       "VOrder": 284,
@@ -4023,7 +4181,7 @@
       "CoupletIndex": 142,
       "SectionIndex1": 0,
       "SectionIndex2": 144,
-      "CoupletSummary": "هوش مصنوعی: هوشیاری و هوش خویش را از دست نده، که در دل بیابان‌ها سرگردان می‌شوی. برگشت کن و مرا رها نکن، ای دوست، و سختی‌ام را بیشتر نکن."
+      "CoupletSummary": "هوش مصنوعی: افتادگان بیابان‌های این راه پیوسته بر من بانگ می‌زدند که ای فلانی بازگرد، پیش مرو و زیاده‌روی مکن."
     },
     {
       "VOrder": 286,
@@ -4040,7 +4198,7 @@
       "CoupletIndex": 143,
       "SectionIndex1": 0,
       "SectionIndex2": 145,
-      "CoupletSummary": "هوش مصنوعی: قدرت تو بسیار بزرگ و گسترده است و در این راه، زحمات زیادی را تحمل کرده‌ای؛ حال آنکه تو از جنس چیزهای باارزش و برجسته‌ای."
+      "CoupletSummary": "هوش مصنوعی: آهنگ بیابانی پهناور و بی‌آب کرده‌ای که مرکب‌ها در آن از پا افتاده‌اند؛ یعنی ستایش او از توان سخنور بیرون است."
     },
     {
       "VOrder": 288,
@@ -4057,7 +4215,7 @@
       "CoupletIndex": 144,
       "SectionIndex1": 0,
       "SectionIndex2": 146,
-      "CoupletSummary": "هوش مصنوعی: ای مسافر به سوی سامرا، روزی با نوری از جلال خدا، بنایی عظمتی را خواهی دید که به استقبال تو می‌آید."
+      "CoupletSummary": "هوش مصنوعی: ای کسی که روزی به سوی سامرا رهسپاری، جایی که در آن بارگاهی سرشار از نور جلال خداوند است."
     },
     {
       "VOrder": 290,
@@ -4074,7 +4232,7 @@
       "CoupletIndex": 145,
       "SectionIndex1": 0,
       "SectionIndex2": 147,
-      "CoupletSummary": "هوش مصنوعی: من کلام خود را با قدرت و زیبایی به خاطر عشق آنان می‌نویسم، بدون اینکه از دیگران تقلید کنم."
+      "CoupletSummary": "هوش مصنوعی: به آستان والای او قصیده‌ای ببر از کسی که در دوستی ایشان یکرنگ است و نه مدعی دروغین."
     },
     {
       "VOrder": 292,
@@ -4091,7 +4249,7 @@
       "CoupletIndex": 146,
       "SectionIndex1": 0,
       "SectionIndex2": 148,
-      "CoupletSummary": "هوش مصنوعی: این بیت می‌گوید که در شرایط بحرانی، نیازی به نگرانی نیست و بهتر است از مشکلات دوری کنیم. در اینجا اشاره می‌شود که هیچ دلیلی برای شتاب‌زدگی و یا تلاش بی‌فایده وجود ندارد، بلکه باید با آرامش و تدبیر به مسائل نگاه کرد."
+      "CoupletSummary": "هوش مصنوعی: غصه و نفس‌بریدگی او را از شعر گفتن بازداشته است، پس هیچ شوقی به وزن هزج و رمل ندارد."
     },
     {
       "VOrder": 294,
@@ -4108,7 +4266,7 @@
       "CoupletIndex": 147,
       "SectionIndex1": 0,
       "SectionIndex2": 149,
-      "CoupletSummary": "هوش مصنوعی: اما نقشه من که در سرم دارم، مانند زخم ناتمام و دردناک است که هیچگاه بهبود نمی‌یابد."
+      "CoupletSummary": "هوش مصنوعی: اما این شعر دمی است که از سینهٔ بی‌قراری برآمده که در درونش زخمی ناسور و التیام‌نیافته دارد."
     },
     {
       "VOrder": 296,
@@ -4125,7 +4283,7 @@
       "CoupletIndex": 148,
       "SectionIndex1": 0,
       "SectionIndex2": 150,
-      "CoupletSummary": "هوش مصنوعی: قدش مانند کوه است و در گردنش دردهایی وجود دارد که به دلیل بیماری‌هایی است که به او رسیده و این دردها او را رنج می‌دهد."
+      "CoupletSummary": "هوش مصنوعی: سینه‌اش از این سخن جوشیده، در حالی که از دردها و رنج‌هایی که بر او رسیده بغضی در گلو دارد."
     },
     {
       "VOrder": 298,
@@ -4142,7 +4300,7 @@
       "CoupletIndex": 149,
       "SectionIndex1": 0,
       "SectionIndex2": 151,
-      "CoupletSummary": "هوش مصنوعی: وقتی که در کنار درِ آنجا ایستادم، سایه‌ای از پسر عمران بر آنجا افتاده بود و او پاهایش را بر زمین گذاشته بود."
+      "CoupletSummary": "هوش مصنوعی: و چون بر درگاه آن ناحیه ایستادی، جایی که موسی پسر عمران در آن پابرهنه می‌ماند؛ یعنی جایگاهی مقدس چون وادی طور."
     },
     {
       "VOrder": 300,
@@ -4159,7 +4317,7 @@
       "CoupletIndex": 150,
       "SectionIndex1": 0,
       "SectionIndex2": 152,
-      "CoupletSummary": "هوش مصنوعی: به آرامی به آنجا برو و صدایت را به سوی ساکنانش بلند کن و درباره آنچه در آنجا گذشته، اندوه و ناله کن و بگو: ای خانه امید!"
+      "CoupletSummary": "هوش مصنوعی: آرام فرود آی و ساکن آنجا را صدا بزن و از جانب من به او ناله کن و بگو: ای کعبهٔ امید."
     },
     {
       "VOrder": 302,
@@ -4176,7 +4334,7 @@
       "CoupletIndex": 151,
       "SectionIndex1": 0,
       "SectionIndex2": 153,
-      "CoupletSummary": "هوش مصنوعی: شکوه و ناله فراگیر شده و سخنرانی‌ها جدی‌تر گشته است، امیدها قطع شده و راه‌های چاره‌اندیشی بسته شده‌اند."
+      "CoupletSummary": "هوش مصنوعی: شکیبایی کمیاب و مصیبت بزرگ شده، دستاویزهای امید گسسته و راه‌های چاره بسته شده است."
     },
     {
       "VOrder": 304,
@@ -4193,7 +4351,7 @@
       "CoupletIndex": 152,
       "SectionIndex1": 0,
       "SectionIndex2": 154,
-      "CoupletSummary": "هوش مصنوعی: زندانی ناامیدی و غم‌ها شده‌ام که بر گردن من سنگینی می‌کند و هیچ کس از آن نمی‌تواند رهایی یابد."
+      "CoupletSummary": "هوش مصنوعی: غم‌هایی بر من فرو ریخته که موهایم را سپید کرده؛ غم‌هایی که کوه رضوی هم تاب کشیدن آنها را ندارد."
     },
     {
       "VOrder": 306,
@@ -4210,7 +4368,7 @@
       "CoupletIndex": 153,
       "SectionIndex1": 0,
       "SectionIndex2": 155,
-      "CoupletSummary": "هوش مصنوعی: در این بیت شاعر به توصیف حالتی می‌پردازد که در آن، مشکلات و چالش‌ها به طور مداوم بر او فرود می‌آید، مانند گروهی از گرگ‌ها که در پی یک گله شتر روانه می‌شوند. شاعر احساس می‌کند که در برابر این ناملایمات، تنها و بی‌پناه است."
+      "CoupletSummary": "هوش مصنوعی: بلاهای درنده پی‌درپی گرد من حلقه زده‌اند، مانند گلهٔ گرگی که بر شتری هجوم آورده باشد."
     },
     {
       "VOrder": 308,
@@ -4227,7 +4385,7 @@
       "CoupletIndex": 154,
       "SectionIndex1": 0,
       "SectionIndex2": 156,
-      "CoupletSummary": "هوش مصنوعی: عجل، قربانت شوم! در آسان کردن دردها و مشکلاتم کوشا باش، چون انسان به طور طبیعی از عجله و شتاب ساخته شده است."
+      "CoupletSummary": "هوش مصنوعی: فدایت شوم، در گشودن گرهِ این سختی از کار من شتاب کن، که انسان از شتاب آفریده شده است؛ اشاره به آیهٔ قرآن."
     },
     {
       "VOrder": 310,
@@ -4244,7 +4402,7 @@
       "CoupletIndex": 155,
       "SectionIndex1": 0,
       "SectionIndex2": 157,
-      "CoupletSummary": "هوش مصنوعی: به من قدرت و توانایی نده که به خودم متکی شوم، زیرا ممکن است در لحظات سخت و دشوار ناامید شوم. ای کسی که تنها به تو در این شرایط تکیه می‌کنم، به من کمک کن."
+      "CoupletSummary": "هوش مصنوعی: مرا به خودم وامگذار که خودم مرا خوار و بی‌یاور می‌کند، ای کسی که در هراس‌ها تکیه‌گاه من بر اوست."
     },
     {
       "VOrder": 312,
@@ -4261,7 +4419,7 @@
       "CoupletIndex": 156,
       "SectionIndex1": 0,
       "SectionIndex2": 158,
-      "CoupletSummary": "هوش مصنوعی: من از بهت و حیرت این دنیا فرزند ناخلفی شده‌ام که در سراب‌های بی‌پایان، در پی آب به جستجوی بی‌فایده‌ای می‌پردازم."
+      "CoupletSummary": "هوش مصنوعی: هر که از تو روی بگرداند، راه‌هایش به بن‌بست می‌رسد؛ آیا سراب بیابان تشنه را سیراب می‌کند؟"
     },
     {
       "VOrder": 314,
@@ -4278,7 +4436,7 @@
       "CoupletIndex": 157,
       "SectionIndex1": 0,
       "SectionIndex2": 159,
-      "CoupletSummary": "هوش مصنوعی: پیام من به شما این است که بر شما درود می‌فرستم، زیرا شما به عنوان معبری از عرش الهی به سوی زمین آمده‌اید و با وحی، راه‌های هدایت را طی کرده‌اید. شما جایگاه نور و خیر را در میان مردم فرستاده‌اید."
+      "CoupletSummary": "هوش مصنوعی: خداوندِ عرش بر تو درود فرستد، تا زمانی که وحی راه‌های هدایت را پیموده است."
     },
     {
       "VOrder": 316,
@@ -4292,7 +4450,8 @@
       "VOrder": 317,
       "Position": "Paragraph",
       "Text": "هوالعزیز",
-      "CoupletIndex": 158
+      "CoupletIndex": 158,
+      "CoupletSummary": "هوش مصنوعی: «اوست عزیز»؛ عبارتی نثری که آغاز بخش یا متن بعدی است."
     }
   ]
 }

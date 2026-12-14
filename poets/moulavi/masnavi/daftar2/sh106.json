@@ -6,7 +6,7 @@
   "FullUrl": "/moulavi/masnavi/daftar2/sh106",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این ابیات، شاعر به برخی باورهای غلط اشاره می‌کند و بیان می‌کند که برخی افراد این داستان را به عنوان دروغ و خطا می‌دانند. او به مریم اشاره می‌کند که در زمان زایمانش از دیگران دور بوده و در حریم خود بوده است. پس از تولد، او نوزاد را به نزد قوم خود برده و در اینجا اشاره به مادر یحیی دارد که او هم نوزاد را مشاهده کرده و در مورد این ماجرا سخن می‌گوید. به طور کلی، شاعر می‌خواهد بگوید که حقایق درون این داستان، بر خلاف باورهای نادرست عموم است.",
+  "PoemSummary": "هوش مصنوعی: این بخش اعتراض منکران را بر داستان پیشین بازگو می‌کند؛ داستانی که در آن مادر یحیی به مریم گفت جنینش در شکم برای مسیح سجده کرده است. معترضان می‌گویند مریم هنگام زایمان در بیرون شهر و دور از همه بود و پس از زادن عیسی به میان قومش آمد، پس دیداری میان او و مادر یحیی رخ نداده که چنین گفت‌وگویی ممکن باشد. مولوی این ایراد را از زبان «ابلهان» می‌آورد تا در بخش بعد به آن پاسخ دهد.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "ابلهان گویند کین افسانه را\r\nخط بکش زیرا دروغست و خطا\r\nزانک مریم وقت وضع حمل خویش\r\nبود از بیگانه دور و هم ز خویش\r\nاز برون شهر آن شیرین فسون\r\nتا نشد فارغ نیامد خود درون\r\nچون بزادش آنگهانش بر کنار\r\nبر گرفت و برد تا پیش تبار\r\nمادر یحیی کجا دیدش که تا\r\nگوید او را این سخن در ماجرا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eابلهان گویند کین افسانه را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخط بکش زیرا دروغست و خطا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزانک مریم وقت وضع حمل خویش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود از بیگانه دور و هم ز خویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز برون شهر آن شیرین فسون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا نشد فارغ نیامد خود درون\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون بزادش آنگهانش بر کنار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر گرفت و برد تا پیش تبار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمادر یحیی کجا دیدش که تا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگوید او را این سخن در ماجرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ا",
       "PlainText": "ابلهان گویند کین افسانه را\r\nخط بکش زیرا دروغست و خطا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eابلهان گویند کین افسانه را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخط بکش زیرا دروغست و خطا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "خویش",
       "PlainText": "زانک مریم وقت وضع حمل خویش\r\nبود از بیگانه دور و هم ز خویش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزانک مریم وقت وضع حمل خویش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود از بیگانه دور و هم ز خویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ون",
       "PlainText": "از برون شهر آن شیرین فسون\r\nتا نشد فارغ نیامد خود درون",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز برون شهر آن شیرین فسون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا نشد فارغ نیامد خود درون\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ار",
       "PlainText": "چون بزادش آنگهانش بر کنار\r\nبر گرفت و برد تا پیش تبار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون بزادش آنگهانش بر کنار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر گرفت و برد تا پیش تبار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ا",
       "PlainText": "مادر یحیی کجا دیدش که تا\r\nگوید او را این سخن در ماجرا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمادر یحیی کجا دیدش که تا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگوید او را این سخن در ماجرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: نااهلان می‌گویند که این داستان را کنار بگذار، چرا که آن را دروغ و نادرست می‌دانند."
+      "CoupletSummary": "هوش مصنوعی: نادانان می‌گویند که بر این داستان (سجدهٔ یحیی در شکم مادر برای مسیح) خط بطلان بکش، چون دروغ و نادرست است."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: چون مریم در زمان زایمان خود بود، از بیگانگان دور و حتی از نزدیکان نیز جدا بود."
+      "CoupletSummary": "هوش مصنوعی: دلیلشان این است که مریم هنگام زایمان از بیگانه و خویشاوند دور بود و تنها به سر می‌برد."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: تا زمانی که درونم از عشق آن شیرین خالی نشده، به قید و بندهای بیرونی رها نمی‌شوم."
+      "CoupletSummary": "هوش مصنوعی: مریم، آن زن شیرین‌سخن و دلربا، بیرون از شهر بود و تا زایمانش تمام نشد به شهر بازنگشت."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: زمانی که او به دنیا آمد، آن را از کنار گرفت و به پیش اجدادش برد."
+      "CoupletSummary": "هوش مصنوعی: وقتی عیسی را زایید، او را در آغوش گرفت و نزد خویشان و قوم خود برد."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: مادر یحیی کجا او را دیده که بتواند این حرف را در مورد ماجرا بگوید؟"
+      "CoupletSummary": "هوش مصنوعی: پس مادر یحیی کجا مریم را دید که در آن ماجرا این سخن را به او بگوید؟"
     },
     {
       "VOrder": 10,

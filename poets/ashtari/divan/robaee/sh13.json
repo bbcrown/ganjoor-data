@@ -6,6 +6,7 @@
   "FullUrl": "/ashtari/divan/robaee/sh13",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
+  "PoemSummary": "هوش مصنوعی: این رباعی گلایه و پشیمانی شاعر از باده‌نوشی است. او می‌گوید رنجی که از شراب برده از ستم روزگار هم سخت‌تر بوده است. بدی‌هایی که در حق دیگران کرده و بدی‌هایی که خود دیده، همه را از مستی و می می‌داند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "این رنج که من ز گردش می دیدم\r\nاز گردش روزگار دون کی دیدم\r\nهر بد که بخلق کردم از مستی بود\r\nخود نیز هرآنچه دیدم از وی دیدم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین رنج که من ز گردش می دیدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز گردش روزگار دون کی دیدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر بد که بخلق کردم از مستی بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخود نیز هرآنچه دیدم از وی دیدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "این رنج که من ز گردش می دیدم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: رنجی که من از گردش جام شراب و باده‌نوشی کشیدم، هرگز از گردش روزگار پست ندیده بودم. یعنی آزار شراب برایم از ستم روزگار هم بیشتر بود."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "هر بد که بخلق کردم از مستی بود",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر بدی که به مردم کردم از مستی بود، و هر رنج و بدی هم که خودم دیدم از همان شراب دیدم."
     },
     {
       "VOrder": 4,

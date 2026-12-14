@@ -1,12 +1,15 @@
 {
-  "SchemaVersion": 2,
-  "GeneratedAtUtc": "2026-10-13T06:38:12.7887571Z",
-  "PoetsCount": 240,
-  "PoemsCount": 135399,
-  "PeopleCount": 660,
-  "LocationsCount": 199,
-  "GeoTagsCount": 183,
-  "PersonTagsCount": 5720,
+  "SchemaVersion": 4,
+  "GeneratedAtUtc": "2026-12-13T17:20:47.0172879Z",
+  "PoetsCount": 248,
+  "PoemsCount": 140064,
+  "PeopleCount": 662,
+  "LocationsCount": 212,
+  "GeoTagsCount": 264,
+  "PersonTagsCount": 5726,
+  "LiteraryDevicesCount": 24,
+  "LiteraryConceptsCount": 1303,
+  "LiteraryTagsCount": 3073,
   "PersonIndexShardSize": 500,
   "IdIndexShardSize": 2000,
   "UrlTemplates": {
@@ -21,7 +24,11 @@
     "PersonRelations": "person-relations.json",
     "PersonAffiliations": "person-affiliations.json",
     "GeoTags": "geotags.json",
-    "PersonTagsIndexShard": "index/person-tags/{bucket}.json"
+    "PersonTagsIndexShard": "index/person-tags/{bucket}.json",
+    "LiteraryDevices": "literary-devices.json",
+    "LiteraryConcepts": "literary-concepts.json",
+    "LiteraryTagSources": "literary-sources.json",
+    "LiteraryTagsByDevice": "index/literary-tags/{deviceId}.json"
   },
   "Poets": [
     {
@@ -1223,6 +1230,46 @@
       "Id": 241,
       "Nickname": "واقف لاهوری",
       "FullUrl": "/waqif"
+    },
+    {
+      "Id": 242,
+      "Nickname": "طالب آملی",
+      "FullUrl": "/taleb"
+    },
+    {
+      "Id": 243,
+      "Nickname": "افضل‌الدین کرمانی",
+      "FullUrl": "/afzal"
+    },
+    {
+      "Id": 244,
+      "Nickname": "عایشهٔ مقریه",
+      "FullUrl": "/ayeshe"
+    },
+    {
+      "Id": 245,
+      "Nickname": "رضی‌الدین نیشابوری",
+      "FullUrl": "/rn"
+    },
+    {
+      "Id": 246,
+      "Nickname": "روح عطار",
+      "FullUrl": "/rooh"
+    },
+    {
+      "Id": 247,
+      "Nickname": "عماد خراسانی",
+      "FullUrl": "/emad"
+    },
+    {
+      "Id": 248,
+      "Nickname": "دولتشاه سمرقندی",
+      "FullUrl": "/dowlatshah"
+    },
+    {
+      "Id": 249,
+      "Nickname": "بدیع‌الزمان فروزانفر",
+      "FullUrl": "/forouzanfar"
     }
   ]
 }

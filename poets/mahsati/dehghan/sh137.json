@@ -6,6 +6,7 @@
   "FullUrl": "/mahsati/dehghan/sh137",
   "SourceName": "مهدی دهقان",
   "SourceUrlSlug": "mdehghan",
+  "PoemSummary": "هوش مصنوعی: گوینده در این رباعی وفاداری خود را به معشوق اعلام می‌کند. او می‌گوید حتی اگر از غم عشق بمیرد، دل از معشوق برنمی‌دارد و هرگز به‌سادگی یار و دلبستگی دیگری را نمی‌پذیرد. تکرار «آسان آسان» و «بازی بازی» بر استواری این پیمان تأکید می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "من دل ز تو بر نگیرم آسان آسان\r\nور خود ز غمت بمیرم آسان آسان\r\nنه یار دگر کنم به بازی بازی\r\nنه مهر دگر پذیرم آسان آسان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن دل ز تو بر نگیرم آسان آسان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eور خود ز غمت بمیرم آسان آسان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنه یار دگر کنم به بازی بازی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه مهر دگر پذیرم آسان آسان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "من دل ز تو بر نگیرم آسان آسان",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من به‌سادگی از تو دل نمی‌کنم و عشقت را رها نمی‌کنم، حتی اگر از غم تو بمیرم. مردن از غم تو برایم آسان‌تر از دل‌کندن است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "نه یار دگر کنم به بازی بازی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: به شوخی و سرسری یار دیگری نمی‌گیرم و به‌آسانی محبت کس دیگری را نمی‌پذیرم."
     },
     {
       "VOrder": 4,

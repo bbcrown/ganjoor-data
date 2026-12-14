@@ -6,6 +6,7 @@
   "FullUrl": "/emadi/robaee/sh16",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق در این رباعی از معشوق شکایت می‌کند که امید وصال در کوی او به ثمر نمی‌رسد و عقل از دست او درمانده است. با این همه، در پایان از شگفتی معشوق می‌گوید که هر بار دیدنش او را زیباتر جلوه می‌دهد. پس شکایت آغاز رباعی در پایان به ستایش زیبایی معشوق می‌رسد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "در کوی تو کشت وصل بی بر بینم\r\nوز دست تو دست عقل بر سر بینم\r\nاز بوالعجبی هات یکی فعل آن است\r\nکآنگه که ببینمت نکوتر بینم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر کوی تو کشت وصل بی‌بر بینم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز دست تو دست عقل بر سر بینم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز بوالعجبی‌هات یکی فعل آن است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکآنگه که ببینمت نکوتر بینم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "در کوی تو کشت وصل بی‌بر بینم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در کوی تو کِشتِ وصال را بی‌ثمر می‌بینم و از دست تو عقل را حیران و دست بر سر، یعنی درمانده و ماتم‌زده، می‌یابم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "از بوالعجبی‌هات یکی فعل آن است",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: یکی از کارهای شگفت‌انگیز تو این است که هر بار تو را می‌بینم، زیباتر از بار پیش به نظرم می‌آیی."
     },
     {
       "VOrder": 4,

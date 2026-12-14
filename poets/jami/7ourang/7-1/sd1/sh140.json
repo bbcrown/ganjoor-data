@@ -6,7 +6,7 @@
   "FullUrl": "/jami/7ourang/7-1/sd1/sh140",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: سایلی می‌پرسد که نسبت و نسبت خانوادگی او با فلانت چیست. شخص جواب می‌دهد که او ترک است و من تاجیک، اما ما نسبت نزدیک خانوادگی داریم. او باغی پر از درخت دارد و در یک قسمت از آن آشیانه‌ای برای زاغ ها ساخته است. هر بار که زاغ آواز می‌خواند، صدایش به این منطقه می‌رسد و من به صدای آن زاغ عادت کرده‌ام.",
+  "PoemSummary": "هوش مصنوعی: این حکایت تمثیلی طنزآمیز است: کسی که از نسبتش با دیگری پرسیده می‌شود، ادعای خویشی نزدیک می‌کند، اما سرانجام معلوم می‌شود که پیوندش فقط این است که صدای زاغِ باغ آن شخص به خانهٔ او می‌رسد. جامی در دنبالهٔ نکوهش صوفی‌نمایان، با این تمثیل نسبت سست و ادعایی آنان با بزرگان طریقت را به ریشخند می‌گیرد.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "سایلی گفت با کسی به عجب\r\nبا فلانت چه نسبت است و نسب\r\nگفت او ترک هست من تاجیک\r\nلیک داریم خویشی نزدیک\r\nدارد او پر درختها باغی\r\nبر یکی کرده آشیان زاغی\r\nهر گه آن زاغ می کشد آوا\r\nآید آوای او بدین مأوا\r\nتا مرا جای بودن این مأواست\r\nگوش من بر صدای آن آواست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسائلی گفت با کسی به عجب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا فلانت چه نسبت است و نسب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت او ترک هست من تاجیک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلیک داریم خویشی نزدیک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدارد او پر درختها باغی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر یکی کرده آشیان زاغی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر گه آن زاغ می کشد آوا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآید آوای او بدین مأوا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا مرا جای بودن این مأواست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگوش من بر صدای آن آواست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ب",
       "PlainText": "سایلی گفت با کسی به عجب\r\nبا فلانت چه نسبت است و نسب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسائلی گفت با کسی به عجب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا فلانت چه نسبت است و نسب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "یک",
       "PlainText": "گفت او ترک هست من تاجیک\r\nلیک داریم خویشی نزدیک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت او ترک هست من تاجیک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلیک داریم خویشی نزدیک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "اغی",
       "PlainText": "دارد او پر درختها باغی\r\nبر یکی کرده آشیان زاغی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدارد او پر درختها باغی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر یکی کرده آشیان زاغی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "وا",
       "PlainText": "هر گه آن زاغ می کشد آوا\r\nآید آوای او بدین مأوا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر گه آن زاغ می کشد آوا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآید آوای او بدین مأوا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "واست",
       "PlainText": "تا مرا جای بودن این مأواست\r\nگوش من بر صدای آن آواست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا مرا جای بودن این مأواست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگوش من بر صدای آن آواست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: یک نفر از شخصی سؤال کرد که چه رابطه‌ای بین تو و فلانی وجود دارد و این موضوع برایش عجیب بود."
+      "CoupletSummary": "هوش مصنوعی: پرسنده‌ای با شگفتی از کسی پرسید: تو با فلان شخص چه نسبت و خویشاوندی‌ای داری؟"
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: او می‌گوید که من ترک هستم و او تاجیک، اما ما نسبت خویشاوندی نزدیکی داریم."
+      "CoupletSummary": "هوش مصنوعی: پاسخ داد: او ترک است و من تاجیک، اما با هم خویشاوندی نزدیکی داریم."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: درختان سرسبز، باغی زیبا را شکل داده‌اند و در این باغ، لانه‌ای برای زاغ‌ها ساخته شده است."
+      "CoupletSummary": "هوش مصنوعی: او باغی پر از درخت دارد و زاغی بر یکی از آن درختان لانه ساخته است."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: هر بار که زاغ آواز می‌خواند، صدای او در این مکان به گوش می‌رسد."
+      "CoupletSummary": "هوش مصنوعی: هرگاه آن زاغ بانگ برمی‌آورد، صدایش به این خانه و جایگاه من می‌رسد."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: من در این مکان زندگی می‌کنم و تمام توجه من به صدای آن فضا معطوف است."
+      "CoupletSummary": "هوش مصنوعی: تا وقتی منزل من این‌جاست، گوشم به صدای آن زاغ است؛ یعنی خویشاوندی ما تنها همین شنیدن بانگ زاغ است. این سخن به طنز نشان می‌دهد که نسبت ادعاشده بسیار سست و بی‌پایه است."
     },
     {
       "VOrder": 10,

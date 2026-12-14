@@ -6,6 +6,7 @@
   "FullUrl": "/emadi/ghazal/sh18",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: شاعر در این غزل کوتاه از تنهایی و بی‌همدمی می‌نالد و از معشوق یاری می‌خواهد. او می‌گوید غمش بیش از آن است که دیگران گمان می‌کنند و از شادی جز آوازه‌ای دور نصیبی نبرده است. تلخی تنهایی را بر شیرینیِ آلوده به مزاحمت ناکسان ترجیح می‌دهد و تنها آرزویش یافتن غم‌خواری است. در پایان، عمادی از رسیدن به مراد خود اظهار نومیدی می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "دریاب که همنفس ندارم\r\nدریاب که جز تو کس ندارم\r\nگویند غمی بزرگ داری\r\nاین خود سخن است بس ندارم\r\nاز حاصل کاروان شادی\r\nجز دمدمه جرس ندارم\r\nگر زهر خورم خوش است تنها\r\nبرگ شکر و مگس ندارم\r\nمی جویم نقش غم گساری\r\nوالله که جز این هوس ندارم\r\nدر کوی مراد چون عمادی\r\nامید به دسترس ندارم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدریاب که همنفس ندارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدریاب که جز تو کس ندارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگویند غمی بزرگ داری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین خود سخن است بس ندارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز حاصل کاروان شادی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز دمدمه جرس ندارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر زهر خورم خوش است تنها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرگ شکر و مگس ندارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌جویم نقش غم‌گساری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوالله که جز این هوس ندارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر کوی مراد چون عمادی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eامید به دسترس ندارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "دریاب که همنفس ندارم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: به فریادم برس، چون هیچ همدم و همرازی ندارم. به دادم برس، زیرا جز تو هیچ‌کس را ندارم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "گویند غمی بزرگ داری",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مردم می‌گویند غمی بزرگ داری. این حرف کم است؛ غم من تنها یکی نیست و بیش از این است."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "از حاصل کاروان شادی",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از کاروان شادی چیزی به من نرسیده است جز صدای زنگ آن، یعنی شادی از کنارم گذشته و تنها آوازه‌اش را شنیده‌ام."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "گر زهر خورم خوش است تنها",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر به تنهایی زهر بنوشم برایم خوش است؛ تاب و حوصلهٔ شکری را ندارم که مگس‌ها گردش جمع شوند. یعنی تلخی و تنهایی را بر شیرینی همراه با مزاحمت ناکسان و رقیبان ترجیح می‌دهم."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "می‌جویم نقش غم‌گساری",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در جست‌وجوی نشانی از یک غم‌خوار و دلسوزم. به خدا سوگند که جز این آرزویی ندارم."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "در کوی مراد چون عمادی",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من، عمادی، در کوی آرزو و مقصود هیچ امیدی ندارم که دستم به آن برسد."
     },
     {
       "VOrder": 12,

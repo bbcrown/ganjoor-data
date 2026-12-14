@@ -6,6 +6,7 @@
   "FullUrl": "/majzoob/divan/robaee/sh37",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی آداب زیارت پیامبر را از دیدگاه شیعهٔ عصر صفوی بیان می‌کند. شاعر دو کار را در این زیارت پسندیده می‌داند: صلوات بلند و بی‌شمار بر پیامبر، و لعن ابوبکر و عمر با صدایی آهسته اما رسا. تقابل «بلند» و «پست» میان این دو کار، نکتهٔ اصلی رباعی است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "در وقت زیارت نبی این دو ادا\r\nاز شیعه بسی خوب نماید به خدا\r\nبر پیغمبر بلند و بی حد صلوات\r\nلعنت به ابی بکر و عمر پست و رسا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر وقت زیارت نبی این دو ادا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز شیعه بسی خوب نماید به خدا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر پیغمبر بلند و بی‌حد صلوات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلعنت به ابی بکر و عمر پست و رسا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "در وقت زیارت نبی این دو ادا",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: به خدا سوگند، هنگام زیارت پیامبر، به‌جا آوردن این دو کار از سوی شیعه بسیار نیکو و پسندیده است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "بر پیغمبر بلند و بی‌حد صلوات",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن دو کار این است: فرستادن صلوات فراوان و با صدای بلند بر پیامبر، و لعن ابوبکر و عمر با صدایی آهسته ولی رسا و آشکار."
     },
     {
       "VOrder": 4,

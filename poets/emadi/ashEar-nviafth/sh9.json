@@ -6,6 +6,7 @@
   "FullUrl": "/emadi/ashEar-nviafth/sh9",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف زلف معشوق است. زلف سیاه به شبی تشبیه شده که ماهِ چهرهٔ یار را زیر سایهٔ خود گرفته و دل بزرگان را در بند می‌کند. در پایان، شاعر با بازی میان «بدر» و «صدر» و «قدر»، تنها شب ارجمندِ جهان، یعنی شب قدر، را همان گیسوی شب‌رنگ معشوق می‌داند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "زلفت کی به زیر سایه بدری دارد\r\nهر تاره از وی دل صدری دارد\r\nجز طره شب رنگ تو در عالم نیست\r\nگر زآن که شبی هست که قدری دارد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزلفت کی به زیر سایه بدری دارد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر تاره از وی دل صدری دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجز طره شب‌رنگ تو در عالم نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر زآن که شبی هست که قدری دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "زلفت کی به زیر سایه بدری دارد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: زلف تو چنان است که ماه تمامِ چهره‌ات را زیر سایهٔ خود دارد، و هر تار آن دلِ بزرگی و صاحب‌منصبی را در بند کرده است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "جز طره شب‌رنگ تو در عالم نیست",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر در جهان شبی باشد که ارج و منزلتی دارد، همچون شب قدر، آن شب جز گیسوی سیاه و شب‌رنگ تو نیست."
     },
     {
       "VOrder": 4,

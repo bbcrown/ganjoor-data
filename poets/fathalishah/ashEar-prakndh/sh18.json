@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ashEar-prakndh/sh18",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت نگاه معشوق را به باز شکاری مانند می‌کند که قصد شکار دارد. دل عاشق نیز چون پرنده‌ای است که نمی‌گریزد و از شوق می‌تپد تا خود را به این شکارچی برساند. شاعر بدین‌گونه اشتیاق عاشق به اسیر شدن در دام نگاه معشوق را نشان می‌دهد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "شاهباز نگهت عزم شکاری دارد\r\nمرغ دل می تپد از شوق که پرواز کند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاهباز نگهت عزم شکاری دارد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرغ دل می‌تپد از شوق که پرواز کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 7
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "شاهباز نگهت عزم شکاری دارد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نگاه تو مانند شاهبازی (باز شکاری) آهنگ شکار کرده است. مرغِ دلِ عاشق از شوقِ شکار شدن به دست آن نگاه بی‌تاب است و می‌خواهد به سوی آن پرواز کند."
     },
     {
       "VOrder": 2,

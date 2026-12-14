@@ -6,6 +6,7 @@
   "FullUrl": "/shahid/gh/sh8",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه هجوی است دربارهٔ خواننده‌ای هراتی که در مجلسِ باده می‌خواند. شاعر می‌گوید آوازش شراب را بر حاضران ناگوار می‌کند و صدایش را به نالهٔ گربه‌ای مانند می‌کند که کسی در گلوی خواننده گوشش را می‌پیچاند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "چند بردارد این هریوه خروش\r\nنشود باده بر سرودش نوش\r\nراست گویی که در گلوش کسی\r\nپوشکی را همی بمالد گوش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچند بردارد این هریوه خروش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنشود باده بر سرودش نوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eراست گویی که در گلوش کسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپوشکی را همی بمالد گوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "چند بردارد این هریوه خروش",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: این خوانندهٔ هراتی تا کی می‌خواهد فریاد بکشد؟ با آوازِ او نوشیدنِ باده گوارا نمی‌شود و لذتی ندارد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "راست گویی که در گلوش کسی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آوازش چنان ناخوش است که گویی کسی در گلویش گوشِ گربه‌ای را می‌پیچاند و گربه زوزه می‌کشد."
     },
     {
       "VOrder": 4,

@@ -6,6 +6,7 @@
   "FullUrl": "/nowras/mot/sh22",
   "SourceName": "حسین آقایی",
   "SourceUrlSlug": "aghaei",
+  "PoemSummary": "هوش مصنوعی: این دو بیت مفاخره‌ای است که شاعر در آن به برتری خود در سخنوری می‌بالد. او می‌گوید در هیچ مجلسی هماوردی ندارد و همهٔ سخنوران در برابرش تسلیم شده‌اند، چنان‌که تنها رقیبش خود اوست.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "به غیر خود طرفی در سخن ندارم من\r\nحریف حرف به هر انجمن ندارم من\r\nسخنوران همه تسلیم پیش من شده اند\r\nحریف معرکه ای در سخن ندارم من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه غیر خود طرفی در سخن ندارم من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحریف حرف به هر انجمن ندارم من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسخنوران همه تسلیم پیش من شده اند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحریف معرکه ای در سخن ندارم من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 3
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "به غیر خود طرفی در سخن ندارم من",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در سخنوری هیچ هماوردی جز خودم ندارم و در هیچ مجلسی کسی نیست که در گفتار با من برابری کند."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "سخنوران همه تسلیم پیش من شده اند",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همهٔ شاعران و سخنوران در برابر من سر تسلیم فرود آورده‌اند و در میدان سخن رقیبی ندارم که با من به مبارزه برخیزد."
     },
     {
       "VOrder": 4,

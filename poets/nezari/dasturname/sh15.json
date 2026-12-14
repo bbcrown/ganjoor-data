@@ -6,7 +6,7 @@
   "FullUrl": "/nezari/dasturname/sh15",
   "SourceName": "مصطفی علیزاده و دوستان",
   "SourceUrlSlug": "nezarisrc",
-  "PoemSummary": "هوش مصنوعی: شعر درباره پدر رحمت الله است که به فرزندش می‌گوید در زندگی باید هوشیار باشد و از تجربیات او بهره‌برداری کند. پدر گفت که جوانی و بی‌خودی برخلاف دانایی است و در زندگی برای عبور از موانع باید یاد بگیرد چگونه باید رفتار کند. او در نهایت به فرزندش می‌آموزد که در این مسیر، باید آموخته‌ها را یکجا و با یک بارگی بپذیرد.",
+  "PoemSummary": "هوش مصنوعی: در این بخش، پدرِ شاعر وقتی می‌بیند پسرش به باده‌نوشی شهره شده و اختیار کار از دستش رفته، او را نصیحت می‌کند. پدر با تکیه بر تجربهٔ خود می‌گوید جوانی و بی‌پروایی با خرد سازگار نیست، اما گذر از این مرحله برای هر کسی ناگزیر است. از این رو به جای منع مطلق، تصمیم می‌گیرد آداب و شرایط درست شراب‌خواری را به او بیاموزد و این مقدمه‌ای برای بخش‌های بعدی کتاب است.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "پدر رحمت الله چو آگاه شد\r\nکه دستم ز تدبیر کوتاه شد\r\nبه من گفت جان پدر هوش دار\r\nبه سمع رضا پند من گوش دار\r\nجهان دیده و تجربت کرده ام\r\nبسی سرد و گرم جهان خورده ام\r\nجوانی و ناباکی و بی خودی\r\nبود ضد دانایی و بخردی\r\nولی چون در آیند ازین پهن دشت\r\nبرین پل ضرورت بباید گذشت\r\nبیاموزمت شرط می خوارگی\r\nبر آن جمله خوکن به یک بارگی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپدر رحمت الله چو آگاه شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه دستم ز تدبیر کوتاه شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه من گفت جان پدر هوش دار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه سمع رضا پندِ من گوش دار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجهان دیده و تجربت کرده‌ام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبسی سرد و گرم جهان خورده‌ام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجوانی و ناباکی و بی‌خودی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود ضدّ دانایی و بخردی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eولی چون در آیند ازین پهن دشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرین پل ضرورت بباید گذشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبیاموزمت شرط می خوارگی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر آن جمله خوکن به یک بارگی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "اهشد",
       "PlainText": "پدر رحمت الله چو آگاه شد\r\nکه دستم ز تدبیر کوتاه شد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپدر رحمت الله چو آگاه شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه دستم ز تدبیر کوتاه شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "وشدار",
       "PlainText": "به من گفت جان پدر هوش دار\r\nبه سمع رضا پند من گوش دار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه من گفت جان پدر هوش دار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه سمع رضا پندِ من گوش دار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ردهام",
       "PlainText": "جهان دیده و تجربت کرده ام\r\nبسی سرد و گرم جهان خورده ام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجهان دیده و تجربت کرده‌ام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبسی سرد و گرم جهان خورده‌ام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "دی",
       "PlainText": "جوانی و ناباکی و بی خودی\r\nبود ضد دانایی و بخردی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجوانی و ناباکی و بی‌خودی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود ضدّ دانایی و بخردی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "دشت",
       "PlainText": "ولی چون در آیند ازین پهن دشت\r\nبرین پل ضرورت بباید گذشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eولی چون در آیند ازین پهن دشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرین پل ضرورت بباید گذشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -81,7 +92,9 @@
       "RhymeLetters": "ارگی",
       "PlainText": "بیاموزمت شرط می خوارگی\r\nبر آن جمله خوکن به یک بارگی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبیاموزمت شرط می خوارگی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر آن جمله خوکن به یک بارگی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -92,7 +105,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: زمانی که پدرم متوجه شد که نمی‌توانم به تنهایی از عهده کارها برآیم."
+      "CoupletSummary": "هوش مصنوعی: وقتی پدرم که خدا رحمتش کند باخبر شد که من از تدبیر و چاره‌اندیشی درمانده شده‌ام و کارم از دستم بیرون رفته است."
     },
     {
       "VOrder": 2,
@@ -109,7 +122,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: به من گفت که به خاطر جان پدرت مراقب باش و به حرف‌های من گوش کن تا رضایت حاصل شود."
+      "CoupletSummary": "هوش مصنوعی: به من گفت: ای جان پدر، هوشیار باش و نصیحت مرا با گوش پذیرش و رضایت بشنو."
     },
     {
       "VOrder": 4,
@@ -126,7 +139,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: من در دنیای اطرافم بسیار چیزها دیده‌ام و تجربه کرده‌ام. سختی‌ها و راحتی‌های زندگی را چشیده‌ام."
+      "CoupletSummary": "هوش مصنوعی: من دنیا را دیده‌ام و تجربه اندوخته‌ام و سختی‌ها و خوشی‌های فراوان روزگار را چشیده‌ام."
     },
     {
       "VOrder": 6,
@@ -143,7 +156,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: نوجوانی، بی‌خبر بودن و بی‌خیالی، به نوعی با آگاهی و خردمندی در تضاد است."
+      "CoupletSummary": "هوش مصنوعی: جوانی و بی‌پروایی و از خود بی‌خود شدن (مستی) با دانایی و خردمندی در تضاد است."
     },
     {
       "VOrder": 8,
@@ -160,7 +173,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: اما وقتی که از این دشت وسیع عبور کنند، لازم است که از این پل عبور کنند."
+      "CoupletSummary": "هوش مصنوعی: اما کسانی که پا به این دشت پهناور جهان می‌گذارند، ناچار باید از این پل (دوران جوانی و مستی) عبور کنند؛ یعنی گذر از این مرحله گریزناپذیر است."
     },
     {
       "VOrder": 10,
@@ -177,7 +190,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: به تو یاد می‌دهم که چگونه در می‌خواری درست رفتار کنی؛ به طوری که با یک بار نوشیدن، همه چیز را فراموش کنی."
+      "CoupletSummary": "هوش مصنوعی: پس آداب و شرط‌های درست شراب‌نوشی را به تو می‌آموزم؛ یکباره و کامل به همهٔ آن‌ها عادت کن و پایبندشان باش."
     },
     {
       "VOrder": 12,

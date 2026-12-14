@@ -6,7 +6,7 @@
   "FullUrl": "/adib/divan/ezafat/sh18",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این متن به دیدار گورستان و یادآوری گذشته‌ها اشاره دارد. شاعر به مزار گذشتگان رفته و به آنها سلام می‌دهد و به حالت خواب و آرامش آنها اشاره می‌کند. او از خداوند امید دارد و به ارزش سیر و سفر در زندگی و معنای آن اشاره می‌کند. در نهایت، عشق و وفا را به عنوان لباس جاودانی و پیوندی با یار برمی‌شمارد و تأکید می‌کند که همه چیز از یار آغاز و به یار ختم می‌شود.",
+  "PoemSummary": "هوش مصنوعی: این مثنوی آداب زیارت اهل قبور را می‌آموزد. شاعر به زائر می‌گوید چون به گورستان رسید، بر خفتگان خاک سلام کند و از شاه سهاک برای آنان و برای رهروان طریقت، معرفت سلوک، بخشش خاندان عشق و وفا و خلعت وصال و بقا بخواهد. سخن با این اقرار پایان می‌یابد که آغاز و انجام همه از یار است و فرمان خاوندگار استوار است. اصطلاحاتی چون «شه سهاک»، «یار» و «خاوندگار» نشان می‌دهد که این دعا در فضای آیین اهل حق سروده شده است.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "چون گذارت فتد بگورستان\r\nبر مزار گذشتگان بر خوان\r\nکه سلام علیکم ای احباب\r\nای اسیران خاک و رفته بخواب\r\nای به صد آرزو غنوده بخاک\r\nدارم امید از شه سهاک\r\nاولا رهروان و مردان را\r\nمعنی سیر رهنوردان را\r\nکرم خاندان عشق و وفا\r\nخلعت جاودان وصل و بقا\r\nاول از یار و آخر از یار است\r\nحکم خاوندگار ستوار است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون گذارت فتد بگورستان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر مزار گذشتگان بر خوان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه سلام علیکم ای احباب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای اسیران خاک و رفته بخواب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای به صد آرزو غنوده بخاک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدارم امید از شه سهاک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاولا رهروان و مردان را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمعنی سیر رهنوردان را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکرم خاندان عشق و وفا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخلعت جاودان وصل و بقا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاول از یار و آخر از یار است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحکم خاوندگار ستوار است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ان",
       "PlainText": "چون گذارت فتد بگورستان\r\nبر مزار گذشتگان بر خوان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون گذارت فتد بگورستان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر مزار گذشتگان بر خوان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "اب",
       "PlainText": "که سلام علیکم ای احباب\r\nای اسیران خاک و رفته بخواب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه سلام علیکم ای احباب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای اسیران خاک و رفته بخواب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "اک",
       "PlainText": "ای به صد آرزو غنوده بخاک\r\nدارم امید از شه سهاک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای به صد آرزو غنوده بخاک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدارم امید از شه سهاک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "ردانرا",
       "PlainText": "اولا رهروان و مردان را\r\nمعنی سیر رهنوردان را",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاولا رهروان و مردان را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمعنی سیر رهنوردان را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -67,7 +76,9 @@
       "RhymeLetters": "ا",
       "PlainText": "کرم خاندان عشق و وفا\r\nخلعت جاودان وصل و بقا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکرم خاندان عشق و وفا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخلعت جاودان وصل و بقا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -77,7 +88,9 @@
       "RhymeLetters": "اراست",
       "PlainText": "اول از یار و آخر از یار است\r\nحکم خاوندگار ستوار است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاول از یار و آخر از یار است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحکم خاوندگار ستوار است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -88,7 +101,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: زمانی که به گورستان می‌روی و بر مزار مردگان قدم می‌گذاری، به یاد آنچه که آنها در گذشته بودند و زندگی‌شان چه بود، فکر کن."
+      "CoupletSummary": "هوش مصنوعی: هرگاه گذرت به گورستان افتاد، بر سر گور درگذشتگان این سخنان را بخوان."
     },
     {
       "VOrder": 2,
@@ -105,7 +118,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: سلام بر شما ای دوستان، ای کسانی که در دنیای مادی گرفتار شده‌اید و در خواب غفلت به سر می‌برید."
+      "CoupletSummary": "هوش مصنوعی: بگو: سلام بر شما ای دوستان، ای گرفتاران خاک که به خواب رفته‌اید."
     },
     {
       "VOrder": 4,
@@ -122,7 +135,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: ای کسی که در خاک آرام گرفته‌ای و برایت آرزوهای زیادی دارم، امید من به وجود پادشاهی است که شایسته و بافضیلت است."
+      "CoupletSummary": "هوش مصنوعی: ای کسانی که با صد آرزوی برآورده‌نشده در خاک آرمیده‌اید، من از شاه سهاک (سلطان سهاک، پیشوای اهل حق) امید دارم که..."
     },
     {
       "VOrder": 6,
@@ -139,7 +152,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: ابتدا باید مسیر و مفهوم حرکت و سفر مردان با اراده را درک کرد."
+      "CoupletSummary": "هوش مصنوعی: نخست به رهروان و مردان راه حق، حقیقت و معنای سلوکِ رهنوردان را عطا کند."
     },
     {
       "VOrder": 8,
@@ -156,7 +169,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: کرم و نیکی خانواده عشق و وفا، هدیه‌ای دائمی از پیوند و تدام است."
+      "CoupletSummary": "هوش مصنوعی: و بخشش خاندان عشق و وفا و جامهٔ جاودانِ وصال و بقا را به آنان ارزانی دارد."
     },
     {
       "VOrder": 10,
@@ -173,7 +186,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: این جمله به این معناست که همه چیز از محبوب سرچشمه می‌گیرد و در نهایت نیز به او برمی‌گردد. تصمیمات و سرنوشت انسان تحت تأثیر اراده و قدرت کسی است که بر همه چیز نظارت دارد."
+      "CoupletSummary": "هوش مصنوعی: آغاز و انجام همه‌چیز از یار (حق) است و فرمان خاوندگار (خداوند) استوار و تغییرناپذیر است."
     },
     {
       "VOrder": 12,

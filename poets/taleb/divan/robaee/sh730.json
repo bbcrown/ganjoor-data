@@ -1,0 +1,56 @@
+{
+  "Id": 154353,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۷۳۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۷۳۰",
+  "FullUrl": "/taleb/divan/robaee/sh730",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی با بازی با واژهٔ «نمک»، به معنای ملاحت و شیرینی، دربارهٔ گوینده و درویشی اوست. او می‌گوید نه‌تنها سخنش، بلکه سراپای وجودش نمکین است. سپس با تصویر دیگِ درویشی نتیجه می‌گیرد که این طعام در همهٔ اجزایش نمک دارد و نیازی نیست کسی بر آن نمک بیفزاید.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "امداردنمکی",
+      "PlainText": "ما را نه همین کلام دارد نمکی\r\nسرتا بقدم تمام دارد نمکی\r\nمفکن نمکی بدیک درویشی زانک\r\nهرجزوی ازین طعام دارد نمکی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما را نه همین کلام دارد نمکی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسرتا بقدم تمام دارد نمکی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمفکن نمکی بدیک درویشی زانک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهرجزوی ازین طعام دارد نمکی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ما را نه همین کلام دارد نمکی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گوینده می‌گوید تنها سخن ما نیست که نمک و ملاحت و شیرینی دارد؛ وجود ما از سر تا پا سراسر بانمک و دلنشین است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "سرتا بقدم تمام دارد نمکی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "مفکن نمکی بدیک درویشی زانک",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در دیگِ درویشیِ ما نمک نریز، زیرا هر ذرهٔ این غذا خودش نمک دارد. یعنی حالِ درویشی و فقرِ ما خودبه‌خود دلپذیر و بامزه است و به افزوده و بخششِ دیگران نیازی ندارد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "هرجزوی ازین طعام دارد نمکی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

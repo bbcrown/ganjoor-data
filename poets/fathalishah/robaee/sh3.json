@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/robaee/sh3",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی خطاب به معشوقی است که شاعر او را پادشاه و شمشیرکش می‌خواند. عاشق می‌گوید در برابر او هیچ ترفندی کارگر نیست و خود سر جنگ ندارد. در پایان می‌گوید معشوق اگر همهٔ عالم را هم بکشد، چون پادشاه است، کشته‌شدن به تیغ او ننگ نیست.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "در پیش تو هیچ رنگ را زنگی نیست\r\nشمشیر مکش که با توام جنگی نیست\r\nخواهی که اگر تمام عالم بکشی\r\nتو پادشهی ز تیغ تو ننگی نیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر پیش تو هیچ رنگ را زنگی نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشمشیر مکش که با توام جنگی نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخواهی که اگر تمام عالم بکشی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو پادشهی ز تیغ تو ننگی نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "در پیش تو هیچ رنگ را زنگی نیست",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در برابر تو هیچ رنگ و نیرنگی کارگر نیست و جلوه‌ای ندارد. شمشیر از نیام بیرون مکش، زیرا من با تو سر جنگ و ستیز ندارم و تسلیم توام."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "خواهی که اگر تمام عالم بکشی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر بخواهی همهٔ جهان را بکشی، روا است. تو پادشاه (خوبرویان) هستی و کشتن با تیغ تو مایهٔ ننگ و شرمساری نیست، بلکه افتخار است."
     },
     {
       "VOrder": 4,

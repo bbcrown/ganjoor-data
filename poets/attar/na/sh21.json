@@ -6,7 +6,7 @@
   "FullUrl": "/attar/na/sh21",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: در این شعر، شاعر از خداوند درخواست رحمت و لطف دارد و می‌خواهد که با بخشش و فضل خود، عطار (شاعر) را یاری کند تا بتواند رازهای دلش را بازگو کند. او از خداوند می‌خواهد اگر طاعتی ندارد، باز هم از کرم و رحمتش او را مورد بخشش قرار دهد. همچنین دعا می‌کند که خداوند او را در حریم وصل و نزدیکی به خود شاد و آزاد کند. در نهایت، شاعر به خداوند امید دارد و از او می‌خواهد که عفو و نعمتش را شامل حالش کند.",
+  "PoemSummary": "هوش مصنوعی: این بخش پایانی کتاب، مناجاتی کوتاه است که در آن عطار از خداوند برای همگان رحمت می‌خواهد و سپس برای خود فیض و توان بیان اسرار طلب می‌کند. او به نداشتن طاعت اعتراف می‌کند و تنها به فضل و کرم الهی امید می‌بندد. با برشمردن صفت‌های پادشاهی، بخشندگی و مهربانی خدا، کتاب با درخواست عفو به پایان می‌رسد.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "یا الهی رحمت آور از کرم\r\nجمله را از لطف گردان محترم\r\nفیض بخش از فضل بر عطار خویش\r\nتا بگوید خاطرش اسرار خویش\r\nگر ندارد طاعتی ای ذوالجلال\r\nاز کرم بخشش بفضل با نوال\r\nدر حریم وصل او را شاد کن\r\nجانش از بند بلا آزاد کن\r\nپادشاهی و کریمی و ریوف\r\nهم عطا بخشی و هم فرد و عطوف\r\nبر تو دارم جمله امید از کرم\r\nیا آلهی عفو کن یا ذوالنعم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا الهی رحمت آور از کرم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجمله را از لطف گردان محترم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفیض بخش از فضل بر عطار خویش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا بگوید خاطرش اسرار خویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر ندارد طاعتی ای ذوالجلال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز کرم بخشش بفضل با نوال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر حریم وصل او را شاد کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجانش از بند بلا آزاد کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپادشاهی و کریمی و رئوف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهم عطا بخشی و هم فرد و عطوف\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر تو دارم جمله امید از کرم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا آلهی عفو کن یا ذوالنعم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "رم",
       "PlainText": "یا الهی رحمت آور از کرم\r\nجمله را از لطف گردان محترم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا الهی رحمت آور از کرم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجمله را از لطف گردان محترم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ارخویش",
       "PlainText": "فیض بخش از فضل بر عطار خویش\r\nتا بگوید خاطرش اسرار خویش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفیض بخش از فضل بر عطار خویش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا بگوید خاطرش اسرار خویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ال",
       "PlainText": "گر ندارد طاعتی ای ذوالجلال\r\nاز کرم بخشش بفضل با نوال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر ندارد طاعتی ای ذوالجلال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز کرم بخشش بفضل با نوال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ادکن",
       "PlainText": "در حریم وصل او را شاد کن\r\nجانش از بند بلا آزاد کن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر حریم وصل او را شاد کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجانش از بند بلا آزاد کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "وف",
       "PlainText": "پادشاهی و کریمی و ریوف\r\nهم عطا بخشی و هم فرد و عطوف",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپادشاهی و کریمی و رئوف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهم عطا بخشی و هم فرد و عطوف\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -81,7 +92,9 @@
       "RhymeLetters": "م",
       "PlainText": "بر تو دارم جمله امید از کرم\r\nیا آلهی عفو کن یا ذوالنعم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر تو دارم جمله امید از کرم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا آلهی عفو کن یا ذوالنعم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -92,7 +105,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ای خدای مهربان، از رحمت خود بر ما ببخش و همه را به لطف و بزرگی خود محترم و عزیز گردان."
+      "CoupletSummary": "هوش مصنوعی: خدایا، از بزرگواری خود رحمت کن و همه را از لطف خویش گرامی و عزیز بدار."
     },
     {
       "VOrder": 2,
@@ -109,7 +122,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: از لطف و نعمت الهی به عطار خود، که او بتواند رازهای درونش را بیان کند."
+      "CoupletSummary": "هوش مصنوعی: از فضل خود بر عطار، بندهٔ خودت، فیض و بخشش برسان تا دل و ذهن او بتواند رازهای درونش را بیان کند."
     },
     {
       "VOrder": 4,
@@ -126,7 +139,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اگرچه ای خداوند بزرگ، از نظر اطاعت و بندگی کمبودی باشد، اما به خاطر لطف و بخشش خود، از کرم و نیکی‌های تو بهره‌مند خواهیم شد."
+      "CoupletSummary": "هوش مصنوعی: ای خداوند صاحب شکوه، اگر او طاعت و عبادتی ندارد، از روی کرم و فضل و عطای خود او را ببخش."
     },
     {
       "VOrder": 6,
@@ -143,7 +156,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: در مکان وصال او، جانش را خوشحال کن و از مشکلات و سختی‌ها رهایی بخش."
+      "CoupletSummary": "هوش مصنوعی: او را در حریم وصال خود شاد گردان و جانش را از بند گرفتاری و بلا رها کن."
     },
     {
       "VOrder": 8,
@@ -160,7 +173,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: شما دارای مقام و بزرگی هستید و با مهربانی و محبت خود، به دیگران کمک می‌کنید و به آنها نیکی می‌رسانید."
+      "CoupletSummary": "هوش مصنوعی: تو پادشاه و بخشنده و مهربانی؛ هم عطا می‌کنی، هم یگانه‌ای و هم دلسوز و پرعاطفه."
     },
     {
       "VOrder": 10,
@@ -177,7 +190,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: به تو امید زیادی دارم به خاطر لطف و کرم تو، یا ای خدا، مرا ببخش یا ای بخشنده‌ی بی‌نظیر."
+      "CoupletSummary": "هوش مصنوعی: همهٔ امیدم به کرم توست؛ خدایا، ای صاحب نعمت‌ها، مرا عفو کن."
     },
     {
       "VOrder": 12,

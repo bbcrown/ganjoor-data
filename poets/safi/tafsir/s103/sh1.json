@@ -6,6 +6,7 @@
   "FullUrl": "/safi/tafsir/s103/sh1",
   "SourceName": "خانم مقصودی",
   "SourceUrlSlug": "maghsoodi",
+  "PoemSummary": "هوش مصنوعی: این بخش، تفسیر منظوم سورهٔ عصر است که پس از متن عربی و ترجمهٔ نثری آیات، معنای آن را به شعر بازمی‌گوید. شاعر سوگند به عصر را سوگند به زمان و امتداد آن می‌داند و می‌گوید عمر آدمی رو به کاستی است و او در زیان است. تنها مؤمنانِ نیکوکار از این زیان رهایی دارند که عمر خود را با طاعت افزون کرده‌اند و یکدیگر را به حق، یعنی توحید و پیروی از پیامبران، و به صبر در برابر ستم دشمنان سفارش می‌کنند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "هم قسم بر عصر یعنی بر زمان\r\nو امتداد آن بقاء بیکران\r\nآنکه می باشد زیانکار آدمی\r\nاز فزونی می رود سوی کمی\r\nجز کسانی کاهل ایمانند و دین\r\nکرده اند اعمال نیکو از یقین\r\nسعیشان در کسب طاعات است بیش\r\nکرده اند افزون حیات و خیر خویش\r\nهستشان با هم وصیت ها که آن\r\nبر حق است و راست در ایمان و جان\r\nهمچو توحید خدای بی شریک\r\nهم اطاعت بر رسل و اعمال نیک\r\nهم وصیت کرده اند ایشان به صبر\r\nزآنچه می بکشد ز اعداء ظلم و جبر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهم قسم بر عصر یعنی بر زمان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو امتداد آن بقاء بیکران\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنکه می باشد زیانکار آدمی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز فزونی می رود سوی کمی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجز کسانی کاهل ایمانند و دین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرده اند اعمال نیکو از یقین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسعیشان در کسب طاعات است بیش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرده اند افزون حیات و خیر خویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهستشان با هم وصیّت ها که آن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر حق است و راست در ایمان و جان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمچو توحید خدای بی شریک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهم اطاعت بر رسل و اعمال نیک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهم وصیّت کرده اند ایشان به صبر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآنچه می بکشد ز اعداء ظلم و جبر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -26,7 +28,9 @@
       "RhymeLetters": "ان",
       "PlainText": "هم قسم بر عصر یعنی بر زمان\r\nو امتداد آن بقاء بیکران",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهم قسم بر عصر یعنی بر زمان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو امتداد آن بقاء بیکران\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -36,7 +40,9 @@
       "RhymeLetters": "می",
       "PlainText": "آنکه می باشد زیانکار آدمی\r\nاز فزونی می رود سوی کمی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنکه می باشد زیانکار آدمی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز فزونی می رود سوی کمی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -46,7 +52,9 @@
       "RhymeLetters": "ین",
       "PlainText": "جز کسانی کاهل ایمانند و دین\r\nکرده اند اعمال نیکو از یقین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجز کسانی کاهل ایمانند و دین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرده اند اعمال نیکو از یقین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -56,7 +64,9 @@
       "RhymeLetters": "یش",
       "PlainText": "سعیشان در کسب طاعات است بیش\r\nکرده اند افزون حیات و خیر خویش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسعیشان در کسب طاعات است بیش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرده اند افزون حیات و خیر خویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -66,7 +76,9 @@
       "RhymeLetters": "ان",
       "PlainText": "هستشان با هم وصیت ها که آن\r\nبر حق است و راست در ایمان و جان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهستشان با هم وصیّت ها که آن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر حق است و راست در ایمان و جان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -76,7 +88,9 @@
       "RhymeLetters": "یک",
       "PlainText": "همچو توحید خدای بی شریک\r\nهم اطاعت بر رسل و اعمال نیک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمچو توحید خدای بی شریک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهم اطاعت بر رسل و اعمال نیک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -86,7 +100,9 @@
       "RhymeLetters": "بر",
       "PlainText": "هم وصیت کرده اند ایشان به صبر\r\nزآنچه می بکشد ز اعداء ظلم و جبر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهم وصیّت کرده اند ایشان به صبر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآنچه می بکشد ز اعداء ظلم و جبر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -94,25 +110,29 @@
       "VOrder": 1,
       "Position": "Paragraph",
       "Text": "بسم االله الرحمن الرحیم",
-      "CoupletIndex": 0
+      "CoupletIndex": 0,
+      "CoupletSummary": "هوش مصنوعی: آغاز سوره با نام خداوند بخشنده و مهربان."
     },
     {
       "VOrder": 2,
       "Position": "Paragraph",
       "Text": "وَ اَلْعَصْرِ (۱) إِنَّ اَلْإِنْسٰانَ لَفِی خُسْرٍ (۲) إِلاَّ اَلَّذِینَ آمَنُوا وَ عَمِلُوا اَلصّٰالِحٰاتِ وَ تَوٰاصَوْا بِالْحَقِّ‌ وَ تَوٰاصَوْا بِالصَّبْرِ (۳)",
-      "CoupletIndex": 1
+      "CoupletIndex": 1,
+      "CoupletSummary": "هوش مصنوعی: متن عربی سورهٔ عصر: سوگند به عصر، که انسان در زیان است، مگر کسانی که ایمان آوردند، کارهای شایسته کردند و یکدیگر را به حق و به شکیبایی سفارش کردند."
     },
     {
       "VOrder": 3,
       "Position": "Paragraph",
       "Text": "بنام خداوند بخشاینده مهربان",
-      "CoupletIndex": 2
+      "CoupletIndex": 2,
+      "CoupletSummary": "هوش مصنوعی: ترجمهٔ فارسی بسم‌الله: به نام خداوند بخشنده و مهربان."
     },
     {
       "VOrder": 4,
       "Position": "Paragraph",
       "Text": "بطرف آخر روز (۱) بدرستی که انسان هر آینه در زیان کاریست (۲) مگر آنان که ایمان آوردند و کردند کارهای شایسته وصیت بیکدیگر نمودند براستی و وصیت نمودند بشکیبایی (۳)",
-      "CoupletIndex": 3
+      "CoupletIndex": 3,
+      "CoupletSummary": "هوش مصنوعی: ترجمهٔ فارسی آیات: سوگند به پایان روز، که انسان به‌راستی در زیان است، مگر آنان که ایمان آوردند و کارهای شایسته کردند و یکدیگر را به راستی و شکیبایی سفارش کردند."
     },
     {
       "VOrder": 5,
@@ -120,7 +140,8 @@
       "Text": "هم قسم بر عصر یعنی بر زمان",
       "CoupletIndex": 4,
       "SectionIndex1": 0,
-      "SectionIndex2": 2
+      "SectionIndex2": 2,
+      "CoupletSummary": "هوش مصنوعی: خداوند به عصر سوگند می‌خورد، یعنی به زمان و به گسترش و دوام بی‌پایان آن."
     },
     {
       "VOrder": 6,
@@ -136,7 +157,8 @@
       "Text": "آنکه می باشد زیانکار آدمی",
       "CoupletIndex": 5,
       "SectionIndex1": 0,
-      "SectionIndex2": 3
+      "SectionIndex2": 3,
+      "CoupletSummary": "هوش مصنوعی: سوگند به اینکه آدمی زیانکار است و عمرش از بیشی به سوی کاستی می‌رود."
     },
     {
       "VOrder": 8,
@@ -152,7 +174,8 @@
       "Text": "جز کسانی کاهل ایمانند و دین",
       "CoupletIndex": 6,
       "SectionIndex1": 0,
-      "SectionIndex2": 4
+      "SectionIndex2": 4,
+      "CoupletSummary": "هوش مصنوعی: مگر کسانی که اهل ایمان و دین‌اند و از روی یقین کارهای نیک انجام داده‌اند."
     },
     {
       "VOrder": 10,
@@ -168,7 +191,8 @@
       "Text": "سعیشان در کسب طاعات است بیش",
       "CoupletIndex": 7,
       "SectionIndex1": 0,
-      "SectionIndex2": 5
+      "SectionIndex2": 5,
+      "CoupletSummary": "هوش مصنوعی: کوشش اینان بیشتر در به دست آوردن طاعت و عبادت است، و بدین‌سان زندگی و نیکی خود را افزون کرده‌اند و زیان نکرده‌اند."
     },
     {
       "VOrder": 12,
@@ -184,7 +208,8 @@
       "Text": "هستشان با هم وصیّت ها که آن",
       "CoupletIndex": 8,
       "SectionIndex1": 0,
-      "SectionIndex2": 6
+      "SectionIndex2": 6,
+      "CoupletSummary": "هوش مصنوعی: آنان به یکدیگر سفارش‌هایی می‌کنند که حق و درست است و در ایمان و جانشان استوار است."
     },
     {
       "VOrder": 14,
@@ -200,7 +225,8 @@
       "Text": "همچو توحید خدای بی شریک",
       "CoupletIndex": 9,
       "SectionIndex1": 0,
-      "SectionIndex2": 7
+      "SectionIndex2": 7,
+      "CoupletSummary": "هوش مصنوعی: مانند سفارش به یکتا دانستن خدای بی‌همتا، و فرمان‌بردن از پیامبران و انجام کارهای نیک."
     },
     {
       "VOrder": 16,
@@ -216,7 +242,8 @@
       "Text": "هم وصیّت کرده اند ایشان به صبر",
       "CoupletIndex": 10,
       "SectionIndex1": 0,
-      "SectionIndex2": 8
+      "SectionIndex2": 8,
+      "CoupletSummary": "هوش مصنوعی: و همچنین یکدیگر را به شکیبایی سفارش کرده‌اند در برابر ستم و زوری که از دشمنان به آنان می‌رسد."
     },
     {
       "VOrder": 18,

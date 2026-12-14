@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh165",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل عاشقانه در وصف زیبایی معشوق است: چشم و مژگان او چون تیر عاشق را زخمی می‌کند و عاشق پیکان آن را عزیز می‌دارد. شاعر از شب بی‌پایان هجران و سیه‌روزی خود می‌نالد و سرش را گوی چوگانِ زلف یار می‌داند. او می‌گوید جهانی حیران زیبایی معشوق است و در پایان از صبا می‌خواهد پریشانی خاقان را به یار برساند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ز جوش جهد تیر مژگان تو\r\nبلای سیاهی ست چشمان تو\r\nکه را آید از دل که آرد برون\r\nاز این سینه چاک پیکان تو\r\nبه این آفرینش هزار آفرین\r\nجهان آفرین گشته حیران تو\r\nندارد شب هجرت از پی سحر\r\nسیه روزم از چشم فتان تو\r\nبزن گوی حسن و ببر از میان\r\nسرم گوی آن زلف چوگان تو\r\nنه حیران روی تو تنها منم\r\nز هر سو جهانی ست حیران تو\r\nبگو ای صبا حال خاقان که هست\r\nپریشان زلف پریشان تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز جوش جهد تیر مژگان تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبلای سیاهی‌ست چشمان تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه را آید از دل که آرد برون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز این سینه چاک پیکان تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه این آفرینش هزار آفرین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجهان آفرین گشته حیران تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eندارد شب هجرت از پی سحر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسیه روزم از چشم فتان تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبزن گوی حسن و ببر از میان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسرم گوی آن زلف چوگان تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنه حیران روی تو تنها منم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز هر سو جهانی‌ست حیران تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبگو ای صبا حال خاقان که هست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپریشان زلف پریشان تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 23
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ز جوش جهد تیر مژگان تو",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چشمان تو با تیرهای مژگانی که با شدت و جوش پرتاب می‌کنند، بلایی سیاه و ویرانگرند."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "که را آید از دل که آرد برون",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چه کسی دلش می‌آید که پیکان تیر تو را از این سینهٔ چاک‌چاک من بیرون بکشد؟ یعنی زخم تیر تو را عزیز می‌دارم و کسی را یارای جدا کردنش نیست."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "به این آفرینش هزار آفرین",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هزار آفرین بر این آفرینش و زیبایی تو، که حتی آفرینندهٔ جهان نیز از زیبایی تو در شگفت مانده است؛ مبالغه‌ای شاعرانه در وصف زیبایی معشوق."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "ندارد شب هجرت از پی سحر",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شب جدایی تو صبحی در پی ندارد و من به سبب چشم فتنه‌انگیز تو سیه‌روز و بدبخت شده‌ام."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "بزن گوی حسن و ببر از میان",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گوی زیبایی را بزن و از همه پیش بیفت؛ سر من هم گویی است در برابر چوگانِ زلف تو."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "نه حیران روی تو تنها منم",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تنها من نیستم که شیفته و حیران روی تو هستم، بلکه از هر سو جهانی شیفتهٔ توست."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "بگو ای صبا حال خاقان که هست",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای باد صبا، حال خاقان (شاعر) را به معشوق بگو که به خاطر زلف آشفتهٔ او پریشان‌حال است."
     },
     {
       "VOrder": 14,

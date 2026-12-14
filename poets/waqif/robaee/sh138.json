@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh138",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: عاشق در این رباعی آرزو می‌کند سر و مال و هرچه دارد را بر درِ معشوق نثار کند. سپس می‌گوید فدا کردنِ یک جان کاری است که هر کسی می‌تواند. او برای برتری‌جستن بر عاشقان دیگر، آرزوی صد جان دارد تا همه را یک‌باره فدای معشوق کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "خواهم سر و زر در دلدار دهم\r\nهر چیز که دارم کم و بسیار دهم\r\nیک جان دادن ز هر کسی آید\r\nصد جان به هم آرم و یک بار دهم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخواهم سر و زر در دلدار دهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر چیز که دارم کم و بسیار دهم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیک جان دادن ز هر کسی آید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصد جان به هم آرم و یک‌بار دهم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "خواهم سر و زر در دلدار دهم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: می‌خواهم سر و زر خود را بر درِ خانهٔ معشوق نثار کنم و هرچه دارم، کم یا زیاد، در راه او ببخشم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "یک جان دادن ز هر کسی آید",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: جان دادنِ یک‌باره برای معشوق از هر کسی برمی‌آید و کار بزرگی نیست؛ من می‌خواهم صد جان گرد آورم و همه را یک‌جا فدای او کنم."
     },
     {
       "VOrder": 4,

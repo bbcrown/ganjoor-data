@@ -6,6 +6,7 @@
   "FullUrl": "/khayyam/mirafzali/mohtamal/sh6",
   "SourceName": "حامد اشراقی",
   "SourceUrlSlug": "hamed",
+  "PoemSummary": "هوش مصنوعی: این رباعی سوگ‌سروده‌ای برای کسی است که درگذشته است. شاعر می‌گوید هر که خبر مرگ او را شنید خون گریست. سپس اندوه را از مردم به کل جهان می‌کشاند: تیرگی‌ای که از غم در چشم مردم پدید آمده، جهان را چنان نشان می‌دهد که گویی در عزای او سیاه پوشیده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "یک تن خبر مرگ تو ننیوشیده است\r\nکو را نه ز دیده خون برون جوشیده است\r\nتاری است به چشم خلق گیتی ز غمت\r\nگویی که به سوگ تو سیه پوشیده است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیک تن خبر مرگ تو ننیوشیده است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکو را نه ز دیده خون برون‌جوشیده است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتاری است به چشم خلق، گیتی، ز غمت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگویی که به سوگ تو سیَه پوشیده است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "یک تن خبر مرگ تو ننیوشیده است",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هیچ‌کس خبر مرگ تو را نشنیده است مگر آنکه از چشمش خون جوشیده و بیرون ریخته است؛ یعنی هر که خبر درگذشتت را شنید، خون گریست."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "تاری است به چشم خلق، گیتی، ز غمت",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از غم تو جهان در چشم مردم تیره و تار شده است، چنان‌که گویی خودِ جهان در سوگ تو جامهٔ سیاه پوشیده است."
     },
     {
       "VOrder": 4,

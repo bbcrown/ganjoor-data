@@ -1,0 +1,56 @@
+{
+  "Id": 153844,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۲۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۲۱",
+  "FullUrl": "/taleb/divan/robaee/sh221",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی حال عاشق را در شب غم وصف می‌کند که از بی‌قراری دست به آسمان می‌برد و با آه‌های آتشین خرمن هستی را می‌سوزاند. او سخنان و نشانه‌های جنون‌آور را پیوسته تکرار می‌کند تا شاید تا صبح به جایی برسد که پیراهن خود را از شوریدگی چاک کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اکزند",
+      "PlainText": "عاشق شب غم دست برافلاک زند\r\nصد شعله در آن خرمن خاشاک زند\r\nآیات جنون خیز مکرر سازد\r\nتاصبح مگر پیرهنی چاک زند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشق شب غم دست برافلاک زند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصد شعله در آن خرمن خاشاک زند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآیات جنون خیز مکرر سازد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتاصبح مگر پیرهنی چاک زند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "عاشق شب غم دست برافلاک زند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عاشق در شب اندوه از سر بی‌قراری دست به سوی آسمان بلند می‌کند (به آسمان می‌آویزد و شکوه می‌کند) و صدها شعلهٔ آه در خرمن خاشاک وجود خود یا جهان می‌افکند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "صد شعله در آن خرمن خاشاک زند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "آیات جنون خیز مکرر سازد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عاشق نشانه‌ها و سخنانِ جنون‌انگیز را بارها تکرار می‌کند تا شاید تا سپیده‌دم از شدت شوریدگی گریبان و پیراهنش را پاره کند؛ یعنی شب را با دیوانگی و شوریدگی به صبح می‌رساند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تاصبح مگر پیرهنی چاک زند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

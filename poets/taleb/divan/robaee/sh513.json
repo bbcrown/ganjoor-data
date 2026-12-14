@@ -1,0 +1,56 @@
+{
+  "Id": 154136,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۱۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۱۳",
+  "FullUrl": "/taleb/divan/robaee/sh513",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر خود را به بلبلی مانند می‌کند که به جای نغمهٔ شادی، تنها آواز غم می‌خواند و بر شاخهٔ فغان نشسته است. در پایان می‌گوید دلش هرگز بانگ شادمانی برنیاورده و سینه‌اش از سرودن غم خسته و خراشیده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ازغمیم",
+      "PlainText": "ما بلبل مست نغمه پرداز غمیم\r\nبرشاخ فغان نشسته دمساز غمیم\r\nهرگز دل ما صفیر عیشی نزدست\r\nما سینه خراشیده آواز غمیم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما بلبل مست نغمه‌پرداز غمیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرشاخ فغان نشسته‌دمساز غمیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرگز دل ما صفیر عیشی نزدست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eما سینه خراشیدهٔ آواز غمیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ما بلبل مست نغمه‌پرداز غمیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ما همچون بلبلی سرمستیم که نغمهٔ غم سر می‌دهد؛ بر شاخهٔ ناله و فریاد نشسته‌ایم و همدم و هم‌آواز غم هستیم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "برشاخ فغان نشسته‌دمساز غمیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "هرگز دل ما صفیر عیشی نزدست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دل ما هرگز آوازی از شادی و خوشی سر نداده است؛ سینهٔ ما از خواندن آواز غم خراشیده و زخمی شده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "ما سینه خراشیدهٔ آواز غمیم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

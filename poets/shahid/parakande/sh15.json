@@ -6,6 +6,7 @@
   "FullUrl": "/shahid/parakande/sh15",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این بیتِ پراکنده خطاب عاشقانه به معشوق است. شاعر خود را بندهٔ چهرهٔ ماه‌گونه و زلف سیاهِ پرچین‌وشکن او می‌خواند. تشبیه روی به ماه و زلف به سنگ سیاه شَبَق، از تصویرهای رایج شعر آغازین فارسی است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ای من رهی آن روی چون قمر\r\nوآن زلف شبه رنگ پر ز ماز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای من رهی آن روی چون قمر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوآن زلف شبه‌رنگ پر ز ماز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 90
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ای من رهی آن روی چون قمر",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای (معشوق)، من بنده و غلام آن چهرهٔ تابان و ماه‌مانند تو هستم و نیز بندهٔ آن زلف سیاهِ شَبَق‌رنگی که پر از چین و شکن است. «ماز» در اینجا به معنای چین و پیچ است."
     },
     {
       "VOrder": 2,

@@ -6,6 +6,7 @@
   "FullUrl": "/nowras/mot/sh48",
   "SourceName": "حسین آقایی",
   "SourceUrlSlug": "aghaei",
+  "PoemSummary": "هوش مصنوعی: این رباعی بیان حال گوینده‌ای است که از ازل با خداوند رحمان پیوند دارد و از وسوسه‌های شیطانی رسته است. او می‌گوید جامش را ساقی کوثر پر کرده است و این سرمستی معنوی او را بی‌خبر نمی‌کند، بلکه مانند چشم دلبران، در عین مستی هشیار است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "آنم که به رحمان ازل پیوستم\r\nاز دام وساوس شیاطین رستم\r\nلبریز شد از ساقی کوثر قدحم\r\nهشیار چو چشم دلربایان هستم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که به رحمان ازل پیوستم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز دام وساوس شیاطین رستم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلبریز شد از ساقی کوثر قدحم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهشیار چو چشم دلربایان هستم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "آنم که به رحمان ازل پیوستم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که از ازل به خداوند رحمان پیوسته‌ام و از دام وسوسه‌های شیطان‌ها رهایی یافته‌ام."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "لبریز شد از ساقی کوثر قدحم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: جام من از دست ساقی کوثر (کنایه از حضرت علی) لبریز شده است؛ با این همه، مانند چشم زیبارویان که مست‌نماست اما هشیار است، من نیز در عین سرمستی هشیارم."
     },
     {
       "VOrder": 4,

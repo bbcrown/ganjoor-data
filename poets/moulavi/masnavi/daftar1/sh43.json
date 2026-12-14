@@ -6,7 +6,7 @@
   "FullUrl": "/moulavi/masnavi/daftar1/sh43",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: شخصی در این متن بیان می‌کند که اگر وفا را ببیند، مکر را نخواهد پذیرفت. او از مکر و فریب‌هایی که از دیگران دیده، خسته شده و خود را در معرض خطر رفتارهای دیگران می‌داند. او احساس می‌کند که جوهره‌ی انسان‌ها مملو از مکر و کینه است و نسبت به دیگران بدبین شده است. در نهایت، او به سخنان پیامبر گوش داده و آن‌ها را با جان و دل پذیرفته است.",
+  "PoemSummary": "هوش مصنوعی: در داستان شیر و نخچیران، شیر در پاسخ پیشنهاد نخچیران که روزی‌اش را بی‌شکار و با توکل برسانند، می‌گوید که به شرط وفاداری می‌پذیرد، اما از فریب مردم بسیار آسیب دیده است. او نفس درونی را فریبکارتر از همهٔ مردم می‌داند و با استناد به حدیث «مؤمن دو بار از یک سوراخ گزیده نمی‌شود» احتیاط و کوشش را بر اعتماد ساده‌دلانه ترجیح می‌دهد.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "گفت آری گر وفا بینم نه مکر\r\nمکر ها بس دیده ام از زید و بکر\r\nمن هلاک فعل و مکر مردمم\r\nمن گزیده زخم مار و کژدمم\r\nمردم نفس از درونم در کمین\r\nاز همه مردم بتر در مکر و کین\r\nگوش من لایلدغ المؤمن شنید\r\nقول پیغامبر به جان و دل گزید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت آری گر وفا بینم نه مکر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمکر‌ها بس دیده‌ام از زید و بکر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن هلاک فعل و مکر مردمم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن گَزیدهٔ زخم مار و کَژدمم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمَردمِ نَفس از درونم در کمین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز همه مردم بتر در مکر و کین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگوشِ من لایُلْدَغُ المُؤمن شنید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقول پیغامبر به‌جان و دل گُزید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "کر",
       "PlainText": "گفت آری گر وفا بینم نه مکر\r\nمکر ها بس دیده ام از زید و بکر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت آری گر وفا بینم نه مکر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمکر‌ها بس دیده‌ام از زید و بکر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "دمم",
       "PlainText": "من هلاک فعل و مکر مردمم\r\nمن گزیده زخم مار و کژدمم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن هلاک فعل و مکر مردمم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن گَزیدهٔ زخم مار و کَژدمم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ین",
       "PlainText": "مردم نفس از درونم در کمین\r\nاز همه مردم بتر در مکر و کین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمَردمِ نَفس از درونم در کمین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز همه مردم بتر در مکر و کین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ید",
       "PlainText": "گوش من لایلدغ المؤمن شنید\r\nقول پیغامبر به جان و دل گزید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگوشِ من لایُلْدَغُ المُؤمن شنید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقول پیغامبر به‌جان و دل گُزید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: گفت اگر وفاداری ببینم، نه شیطنت و نیرنگ. من از زید و بکر خیلی چیزها دیده‌ام."
+      "CoupletSummary": "هوش مصنوعی: شیر در پاسخ نخچیران گفت: آری، می‌پذیرم، به شرط آنکه وفاداری ببینم نه نیرنگ؛ زیرا از این و آن (زید و بکر، یعنی هر کس) نیرنگ‌های فراوان دیده‌ام."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: من تحت تأثیر کارها و نیرنگ‌های مردم قرار گرفته‌ام و مثل کسی هستم که از نیش مار و عقرب آسیب دیده‌ام."
+      "CoupletSummary": "هوش مصنوعی: من از کردار و فریب مردم آسیب دیده و نزدیک به نابودی رسیده‌ام؛ مانند کسی هستم که بارها نیش مار و کژدم خورده است."
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: در دل من کسانی هستند که به کمین نشسته‌اند، از همه مردم باید بیشتر بترسی زیرا آن‌ها به نیرنگ و کینه رسیده‌اند."
+      "CoupletSummary": "هوش مصنوعی: افزون بر مردم بیرون، نفس من که مانند آدمی فریبکار در درونم کمین کرده، در مکر و کینه از همهٔ مردم بدتر است."
     },
     {
       "VOrder": 6,

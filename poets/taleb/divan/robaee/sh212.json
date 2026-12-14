@@ -1,0 +1,56 @@
+{
+  "Id": 153835,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۱۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۱۲",
+  "FullUrl": "/taleb/divan/robaee/sh212",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی حال عاشق در شب هجران را با تصویر «دزدیدن» بیان می‌کند: عاشق سحر را از شب جدایی و اثر را از نالهٔ نیمه‌شب می‌رباید. در پایان، سنگینی غم هجر را چنان نشان می‌دهد که نامهٔ غمِ عاشق حتی پرواز را از مرغ نامه‌بر می‌گیرد و رسیدن پیام به معشوق را ناممکن می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "رمیدزدد",
+      "PlainText": "عاشق ز شب هجر سحر میدزدد\r\nوز ناله نیمشب اثر میدزدد\r\nغمنامه هجر گر نویسد بر دوست\r\nپرواز ز مرغ نامه بر میدزدد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشق ز شب هجر سحر میدزدد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز نالهٔ نیمشب اثر میدزدد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغمنامهٔ هجر گر نویسد بر دوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپرواز ز مرغ نامه بر میدزدد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "عاشق ز شب هجر سحر میدزدد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عاشق از شب جدایی، سحر را می‌رباید (یعنی در شب هجران بیدار می‌ماند و تا سحر می‌نالد) و از نالهٔ نیمه‌شب خود تأثیر و کارگری می‌گیرد؛ گویی ناله‌اش چنان سوزان است که اثر را از آن خود می‌کند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وز نالهٔ نیمشب اثر میدزدد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "غمنامهٔ هجر گر نویسد بر دوست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر عاشق نامه‌ای پر از غم جدایی برای دوست بنویسد، سنگینی و سوز آن غم چنان است که توان پرواز را از کبوتر نامه‌بر می‌گیرد و پرنده نمی‌تواند آن را برساند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "پرواز ز مرغ نامه بر میدزدد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "Id": 153747,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۲۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۲۴",
+  "FullUrl": "/taleb/divan/robaee/sh124",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: گوینده در این رباعی خود را همیشه مست و پیمانه‌به‌دست معرفی می‌کند و گل را با جامی که در دست دارد به خود مانند می‌کند. سپس از ملامت‌کنندگان می‌خواهد که زود مست شدنش را عیب نگیرند و دلیل می‌آورد که بلبل نیز تنها با نسیمی که از جام گل می‌وزد سرمست می‌شود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ستاست",
+      "PlainText": "آنم که شعار مستیم پیوست است\r\nپیمانه چو گل روز و شبم دردست است\r\nگر زود شوم مست ملامت مکنید\r\nبلبل به نسیم ساغر گل مست است",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که شعار مستیم پیوست است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیمانه چو گل روز و شبم دردست است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر زود شوم مست ملامت مکنید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبلبل به نسیم ساغر گل مست است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنم که شعار مستیم پیوست است",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که مستی همیشه نشان و شیوهٔ من است و مانند گل که جامی در دست دارد، شب و روز پیمانهٔ شراب در دست من است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "پیمانه چو گل روز و شبم دردست است",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گر زود شوم مست ملامت مکنید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر زود مست می‌شوم سرزنشم نکنید، زیرا بلبل هم تنها با وزیدن نسیم از جام گل مست می‌شود. یعنی برای طبع لطیف و عاشق، اندکی بوی شراب بس است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بلبل به نسیم ساغر گل مست است",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

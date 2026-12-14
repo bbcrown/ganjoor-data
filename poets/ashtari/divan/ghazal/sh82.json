@@ -6,6 +6,7 @@
   "FullUrl": "/ashtari/divan/ghazal/sh82",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
+  "PoemSummary": "هوش مصنوعی: عاشق که از بی‌وفایی یار رنجیده، در پاسخ به او تهدید می‌کند که او نیز پیمان می‌شکند و به معشوق دیگری دل می‌بندد. نگاه کردن به زیبارویان را، حتی اگر گناه باشد، می‌پذیرد. در پایان لحن از تهدید به شکایت می‌گراید و از آه‌های بی‌شمار فراق و اشک شبانه می‌گوید که تنها گواه زاری اوست.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "بعد از این دست من و دامن ماه دگری\r\nمن و سودای سر زلف سیاه دگری\r\nچون تو پیمان وفا بشکنم و بنشینم\r\nبامید نگهی بر سر راه دگری\r\nچشم خود فرش کنم زیر کف پای دگر\r\nخرمن خویش بسوزم به نگاه دگری\r\nگر گناه است نظر بر رخ خوبان کردن\r\nبعد از این پشت من و بار گناه دگری\r\nآنقدر آه کشیدم بفراقت شب و روز\r\nکه نمانده است مرا طاقت آه دگری\r\nبجز از اشک که گیرد همه شب دامن من\r\nبر من و زاری من نیست گواه دگری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبعد از این دست من و دامن ماه دگری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن و سودای سر زلف سیاه دگری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون تو پیمان وفا بشکنم و بنشینم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبامید نگهی، بر سر راه دگری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«چشم خود فرش کنم، زیر کف پای دگر»\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخرمن خویش بسوزم، به نگاه دگری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر گناه است، نظر بر رخ خوبان کردن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبعد از این پشت من و بار گناه دگری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنقدر آه کشیدم بفراقت شب و روز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه نمانده است مرا طاقت آه دگری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبجز از اشک که گیرد همه شب دامن من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر من و زاری من نیست گواه دگری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 7
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "بعد از این دست من و دامن ماه دگری",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از این پس دست به دامن معشوقِ ماه‌روی دیگری می‌زنم و در هوای زلف سیاهِ یار دیگری خواهم بود."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "چون تو پیمان وفا بشکنم و بنشینم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من هم مانند تو پیمان وفا را می‌شکنم و به امید یک نگاه، سر راه معشوق دیگری می‌نشینم."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "«چشم خود فرش کنم، زیر کف پای دگر»",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چشمانم را زیر پای کس دیگری فرش می‌کنم و هستی خود را با نگاه معشوق دیگری به آتش می‌کشم."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "گر گناه است، نظر بر رخ خوبان کردن",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر نگاه کردن به چهرهٔ زیبارویان گناه است، از این پس بار گناهی دیگر را هم بر دوش می‌کشم؛ یعنی از این گناه باکی ندارم."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "آنقدر آه کشیدم بفراقت شب و روز",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در دوری تو شب و روز چندان آه کشیده‌ام که دیگر توان کشیدن آهی دیگر برایم نمانده است."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "بجز از اشک که گیرد همه شب دامن من",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: جز اشکی که هر شب دامنم را خیس می‌کند، شاهد دیگری بر رنج و زاری من وجود ندارد."
     },
     {
       "VOrder": 12,

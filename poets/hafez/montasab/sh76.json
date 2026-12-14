@@ -6,6 +6,7 @@
   "FullUrl": "/hafez/montasab/sh76",
   "SourceName": "حمیدرضا محمدی",
   "SourceUrlSlug": "hrm",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیتِ منسوب به حافظ یادآوری کوتاهی دربارهٔ مرگ است. جهان را پر از شور و آشوب می‌خواند و می‌گوید هر که به آن درآید، ناگزیر روزی به گور می‌رود. پیام آن ناپایداری زندگی و گریزناپذیری مرگ است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "هر که آمد در جهان پر ز شور\r\nعاقبت رفتن می باید به گور",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که آمد در جهان پر ز شور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعاقبت رفتن می باید به گور\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "هر که آمد در جهان پر ز شور",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر کسی که به این جهانِ پرآشوب و پرهیاهو پا می‌گذارد، سرانجام باید بمیرد و به گور برود. مرگ پایان ناگزیر همهٔ آدمیان است."
     },
     {
       "VOrder": 2,

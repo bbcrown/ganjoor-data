@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh106",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این پاره‌غزل دو بیتی، نخست نگاه فتنه‌انگیز یار را به گردش روزگار تشبیه می‌کند که شب و روز آشوب می‌آورد. سپس عاشق می‌گوید که بی‌حضور معشوق، حتی گردش در چمن نیز برایش شادی ندارد و مانند ابر بهاری می‌گرید.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "گردش چشمی چو دور روزگار\r\nفتنه می بارد از لیل و نهار\r\nبی تو چون من بگذرم سوی چمن\r\nاشک می ریزم چو ابر نوبهار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگردش چشمی چو دور روزگار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفتنه می‌بارد از لیل و نهار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی‌تو چون من بگذرم سوی چمن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاشک می‌ریزم چو ابر نوبهار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 6
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "گردش چشمی چو دور روزگار",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گردش چشم یار مانند گردش روزگار است و همان‌گونه که روزگار در شب و روز فتنه و آشوب می‌آورد، نگاه او نیز پیوسته آشوب و بلا بر دل‌ها می‌بارد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "بی‌تو چون من بگذرم سوی چمن",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی بی‌تو به باغ و چمن می‌روم، از اندوه دوری‌ات مانند ابر بهاری فراوان اشک می‌ریزم."
     },
     {
       "VOrder": 4,

@@ -1,0 +1,56 @@
+{
+  "Id": 153651,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۸",
+  "FullUrl": "/taleb/divan/robaee/sh28",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از بازگشتن سودا و اندوه به سرِ رنج‌دیده‌اش می‌گوید. آهی که مانند نهال از سینه‌اش برمی‌خیزد، چون دود در کالبدش می‌پیچد. نتیجه آن است که تمام دلش سیاه می‌شود، چنان‌که گویی همهٔ دل سویدا شده است؛ سویدا هم دانهٔ سیاه دل است و هم با سودا به معنای سیاه‌دلیِ اندوه پیوند دارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ابگرفت",
+      "PlainText": "باز این سر محنت زده سودا بگرفت\r\nوز سینه نهال آه بالا بگرفت\r\nپیچید چنان بقالبم دود نفس\r\nکین دل همگی رنگ سویدا بگرفت",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباز این سر محنت زده سودا بگرفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز سینه نهال آه بالا بگرفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیچید چنان بقالبم دود نفس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکین دل همگی رنگ سویدا بگرفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "باز این سر محنت زده سودا بگرفت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دوباره این سرِ رنج‌دیدهٔ من دچار سودا و شیدایی (و اندوه) شد، و از سینه‌ام آه مانند نهالی بالا رفت و قد کشید."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وز سینه نهال آه بالا بگرفت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "پیچید چنان بقالبم دود نفس",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دودِ آهِ نفسم چنان در کالبدم پیچید که تمامِ دلم به رنگ سیاهی گرفت و همه‌اش مانند سویدا (دانهٔ سیاه درون دل) سیاه شد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "کین دل همگی رنگ سویدا بگرفت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

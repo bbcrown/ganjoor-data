@@ -1,0 +1,56 @@
+{
+  "Id": 154204,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۸۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۸۱",
+  "FullUrl": "/taleb/divan/robaee/sh581",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی اثر زیبایی معشوق را بر خود وصف می‌کند. بوی زلف یار مشامش را چنان عنبرآگین کرده که از عطر مشک بی‌نیاز است. دلش نیز با بازتاب چهرهٔ دوست مانند نگینی خورشیدگون می‌درخشد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ینیدارم",
+      "PlainText": "ز آن طره مشام عنبرینی دارم\r\nبر عطر نافه آستینی دارم\r\nدل نیست بدستم که زعکس رخ دوست\r\nانکشتر خورشید نگینی دارم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز آن طره مشام عنبرینی دارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر عطر نافه آستینی دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل نیست بدستم که زعکس رخ دوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eانکشتر خورشید نگینی دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ز آن طره مشام عنبرینی دارم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از بوی آن زلف معطر، مشامم پر از بوی عنبر شده است. چنان خوشبو شده‌ام که به عطر نافهٔ مشک بی‌اعتنایم و آستین بر آن می‌افشانم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بر عطر نافه آستینی دارم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "دل نیست بدستم که زعکس رخ دوست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آنچه در دست دارم دیگر دل نیست. دلم از بازتاب چهرهٔ دوست چنان درخشان شده که گویی نگینِ انگشتری است که خورشید است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "انکشتر خورشید نگینی دارم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,7 +6,7 @@
   "FullUrl": "/omman/ganjinatolasrar/sh13",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: در این متن، شاعر به توصیف حالت‌های مستی و تاثیرات آن بر شخصیت‌های تاریخی و مذهبی می‌پردازد. او به این نکته اشاره می‌کند که در هر زمان، افرادی با توجه به شرایط خود، نوعی مستی و خودخواهی را ابراز کرده‌اند. با استفاده از داستان‌های معروف از شخصیت‌های برجسته مانند آدم، نوح، ایوب، خلیل، یونس، یوسف، کلیم و غیره، شاعر نشان می‌دهد که مستی و بلایای مختلف زندگی، چگونه بر سرنوشت این شخصیت‌ها تاثیر گذاشته است. او به ارتباط بین مستی و بلا و همچنین مفهوم عشق و فراق در زندگی این افراد اشاره می‌کند و نوعی دیالکتیک بین حق‌پرستی و خودپرستی را مطرح می‌سازد. به طور کلی، متن به بررسی عمیق جذابیت و آسیب‌های مستی در زندگی می‌پردازد.",
+  "PoemSummary": "هوش مصنوعی: شاعر بلا و رنج را بادهٔ عشق الهی می‌داند که محکِ گوهر انسان‌هاست. سپس به ترتیب نشان می‌دهد که هر پیامبر و امامی که از این باده مست شد، به بلایی گرفتار آمد: لغزش آدم، طوفان نوح، کرم‌های ایوب، آتش ابراهیم، ماهی یونس، چاه یوسف، کوری یعقوب، سرگردانی موسی، دار عیسی، دندان شکستهٔ پیامبر، صبر علی و زهر امام حسن. این زنجیره زمینه‌ساز رسیدن به ماجرای کربلا در بخش‌های بعد است.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "مرا حرام که خواند که وقت خوردن من\r\nحلال زاده برون آید از نتایج حرام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرا حرام که خواند؟ که وقت خوردن من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحلال زاده برون آید از نتایج حرام!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3
     },
     {
       "Index": 1,
@@ -32,7 +33,8 @@
       "PlainText": "اول آدم ساز مستی ساز کرد\r\nبیخودی در بزم خلد آغاز کرد\r\nبرق عصیان صفوتش را خانه سوخت\r\nشمع سوزان شد پر پروانه سوخت\r\nنوح تا گردید با مستی قرین\r\nشد به غرقاب بلا کشتی نشین\r\nمست شد ایوب ز آن جام بلا\r\nگشت از آن بر رنج کرمان مبتلا\r\nبیم آن بد کز بلیات و علل\r\nره کند در خانۀ صبرش خلل\r\nدر خلیل آن شعله تا شد شعله زن\r\nکرد اندر آتش سوزان وطن\r\nزد چو یونس از سرمستی قدم\r\nماهی اندر دم کشید او را به دم\r\nتا فلک میرفت او را از زمین\r\nذکر انی کنت من الظالمین\r\nیوسف از مستی چو دل آگه شدش\r\nجا ز دامان پدر در چه شدش\r\nتا سر یعقوب از آن پرشور شد\r\nاز غم یوسف دو چشمش کور شد\r\nمست از آن جام بلا شد تا کلیم\r\nسالها در تیه محنت شد مقیم\r\nعیسی از مستی قدم بردار شد\r\nلاجرم سر منزلش بر دار شد\r\nاحمد از آن باده تا شد سرگران\r\nکرده بروی رو بلا از هر کران\r\nشور آن صهبا در آن قدسی دهن\r\nگشت سنگی عاقبت دندان شکن\r\nمرتضی ز آن باده تا گردید مست\r\nلاجرم در آستین بنمود دست\r\nپشه گان را دستخوش شد زنده پیل\r\nشیر غران گشت موران را ذلیل\r\nمجتبی ز آن باده تا سرمست گشت\r\nشد دلش خون و فرود آمد به طشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاول آدم ساز مستی؛ ساز کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیخودی در بزم خلد آغاز کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرق عصیان صفوتش را خانه سوخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشمع سوزان شد، پر پروانه سوخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنوح تا گردید با مستی قرین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشد به غرقاب بلا، کشتی نشین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمست شد ایوب، ز آن جام بلا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگشت از آن بر رنج کرمان مبتلا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبیم آن بد کز بلیات و علل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eره کند در خانۀ صبرش، خلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر خلیل آن شعله تا شد، شعله زن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرد اندر آتش سوزان، وطن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزد چو یونس از سرمستی قدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eماهی اندر دم کشید او را به دم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn8\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا فلک میرفت او را از زمین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eذکر: انی کنت من الظالمین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn9\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیوسف از مستی چو دل آگه شدش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجا ز دامان پدر در چه شدش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn10\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا سر یعقوب از آن پرشور شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز غم یوسف دو چشمش کور شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn11\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمست از آن جام بلا شد تا کلیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسالها در تیه محنت شد مقیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn12\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعیسی از مستی قدم بردار شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلاجرم سر منزلش بر، دار شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn13\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاحمد از آن باده تا شد سرگران\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرده بروی، رو، بلا، از هر کران\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn14\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشور آن صهبا در آن قدسی دهن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگشت سنگی عاقبت دندان شکن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn15\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرتضی ز آن باده تا گردید مست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلاجرم در آستین بنمود، دست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn16\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپشه‌گان را دستخوش شد زنده پیل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشیر غران گشت موران را، ذلیل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn17\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمجتبی ز آن باده تا سرمست گشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشد دلش خون و فرود آمد به طشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 17
+      "CoupletsCount": 17,
+      "MetreId": 6
     },
     {
       "Index": 3,
@@ -42,7 +44,9 @@
       "RhymeLetters": "ازکرد",
       "PlainText": "اول آدم ساز مستی ساز کرد\r\nبیخودی در بزم خلد آغاز کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاول آدم ساز مستی؛ ساز کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیخودی در بزم خلد آغاز کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 4,
@@ -52,7 +56,9 @@
       "RhymeLetters": "انهسوخت",
       "PlainText": "برق عصیان صفوتش را خانه سوخت\r\nشمع سوزان شد پر پروانه سوخت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرق عصیان صفوتش را خانه سوخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشمع سوزان شد، پر پروانه سوخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 5,
@@ -62,7 +68,9 @@
       "RhymeLetters": "ین",
       "PlainText": "نوح تا گردید با مستی قرین\r\nشد به غرقاب بلا کشتی نشین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنوح تا گردید با مستی قرین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشد به غرقاب بلا، کشتی نشین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 6,
@@ -72,7 +80,9 @@
       "RhymeLetters": "لا",
       "PlainText": "مست شد ایوب ز آن جام بلا\r\nگشت از آن بر رنج کرمان مبتلا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمست شد ایوب، ز آن جام بلا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگشت از آن بر رنج کرمان مبتلا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 7,
@@ -82,7 +92,9 @@
       "RhymeLetters": "لل",
       "PlainText": "بیم آن بد کز بلیات و علل\r\nره کند در خانۀ صبرش خلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبیم آن بد کز بلیات و علل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eره کند در خانۀ صبرش، خلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 8,
@@ -92,7 +104,9 @@
       "RhymeLetters": "ن",
       "PlainText": "در خلیل آن شعله تا شد شعله زن\r\nکرد اندر آتش سوزان وطن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر خلیل آن شعله تا شد، شعله زن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرد اندر آتش سوزان، وطن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 9,
@@ -102,7 +116,9 @@
       "RhymeLetters": "دم",
       "PlainText": "زد چو یونس از سرمستی قدم\r\nماهی اندر دم کشید او را به دم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزد چو یونس از سرمستی قدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eماهی اندر دم کشید او را به دم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 10,
@@ -112,7 +128,9 @@
       "RhymeLetters": "مین",
       "PlainText": "تا فلک میرفت او را از زمین\r\nذکر انی کنت من الظالمین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا فلک میرفت او را از زمین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eذکر: انی کنت من الظالمین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 11,
@@ -122,7 +140,9 @@
       "RhymeLetters": "هشدش",
       "PlainText": "یوسف از مستی چو دل آگه شدش\r\nجا ز دامان پدر در چه شدش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیوسف از مستی چو دل آگه شدش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجا ز دامان پدر در چه شدش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 12,
@@ -132,7 +152,9 @@
       "RhymeLetters": "ورشد",
       "PlainText": "تا سر یعقوب از آن پرشور شد\r\nاز غم یوسف دو چشمش کور شد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا سر یعقوب از آن پرشور شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز غم یوسف دو چشمش کور شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 13,
@@ -142,7 +164,9 @@
       "RhymeLetters": "یم",
       "PlainText": "مست از آن جام بلا شد تا کلیم\r\nسالها در تیه محنت شد مقیم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمست از آن جام بلا شد تا کلیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسالها در تیه محنت شد مقیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 14,
@@ -152,7 +176,9 @@
       "RhymeLetters": "بردارشد",
       "PlainText": "عیسی از مستی قدم بردار شد\r\nلاجرم سر منزلش بر دار شد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعیسی از مستی قدم بردار شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلاجرم سر منزلش بر، دار شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 15,
@@ -162,7 +188,9 @@
       "RhymeLetters": "ران",
       "PlainText": "احمد از آن باده تا شد سرگران\r\nکرده بروی رو بلا از هر کران",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاحمد از آن باده تا شد سرگران\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرده بروی، رو، بلا، از هر کران\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 16,
@@ -172,7 +200,9 @@
       "RhymeLetters": "ن",
       "PlainText": "شور آن صهبا در آن قدسی دهن\r\nگشت سنگی عاقبت دندان شکن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشور آن صهبا در آن قدسی دهن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگشت سنگی عاقبت دندان شکن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 17,
@@ -182,7 +212,9 @@
       "RhymeLetters": "ست",
       "PlainText": "مرتضی ز آن باده تا گردید مست\r\nلاجرم در آستین بنمود دست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرتضی ز آن باده تا گردید مست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلاجرم در آستین بنمود، دست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 18,
@@ -192,7 +224,9 @@
       "RhymeLetters": "یل",
       "PlainText": "پشه گان را دستخوش شد زنده پیل\r\nشیر غران گشت موران را ذلیل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپشه‌گان را دستخوش شد زنده پیل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشیر غران گشت موران را، ذلیل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 19,
@@ -202,7 +236,9 @@
       "RhymeLetters": "شت",
       "PlainText": "مجتبی ز آن باده تا سرمست گشت\r\nشد دلش خون و فرود آمد به طشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمجتبی ز آن باده تا سرمست گشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشد دلش خون و فرود آمد به طشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     }
   ],
   "Verses": [
@@ -211,7 +247,7 @@
       "Position": "Paragraph",
       "Text": "در بیان اینکه میکشان ساغر سعادت و سرخوشان بادۀ شقاوت بر مقتضای وقت؛ هر یک در محل خود اظهار مستی و ابراز حق پرستی و خود پرستی نمودند و با آن محک خلوص و قلبیت خود را آزمودند نعم ماقال:",
       "CoupletIndex": 0,
-      "CoupletSummary": "هوش مصنوعی: در اینجا بیان می‌شود که میکشان (نمادهایی از خوشبختی) ساغرهای خوشبختی را به دست می‌گیرند و در عین حال، سرخوشان از نوشیدنی‌های تلخ، هر یک بنا به موقعیت خود، مستی و عشق به حق و خودخواهی را نشان می‌دهند. آن‌ها با این کار، خلوص و تواضع قلبی خود را می‌سنجند."
+      "CoupletSummary": "هوش مصنوعی: این بخش بیان می‌کند که هم نوشندگان جام سعادت و هم سرمستانِ بادهٔ شقاوت، هر یک به اقتضای زمان و در جای خود، مستی نشان دادند و حق‌پرستی یا خودپرستی خود را آشکار کردند. هر کدام با این محک، خلوص یا ناسرهٔ بودن خود را آزمودند. سپس شاعر بیتی از دیگری می‌آورد و می‌گوید: چه خوب گفته است."
     },
     {
       "VOrder": 2,
@@ -219,7 +255,7 @@
       "Text": "مرا حرام که خواند؟ که وقت خوردن من",
       "CoupletIndex": 1,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: چرا کسی مرا ناپاک می‌داند؟ در حالی که وقتی زمان خوردن من می‌رسد، فرزند حلال از نتیجه‌های ناپاک به وجود می‌آید!"
+      "CoupletSummary": "هوش مصنوعی: گویی باده سخن می‌گوید: چه کسی مرا حرام می‌خواند؟ هنگامی که مرا می‌نوشند، پاک‌زاده از ناپاک‌زاده جدا و آشکار می‌شود. یعنی این باده محکی است که گوهر هر کس را نشان می‌دهد."
     },
     {
       "VOrder": 3,
@@ -232,7 +268,8 @@
       "VOrder": 4,
       "Position": "Paragraph",
       "Text": "و در اینجا مرتبتاً اشارتی و مختصر استعارتی میرود:",
-      "CoupletIndex": 2
+      "CoupletIndex": 2,
+      "CoupletSummary": "هوش مصنوعی: در اینجا به ترتیبِ مراتب، اشاره و استعاره‌ای کوتاه آورده می‌شود."
     },
     {
       "VOrder": 5,
@@ -241,7 +278,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 1,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: ابتدا آدمی را به حالت مستی می‌آورد؛ بی‌خود و بی‌محابا در مهمانی بهشت نواختن را آغاز می‌کند."
+      "CoupletSummary": "هوش مصنوعی: نخستین کسی که ساز مستی را نواخت آدم بود؛ او در بزم بهشت، بی‌خودی را آغاز کرد."
     },
     {
       "VOrder": 6,
@@ -258,7 +295,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 1,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: برق ناشی از شورش آن شخص، خانه را سوزاند و شمعی که می‌سوخت، پروانه را نیز سوزاند."
+      "CoupletSummary": "هوش مصنوعی: آذرخشِ نافرمانی، خانهٔ پاکی و برگزیدگی او را سوزاند. او مانند شمع سوخت و مانند پروانه بال‌وپرش هم سوخت."
     },
     {
       "VOrder": 8,
@@ -275,7 +312,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 1,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: نوح به خاطر مستی و شورش در دل خود، با مشکلات و مصیبت‌ها مواجه شد و در این شرایط نجات‌دهنده‌ای مانند کشتی برای او فراهم شد."
+      "CoupletSummary": "هوش مصنوعی: نوح چون همنشین این مستی شد، در طوفان بلا کشتی‌نشین شد."
     },
     {
       "VOrder": 10,
@@ -292,7 +329,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 1,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: ایوب به خاطر مشکلات و بلایایی که بر او نازل شد، دچار مستی و بی‌خبری شد و از آن حالت رنج و گرفتار کرمان شد."
+      "CoupletSummary": "هوش مصنوعی: ایوب از آن جام بلا مست شد و در نتیجه به رنج کرم‌ها گرفتار آمد."
     },
     {
       "VOrder": 12,
@@ -309,7 +346,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 1,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: نگرانی این است که بلایا و مشکلات، آرامش او را در خانۀ صبرش مختل کنند."
+      "CoupletSummary": "هوش مصنوعی: ترس او این بود که بلاها و بیماری‌ها راهی به خانهٔ صبرش بیابند و در آن رخنه کنند."
     },
     {
       "VOrder": 14,
@@ -326,7 +363,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 1,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: وقتی در دل خلیل، آتش شعله‌ور شد، او در آتش سوزان وطن، شعله‌ای به پا کرد."
+      "CoupletSummary": "هوش مصنوعی: چون آن شعلهٔ عشق در ابراهیم خلیل زبانه کشید، او در آتش سوزان جای گرفت."
     },
     {
       "VOrder": 16,
@@ -343,7 +380,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 1,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: به محض اینکه از شادی و سرمستی پا به بیرون گذاشتم، مانند یونس که در دریا بود، مروارید در دل آب به تنگنای دمی که برمی‌کشید، گرد آمد."
+      "CoupletSummary": "هوش مصنوعی: یونس چون از سرمستی گام برداشت، ماهی در یک دم او را فرو بلعید."
     },
     {
       "VOrder": 18,
@@ -360,7 +397,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 1,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: در حالی که آسمان او را از زمین دور می‌کرد، او می‌گفت: «من از ظالمان هستم.»"
+      "CoupletSummary": "هوش مصنوعی: ذکر او، یعنی «من از ستمکاران بودم»، از زمین تا آسمان بالا می‌رفت."
     },
     {
       "VOrder": 20,
@@ -377,7 +414,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 1,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: وقتی یوسف از نشئگی و مستی آگاه شد، چه وضعیتی برایش پیش آمد که دیگر در آغوش پدرش جا نداشت."
+      "CoupletSummary": "هوش مصنوعی: یوسف چون دلش از این مستی آگاه شد، جایش از دامان پدر به ته چاه افتاد."
     },
     {
       "VOrder": 22,
@@ -394,7 +431,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 1,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: تا زمانی که یعقوب به شدت از درد دوری یوسف ناراحت شد، چشمانش از گریه و غم کاملاً نابینا شد."
+      "CoupletSummary": "هوش مصنوعی: سر یعقوب از آن شور پر شد و از غم یوسف هر دو چشمش نابینا شد."
     },
     {
       "VOrder": 24,
@@ -411,7 +448,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 1,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: مست از آن جام درد و رنج شد، تا اینکه موسی سال‌ها در بیابان محنت و دشواری زندگی کرد."
+      "CoupletSummary": "هوش مصنوعی: موسی کلیم چون از آن جام بلا مست شد، سال‌ها در بیابان سرگردانی و رنج ماند."
     },
     {
       "VOrder": 26,
@@ -428,7 +465,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 1,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: عیسی از حالت مستی و سرمستی بیرون آمد و به همین دلیل به مقصد خود رسید و به آنجا دست یافت."
+      "CoupletSummary": "هوش مصنوعی: عیسی از مستی گام پیش نهاد و ناگزیر منزلگاهش بر سرِ دار شد. شاعر میان «قدم بردار» و «بر دار» بازی لفظی کرده است."
     },
     {
       "VOrder": 28,
@@ -445,7 +482,7 @@
       "CoupletIndex": 15,
       "SectionIndex1": 1,
       "SectionIndex2": 15,
-      "CoupletSummary": "هوش مصنوعی: احمد از شراب مست شده و به دور و برش نگاه می‌کند، بلا و خطر از هر سو او را احاطه کرده است."
+      "CoupletSummary": "هوش مصنوعی: چون پیامبر اسلام از آن باده سرگران شد، بلا از هر سو به او روی آورد."
     },
     {
       "VOrder": 30,
@@ -462,7 +499,7 @@
       "CoupletIndex": 16,
       "SectionIndex1": 1,
       "SectionIndex2": 16,
-      "CoupletSummary": "هوش مصنوعی: شور و حال شراب آن شخص با آن لب‌های معصوم و پاک به حدی زیاد بود که در نهایت، مانند سنگی محکم و دندان‌شکن شد."
+      "CoupletSummary": "هوش مصنوعی: شور آن باده در دهان پاک او، سرانجام به سنگی بدل شد که دندانش را شکست."
     },
     {
       "VOrder": 32,
@@ -479,7 +516,7 @@
       "CoupletIndex": 17,
       "SectionIndex1": 1,
       "SectionIndex2": 17,
-      "CoupletSummary": "هوش مصنوعی: مرتضی از نوشیدن آن شراب به شدت مست شد و به همین دلیل، دستش را در آستینش نمایان کرد."
+      "CoupletSummary": "هوش مصنوعی: علی مرتضی چون از آن باده مست شد، ناچار دست در آستین کشید؛ یعنی صبر کرد و دست به شمشیر نبرد."
     },
     {
       "VOrder": 34,
@@ -496,7 +533,7 @@
       "CoupletIndex": 18,
       "SectionIndex1": 1,
       "SectionIndex2": 18,
-      "CoupletSummary": "هوش مصنوعی: پشه‌ها با آمدن یک شیر بزرگ و قوی به شدت ترسیدند و به حالت تسلیم درآمدند. مورچه‌ها نیز در مقابل او به شدت بی‌پناه و ضعیف شدند."
+      "CoupletSummary": "هوش مصنوعی: در نتیجهٔ این صبر، فیلِ زنده بازیچهٔ پشه‌ها شد و شیرِ غرّان در برابر مورچه‌ها خوار گشت. مقصود این است که آن نیرومند، از سرِ شکیبایی، زبونِ دشمنان ناتوان شد."
     },
     {
       "VOrder": 36,
@@ -513,7 +550,7 @@
       "CoupletIndex": 19,
       "SectionIndex1": 1,
       "SectionIndex2": 19,
-      "CoupletSummary": "هوش مصنوعی: مجتبی به خاطر نوشیدن آن باده، به شدت سرمست شد و دلش پر از غم و اندوه گردید و سپس به زمین افتاد."
+      "CoupletSummary": "هوش مصنوعی: امام حسن مجتبی چون از آن باده سرمست شد، دلش خون شد و آن خون در تشت فرو ریخت؛ اشاره به مسموم شدن اوست."
     },
     {
       "VOrder": 38,

@@ -6,7 +6,7 @@
   "FullUrl": "/rahi/tarane/sh11",
   "SourceName": "تبیان",
   "SourceUrlSlug": "tebyan",
-  "PoemSummary": "هوش مصنوعی: در این شعر، شاعر به ساقی اشاره می‌کند و از حالتی پرشور و عشق صحبت می‌کند. او خود را دیوانه‌ای می‌داند که به معشوقش وابسته است. معشوق همچون سرو زیباست و شاعر به مانند لاله‌ای دلش خونین است. شاعر از آتش عشقی صحبت می‌کند که در دلش شعله‌ور است و زیبایی معشوقش، با مویش و کرشمه‌اش، او را در حسرت نگه‌داشته است. او به باغ بهشت و کوی معشوق اشاره می‌کند و آرزو دارد دوباره شبانه در جمع درویشان حضور یابد و از زیبایی معشوق لذت ببرد.",
+  "PoemSummary": "هوش مصنوعی: این ترانه سخن عاشقی است که ساقی را صدا می‌زند و می‌گوید از چشم مست یار، عقل و دین را از دست داده است. او معشوق را به سرو و شمع و صبح امید و خود را به لاله و پروانه تشبیه می‌کند و از زیبایی و بی‌رحمیِ پنهان در سینهٔ آینه‌مانند او می‌نالد. در پایان، رهی آرزو می‌کند یار شبی به جمع درویشان بازگردد تا داد دلِ اسیرش را از گیسوی او بگیرد.",
   "Sections": [
     {
       "Index": 0,
@@ -27,7 +27,8 @@
       "RhymeLetters": "انه",
       "PlainText": "ساقی بیا کز عقل و دین بیگانه ام بیگانه\r\nوز نرگس مستانه ای دیوانه ام دیوانه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eساقی بیا کز عقل و دین بیگانه‌ام بیگانه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز نرگسِ مستانه‌ای دیوانه‌ام دیوانه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +38,8 @@
       "RhymeLetters": "چونلالهامخونیندل",
       "PlainText": "او سرو و من در پای او\r\nچون لاله ام خونین دل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاو سرو و من در پای او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون لاله‌ام خونین دل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +49,8 @@
       "RhymeLetters": "پروانهامپروانه",
       "PlainText": "او شمع و من در عشق\r\nپروانه ام پروانه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاو شمع و من در عشق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپروانه‌ام پروانه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +60,8 @@
       "RhymeLetters": "اتشیبهراتشینرویی",
       "PlainText": "در سینه دارم چو گل\r\nآتشی بهر آتشین رویی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر سینه دارم چو گل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآتشی بهر آتشین‌رویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -67,7 +71,8 @@
       "RhymeLetters": "وانکرشمهازسویی",
       "PlainText": "دل را ز یک سو کشد موی او\r\nو آن کرشمه از سویی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل را ز یک سو کشد موی او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو آن کرشمه از سویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -77,7 +82,8 @@
       "RhymeLetters": "اندارد",
       "PlainText": "برگشته مژگان دارد\r\nگل در گریبان دارد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرگشته مژگان دارد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگل در گریبان دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -87,7 +93,8 @@
       "RhymeLetters": "ینهاش",
       "PlainText": "با آن سینه چون آیینه اش\r\nباشد نهان سنگ سیه در سینه اش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا آن سینه چون آیینه‌اش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباشد نهان سنگ سیه در سینه‌اش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -97,7 +104,8 @@
       "RhymeLetters": "ایسرفدایکویش",
       "PlainText": "باغ بهشتم کوی او\r\nای سر فدای کویش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباغ بهشتم کوی او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای سر فدای کویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 10,
@@ -107,7 +115,8 @@
       "RhymeLetters": "ایجانفدایرویش",
       "PlainText": "صبح امیدم روی او\r\nای جان فدای رویش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصبح امیدم روی او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای جان فدای رویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 11,
@@ -117,7 +126,8 @@
       "RhymeLetters": "تادادخودگیردرهیازحلقهگیسویش",
       "PlainText": "خواهم که باز آید شبی در حلقه درویشان\r\nتا داد خود گیرد رهی از حلقه گیسویش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخواهم که باز آید شبی در حلقهٔ درویشان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا داد خود گیرد رهی از حلقهٔ گیسویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -128,7 +138,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ای ساقی، بیا که من از عقل و دین دور شده‌ام و بی‌خبر از آن‌ها هستم. نگاه نازنین تو مثل نرگس، مرا به دیوانگی کشانده است."
+      "CoupletSummary": "هوش مصنوعی: ای ساقی بیا که من از عقل و دین به‌کلی دور و بیگانه شده‌ام و از چشمِ مستِ زیبارویی سراسر دیوانه گشته‌ام."
     },
     {
       "VOrder": 2,
@@ -145,7 +155,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: من مانند لاله‌ای در پای او هستم و دل‌سختی و غم را در خود دارم، در حالی که او مانند سرو زیبایی است."
+      "CoupletSummary": "هوش مصنوعی: معشوق مانند سرو بلندقامت است و من در پای او مانند لاله، دلی خونین و داغ‌دار دارم."
     },
     {
       "VOrder": 4,
@@ -162,7 +172,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: او همچون شمعی است که نور می‌دهد و من در عشق او همانند پروانه‌ای هستم که به دور او می‌چرخم."
+      "CoupletSummary": "هوش مصنوعی: او مانند شمع است و من در عشق او پروانه‌ای هستم که گرد او می‌گردم و می‌سوزم."
     },
     {
       "VOrder": 6,
@@ -179,7 +189,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: در دل من همچون گلی، آتش سوزانی وجود دارد که به خاطر زیبایی و جذابیت شخصی خاص است."
+      "CoupletSummary": "هوش مصنوعی: مانند گل که درونش سرخ و آتشین است، من هم در سینه‌ام آتشی از عشقِ یارِ آتشین‌چهره دارم."
     },
     {
       "VOrder": 8,
@@ -196,7 +206,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: دل تحت تأثیر جذابیت و زیبایی او قرار می‌گیرد، در حالی که ناز و کرشمه‌اش از سمت دیگر، احساسات را به سمت خود می‌کشاند."
+      "CoupletSummary": "هوش مصنوعی: از یک طرف گیسوی او دلم را به سوی خود می‌کشد و از طرف دیگر ناز و کرشمه‌اش مرا می‌رباید."
     },
     {
       "VOrder": 10,
@@ -213,7 +223,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: چشم‌های زیبا و گیسوان برعکس همدیگر، مانند گل در زندگی شخصی خود، ظرافت و زیبایی خاصی دارند."
+      "CoupletSummary": "هوش مصنوعی: مژگانی برگشته و خمیده دارد و گویی گلی در گریبان دارد، یعنی سینه و گریبانش مانند گل لطیف و زیباست."
     },
     {
       "VOrder": 12,
@@ -230,7 +240,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: اگر سینه‌اش همچون آیینه باشد، درون آن سنگ سیاه پنهان است."
+      "CoupletSummary": "هوش مصنوعی: با آنکه سینه‌اش مانند آینه صاف و روشن است، در درون آن دلی سخت و سنگ‌مانند پنهان کرده است؛ یعنی زیبا اما بی‌رحم است."
     },
     {
       "VOrder": 14,
@@ -247,7 +257,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: باغ بهشت کجاست؟ ای جانم فدای کوی او!"
+      "CoupletSummary": "هوش مصنوعی: کوی معشوق برای من مانند باغ بهشت است و آرزو دارم سرم فدای کوی او شود."
     },
     {
       "VOrder": 16,
@@ -264,7 +274,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: صبح امید من چهره اوست، ای جانم فدای چهره‌اش."
+      "CoupletSummary": "هوش مصنوعی: روی او برای من مانند صبحِ امید است و جانم فدای روی او باد."
     },
     {
       "VOrder": 18,
@@ -281,7 +291,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: می‌خواهم شبی بازگردد و در جمع درویشان حاضر شود تا این‌که از حلقهٔ گیسویش، نشانه‌ای از خود به دست آورد."
+      "CoupletSummary": "هوش مصنوعی: آرزو دارم که شبی دوباره به جمع درویشان و عاشقان بیاید تا رهی (خود شاعر) انتقام و حق خود را از حلقه‌های گیسوی او بگیرد که دلش را اسیر کرده است."
     },
     {
       "VOrder": 20,

@@ -1,0 +1,41 @@
+{
+  "Id": 154699,
+  "CatId": 3508,
+  "Title": "شمارهٔ  ۱۲",
+  "FullTitle": "افضل‌الدین کرمانی » اشعار نویافته » شمارهٔ  ۱۲",
+  "FullUrl": "/afzal/no/sh12",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت بیان انتظار و اشتیاق عاشق یا دوستی دورافتاده برای دیدار محبوب است. گوینده می‌گوید شب و روز چشم به راه و گوش به در دارد تا مگر خبر آمدن او برسد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ت",
+      "PlainText": "روز و شب ز آرزوی دیدارت\r\nچشم و گوشم به سوی راه و در است",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروز و شب ز آرزوی دیدارت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچشم و گوشم به سوی راه و در است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Generic",
+      "CoupletsCount": 1,
+      "MetreId": 9
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "روز و شب ز آرزوی دیدارت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از شدت اشتیاق به دیدن تو، شب و روز چشمم به راه دوخته است تا آمدنت را ببیند و گوشم به در است تا صدای رسیدنت را بشنود."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "چشم و گوشم به سوی راه و در است",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    }
+  ]
+}

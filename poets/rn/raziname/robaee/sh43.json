@@ -1,0 +1,56 @@
+{
+  "Id": 155172,
+  "CatId": 3534,
+  "Title": "شماره ۴۳",
+  "FullTitle": "رضی‌الدین نیشابوری » رضی نامه (اشعار نویافته) » رباعیات » شماره ۴۳",
+  "FullUrl": "/rn/raziname/robaee/sh43",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی گناه گرفتار شدن به عشق را میان چشم و دل تقسیم می‌کند: چشم چهرهٔ معشوق را دید و دل مهر او را برگزید. سپس می‌گوید هر دو سزای خود را دیدند؛ دل خون شد و چشم اشک گشت و هر دو چکیدند. نکتهٔ پایانی آن است که خون‌شدن دل و اشک‌ریختن چشم، تاوان همان گناه عاشق‌شدن است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ید",
+      "PlainText": "گر جرم ز دیده بود که روی تو بدید\r\nیا جرم دل آن بود که مهر تو گزید\r\nاین خون شد و آن آب شد و هر دو چکید\r\nهر یک به خدا جنایت خویش کشید",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر جرم ز دیده بود که روی تو بدید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا جرم دل آن بود که مهر تو گزید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین خون شد و آن آب شد و هر دو چکید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر یک به خدا جنایت خویش کشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گر جرم ز دیده بود که روی تو بدید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر گناه از چشم بود که روی تو را دید، یا گناه دل این بود که عشق تو را برگزید (هر دو در این عشق مقصر شمرده می‌شوند)."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "یا جرم دل آن بود که مهر تو گزید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "این خون شد و آن آب شد و هر دو چکید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دل از غم به خون بدل شد و چشم به اشک، و هر دو قطره‌قطره فرو ریختند؛ به خدا سوگند که هر کدام کیفر گناه خود را دید و تاوانش را پرداخت."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "هر یک به خدا جنایت خویش کشید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

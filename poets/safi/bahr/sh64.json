@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh64",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این ابیات گفته شده که اعمال نیک پاداش‌هایی دارد که به انسان داده می‌شود. اگر نفس انسان شایسته باشد، از نعمت‌ها و لذت‌های زندگی بهره‌مند خواهد شد. به همین دلیل این حالت را \u0022جنت نفس\u0022 می‌نامند، که به معنای بهشت درونی و پر از لذت و نعمت است.",
+  "PoemSummary": "هوش مصنوعی: این بخش از بحرالحقایق، که اصطلاحات صوفیانه را به نظم شرح می‌دهد، اصطلاح «جنة‌الافعال» را تعریف می‌کند. به گفتهٔ شاعر، این بهشت پاداش کارهای نیک است و خوراک و نوشیدنی و نعمت‌های حسی دارد. چون این لذت‌ها با نفس سازگار است، آن را «بهشت نفس» نیز می‌نامند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "شنو از جنه  الافعال واضح\r\nکه پاداش است بر اعمال صالح\r\nخود آن مر نفس ار باشد مناسب\r\nکه هست او را مطاعم هم مشارب\r\nاز آن خوانند او را جنت نفس\r\nکه باشد پر زنوش و نعمت نفس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشنو از جنه‌‌الافعال واضح\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه پاداش است بر اعمال صالح\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخود آن مر نفس ار باشد مناسب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه هست او را مطاعم هم مشارب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز آن خوانند او را جنّت نفس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه باشد پر زنوش و نعمت نفس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ح",
       "PlainText": "شنو از جنه  الافعال واضح\r\nکه پاداش است بر اعمال صالح",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشنو از جنه‌‌الافعال واضح\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه پاداش است بر اعمال صالح\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ب",
       "PlainText": "خود آن مر نفس ار باشد مناسب\r\nکه هست او را مطاعم هم مشارب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخود آن مر نفس ار باشد مناسب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه هست او را مطاعم هم مشارب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "تنفس",
       "PlainText": "از آن خوانند او را جنت نفس\r\nکه باشد پر زنوش و نعمت نفس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز آن خوانند او را جنّت نفس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه باشد پر زنوش و نعمت نفس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -58,7 +65,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: گوش فرا بده به سخنان واضح در مورد جن و کارهای انجام شده، که پاداشی در برابر اعمال خوب وجود دارد."
+      "CoupletSummary": "هوش مصنوعی: اکنون معنای روشن «بهشت افعال» را بشنو: این بهشت پاداشی است که در برابر کارهای نیک و شایسته داده می‌شود."
     },
     {
       "VOrder": 2,
@@ -75,7 +82,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: اگر نفس خود انسان با روح و ماهیت او هماهنگ باشد، برای او نیز غذاهای مناسب و نوشیدنی‌های شایسته‌ای فراهم است."
+      "CoupletSummary": "هوش مصنوعی: این بهشت با نفس آدمی سازگار است، زیرا در آن خوردنی‌ها و نوشیدنی‌ها هست. پس بهشتی صوری و حسی است که لذت‌هایش به خواسته‌های نفس پاسخ می‌دهد."
     },
     {
       "VOrder": 4,
@@ -92,7 +99,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: او را به بهشت نفس می‌خوانند؛ چون درون او مملو از لذت‌ها و نعمت‌هایی است که زندگی‌اش را شیرین می‌سازد."
+      "CoupletSummary": "هوش مصنوعی: به همین سبب آن را «بهشت نفس» می‌نامند، چون پر از شیرینی‌ها، لذت‌ها و نعمت‌هایی است که نفس از آن‌ها بهره می‌برد."
     },
     {
       "VOrder": 6,

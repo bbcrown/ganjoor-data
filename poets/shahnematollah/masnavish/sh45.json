@@ -6,7 +6,7 @@
   "FullUrl": "/shahnematollah/masnavish/sh45",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: این قطعه که به عشق مجنون و لیلی اشاره دارد، بیانگر زیبایی و عمق احساسات عاشقانه است. شاعر از شنیدن سخنان عاشقان دعوت می‌کند و تأکید می‌کند که باید از خدا و عشق واقعی بهره بگیریم. همچنین با استفاده از تصاویری از طبیعت مانند حباب و دریا، عشق را به آب و گل تشبیه می‌کند و از شنونده می‌خواهد تا به زیبایی‌های این عشق پی ببرد. در پایان، شاعر خود را به جستجوی یاری از اهل ذوق معرفی می‌کند تا بتواند سخنانی زیبا و دلنشین بگوید.",
+  "PoemSummary": "هوش مصنوعی: شاعر از داستان مشهور لیلی و مجنون فراتر می‌رود و خواننده را به شنیدن سخن عاشقان حقیقی فرامی‌خواند که در اصل سخن خداست. با تمثیل حباب و دریا و گل و گلاب نشان می‌دهد که حقیقت یگانه در صورت‌های گوناگون پنهان است و باید آن را بازجست. در پایان، همدمی از اهل ذوق می‌طلبد که این سخن را دریابد.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "عشق مجنون و خوبی لیلی\r\nگفته اند و شنیده ای خیلی\r\nسخن عاشقان بیا بشنو\r\nشنو از من تو از خدا بشنو\r\nخوش حبابی روان شده در جو\r\nعین دریا بجو و از ما جو\r\nآب در برگ گل شده پنهان\r\nگل بگیر و گلاب زو بستان\r\nسخنی خوش به ذوق می گویم\r\nیاری از اهل ذوق می جویم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق مجنون و خوبی لیلی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفته اند و شنیده ای خیلی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسخن عاشقان بیا بشنو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشنو از من تو از خدا بشنو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخوش حبابی روان شده در جو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعین دریا بجو و از ما جو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآب در برگ گل شده پنهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگل بگیر و گلاب زو بستان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسخنی خوش به ذوق می گویم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیاری از اهل ذوق می جویم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "یلی",
       "PlainText": "عشق مجنون و خوبی لیلی\r\nگفته اند و شنیده ای خیلی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق مجنون و خوبی لیلی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفته اند و شنیده ای خیلی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ابشنو",
       "PlainText": "سخن عاشقان بیا بشنو\r\nشنو از من تو از خدا بشنو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسخن عاشقان بیا بشنو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشنو از من تو از خدا بشنو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "جو",
       "PlainText": "خوش حبابی روان شده در جو\r\nعین دریا بجو و از ما جو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخوش حبابی روان شده در جو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعین دریا بجو و از ما جو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ان",
       "PlainText": "آب در برگ گل شده پنهان\r\nگل بگیر و گلاب زو بستان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآب در برگ گل شده پنهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگل بگیر و گلاب زو بستان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ویم",
       "PlainText": "سخنی خوش به ذوق می گویم\r\nیاری از اهل ذوق می جویم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسخنی خوش به ذوق می گویم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیاری از اهل ذوق می جویم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: عشق مجنون به لیلی و زیبایی‌های او بسیار معروف و شنیده شده است."
+      "CoupletSummary": "هوش مصنوعی: داستان عشق مجنون و زیبایی لیلی را بسیار گفته‌اند و تو هم بسیار شنیده‌ای."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: گفتار و داستان‌های عاشقان را بشنو و از من یاد بگیر، تو نیز از خداوند بیاموز."
+      "CoupletSummary": "هوش مصنوعی: بیا سخن عاشقان حقیقی را بشنو؛ آن را از من بشنو، ولی در حقیقت از خدا بشنو، زیرا گویندهٔ واقعی اوست."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: حبابی که به آرامی در جریان آب دریا حرکت می‌کند، نشانه‌ای است از زندگی و جنبش. تو هم مانند آن حباب، در مسیر خودت پیش برو و از ما نیز چیزی بخواه و یاد بگیر."
+      "CoupletSummary": "هوش مصنوعی: حبابی خوش در جوی روان است؛ در آن حباب، خودِ دریا را جست‌وجو کن و این حقیقت را از ما بپرس. یعنی هر موجودی حبابی است که حقیقتش دریای هستی است."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: آب در برگ گل پنهان شده است؛ گل را در دست بگیر و گلاب از آن بگیر."
+      "CoupletSummary": "هوش مصنوعی: آب در برگ گل پنهان شده است؛ گل را بگیر و از آن گلاب بگیر. یعنی حقیقت در صورت‌ها پنهان است و باید آن را از دل صورت بیرون کشید."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: من سخنانی دلنشین و شیرین می‌زنم و برای این کار به یاری افرادی با سلیقه و با ذوق نیاز دارم."
+      "CoupletSummary": "هوش مصنوعی: من سخنی خوش و از سرِ ذوق می‌گویم و همدمی از اهل ذوق می‌جویم که آن را دریابد."
     },
     {
       "VOrder": 10,

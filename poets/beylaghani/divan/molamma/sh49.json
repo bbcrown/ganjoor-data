@@ -6,7 +6,7 @@
   "FullUrl": "/beylaghani/divan/molamma/sh49",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این شعر، شاعر از جلال الدین نلت، یکی از شخصیت‌های بزرگ تاریخ، یاد می‌کند و به او اشاره دارد که زمان به او کمک کرده و دستاوردهایی داشته است. شاعر از خداوند درخواست می‌کند که نوشینی و خوشی را برای او طلب کند و به او نوید می‌دهد که روزهای زندگی‌اش با افتخار و مقام همراه خواهد بود. همچنین به او می‌گوید که مانند سکندر، باید زندگی‌ای جاودانه و ماندگار داشته باشد.",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ ملمع، به عربی و فارسی، مدحی کوتاه برای ممدوحی به نام جلال‌الدین است. شاعر رسیدن او به آرزوها و یاری روزگار را بیان می‌کند، او را به نوشیدن شراب در سایهٔ اقبال فرا می‌خواند و از چیرگی‌اش بر دشمنان می‌گوید. در پایان با سنجیدن ملک او با اسکندر، برایش عمری جاودانه مانند خضر آرزو می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "جلال الدین نلت مدی الامانی\r\nو ساعدک الزمان بلا توانی\r\nخداوندا می نوشین طلب کن\r\nکه در اقبال صد نوشین روانی\r\nلقد نالت بک الایام فخرا\r\nو طال علی عداک ید الزمان\r\nسکندر ملکتا عمرت چنان باد\r\nکه همچون خضر مانی جاودانی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجلال الدین! نلت مدی الامانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو ساعدک الزمان بلا توانی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخداوندا! می نوشین طلب کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در اقبال صد نوشین روانی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلقد نالت بک الایام فخرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو طال علی عداک ید الزمان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسکندر ملکتا عمرت چنان باد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه همچون خضر مانی جاودانی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "انی",
       "PlainText": "جلال الدین نلت مدی الامانی\r\nو ساعدک الزمان بلا توانی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجلال الدین! نلت مدی الامانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو ساعدک الزمان بلا توانی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ی",
       "PlainText": "خداوندا می نوشین طلب کن\r\nکه در اقبال صد نوشین روانی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخداوندا! می نوشین طلب کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در اقبال صد نوشین روانی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ن",
       "PlainText": "لقد نالت بک الایام فخرا\r\nو طال علی عداک ید الزمان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلقد نالت بک الایام فخرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو طال علی عداک ید الزمان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "ی",
       "PlainText": "سکندر ملکتا عمرت چنان باد\r\nکه همچون خضر مانی جاودانی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسکندر ملکتا عمرت چنان باد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه همچون خضر مانی جاودانی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ای جلال الدین! تو در خواسته‌هایت به موفقیت رسیده‌ای و زمان نیز به تو کمک کرده است بدون آن که تلاشی از جانب تو باشد."
+      "CoupletSummary": "هوش مصنوعی: ای جلال‌الدین! به نهایت آرزوهایت رسیدی و روزگار بی‌درنگ و سستی یاری‌ات کرد."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: پروردگارا! خواهان شرابی خوشمزه باش که در خوش شانسی هزاران روح شاداب و خوشحال است."
+      "CoupletSummary": "هوش مصنوعی: ای خداوندگار، شراب گوارا بخواه، زیرا تو در بخت و دولت به صد انوشیروان می‌مانی. «نوشین روان» با «انوشیروان» ایهام دارد و هم به معنای جان شاد و خوش است."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: روزگار به تو افتخاری بزرگ بخشیده و زمان همچنان بر دشمنانت قدرت و تسلط دارد."
+      "CoupletSummary": "هوش مصنوعی: روزگار به وجود تو افتخار یافت و دست زمانه بر دشمنانت چیره و دراز شد."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: سکندر، عمر تو طوری باد که همچون خضر، همیشه و جاودانه باقی بمانی."
+      "CoupletSummary": "هوش مصنوعی: ای که پادشاهی‌ات مانند اسکندر است، عمرت چنان دراز باد که مانند خضر جاودانه بمانی."
     },
     {
       "VOrder": 8,

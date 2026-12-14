@@ -1,0 +1,56 @@
+{
+  "Id": 154046,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۲۳ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۲۳ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh423",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی دربارهٔ رنج دوری از معشوق و غربت از وطن است. شاعر می‌گوید داغ‌های کهنه و نو این جدایی چنان بر تنش انباشته شده که جامه به زخم‌ها چسبیده است. در پایان، درآوردن لباس را به بیرون آمدن مار از پوستش تشبیه می‌کند تا سختی و دردناکی این حال را نشان دهد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ار",
+      "PlainText": "از بس بجهان ز فرقت یار و دیار\r\nداغ نو و کهنه بر تنم گشته قطار\r\nاز جامه برون آمدنم دشوار است\r\nزآن گونه که از پوست برون آید مار",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز بس بجهان ز فرقت یار و دیار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eداغ نو و کهنه بر تنم گشته قطار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز جامه برون آمدنم دشوار است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآن گونه که از پوست برون آید مار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "از بس بجهان ز فرقت یار و دیار",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در این جهان، از دوری یار و دوری از وطن، آن‌قدر داغ‌های تازه و کهنه پشت سر هم بر تنم نشسته که ردیف شده‌اند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "داغ نو و کهنه بر تنم گشته قطار",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "از جامه برون آمدنم دشوار است",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: به همین سبب بیرون آوردن جامه از تنم دشوار و دردناک است؛ زخم‌ها به لباس چسبیده‌اند و درآوردنش مانند پوست‌اندازی مار است که با سختی از پوست خود بیرون می‌آید."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "زآن گونه که از پوست برون آید مار",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

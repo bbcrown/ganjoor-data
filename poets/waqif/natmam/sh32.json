@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/natmam/sh32",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این غزل ناتمام سه بیت دارد. عاشق سرگردانی خود را با این عذر توجیه می‌کند که در پی آرامِ ازدست‌رفته‌اش است. سپس نیاز پرورده‌اش را به امید پذیرش به معشوق عرضه می‌کند و در پایان می‌گوید زیبایی چهرهٔ یار چنان است که خورشید از شرم آن پشت ابر پنهان می‌شود.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "توان داشت معذور در گردشم\r\nکه می جویم آرام گم کرده را\r\nکنم عرض گر افتد او را قبول\r\nنیاز به صد ناز پرورده را\r\nبه رخ پرده پوشد ز ابر آفتاب\r\nتو برداری از رخ اگر پرده را",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتوان داشت معذور در گردشم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه می‌جویم آرامِ گم‌کرده را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکنم عرض گر افتد او را قبول\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیازِ به صد ناز پرورده را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه رخ پرده پوشد ز ابر آفتاب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو برداری از رخ اگر پرده را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 23
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "توان داشت معذور در گردشم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر پیوسته سرگردانم و از جایی به جایی می‌روم، می‌توان مرا معذور داشت؛ زیرا آرام و قراری را که از دست داده‌ام جست‌وجو می‌کنم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "کنم عرض گر افتد او را قبول",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نیاز و عشقی را که با صد ناز و مراقبت در دل پرورده‌ام به محبوب پیشکش می‌کنم، به این امید که آن را بپذیرد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "به رخ پرده پوشد ز ابر آفتاب",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر تو پرده از چهره برداری، خورشید از شرم زیبایی تو چهره‌اش را با پرده‌ای از ابر می‌پوشاند."
     },
     {
       "VOrder": 6,

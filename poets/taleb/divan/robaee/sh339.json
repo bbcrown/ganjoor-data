@@ -1,0 +1,56 @@
+{
+  "Id": 153962,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۳۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۳۹",
+  "FullUrl": "/taleb/divan/robaee/sh339",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش شمشیر ممدوح است. شاعر شمشیر را به افعیِ زمردگون و شعلهٔ برخاسته از آتش جنگ تشبیه می‌کند. سپس با اغراق می‌گوید ضربهٔ آن سرِ آسمان و کمرِ کوه را چنان بریده که فقط به رگی یا مویی بر جای مانده‌اند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ند",
+      "PlainText": "ای تیغ تو افعی زمرد ماتند\r\nاز آتش رزم شعله گشته بلند\r\nهم زدسر گردون برکی پا بر جای\r\nهم زد کمر کوه بمویی دربند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای تیغ تو افعی زمرد ماتند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز آتش رزم شعلهٔ گشته بلند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهم زدسر گردون برکی پا بر جای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهم زد کمر کوه بموئی دربند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای تیغ تو افعی زمرد ماتند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای ممدوح، شمشیر تو به افعیِ سبزرنگی مانند زمرد می‌ماند. این شمشیر شعله‌ای است که از آتش جنگ زبانه کشیده و بالا رفته است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "از آتش رزم شعلهٔ گشته بلند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "هم زدسر گردون برکی پا بر جای",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شمشیرت هم بر سرِ آسمان فرود آمد، چنان که سرش تنها با رگی بر جای مانده است؛ و هم بر کمر کوه زد، چنان که کوه تنها با مویی به هم بند مانده است. مقصود، تیزی و نیروی شگفت این شمشیر است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "هم زد کمر کوه بموئی دربند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

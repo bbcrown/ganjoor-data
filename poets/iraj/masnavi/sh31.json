@@ -6,7 +6,7 @@
   "FullUrl": "/iraj/masnavi/sh31",
   "SourceName": "همراهان گنجور",
   "SourceUrlSlug": "hamrahan",
-  "PoemSummary": "هوش مصنوعی: در این شعر، شاعر با زبانی طنزآمیز به جوانی مفرنگی اشاره می‌کند که مانند خرچنگ در حال خم و چم است. شاعر از او می‌پرسد که چرا سبیلش را به این شکل بریده است. جوان پاسخ می‌دهد که سبیلش روزی به سرقت رفته و چون دزد را دیده، تصمیم گرفته که دم و گوش او را برش دارد. این گفت‌وگو به نوعی انتقاد از رفتار و ظواهر افراد دارد.",
+  "PoemSummary": "هوش مصنوعی: شاعر از جوانی فرنگی‌مآب می‌پرسد که چرا سبیلش را این‌گونه کوتاه و تراشیده است. جوان با شوخی‌ای زشت و هجوآمیز پاسخ می‌دهد که سبیلش دزدی کرده و او مانند کیفر دزدان دم و گوشش را بریده است. این قطعه با زبانی رکیک، تقلید ظاهری و سطحی جوانان از مد فرنگی را به ریشخند می‌گیرد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "گفتم به جوانکی مفرنگ\r\nکای در خم و چم بسان خرچنگ\r\nبرگو ز سبیل خود چه دیدی\r\nکاین سان دم و گوش او بریدی\r\nگفتا که سبیل بنده روزی\r\nدزدیده ز کون غیر گوزی\r\nچون دزدی او به چشم دیدم\r\nزان رو دم و گوش او بریدم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفتم به جوانکی مُفَرَّنگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکای در خم و چم بسان خرچنگ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرگو ز سبیل خود چه دیدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکاین سان دُم و گوش او بریدی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفتا که سبیل بنده روزی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدزدیده ز کون غیر گوزی!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون دزدی او به چشم دیدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزان رو دُم و گوش او بریدم!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 13
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "نگ",
       "PlainText": "گفتم به جوانکی مفرنگ\r\nکای در خم و چم بسان خرچنگ",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفتم به جوانکی مُفَرَّنگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکای در خم و چم بسان خرچنگ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "یدی",
       "PlainText": "برگو ز سبیل خود چه دیدی\r\nکاین سان دم و گوش او بریدی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرگو ز سبیل خود چه دیدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکاین سان دُم و گوش او بریدی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "وزی",
       "PlainText": "گفتا که سبیل بنده روزی\r\nدزدیده ز کون غیر گوزی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفتا که سبیل بنده روزی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدزدیده ز کون غیر گوزی!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "یدم",
       "PlainText": "چون دزدی او به چشم دیدم\r\nزان رو دم و گوش او بریدم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون دزدی او به چشم دیدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزان رو دُم و گوش او بریدم!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: به یک جوان که همچون خرچنگ در پیچ و خم زندگی گرفتار شده است، گفتم که باید بیشتر توجه کند و هوشیار باشد."
+      "CoupletSummary": "هوش مصنوعی: به جوانی فرنگی‌مآب و خودنما گفتم: ای کسی که مانند خرچنگ پر از پیچ و تاب و ادا و اطواری."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: به من بگو از سیبیل خود چه چیزی دیدی که این‌گونه دم گوش او را بریدی؟"
+      "CoupletSummary": "هوش مصنوعی: بگو از سبیلت چه خطایی دیدی که این‌گونه دو سرش را کوتاه کردی و آن را بریدی. «دم و گوش بریدن» کیفری بود که قدیم برای دزدان اجرا می‌کردند، و اشاره به سبیل کوتاه و تراشیدهٔ فرنگی است."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: او گفت: سبیل من روزی به طور ناگهانی و غافلگیرکننده‌ای از بین رفته است."
+      "CoupletSummary": "هوش مصنوعی: جوان در پاسخ گفت: سبیل من روزی از نشیمنگاه کس دیگری بادی را دزدید. این جواب تمسخرآمیز اشاره دارد به اینکه چنین جوانانی به کار ناپسند با دیگران آلوده‌اند."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: زمانی که دزد را دیدم، به همین دلیل دم و گوشش را بریدم!"
+      "CoupletSummary": "هوش مصنوعی: چون دزدی او را با چشم خود دیدم، به همین سبب مانند کیفر دزدان دم و گوشش را بریدم و سبیلم را کوتاه کردم."
     },
     {
       "VOrder": 8,

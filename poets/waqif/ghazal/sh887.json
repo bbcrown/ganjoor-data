@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghazal/sh887",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این غزل با ردیف «همراه» دربارهٔ تنهایی عاشق و ناپایداری همراهان است. شاعر می‌گوید خدا برای او بس است، حتی دلِ مدعیِ رفاقت هم با او نیامد، به سایهٔ معشوق رشک می‌برد و غبارش نیز به کوی یار راه نمی‌یابد. تنها همراه وفادار غم عشق است که تا گور هم با او می‌آید. در پایان، واقف را که رهسپار سفر عشق است با دعا بدرقه می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "گو نباشد کسی به ما همراه\r\nبس بود بنده را خدا همراه\r\nدل که می زد دم از رفاقت ما\r\nیک قدم هم نشد به ما همراه\r\nمی کشد رشک سایه بر خاکم\r\nکه به او می رود چرا همراه\r\nجز دل من که رفت در قدمش\r\nکس نرفتست با بلا همراه\r\nگرد من ره نیافت در کویش\r\nبارها رفت با صبا همراه\r\nشد انیس لحد پس از مرگم\r\nغم عشق است تا کجا همراه\r\nسفر عشق می کنی واقف\r\nباش تا سازمت دعا همراه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگو نباشد کسی به ما همراه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبس بود بنده را خدا همراه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل که می‌زد دم از رفاقت ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک قدم هم نشد به ما همراه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌کشد رشک سایه بر خاکم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه به او می‌رود چرا همراه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجز دل من که رفت در قدمش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکس نرفتست با بلا همراه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرد من ره نیافت در کویش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبارها رفت با صبا همراه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشد انیس لحد پس از مرگم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغم عشق است تا کجا همراه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسفر عشق می‌کنی واقف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباش تا سازمت دعا همراه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "گو نباشد کسی به ما همراه",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر هیچ‌کس با ما همراه نباشد باکی نیست؛ برای بنده همین بس که خدا همراه اوست."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "دل که می‌زد دم از رفاقت ما",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلی که ادعای رفاقت و یاری با ما داشت، حتی یک قدم هم با ما همراهی نکرد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "می‌کشد رشک سایه بر خاکم",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: حسادت به سایه مرا از پا درمی‌آورد و به خاک می‌افکند؛ چرا سایه همیشه همراه معشوق می‌رود و من نمی‌توانم؟"
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "جز دل من که رفت در قدمش",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: جز دل من که به دنبال معشوق رفت و در پای او افتاد، هیچ‌کس با آن بلا (معشوقِ بلاانگیز یا رنج عشق) همراه نشده است."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "گرد من ره نیافت در کویش",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: غبار وجود من بارها همراه باد صبا روان شد، اما باز هم به کوی معشوق راه نیافت."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "شد انیس لحد پس از مرگم",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: غم عشق پس از مرگم هم‌نشین من در گور شد؛ ببین این غم تا کجا با آدمی همراه است."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "سفر عشق می‌کنی واقف",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای واقف، تو به سفر عشق می‌روی؛ اندکی صبر کن تا دعا را بدرقه و همراه راهت کنم."
     },
     {
       "VOrder": 14,

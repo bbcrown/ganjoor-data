@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh194",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این بیت‌ها، عارف به اهمیت شناخت و مفهوم واقعی \u0022تعرف\u0022 اشاره می‌کند. او می‌گوید که اگر شناخت از روی نفاق و تزویر باشد، ممکن است فرد را به جایی نرساند. اما اگر شناخت از روی ایمان و اعتقاد باشد، می‌تواند به تحقق آرزوها و مرادها کمک کند. همچنین عارف به وجود انواع مختلفی از شناخت اشاره می‌کند و معتقد است که هر نوع از آن ویژگی‌های خاص خود را دارد که باید از آن‌ها با الهام آگاهی یافت.",
+  "PoemSummary": "هوش مصنوعی: این بخش از بحرالحقایق پس از بحث دربارهٔ عارف، به «تعرّف» می‌پردازد؛ یعنی حالِ کسانی که در پیِ معرفت‌اند یا خود را اهلِ معرفت می‌نمایانند. شاعر می‌گوید تعرّف اگر از ریا پاک و بر پایهٔ اعتقادِ راستین باشد، می‌تواند سالک را به مقصود برساند. سپس وعده می‌دهد که گونه‌های تعرّف را یکایک، به الهام، شرح دهد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "پس از تحقیق عارف کن توقف\r\nیکی در حال ارباب تعرف\r\nتعرف هم اگر نوبد ریایی\r\nرساند مرد را شاید بجایی\r\nتعرف گر که باشد ز اعتقادی\r\nاز او حاصل توان کردن مرادی\r\nدگر باشد تعرفها باقسام\r\nز هر یک گویمت رمزی به الهام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپس از تحقیق عارف کن توقف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیکی در حال ارباب تعرف\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتعرف هم اگر نوبد ریائی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرساند مرد را شاید بجائی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتعرف گر که باشد ز اعتقادی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز او حاصل توان کردن مرادی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگر باشد تعرفها باقسام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز هر یک گویمت رمزی به الهام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ف",
       "PlainText": "پس از تحقیق عارف کن توقف\r\nیکی در حال ارباب تعرف",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپس از تحقیق عارف کن توقف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیکی در حال ارباب تعرف\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ایی",
       "PlainText": "تعرف هم اگر نوبد ریایی\r\nرساند مرد را شاید بجایی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتعرف هم اگر نوبد ریائی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرساند مرد را شاید بجائی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ادی",
       "PlainText": "تعرف گر که باشد ز اعتقادی\r\nاز او حاصل توان کردن مرادی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتعرف گر که باشد ز اعتقادی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز او حاصل توان کردن مرادی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "ام",
       "PlainText": "دگر باشد تعرفها باقسام\r\nز هر یک گویمت رمزی به الهام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگر باشد تعرفها باقسام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز هر یک گویمت رمزی به الهام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: پس از بررسی و تحقیق، عارف باید یک لحظه در مقام و وضعیت معصومان و بزرگان روحانی متوقف شود."
+      "CoupletSummary": "هوش مصنوعی: پس از آنکه حقیقتِ حالِ عارف را شناختی، اندکی هم بر حالِ اهلِ تعرّف درنگ و تأمل کن؛ یعنی کسانی که خود را به معرفت می‌شناسانند و در پیِ عارف شدن‌اند."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: اگر انسان از ریا دوری کند و نیت پاکی داشته باشد، ممکن است به درجات والایی دست پیدا کند."
+      "CoupletSummary": "هوش مصنوعی: اگر تعرّف (کوشش برای کسبِ معرفت یا نمایاندنِ آن) از روی ریا نباشد، ممکن است انسان را به مقام و مرتبه‌ای برساند."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اگر بدانیم که اعتقادات چه تأثیری دارند، می‌توانیم به خواسته‌ها و آرزوهای خود برسیم."
+      "CoupletSummary": "هوش مصنوعی: اگر تعرّف از روی اعتقاد و باورِ راستین باشد، می‌توان از آن به مقصود رسید و بهره گرفت."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: دیگر شناخت این موضوع با انواع مختلفی است که من هر یک را به شکل رمز و الهام برایت بیان می‌کنم."
+      "CoupletSummary": "هوش مصنوعی: افزون بر این، تعرّف گونه‌های گوناگونی دارد و من دربارهٔ هر یک، به یاریِ الهام، نکته‌ای پوشیده برایت بازمی‌گویم."
     },
     {
       "VOrder": 8,

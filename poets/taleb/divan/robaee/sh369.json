@@ -1,0 +1,56 @@
+{
+  "Id": 153992,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۶۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۶۹",
+  "FullUrl": "/taleb/divan/robaee/sh369",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف زیبایی معشوق است. در بیت نخست، افسون لب او سکوت را می‌شکند و سخن از مستی و باده را رواج می‌دهد. در بیت دوم، آینه با گرفتن تصویر چهرهٔ بهاری او مانند دکان گل‌فروشی پر از گل می‌شود؛ این تصویر نمونه‌ای از مضمون‌پردازی باریک سبک هندی است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وشیبگشاد",
+      "PlainText": "افسون لبت مهر خموشی بگشاد\r\nراه سخن پیاله نوشی بگشاد\r\nتا شد ز بهار عارضت عکس پذیر\r\nآیینه دکان گلفروشی بگشاد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eافسون لبت مهر خموشی بگشاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eراه سخن پیاله نوشی بگشاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا شد ز بهار عارضت عکس پذیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآئینه دکان گلفروشی بگشاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "افسون لبت مهر خموشی بگشاد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: افسون و جادوی لب تو مُهر سکوت را از دهان‌ها برداشت و راه سخن گفتن از باده‌نوشی را باز کرد. یعنی لب معشوق چنان دلربا و مستی‌آور است که خاموشان را به سخن و به ستایش می و مستی واداشت."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "راه سخن پیاله نوشی بگشاد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "تا شد ز بهار عارضت عکس پذیر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از وقتی آینه تصویر چهرهٔ بهارگونهٔ تو را در خود گرفت، گویی دکان گل‌فروشی باز کرده است؛ یعنی بازتاب رخسار گلگون تو آینه را پر از گل کرده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "آئینه دکان گلفروشی بگشاد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

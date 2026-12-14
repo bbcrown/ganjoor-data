@@ -1,0 +1,56 @@
+{
+  "Id": 153725,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۰۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۰۲",
+  "FullUrl": "/taleb/divan/robaee/sh102",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر از دوره‌ای از خشکی و خاموشی درون شکایت می‌کند که در آن شور طبع و روشنی دلش از میان رفته است. او این حال را نتیجهٔ بازگرفته‌شدن فیض ازلی می‌داند و با تسلیم می‌پذیرد که در برابر مبدأ فیاض هیچ اختیاری ندارد و نمی‌تواند به زور آن را بازگرداند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ورینیست",
+      "PlainText": "چندیست که با طبیعتم شوری نیست\r\nوین آینه زار قدس را نوری نیست\r\nفیض ازلی کشیده دامان چکنم\r\nبا مبداء فیاض مرا زوری نیست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچندیست که با طبیعتم شوری نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین آینه زار قدس را نوری نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفیض ازلی کشیده دامان چکنم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا مبداء فیاض مرا زوری نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "چندیست که با طبیعتم شوری نیست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مدتی است که در طبع و سرشتم شور و شوقی (برای سرودن و حال معنوی) نمانده است، و دلِ من که مانند آیینه‌ای پاک و قدسی بود، دیگر نوری ندارد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وین آینه زار قدس را نوری نیست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "فیض ازلی کشیده دامان چکنم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: فیض و بخششِ ازلی دامنش را از من برچیده و کنار کشیده است؛ چه می‌توانم کرد؟ من در برابر سرچشمهٔ فیاضِ هستی هیچ زور و توانی ندارم که فیض را به خود بازگردانم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "با مبداء فیاض مرا زوری نیست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

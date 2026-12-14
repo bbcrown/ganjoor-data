@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh209",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این رباعی پندی عرفانی است که رسیدن به وصال یار را تنها از راه پایبندی به شریعت ممکن می‌داند. گره کار در تقابل «خلوت خاص» و «شارع عام» است: راه رسیدن به خلوت ویژهٔ دوست از همان شاهراهی می‌گذرد که برای همگان گشوده است، یعنی شرع.»",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "گر هست تو را سر وصول یاری\r\nبر جاده شرع بایدت پا داری\r\nخواهی که رهت به خلوت خاص رفتد\r\nزین شارع عام پا برون نگذاری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر هست تو را سر وصول یاری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر جادهٔ شرع بایدت پا داری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخواهی که رهت به خلوت خاص رفتد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزین شارع عام پا برون نگذاری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "گر هست تو را سر وصول یاری",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر آرزوی رسیدن به یار (خداوند) را داری، باید در راه شریعت پایدار و استوار گام برداری."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "خواهی که رهت به خلوت خاص رفتد",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر می‌خواهی راهت به خلوت خاص و حریم انس با یار برسد، نباید از این شاهراه همگانی، یعنی شریعت، پا بیرون بگذاری."
     },
     {
       "VOrder": 4,

@@ -1,0 +1,56 @@
+{
+  "Id": 154080,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۵۷ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۵۷ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh457",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از بخت بدِ خود و از شهرتی که او را انگشت‌نمای مردم کرده، اظهار شرمندگی می‌کند. سپس گره کار را برمی‌گرداند و می‌گوید خطای بخت اهمیتی ندارد. شرمساری اصلی او از کرنش و تسلیمی است که خودش به خطا و نابجا کرده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اکردهخویش",
+      "PlainText": "شرمنده ام از بخت خطا کرده خویش\r\nوز شهرت انگشت نما کرده خویش\r\nسهل است خطای بخت بس منفعلم\r\nاز کرنش تسلیم خطا کرده خویش",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشرمنده‌ام از بخت خطا کردهٔ خویش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز شهرت انگشت نما کردهٔ خویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسهل است خطای بخت بس منفعلم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز کرنش تسلیم خطا کردهٔ خویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "شرمنده‌ام از بخت خطا کردهٔ خویش",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از بخت خود که به خطا رفت و کار را خراب کرد شرمنده‌ام، و نیز از آوازه‌ای که مرا انگشت‌نمای مردم کرده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وز شهرت انگشت نما کردهٔ خویش",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "سهل است خطای بخت بس منفعلم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خطای بخت چیز کوچکی است. آنچه بیشتر مایهٔ شرمساری من است، تعظیم و سر فرود آوردن خودم به نشانهٔ تسلیم است که به خطا و نابجا انجام داده‌ام."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "از کرنش تسلیم خطا کردهٔ خویش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

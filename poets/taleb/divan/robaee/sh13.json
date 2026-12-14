@@ -1,0 +1,56 @@
+{
+  "Id": 153636,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۳",
+  "FullUrl": "/taleb/divan/robaee/sh13",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر خود را به شمعی رو به خاموشی تشبیه می‌کند که نشانِ مرگ را بر پیشانی خویش خوانده است. سپس می‌گوید از زندگی هیچ بهره‌ای از شادی نبرده و حتی رغبتِ غم‌خوردن را نیز از دست داده است. این رباعی بیانِ افسردگی و نومیدیِ کامل و بی‌حاصلیِ عمر است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ردنرا",
+      "PlainText": "چون شمع گزیدم لب افسردن را\r\nبر ناصیه خواندم رقم مردن را\r\nآلوده نکرده کامی از لقمه عیش\r\nدر باختم اشتهای غم خوردن را",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون شمع گزیدم لب افسردن را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر ناصیه خواندم رقم مردن را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآلوده نکرده کامی از لقمهٔ عیش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر باختم اشتهای غم خوردن را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "چون شمع گزیدم لب افسردن را",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مانند شمعی که رو به خاموشی است، لب از سخن و شور فروبستم و به افسردگی و خاموشی تن دادم. بر پیشانی خود سرنوشتِ مرگ را نوشته دیدم و خواندم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بر ناصیه خواندم رقم مردن را",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "آلوده نکرده کامی از لقمهٔ عیش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بی‌آنکه حتی کامم را با لقمه‌ای از خوشی و شادکامی آلوده کنم، میلِ غم‌خوردن را هم از دست دادم. یعنی نه شادی چشیدم و نه دیگر توانِ غم خوردن برایم مانده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "در باختم اشتهای غم خوردن را",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

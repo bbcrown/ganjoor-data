@@ -1,0 +1,56 @@
+{
+  "Id": 154217,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۹۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۹۴",
+  "FullUrl": "/taleb/divan/robaee/sh594",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی از دو عامل پاک‌کنندهٔ جان سخن می‌گوید: مرگ و عشق. شاعر می‌گوید مرگ، که گریبانش را می‌درد، دامنش را از گرد گناه می‌شوید. عشق نیز خس و خاشاک وجودش را پیشاپیش سوزانده و او را از نشستن بر آتش دوزخ رهانده است. نکتهٔ رباعی در این است که دو امر به‌ظاهر ویرانگر، یعنی مرگ و سوختن، مایهٔ پاکی و نجات شاعر می‌شوند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اکم",
+      "PlainText": "گر دست اجل جیب نکردی چاکم\r\nدامن نشدی ز گرد عصیان پاکم\r\nدر عشق نسوختی خس و خاشاکم\r\nبرمسند آتشی نشستی خاکم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر دست اجل جیب نکردی چاکم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدامن نشدی ز گرد عصیان پاکم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر عشق نسوختی خس و خاشاکم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرمسند آتشی نشستی خاکم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گر دست اجل جیب نکردی چاکم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر دست مرگ گریبانم را پاره نمی‌کرد، دامنم از گرد گناه پاک نمی‌شد. یعنی مرگ مایهٔ رهایی و پاک‌شدن من از آلودگی گناه است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "دامن نشدی ز گرد عصیان پاکم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "در عشق نسوختی خس و خاشاکم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: و اگر خس و خاشاک وجودم، یعنی گناهان و دلبستگی‌هایم، در آتش عشق نمی‌سوخت، خاکِ تنم بر جایگاهی از آتش، یعنی دوزخ، می‌نشست. سوختن در عشق مرا از سوختن در آتش عذاب نجات داده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "برمسند آتشی نشستی خاکم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

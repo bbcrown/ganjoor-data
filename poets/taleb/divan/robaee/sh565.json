@@ -1,0 +1,56 @@
+{
+  "Id": 154188,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۶۵",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۶۵",
+  "FullUrl": "/taleb/divan/robaee/sh565",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر از رفتن در راه توبه و یافتن راهنمایی در این راه سخن می‌گوید. آن راهنما را به ابراهیم خلیل در کنار کعبه و به فرشته‌ای بر تختی از نور مانند می‌کند. در پایان کار را به اوج می‌رساند و می‌گوید آن فرشته از فرشتگان معمولی نبود و جبرئیل بود؛ ستایشی بلند از مرشد یا ممدوح.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یلیدیدم",
+      "PlainText": "رفتم ره توبه را دلیلی دیدم\r\nدر زاویه کعبه خلیلی دیدم\r\nدیدم ملکی نشسته برکرسی نور\r\nنی هر ملکی که جبرییلی دیدم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرفتم ره توبه را دلیلی دیدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر زاویهٔ کعبه خلیلی دیدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدیدم ملکی نشسته برکرسی نور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنی هر ملکی که جبرئیلی دیدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "رفتم ره توبه را دلیلی دیدم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در راه توبه گام نهادم و راهنمایی برای آن راه یافتم؛ گویی در گوشهٔ کعبه ابراهیم خلیل را دیدم. مقصود آن است که ممدوح یا مرشدی را دیدم که چون ابراهیم، دوست خدا و راهنمای حق بود."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در زاویهٔ کعبه خلیلی دیدم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "دیدم ملکی نشسته برکرسی نور",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: فرشته‌ای را دیدم که بر تختی از نور نشسته بود؛ نه فرشته‌ای معمولی، بلکه گویی خودِ جبرئیل را دیدم. این ستایشی است از همان راهنما که مقامش به برترین فرشتگان می‌ماند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "نی هر ملکی که جبرئیلی دیدم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

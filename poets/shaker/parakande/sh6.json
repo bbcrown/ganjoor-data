@@ -6,6 +6,7 @@
   "FullUrl": "/shaker/parakande/sh6",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت پراکنده از شاکر بخارایی اثر هجران و عشق را بر عاشق وصف می‌کند. هجران چهره‌اش را زرد کرده و عشق او را چنان رام و فروتن ساخته که گردنش از گیاه نرم دوخ هم نرم‌تر شده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "روی مرا هجر کرد زرد تر از زر\r\nگردن من عشق کرد نرم تر از دوخ",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروی مرا هجر کرد زرد‌تر از زر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگردن من عشق کرد نرم‌تر از دوخ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 14
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "روی مرا هجر کرد زرد‌تر از زر",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دوری از معشوق چهره‌ام را از زر هم زردتر کرد و عشق گردنم را از «دوخ» (گیاه نرمی شبیه نی که از آن حصیر می‌بافند) نرم‌تر ساخت؛ یعنی رنگم از غم پریده و از عشق رام و فرمانبردار و سرافکنده شده‌ام."
     },
     {
       "VOrder": 2,

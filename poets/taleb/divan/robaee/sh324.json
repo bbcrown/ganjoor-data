@@ -1,0 +1,56 @@
+{
+  "Id": 153947,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۲۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۲۴",
+  "FullUrl": "/taleb/divan/robaee/sh324",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: گوینده از رفتار و گفتار بی‌پروای دیروز خود در حال مستی یاد می‌کند که پردهٔ پوشیدگی را دریده و او را از ادب دور کرده بود. سپس اگر سخنی گستاخانه و رازفاش‌کن مانند «اناالحق» حلاج گفته، با لحنی عذرخواهانه و شیطنت‌آمیز تقصیر را به گردن شراب می‌اندازد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وریبود",
+      "PlainText": "دی مستیم آتش زن مستوری بود\r\nصد ساله ره از من بادب دوری بود\r\nبر لب اگرم نغمه منصوری بود\r\nآن نیز گناه می انگوری بود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدی مستیم آتش زن مستوری بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصد ساله ره از من بادب دوری بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر لب اگرم نغمهٔ منصوری بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن نیز گناه می انگوری بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دی مستیم آتش زن مستوری بود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دیروز مستی من پردهٔ پوشیدگی و پرهیزگاری‌ام را به آتش کشیده بود و من صد سال راه از ادب و رعایت حرمت دور افتاده بودم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "صد ساله ره از من بادب دوری بود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بر لب اگرم نغمهٔ منصوری بود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر هم بر زبانم سخنی مانند «اناالحق» منصور حلاج جاری شد، آن هم گناه شراب انگوری بود، نه گناه من؛ یعنی بی‌پروایی سخنم را به گردن مستی می‌اندازد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "آن نیز گناه می انگوری بود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

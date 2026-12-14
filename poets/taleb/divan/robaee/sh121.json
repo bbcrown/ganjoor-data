@@ -1,0 +1,56 @@
+{
+  "Id": 153744,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۲۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۲۱",
+  "FullUrl": "/taleb/divan/robaee/sh121",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی بیان حیرت عاشق از حال خویش است. او بی‌قراری، ناله و بیهوشی را در خود می‌بیند، اما سبب آن را نمی‌شناسد. نکتهٔ پایانی آن است که بیهوشی معمولاً از رسیدن بوی یار است، ولی اکنون بی‌آنکه بویی برسد از خود رفته است و همین بر شگفتی‌اش می‌افزاید.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "بنمیدانمچیست",
+      "PlainText": "باز این همه تاب و تب نمیدانم چیست\r\nاین جوش فغان ز لب نمیدانم چیست\r\nبویی نرسید بر مشامم هیهات\r\nبیهوشی را سبب نمیدانم چیست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباز این همه تاب و تب نمیدانم چیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین جوش فغان ز لب نمیدانم چیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبوئی نرسید بر مشامم هیهات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیهوشی را سبب نمیدانم چیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "باز این همه تاب و تب نمیدانم چیست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گوینده با شگفتی می‌گوید باز این همه بی‌قراری و تب و تاب در من چیست و نمی‌دانم چرا این‌همه ناله و فریاد از لبم می‌جوشد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "این جوش فغان ز لب نمیدانم چیست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بوئی نرسید بر مشامم هیهات",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: افسوس که هیچ بویی (بوی یار یا نسیمی از او) به مشامم نرسیده است، پس نمی‌دانم سبب این بیهوشی و از خود رفتنم چیست. یعنی بی‌خبری از معشوق یا جذبه‌ای ناشناخته او را از خود برده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بیهوشی را سبب نمیدانم چیست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

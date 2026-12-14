@@ -1,0 +1,56 @@
+{
+  "Id": 154070,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۴۷ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۴۷ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh447",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از شبی سخن می‌گوید که در خیال، چهرهٔ گل‌گون یار را نقش می‌کرد و گویی به بهار زیور می‌داد. در بیت دوم پرده از راز برمی‌دارد و می‌گوید آن نقش‌بندی در حقیقت گریستن خون دل بود که مژه‌هایش را چون حنا سرخ کرد. بدین‌سان تصویر شادِ آراستن، به اندوه و اشک خونین هجران بدل می‌شود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ارمیبستمدوش",
+      "PlainText": "نقش گل روی یار می بستم دوش\r\nپیرایه بنوبهار می بستم دوش\r\nعریان گویم سخن زخون نابه دل\r\nپای مژه را نگار می بستم دوش",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنقش گل روی یار می‌بستم دوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیرایه بنوبهار می‌بستم دوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعریان گویم سخن زخون‌نابهٔ دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپای مژه را نگار می‌بستم دوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "نقش گل روی یار می‌بستم دوش",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دیشب در خیال، چهرهٔ گل‌مانند یار را نقش می‌کردم و تصویر می‌ساختم؛ گویی با این کار بهار را آرایش و زیور می‌دادم، چون نقش روی یار از خود بهار زیباتر است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "پیرایه بنوبهار می‌بستم دوش",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "عریان گویم سخن زخون‌نابهٔ دل",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آشکارا و بی‌پرده بگویم: دیشب با خون خالص دل، پای مژه‌هایم را حنا می‌بستم؛ یعنی از دوری یار چنان خون گریستم که مژه‌هایم مانند دست و پای حنابسته سرخ شد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "پای مژه را نگار می‌بستم دوش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

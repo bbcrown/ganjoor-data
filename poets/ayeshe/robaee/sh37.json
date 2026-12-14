@@ -1,0 +1,56 @@
+{
+  "Id": 154856,
+  "CatId": 3519,
+  "Title": "شمارهٔ  ۳۷",
+  "FullTitle": "عایشهٔ مقریه » رباعیات » شمارهٔ  ۳۷",
+  "FullUrl": "/ayeshe/robaee/sh37",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: گوینده به معشوقی که دل به دیگری داده است، با لحنی گلایه‌آمیز و طعنه‌آمیز می‌گوید که خبر عشق تازه‌اش را شنیده است. سپس دل گستاخ و سیاه او را به عودی تشبیه می‌کند که در آتش عشق دیگری می‌سوزد و بوی آن همه‌جا می‌پیچد. نکتهٔ پایانی این است که عشق، مانند بوی عود سوزان، پنهان نمی‌ماند و رسوا می‌شود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ومیشنوم",
+      "PlainText": "حال تو و معشوقه تو می شنوم\r\nوآوازه عشق تو و او می شنوم\r\nدر عشق کسی آن دل شوخ سیهت\r\nچون عود همی سوزد و بو می شنوم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحال تو و معشوقه تو می‌شنوم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوآوازه عشق تو و او می‌شنوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر عشق کسی آن دل شوخ سیهت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون عود همی‌سوزد و بو می‌شنوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "حال تو و معشوقه تو می‌شنوم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گوینده خطاب به مخاطب می‌گوید که خبر حال تو و معشوقت را می‌شنوم و آوازه و شهرت عشق میان تو و او به گوشم رسیده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وآوازه عشق تو و او می‌شنوم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "در عشق کسی آن دل شوخ سیهت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن دل گستاخ و سیاهِ تو در عشق کسی مانند عود می‌سوزد و من بوی این سوختن را حس می‌کنم. یعنی عشق پنهان تو آشکار شده است، چنان‌که بوی عود سوزان پنهان نمی‌ماند. «سیاهی» دل هم به سنگدلی و بی‌وفایی او اشاره دارد و هم به رنگ عود سوخته."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چون عود همی‌سوزد و بو می‌شنوم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

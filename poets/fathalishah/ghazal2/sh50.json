@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal2/sh50",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل عاشقانه در ستایش زیبایی معشوق است و روی او را برتر از گل، قامتش را برتر از طوبی و چهره‌اش را برتر از ماه و خورشید می‌داند. شاعر سپس از معشوق می‌خواهد پنهان از مردم در چشم و دل او جای گیرد، چون جایگاهی جز دل برایش نیست. در بیت پایان، خاقان خود را اسیر چشم معشوق می‌خواند و نگاهی از او می‌طلبد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "نه گل چون روی زیبای تو باشد\r\nنه طوبی همچو بالای تو باشد\r\nمه عالم فروز مهرسیما\r\nکجا مانند سیمای تو باشد\r\nکجا اندر دل امیدواری\r\nامیدی جز تماشای تو باشد\r\nتویی آن بی همتا در آفاق\r\nکه نه خورشید همتای تو باشد\r\nنهان از مردمان بنشین به چشمم\r\nکه اندر دیده ماوای تو باشد\r\nنخواهی رفت هرگز از دل من\r\nبه غیر از دل کجا جای تو باشد\r\nبه خاقان کن نگاهی زآن که خاقان\r\nاسیر چشم شهلای تو باشد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنه گل چون روی زیبای تو باشد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه طوبی همچو بالای تو باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمه عالم‌فروز مهرسیما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکجا مانند سیمای تو باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکجا اندر دل امیدواری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eامیدی جز تماشای تو باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتویی آن بی‌همتا در آفاق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه نه خورشید همتای تو باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنهان از مردمان بنشین به چشمم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه اندر دیده ماوای تو باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنخواهی رفت هرگز از دل من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه غیر از دل کجا جای تو باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه خاقان کن نگاهی زآن که خاقان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاسیر چشم شهلای تو باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "نه گل چون روی زیبای تو باشد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هیچ گلی به زیبایی روی تو نیست و درخت طوبای بهشت هم به بلندی و رعنایی قامت تو نمی‌رسد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "مه عالم‌فروز مهرسیما",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ماهِ روشن‌کنندهٔ جهان که چهره‌ای چون خورشید دارد، چگونه می‌تواند همانند چهرهٔ تو باشد؟"
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "کجا اندر دل امیدواری",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در دل هیچ امیدواری آرزویی جز دیدار و تماشای تو نیست."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "تویی آن بی‌همتا در آفاق",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو آن یگانه‌ای در سراسر جهان هستی که حتی خورشید هم هم‌تا و همانند تو نیست."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "نهان از مردمان بنشین به چشمم",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: پنهان از چشم مردم در چشم من جای بگیر، چون جایگاه و پناهگاه تو باید در دیدهٔ من باشد."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "نخواهی رفت هرگز از دل من",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو هرگز از دل من بیرون نخواهی رفت، زیرا جای تو جز در دل نیست."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "به خاقان کن نگاهی زآن که خاقان",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر با تخلص خود «خاقان» از معشوق می‌خواهد که نگاهی به او بیندازد، چون خاقان گرفتار و اسیر چشم سیاه‌وکبود و زیبای اوست."
     },
     {
       "VOrder": 14,

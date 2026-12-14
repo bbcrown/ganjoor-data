@@ -1,0 +1,56 @@
+{
+  "Id": 153781,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۵۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۵۸",
+  "FullUrl": "/taleb/divan/robaee/sh158",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی بیان بلندپروازی و مقام والای روحانی گوینده است. او جایگاه خود را بالاتر از عرش می‌داند و صد کعبه را تنها گرد دامن محمل خویش می‌شمارد. در بیت دوم خود را همیشه همپرواز فرشتگان می‌خواند و دلش را زیوری بر پای کبوتران عرشی می‌داند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "لماست",
+      "PlainText": "ماثیم که فوق عرش سر منزل ماست\r\nصد کعبه غبار دامن محمل ماست\r\nباخیل ملک همیشه درپروازیم\r\nخلخال کبوتران عرشی دل ماست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eماثیم که فوق عرش سر منزل ماست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصد کعبه غبار دامن محمل ماست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباخیل ملک همیشه درپروازیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخلخال کبوتران عرشی دل ماست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ماثیم که فوق عرش سر منزل ماست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ما کسانی هستیم که منزل و جایگاهمان بالاتر از عرش الهی است و صد کعبه در برابر ما چون گردی است که بر دامن کجاوهٔ ما نشسته است. یعنی مقام روحانی ما از عرش و کعبه هم برتر است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "صد کعبه غبار دامن محمل ماست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "باخیل ملک همیشه درپروازیم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ما همواره همراه گروه فرشتگان در پروازیم و دل ما همچون خلخالی است که بر پای کبوتران عرش بسته شده است. یعنی دل ما همیشه همنشین و همراه ساکنان عالم بالاست."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "خلخال کبوتران عرشی دل ماست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "Id": 154323,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۷۰۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۷۰۰",
+  "FullUrl": "/taleb/divan/robaee/sh700",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف معشوق است. شاعر می‌گوید جلوه و عشوه با معشوق همراه و هم‌زادند، و چهرهٔ روشنش او را به گلشنی بدل کرده و زلف سیاهش چون زرهی بر تن او افتاده است. تقابل روشنی رخ و تیرگی زلف، نقطهٔ اصلی تصویر در بیت پایانی است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وشی",
+      "PlainText": "در عشق بجلوه هم برو همدوشی\r\nدر حسن بعشوه طفل یک آغوشی\r\nاز پرتو روی خویش گلشن باشی\r\nوز سایه زلف خویش جوشن پوشی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر عشق بجلوه هم‌برو همدوشی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر حسن بعشوه طفل یک آغوشی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز پرتو روی خویش گلشن باشی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز سایهٔ زلف خویش جوشن پوشی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "در عشق بجلوه هم‌برو همدوشی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق، در عشق با جلوه‌گری‌ات هم‌قد و هم‌دوشِ عاشقانی، و در زیبایی با ناز و عشوه‌ات مانند کودکی هستی که در یک آغوش پرورده شده‌اند؛ گویی حسن و عشوه با تو هم‌زاد و هم‌پرورده‌اند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در حسن بعشوه طفل یک آغوشی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "از پرتو روی خویش گلشن باشی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از روشنی و درخشش چهره‌ات خودت گلستانی هستی، و سایهٔ زلف تیره و پرپیچت چون زرهی است که بر تن پوشیده‌ای. یعنی زیبایی‌ات هم باغ است و هم سلاحی برای دل‌ربایی و دفاع."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "وز سایهٔ زلف خویش جوشن پوشی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

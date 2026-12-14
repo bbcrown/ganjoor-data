@@ -1,0 +1,56 @@
+{
+  "Id": 154627,
+  "CatId": 3506,
+  "Title": "شمارهٔ  ۱۶",
+  "FullTitle": "افضل‌الدین کرمانی » دیوانچهٔ اشعار » قصاید و قطعات » شمارهٔ  ۱۶",
+  "FullUrl": "/afzal/divanche/gh/sh16",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه ستایش بلندهمتی شخصی است. شاعر می‌گوید همت او از آسمان برتر است و ستارگان را خوار کرده است. در بیت دوم، با حسن تعلیل، رفتن خورشید و آمدن شب را نتیجهٔ گریختن خورشید از فروغ ممدوح می‌داند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اریکرد",
+      "PlainText": "همتش بر فلک سواری کرد\r\nاختران را زبون خواری کرد\r\nآفتاب از شعاع او بگریخت\r\nشب در آورد و روز تاری کرد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمتش بر فلک سواری کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاختران را زبون خواری کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآفتاب از شعاع او بگریخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشب در آورد و روز تاری کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghete",
+      "CoupletsCount": 2,
+      "MetreId": 9
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "همتش بر فلک سواری کرد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همت و بلندنظری ممدوح چنان بلند است که گویی بر آسمان سوار شده و ستارگان را در برابر خود خوار و ناتوان کرده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "اختران را زبون خواری کرد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "آفتاب از شعاع او بگریخت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خورشید از پرتو و فروغ او گریخت و پنهان شد؛ از این رو شب فرا رسید و روز تاریک شد. شاعر غروب خورشید را چنین تعبیر کرده که خورشید از درخشش ممدوح شرمنده شده و گریخته است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "شب در آورد و روز تاری کرد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

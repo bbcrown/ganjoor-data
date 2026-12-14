@@ -6,6 +6,7 @@
   "FullUrl": "/nowras/robaee/sh66",
   "SourceName": "حسین آقایی",
   "SourceUrlSlug": "aghaei",
+  "PoemSummary": "هوش مصنوعی: گوینده در این رباعی از استواری و شکیبایی خود سخن می‌گوید. او از گردش فلک و تقدیر گله نمی‌کند و راه خود را گم نمی‌کند. با تصویر کشتی صبر در گرداب و دریای پرتلاطم نشان می‌دهد که سختی‌های روزگار او را نمی‌ترساند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "هرگز گله از سپهر و انجم نکنم\r\nمن راه سلوک خویش را گم نکنم\r\nگر کشتی صبر من به گرداب افتد\r\nاندیشه ز بحر پر تلاطم نکنم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرگز گله از سپهر و انجم نکنم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن راه سلوک خویش را گم نکنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر کشتی صبر من به گرداب افتد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاندیشه ز بحر پر تلاطم نکنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "هرگز گله از سپهر و انجم نکنم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرگز از آسمان و ستارگان (یعنی از بخت و تقدیر) شکایت نمی‌کنم و راه و روش زندگی و سلوک خود را گم نمی‌کنم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "گر کشتی صبر من به گرداب افتد",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر کشتی صبرم در گرداب بیفتد، از دریای پرآشوب ترسی به دل راه نمی‌دهم؛ یعنی در سخت‌ترین گرفتاری‌ها هم شکیبایی‌ام را از دست نمی‌دهم."
     },
     {
       "VOrder": 4,

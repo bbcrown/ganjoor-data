@@ -1,0 +1,56 @@
+{
+  "Id": 153928,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۰۵",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۰۵",
+  "FullUrl": "/taleb/divan/robaee/sh305",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: گوینده حال کنونی‌اش را با گذشته می‌سنجد: پیش از عشق، با ناله و غم آشنا نبود. سپس سبب دگرگونی را عشق معشوق می‌داند که او را سوزانده و خاکسترش را به دست باد پریشانی سپرده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ادنبود",
+      "PlainText": "زین پیش دلم بناله معتاد نبود\r\nغم را ز من و مرا ز غم یاد نبود\r\nسودای توام کرد پریشان ورنی\r\nخاکستر من در گرو باد نبود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزین پیش دلم بناله معتاد نبود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغم را ز من و مرا ز غم یاد نبود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسودای توام کرد پریشان ورنی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخاکستر من در گرو باد نبود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "زین پیش دلم بناله معتاد نبود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: پیش از این دلم به ناله و زاری عادت نداشت؛ نه غم به سراغ من می‌آمد و نه من غم را می‌شناختم و به یادش بودم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "غم را ز من و مرا ز غم یاد نبود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "سودای توام کرد پریشان ورنی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عشق و شیدایی تو مرا پریشان و پراکنده کرد؛ وگرنه خاکستر وجود من گرفتار باد نبود که آن را به هر سو پراکنده کند. یعنی سوختن و نابودی‌ام از عشق تو بود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "خاکستر من در گرو باد نبود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

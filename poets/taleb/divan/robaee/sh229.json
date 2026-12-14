@@ -1,0 +1,56 @@
+{
+  "Id": 153852,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۲۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۲۹",
+  "FullUrl": "/taleb/divan/robaee/sh229",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی دعایی است که دل‌ها در برابر بدسرشتانِ گرگ‌خو از سر مصلحت‌اندیشی نرمی و سستی نکنند. شاعر می‌گوید اشک‌های ما آتشین و پر از خون است و آرزو می‌کند آه ما نیز تیز و گزنده باشد تا بر ستمگران کارگر افتد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یشمباد",
+      "PlainText": "یا رب دل ها مصلحت اندیش مباد\r\nدرمالش گرگ طینتان میش مباد\r\nخون در دل اشک ها کم از اخگر نیست\r\nمو بر تن آه ماکم از نیش مباد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا رب دل‌ها مصلحت اندیش مباد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدرمالش گرگ طینتان میش مباد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخون در دل اشک‌ها، کم از اخگر نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمو بر تن آه ماکم از نیش مباد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "یا رب دل‌ها مصلحت اندیش مباد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خدایا، دل‌ها اهل حساب‌گری و مصلحت‌اندیشی نباشند و در گوشمالی و سرکوب کسانی که سرشتی گرگ‌صفت دارند، مانند میش نرم و بی‌دفاع نمانند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "درمالش گرگ طینتان میش مباد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "خون در دل اشک‌ها، کم از اخگر نیست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خونی که در دل اشک‌های ما هست از اخگر و پارهٔ آتش کمتر نیست؛ خدایا، موی تن آه ما نیز از نیش کمتر نباشد، یعنی آه ما چون نیش گزنده و کارگر باشد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "مو بر تن آه ماکم از نیش مباد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

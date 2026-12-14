@@ -1,0 +1,56 @@
+{
+  "Id": 154086,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۶۳ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۶۳ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh463",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش ممدوح یا معشوق است و روشنی چراغ را از او می‌داند. شاعر می‌گوید یاد چهرهٔ او شمعِ خانهٔ چراغ است و در مجلس او کار چراغ سامان می‌گیرد. در پایان، نور چراغ را بازتاب اندیشهٔ روشن او در دل چراغ می‌شمارد که از گریبانش مانند فواره بیرون می‌زند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انچراغ",
+      "PlainText": "ای یاد رخت شمع شبستان چراغ\r\nدر انجمن تو جمع سامان چراغ\r\nرای تو بدل فکند عکسش ز آن روی\r\nفواره نور شد گریبان چراغ",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای یاد رخت شمع شبستان چراغ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر انجمن تو جمع سامان چراغ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرای تو بدل فکند عکسش ز آن روی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفوارهٔ نور شد گریبان چراغ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای یاد رخت شمع شبستان چراغ",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که یاد چهره‌ات مانند شمعی است که خانهٔ چراغ را روشن می‌کند، یعنی حتی چراغ روشنی‌اش را از یاد روی تو می‌گیرد. در مجلس تو کار و سامان چراغ نظم و قرار پیدا می‌کند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در انجمن تو جمع سامان چراغ",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "رای تو بدل فکند عکسش ز آن روی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اندیشهٔ روشن تو بازتاب خود را در دل چراغ انداخت. به همین سبب گریبان چراغ، یعنی جای شعله، مانند فواره‌ای شد که از آن نور می‌جوشد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "فوارهٔ نور شد گریبان چراغ",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

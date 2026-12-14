@@ -1,0 +1,56 @@
+{
+  "Id": 153993,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۷۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۷۰",
+  "FullUrl": "/taleb/divan/robaee/sh370",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف شدت سوز درونی و تب عاشقانهٔ شاعر است. شاعر با اغراق می‌گوید گرمای دلش زمانه را بی‌قرار می‌کند و آهش ستاره را مانند جیوه گداخته و لرزان می‌سازد. در پایان، اوج این اغراق آن است که حتی تصویرش در آینه، آینه را ذوب می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ابشود",
+      "PlainText": "از تاب دلم زمانه بی تاب شود\r\nور آه کشم ستاره سیماب شود\r\nبا این تب گرم از تن افراخته ام\r\nگر عکس در آیینه فتد آب شود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز تاب دلم زمانه بی‌تاب شود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eور آه کشم ستاره سیماب شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا این تب گرم از تن افراخته‌ام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر عکس در آیینه فتد آب شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "از تاب دلم زمانه بی‌تاب شود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از سوز و گرمای دل من، روزگار هم آرام و قرار خود را از دست می‌دهد؛ و اگر آه بکشم، ستاره از حرارت آن مانند جیوه گداخته و لرزان می‌شود."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "ور آه کشم ستاره سیماب شود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "با این تب گرم از تن افراخته‌ام",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با این تب سوزانی که از تن بلند و افروخته‌ام برمی‌خیزد، اگر تصویرم در آینه بیفتد، آینه از گرمای آن ذوب می‌شود و آب می‌گردد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "گر عکس در آیینه فتد آب شود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

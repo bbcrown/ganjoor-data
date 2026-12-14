@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/robaee/sh24",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش شراب است. شاعر یک قطره می را از شکوه دارا و بوی جام را از دم مسیحا برتر می‌داند. سپس از ساقی می‌خواهد در گلشن جامی پر کند و با بازی میان خنده و گریه، ریختن شراب از صراحی را از شکفتن گل خوش‌تر می‌شمارد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "یک قطره می از حشمت دارا خوش تر\r\nبوی قدح از دم مسیحا خوش تر\r\nپر کن قدحی به طرف گلشن ساقی\r\nاز خنده گل گریه مینا خوش تر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیک قطره می از حشمت دارا خوش‌تر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبوی قدح از دم مسیحا خوش‌تر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپر کن قدحی به طرف گلشن ساقی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز خنده گل گریه مینا خوش‌تر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "یک قطره می از حشمت دارا خوش‌تر",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: یک قطره شراب از شکوه و جلال پادشاهی دارا خوشایندتر است، و بوی جام شراب از دم زنده‌کنندهٔ مسیح دلپذیرتر است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "پر کن قدحی به طرف گلشن ساقی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای ساقی، در کنار گلستان جامی پر کن؛ زیرا «گریهٔ» صراحی، یعنی ریختن شراب از آن، از «خندهٔ» گل، یعنی شکفتن آن، خوشایندتر است."
     },
     {
       "VOrder": 4,

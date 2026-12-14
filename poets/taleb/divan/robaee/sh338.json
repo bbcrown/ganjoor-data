@@ -1,0 +1,56 @@
+{
+  "Id": 153961,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۳۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۳۸",
+  "FullUrl": "/taleb/divan/robaee/sh338",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از اندوه و ناتوانی خود سخن می‌گوید. نخست دلش را به باغی مانند می‌کند که به جای بوی گل، بوی غم از آن برمی‌خیزد. سپس لاغری و ضعف خود را چنان وصف می‌کند که چون تار مویی بر نوک قلم، همراه آهِ تیزش نمایان می‌شود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ممیاید",
+      "PlainText": "از باغ دلم نسیم غم می آید\r\nچون نکهت گل که صبحدم می آید\r\nبرتیزی آه می کنم جلوه ز ضعف\r\nچون موی که بر سر قلم می آید",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز باغ دلم نسیم غم می‌آید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون نکهت گل که صبحدم می‌آید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرتیزی آه می‌کنم جلوه ز ضعف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون موی که بر سر قلم می‌آید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "از باغ دلم نسیم غم می‌آید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از باغِ دلِ من بوی غم برمی‌خیزد و می‌وزد؛ همان‌گونه که سپیده‌دم بوی خوش گل از باغ می‌آید. یعنی غم در دل من چنان ریشه دارد که چون عطر گل از آن پراکنده می‌شود."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "چون نکهت گل که صبحدم می‌آید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "برتیزی آه می‌کنم جلوه ز ضعف",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از شدت ناتوانی و لاغری، تنم بر نوک تیز آهم سوار است و خود را نشان می‌دهد؛ مانند تار مویی که به نوک قلم می‌چسبد و در نوشته پیدا می‌شود. یعنی آن‌قدر نزار شده‌ام که چون مویی باریک همراه آهم دیده می‌شوم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چون موی که بر سر قلم می‌آید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

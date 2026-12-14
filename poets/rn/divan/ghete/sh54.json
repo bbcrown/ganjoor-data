@@ -1,0 +1,56 @@
+{
+  "Id": 155000,
+  "CatId": 3527,
+  "Title": "شمارهٔ  ۵۴",
+  "FullTitle": "رضی‌الدین نیشابوری » دیوان اشعار » قطعات » شمارهٔ  ۵۴",
+  "FullUrl": "/rn/divan/ghete/sh54",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ دوبیتی خطاب به ممدوح و در شکایت از دوری اوست. شاعر می‌گوید هرچند صبر در سختی‌ها پسندیده است، در فراق خدمت ممدوح شکیبایی ممکن نیست. سپس امید می‌برد که اگر مرگ مهلت دهد، باز به درگاه او برسد و چشمش را با گرد نعل موکب او روشن کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "نکنم",
+      "PlainText": "در شداید صابری بهتر بود لیکن نکرد\r\nدر فراق خدمت تو صابری تا من کنم\r\nگر نگردد تیره آب عمرم از دست اجل\r\nچشم باز از گرد نعل موکبت روشن کنم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر شداید صابری بهتر بود لیکن نکرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر فراق خدمت تو صابری تا من کنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر نگردد تیره آب عمرم از دست اجل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچشم باز از گرد نعل موکبت روشن کنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghete",
+      "CoupletsCount": 2,
+      "MetreId": 8
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "در شداید صابری بهتر بود لیکن نکرد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در سختی‌ها شکیبایی بهتر است، اما در دوری از خدمت تو هیچ صبوری‌ای نیست که بتوانم آن را پیشه کنم؛ یعنی جدایی از تو چنان سخت است که صبر بر آن ممکن نیست."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در فراق خدمت تو صابری تا من کنم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گر نگردد تیره آب عمرم از دست اجل",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر مرگ زلال عمرم را تیره نکند و زنده بمانم، دوباره چشمم را با گرد نعل اسبان موکب تو روشن می‌کنم؛ یعنی باز به حضورت می‌آیم و دیدار تو را توتیای چشم خود می‌سازم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چشم باز از گرد نعل موکبت روشن کنم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

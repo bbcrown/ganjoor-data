@@ -6,6 +6,7 @@
   "FullUrl": "/faralavi/parakande/sh8",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت پراکنده ستایشی عاشقانه از زیبایی معشوق است. شاعر می‌گوید چشم مست معشوق جهان را ویران کرده و زلف او دل‌ها را در بند خود گرفته است؛ «خراب» در مصراع اول هم به معنای ویرانی است و هم به مستی اشاره دارد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ز چشم مست تو عالم خراب است\r\nبه بند زلف تو دل ها گرفتار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز چشم مست تو عالم خراب است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه بند زلف تو دل‌ها گرفتار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ز چشم مست تو عالم خراب است",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چشم مست و خمار تو همهٔ جهان را ویران و بی‌قرار کرده است، و دل‌های مردم در بند و دام زلف تو اسیر شده‌اند."
     },
     {
       "VOrder": 2,

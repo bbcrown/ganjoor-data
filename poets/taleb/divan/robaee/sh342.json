@@ -1,0 +1,56 @@
+{
+  "Id": 153965,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۴۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۴۲",
+  "FullUrl": "/taleb/divan/robaee/sh342",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر می‌گوید که از دیرباز غم و داغ عشقش پنهان‌شدنی نبود و همه آن را می‌دیدند. او برای بیان این آشکارگی، پیشانی خود را به نگین انگشتری مانند می‌کند که نقشش بر رویش پیداست و نشان جنون عاشقانه‌اش بر چهره‌اش نمایان بود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ینظاهربود",
+      "PlainText": "زآن پیش غمم بر آن واین ظاهر بود\r\nداغم زدل پرده نشین ظاهر بود\r\nچون نقش که ظاهر بود ازلوح نگین\r\nآثار جنونم از جبین ظاهر بود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزآن پیش غمم بر آن واین ظاهر بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eداغم زدل پرده نشین ظاهر بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون نقش که ظاهر بود ازلوح نگین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآثار جنونم از جبین ظاهر بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "زآن پیش غمم بر آن واین ظاهر بود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: پیش از این، اندوه من بر این و آن (همه کس) آشکار بود و داغ عشقی که در دلِ پنهان و پرده‌نشینم داشتم، از دل بیرون پیدا بود."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "داغم زدل پرده نشین ظاهر بود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چون نقش که ظاهر بود ازلوح نگین",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همان‌گونه که نقش نگین از روی سطح آن پیداست، نشانه‌های دیوانگی و شوریدگی من نیز از پیشانی‌ام آشکار بود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "آثار جنونم از جبین ظاهر بود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

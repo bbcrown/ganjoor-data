@@ -1,0 +1,56 @@
+{
+  "Id": 154236,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۱۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۱۳",
+  "FullUrl": "/taleb/divan/robaee/sh613",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر می‌گوید امشب با دیدن ماه عقل و هوش را کنار گذاشت و توبه‌اش از دیوانگی را شکست. نشانهٔ این جنون آن است که با تنی ناتوان گریبانش را چنان درید که دو لبهٔ آن همچون دو کمانِ هلال‌مانند شد و حتی زه آن‌ها هم گسست. پیوند ماه با جنون و شکل کمانیِ هلال، پایهٔ تصویرسازی این رباعی است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ستم",
+      "PlainText": "امشب در عقل و هوش و دانش بستم\r\nمه دیدم و توبه جنون بشکستم\r\nباضعف کشیدم از گریبان دو کمان\r\nچندانکه زه هردو کمان بگسستم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eامشب در عقل و هوش و دانش بستم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمه دیدم و توبهٔ جنون بشکستم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباضعف کشیدم از گریبان دو کمان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچندانکه زهٔ هردو کمان بگسستم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "امشب در عقل و هوش و دانش بستم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: امشب درِ عقل و هوش و دانش را به روی خود بستم؛ ماه را دیدم و توبه‌ای را که از دیوانگی کرده بودم شکستم و دوباره دیوانه شدم (دیدن ماه را سبب جنون می‌دانستند)."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "مه دیدم و توبهٔ جنون بشکستم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "باضعف کشیدم از گریبان دو کمان",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با همهٔ ناتوانی، گریبانم را چنان دریدم که دو لبهٔ دریدهٔ آن مانند دو کمان (یا دو هلال ماه) شد، و آن‌قدر کشیدم که زهِ هر دو کمان نیز پاره شد؛ یعنی گریبان را یکسره چاک زدم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چندانکه زهٔ هردو کمان بگسستم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,6 +6,7 @@
   "FullUrl": "/majzoob/divan/parakende/sh3",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این دو بیت دربارهٔ فهم و دانایی است. شاعر نخست از تاج فهمی سخن می‌گوید که بر سر نهاده و برایش به کسی باج نداده است. در بیت دوم روشن می‌شود که این فهم از اعتراف به نادانی به دست آمده است. نکتهٔ اصلی این است که اوج دانایی در شناختن نادانی خود است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "نهادم به سر تاج فهمیدگی\r\nندادم به کس باج فهمیدگی\r\nبه نادانی خود شدم معترف\r\nرسیدم به معراج فهمیدگی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنهادم به سر تاج فهمیدگی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eندادم به کس باج فهمیدگی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه نادانی خود شدم معترف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرسیدم به معراج فهمیدگی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 23
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "نهادم به سر تاج فهمیدگی",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تاج فهم و دانایی را بر سر گذاشتم و برای این دانایی به هیچ‌کس باج و خراج ندادم؛ یعنی فهم خود را وام‌دار کسی نبودم و در برابر کسی سر فرود نیاوردم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "به نادانی خود شدم معترف",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: به نادانی خود اعتراف کردم و از همین راه به بالاترین درجهٔ فهم رسیدم؛ یعنی کمال دانایی در دانستن نادانی خویش است."
     },
     {
       "VOrder": 4,

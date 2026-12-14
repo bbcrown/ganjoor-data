@@ -6,7 +6,7 @@
   "FullUrl": "/saadi/mavaez/masnaviat/sh36",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به بیان این نکته می‌پردازد که خداوند در آفرینش هر کس را به تناسب لایقیش عطا کرده است. اگر کسی توانایی داشته باشد اما دستش کوتاه باشد، باید همانگونه که هست باقی بماند. همچنین، اگر فردی ضعیف و مسکین به قدرت برسد، ممکن است خیانت‌هایی از او سر بزند. در نهایت، به مثال گربه‌ای که اگر قدرت پرواز داشت، تخم گنجشکی را می‌دوزد اشاره می‌کند، که نشان‌دهنده خطرات قدرت در دستان نادرست است.",
+  "PoemSummary": "هوش مصنوعی: سعدی در این مثنوی کوتاه می‌گوید آفریدگار به هر کس به اندازهٔ شایستگی‌اش داده و توانایی یا ناتوانی مردم بر حکمت است. او هشدار می‌دهد که بسیاری از ناتوانان اگر قدرت بیابند خیانت می‌کنند، و برای نمونه گربه را می‌آورد که اگر بال داشت تخم گنجشکی باقی نمی‌گذاشت.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "آنکه هفت اقلیم عالم را نهاد\r\nهر کسی را هر چه لایق بود داد\r\nگر توانا بینی  ار کوتاه دست\r\nهر که را بینی چنان باید که هست\r\nاین که مسکین است اگر قادر شود\r\nبس خیانت ها کزو صادر شود\r\nگربه محروم اگر پر داشتی\r\nتخم گنجشک از زمین برداشتی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنکه هفت اقلیم عالم را نهاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر کسی را هر چه لایق بود داد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر توانا بینی‌، ار کوتاه‌دست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر که را بینی چنان باید که هست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین که مسکین است اگر قادر شود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبس خیانت‌ها کزو صادر شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگربهٔ محروم اگر پر داشتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتخم گنجشک از زمین برداشتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "اد",
       "PlainText": "آنکه هفت اقلیم عالم را نهاد\r\nهر کسی را هر چه لایق بود داد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنکه هفت اقلیم عالم را نهاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر کسی را هر چه لایق بود داد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ست",
       "PlainText": "گر توانا بینی  ار کوتاه دست\r\nهر که را بینی چنان باید که هست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر توانا بینی‌، ار کوتاه‌دست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر که را بینی چنان باید که هست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ادرشود",
       "PlainText": "این که مسکین است اگر قادر شود\r\nبس خیانت ها کزو صادر شود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین که مسکین است اگر قادر شود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبس خیانت‌ها کزو صادر شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "پرداشتی",
       "PlainText": "گربه محروم اگر پر داشتی\r\nتخم گنجشک از زمین برداشتی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگربهٔ محروم اگر پر داشتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتخم گنجشک از زمین برداشتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: آن کسی که هفت اقلیم جهان را آفرید، هر فردی را با توجه به شایستگی‌اش مورد بخشش قرار داد."
+      "CoupletSummary": "هوش مصنوعی: خداوندی که هفت اقلیم جهان را آفرید، به هر کس همان چیزی را داد که شایسته‌اش بود."
     },
     {
       "VOrder": 2,

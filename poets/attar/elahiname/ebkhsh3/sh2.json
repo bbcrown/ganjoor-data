@@ -6,7 +6,7 @@
   "FullUrl": "/attar/elahiname/ebkhsh3/sh2",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: پدر به فرزندش گفت که تو مورد مطلبی هستی، اما وقتی که مرد بی‌نقصی نباشد، فرزند نیز ناقص خواهد بود. کسی که تازه‌کار است و در این مسیر هنوز تجربه ندارد، اگر فرزندی به دنیا آورد، آن کودک نیز دچار نقص می‌شود و از دانش و معرفت بی‌بهره خواهد ماند. اگر تو دین ابراهیم را داری، باید به فرزندت آموزش بدهی و او را تربیت کنی.",
+  "PoemSummary": "هوش مصنوعی: در این بخش پدر در پاسخ پسری که آرزوی فرزند داشته، می‌گوید فرزند فقط برای کسی خوب است که در راه حق پخته و بی‌عیب باشد. سالک نوآموز با داشتن فرزند به او دل می‌بندد و از معرفت بازمی‌ماند. پدر با اشاره به قربانی کردن پسر به دست ابراهیم نتیجه می‌گیرد که آیین راستین، فدا کردن دلبستگی به فرزند در راه خداست.",
   "Metre": {
     "Id": 12,
     "Rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)"
@@ -21,7 +21,8 @@
       "PlainText": "پدر گفتش که فرزندست مطلوب\r\nولی وقتی که نبود مرد معیوب\r\nکسی کو مبتدی باشد درین کار\r\nگر آید هیچ فرزندش پدیدار\r\nشود معیوب و پس مفعول گردد\r\nز سر معرفت معزول گردد\r\nترا گر دین ابراهیم باشد\r\nبقربان پسر تعلیم باشد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپدر گفتش که فرزندست مطلوب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eولی وقتی که نبود مرد معیوب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکسی کو مبتدی باشد درین کار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر آید هیچ فرزندش پدیدار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشود معیوب و پس مفعول گردد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز سرّ معرفت معزول گردد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eترا گر دین ابراهیم باشد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبقربان پسر تعلیم باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "وب",
       "PlainText": "پدر گفتش که فرزندست مطلوب\r\nولی وقتی که نبود مرد معیوب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپدر گفتش که فرزندست مطلوب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eولی وقتی که نبود مرد معیوب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ار",
       "PlainText": "کسی کو مبتدی باشد درین کار\r\nگر آید هیچ فرزندش پدیدار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکسی کو مبتدی باشد درین کار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر آید هیچ فرزندش پدیدار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ولگردد",
       "PlainText": "شود معیوب و پس مفعول گردد\r\nز سر معرفت معزول گردد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشود معیوب و پس مفعول گردد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز سرّ معرفت معزول گردد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "یمباشد",
       "PlainText": "ترا گر دین ابراهیم باشد\r\nبقربان پسر تعلیم باشد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eترا گر دین ابراهیم باشد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبقربان پسر تعلیم باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: پدر به فرزندش گفت که تو مورد علاقه‌ام هستی، اما وقتی به مشکل یا نقصی دچارش شدم، تو دیگر برایم اهمیت نخواهی داشت."
+      "CoupletSummary": "هوش مصنوعی: پدر به پسر گفت: فرزند داشتن چیز خوب و خواستنی است، اما تنها هنگامی که مرد (در راه دین و سلوک) دچار عیب و نقص نباشد."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: کسی که در این کار تازه‌کار و بی‌تجربه است، هیچ‌گاه نمی‌تواند فرزندی موفق و برومند به وجود آورد."
+      "CoupletSummary": "هوش مصنوعی: کسی که در این راه (سلوک و معرفت) هنوز تازه‌کار و نوآموز است، اگر فرزندی برایش پدید آید،"
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: چنانچه انسان از درک و فهم عمیق دور بماند، به کمبود و نقص دچار خواهد شد و از دایره‌ی مقام و معرفت خارج خواهد گردید."
+      "CoupletSummary": "هوش مصنوعی: دچار عیب می‌شود و از کار می‌افتد و دل‌بستهٔ فرزند می‌گردد، و از راز معرفت و شناخت حق برکنار و محروم می‌شود."
     },
     {
       "VOrder": 6,
@@ -123,7 +132,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اگر دین تو مانند دین ابراهیم باشد، پس قربانی تو تعلیم و تربیت فرزند است."
+      "CoupletSummary": "هوش مصنوعی: اگر تو بر آیین ابراهیم باشی، درس تو این است که پسرت را در راه خدا قربانی کنی؛ یعنی دل از فرزند برکنی و او را فدای حق سازی."
     },
     {
       "VOrder": 8,

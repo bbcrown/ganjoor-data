@@ -1,0 +1,56 @@
+{
+  "Id": 154364,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۷۴۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۷۴۱",
+  "FullUrl": "/taleb/divan/robaee/sh741",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی از بی‌اعتنایی معشوق به عاشقان شکایت می‌کند. شاعر می‌گوید نزد معشوق، چشمِ گریان و دل و سرِ عاشقان به اندازهٔ دانه‌ای جو یا پرِ کاهی هم ارزش ندارد. سپس آستین‌افشانی معشوق بر گریهٔ خود را چنین تعبیر می‌کند که از نگاه او صدهزار اشکِ گوهرمانند به یک جو نمی‌ارزد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ربجوی",
+      "PlainText": "پیش تو هزار دیده تر بجوی\r\nصددل به پر کاهی و صدسر بجوی\r\nبرگریه ام آستین فشانی یعنی\r\nچون اشک تو صدهزار گوهر بجوی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیش تو هزار دیدهٔ تر، بجوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصددل به پر کاهی و صدسر، بجوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرگریه ام آستین فشانی یعنی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون اشک تو صدهزار گوهر، بجوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "پیش تو هزار دیدهٔ تر، بجوی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در پیشگاه تو هزار چشمِ اشک‌آلود به اندازهٔ یک دانهٔ جو هم ارزش ندارد؛ صد دل را به پرِ کاهی و صد سر را به دانه‌ای جو می‌فروشند. یعنی عاشقان و جان‌فشانی‌شان نزد تو هیچ ارزشی ندارند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "صددل به پر کاهی و صدسر، بجوی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "برگریه ام آستین فشانی یعنی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی بر گریهٔ من آستین می‌افشانی و آن را به بی‌اعتنایی پس می‌زنی، گویی می‌گویی صدهزار گوهر مانند اشک تو به یک دانهٔ جو هم نمی‌ارزد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چون اشک تو صدهزار گوهر، بجوی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

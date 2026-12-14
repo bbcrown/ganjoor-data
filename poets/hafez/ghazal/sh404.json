@@ -7,7 +7,7 @@
   "RhymeLetters": "ریبهترازاین",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این شعر، شاعر به توصیف زیبایی‌ها و لذایذ زندگی می‌پردازد و به دنبال تجربیات بهتر از آنچه در حال حاضر دارد، می‌گردد. او از زیبایی‌های عشق و میخانه صحبت می‌کند و به قدرت و ارزش‌های انسانی اشاره دارد. شاعر با اشاره به مشاوره‌های دیگران درباره عشق و غم، به دنبال هنری می‌گردد که فراتر از غم و رنج باشد. او همچنین می‌گوید که دلش به چیزی گرامی وابسته است و در نهایت، از زیبایی‌های زندگی و لذتی که نمی‌توان در جای دیگری یافت، یاد می‌کند.",
+  "PoemSummary": "هوش مصنوعی: در این غزل شاعر از معشوق می‌خواهد که به رندان و میکده توجه و لطف بیشتری نشان دهد و از چاره‌سازان جهان می‌خواهد در کار او بهتر بیندیشند. در برابر ناصحی که عشق را جز غم نمی‌داند، غم عشق را برترین هنر می‌شمارد و دل سپردن به آن عزیز بی‌همتا را ناگزیر می‌داند. سپس باده‌نوشی و بوسیدن لب ساقی را بهترین پند معرفی می‌کند و در پایان شعر شیرین خود را بهترین میوهٔ باغ سخن می‌خواند.",
   "Metre": {
     "Id": 7,
     "Rhythm": "فعلاتن فعلاتن فعلاتن فعلن (رمل مثمن مخبون محذوف)"
@@ -20,76 +20,77 @@
       "VerseType": "First",
       "RhymeLetters": "ریبهترازاین",
       "PlainText": "می فکن بر صف رندان نظری بهتر از این\r\nبر در میکده می کن گذری بهتر از این\r\nدر حق من لبت این لطف که می فرماید\r\nسخت خوب است ولیکن قدری بهتر از این\r\nآن که فکرش گره از کار جهان بگشاید\r\nگو در این کار بفرما نظری بهتر از این\r\nناصحم گفت که جز غم چه هنر دارد عشق\r\nبرو ای خواجه عاقل هنری بهتر از این\r\nدل بدان رود گرامی چه کنم گر ندهم\r\nمادر دهر ندارد پسری بهتر از این\r\nمن چو گویم که قدح نوش و لب ساقی بوس\r\nبشنو از من که نگوید دگری بهتر از این\r\nکلک حافظ شکرین میوه نباتی ست بچین\r\nکه در این باغ نبینی ثمری بهتر از این",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌فکن بر صف رندان نظری بهتر از این\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر در میکده می‌کن گذری بهتر از این\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر حق من لبت این لطف که می‌فرماید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسخت خوب است ولیکن قَدَری بهتر از این\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن که فکرش گره از کار جهان بگْشاید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگو در این کار بفرما، نظری بهتر از این؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eناصحم گفت که جز غم چه هنر دارد عشق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرو ای خواجهٔ عاقل هنری بهتر از این؟!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل بدان رود گرامی چه کنم گر ندهم؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمادر دهر ندارد پسری بهتر از این\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن چو گویم که قَدَح نوش و لب ساقی بوس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبشنو از من که نگوید دگری بهتر از این\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکِلْکِ حافظ شکرین میوه نباتی‌ست، بچین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در این باغ نبینی ثمری بهتر از این\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌فِکن بر صفِ رندان، نظری بهتر از این!\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر درِ میکده می‌کُن گذری بهتر از این!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر حقِ من، لبت، این لطف که می‌فرماید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسخت خوب است ولیکن قَدَری بهتر از این!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن‌که فکرش، گره از کارِ جهان بُگْشاید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگو در این کار بفرما نظری بهتر از این!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eناصحم گفت که: جز غم چه هنر دارد عشق؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرو ای خواجهٔ عاقل! هنری بهتر از این؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل بدان رودِ گرامی چه کُنم گر ندهم؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمادرِ دهر ندارد پسری بهتر از این\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن چو گویم که قَدَح نوش و لبِ ساقی بوس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبشنو از من! که نگوید دگری بهتر از این\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکِلکِ حافظ، شکرین میوه نباتی‌ست بچین!\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در این باغ نبینی ثمری بهتر از این\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 7
     }
   ],
   "Verses": [
     {
       "VOrder": 1,
       "Position": "Right",
-      "Text": "می‌فکن بر صف رندان نظری بهتر از این",
+      "Text": "می‌فِکن بر صفِ رندان، نظری بهتر از این!",
       "CoupletIndex": 0,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: بر صدای خوب رندان نگاهی افکن و از در میکده، عبوری کن که از این بهتر باشد."
+      "CoupletSummary": "هوش مصنوعی: شاعر به معشوق می‌گوید به جمع رندان و باده‌نوشان بهتر و با مهربانی بیشتر نگاه کن. بیشتر و بهتر از این به در میکده گذر کن و به ما سر بزن."
     },
     {
       "VOrder": 2,
       "Position": "Left",
-      "Text": "بر در میکده می‌کن گذری بهتر از این",
+      "Text": "بر درِ میکده می‌کُن گذری بهتر از این!",
       "CoupletIndex": 0,
       "SectionIndex1": 0
     },
     {
       "VOrder": 3,
       "Position": "Right",
-      "Text": "در حق من لبت این لطف که می‌فرماید",
+      "Text": "در حقِ من، لبت، این لطف که می‌فرماید",
       "CoupletIndex": 1,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: لبت که در مورد من سخن می‌گوید، خیلی محبت‌آمیز است و من این را می‌پسندم، اما امیدوارم که کمی بیشتر از این محبت را احساس کنم."
+      "CoupletSummary": "هوش مصنوعی: لطفی که لب تو در حق من می‌کند بسیار خوب است، اما کاش اندکی بیشتر و بهتر از این بود؛ یعنی خواهان بوسه یا سخن شیرین بیشتری است."
     },
     {
       "VOrder": 4,
       "Position": "Left",
-      "Text": "سخت خوب است ولیکن قَدَری بهتر از این",
+      "Text": "سخت خوب است ولیکن قَدَری بهتر از این!",
       "CoupletIndex": 1,
       "SectionIndex1": 0
     },
     {
       "VOrder": 5,
       "Position": "Right",
-      "Text": "آن که فکرش گره از کار جهان بگْشاید",
+      "Text": "آن‌که فکرش، گره از کارِ جهان بُگْشاید",
       "CoupletIndex": 2,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: کسی که بتواند از مشکلات زندگی و جهان راه حلی بیابد، باید با نگاهی عمیق‌تر و بهتر به این موضوع بپردازد."
+      "CoupletSummary": "هوش مصنوعی: به کسی که اندیشه‌اش گره از کار جهان می‌گشاید بگو در کار گره‌خوردهٔ من هم بهتر از این بیندیشد و چاره‌ای کند."
     },
     {
       "VOrder": 6,
       "Position": "Left",
-      "Text": "گو در این کار بفرما، نظری بهتر از این؟",
+      "Text": "گو در این کار بفرما نظری بهتر از این!",
       "CoupletIndex": 2,
       "SectionIndex1": 0
     },
     {
       "VOrder": 7,
       "Position": "Right",
-      "Text": "ناصحم گفت که جز غم چه هنر دارد عشق",
+      "Text": "ناصحم گفت که: جز غم چه هنر دارد عشق؟",
       "CoupletIndex": 3,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: دوست من گفت که عشق جز غم و درد هیچ هنری ندارد. به تو، ای مرد خردمند، می‌گویم که آیا هنر و زیبایی دیگری بهتر از این وجود دارد؟"
+      "CoupletSummary": "هوش مصنوعی: نصیحت‌گر به من گفت عشق جز غم چه هنری دارد؟ پاسخ می‌دهم: برو ای آقای عاقل، آیا هنری بهتر از این غم عاشقانه سراغ داری؟ یعنی همین غم عشق بزرگ‌ترین هنر است."
     },
     {
       "VOrder": 8,
       "Position": "Left",
-      "Text": "برو ای خواجهٔ عاقل هنری بهتر از این؟!",
+      "Text": "برو ای خواجهٔ عاقل! هنری بهتر از این؟",
       "CoupletIndex": 3,
       "SectionIndex1": 0
     },
     {
       "VOrder": 9,
       "Position": "Right",
-      "Text": "دل بدان رود گرامی چه کنم گر ندهم؟",
+      "Text": "دل بدان رودِ گرامی چه کُنم گر ندهم؟",
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "CoupletSummary": "اگر عاشق آن فرزند عزیز نشوم، چکار کنم؟ مادر روزگار پسری بهتر از این ندارد!\u00A0"
@@ -97,32 +98,32 @@
     {
       "VOrder": 10,
       "Position": "Left",
-      "Text": "مادر دهر ندارد پسری بهتر از این",
+      "Text": "مادرِ دهر ندارد پسری بهتر از این",
       "CoupletIndex": 4,
       "SectionIndex1": 0
     },
     {
       "VOrder": 11,
       "Position": "Right",
-      "Text": "من چو گویم که قَدَح نوش و لب ساقی بوس",
+      "Text": "من چو گویم که قَدَح نوش و لبِ ساقی بوس",
       "CoupletIndex": 5,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: وقتی من می‌گویم که جام را بنوش و لب‌های ساقی را ببوس، بدان که هیچ‌کس نمی‌تواند بهتر از این را بگوید."
+      "CoupletSummary": "هوش مصنوعی: وقتی به تو می‌گویم جام باده بنوش و لب ساقی را ببوس، این پند را از من بپذیر، زیرا هیچ کس دیگر نصیحتی بهتر از این به تو نمی‌گوید."
     },
     {
       "VOrder": 12,
       "Position": "Left",
-      "Text": "بشنو از من که نگوید دگری بهتر از این",
+      "Text": "بشنو از من! که نگوید دگری بهتر از این",
       "CoupletIndex": 5,
       "SectionIndex1": 0
     },
     {
       "VOrder": 13,
       "Position": "Right",
-      "Text": "کِلْکِ حافظ شکرین میوه نباتی‌ست، بچین",
+      "Text": "کِلکِ حافظ، شکرین میوه نباتی‌ست بچین!",
       "CoupletIndex": 6,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: دست نوشته‌های حافظ شیرینی چون میوه‌های خوشمزه‌اند. از آن‌ها بهره ببر، چون در این باغ میوه‌ای بهتر از این پیدا نمی‌کنی."
+      "CoupletSummary": "هوش مصنوعی: قلم حافظ مانند گیاهی است که میوه‌اش شیرین چون شکر است؛ از آن میوه بچین، زیرا در این باغ ثمری بهتر از شعر او نخواهی یافت."
     },
     {
       "VOrder": 14,
@@ -130,6 +131,105 @@
       "Text": "که در این باغ نبینی ثمری بهتر از این",
       "CoupletIndex": 6,
       "SectionIndex1": 0
+    }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 2,
+      "DeviceId": 3,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 7,
+          "CoupletIndex": 2,
+          "Misra": 1,
+          "WordStart": 4,
+          "WordEnd": 6
+        },
+        {
+          "SlotId": 8,
+          "CoupletIndex": 2,
+          "Misra": 0,
+          "Text": "برطرف کردن مشکل"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 4,
+      "DeviceId": 1,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 1,
+          "CoupletIndex": 4,
+          "Misra": 2,
+          "WordStart": 2,
+          "WordEnd": 2,
+          "ConceptId": 117
+        },
+        {
+          "SlotId": 2,
+          "CoupletIndex": 4,
+          "Misra": 2,
+          "WordStart": 1,
+          "WordEnd": 1,
+          "ConceptId": 928
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 5,
+      "DeviceId": 6,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 13,
+          "CoupletIndex": 5,
+          "Misra": 1,
+          "WordStart": 6,
+          "WordEnd": 6
+        },
+        {
+          "SlotId": 14,
+          "CoupletIndex": 5,
+          "Misra": 1,
+          "WordStart": 10,
+          "WordEnd": 10
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 6,
+      "DeviceId": 2,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 5,
+          "CoupletIndex": 6,
+          "Misra": 2,
+          "WordStart": 4,
+          "WordEnd": 4,
+          "ConceptId": 36
+        },
+        {
+          "SlotId": 6,
+          "CoupletIndex": 6,
+          "Misra": 0,
+          "ConceptId": 4
+        }
+      ]
     }
   ]
 }

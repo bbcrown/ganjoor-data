@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh204",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این رباعی شکوه‌ای از دنیا و از زندگی است. شاعر خود را سال‌ها زندانیِ جهان فانی و گرفتارِ دشمن جان می‌بیند. در پایان، مرگ را رهایی‌بخش می‌خواند و از آن می‌خواهد که او را از زندانِ زندگی آزاد کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "محبوس جهان فانیم از عمری\r\nمحشور به خصم جانیم از عمری\r\nای مرگ بیا بکن خلاصم زین بند\r\nزندانی زندگانیم از عمری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمحبوس جهان فانیم از عمری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمحشور به خصم جانیم از عمری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای مرگ بیا بکن خلاصم زین بند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزندانی زندگانیم از عمری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "محبوس جهان فانیم از عمری",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سال‌هاست که در این جهان گذرا زندانی‌ام و مدت‌هاست که با دشمنِ جانم هم‌نشین و گرفتارم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "ای مرگ بیا بکن خلاصم زین بند",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر مرگ را خطاب می‌کند: ای مرگ، بیا و مرا از این بند رها کن، زیرا عمری است که زندانیِ خودِ زندگی هستم."
     },
     {
       "VOrder": 4,

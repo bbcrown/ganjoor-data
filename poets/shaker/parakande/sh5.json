@@ -6,6 +6,7 @@
   "FullUrl": "/shaker/parakande/sh5",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت پراکنده در ستایش زلف معشوق است. شاعر زلف سیاه و مشک‌بوی او را به زنجیر مانند می‌کند و پیچ و خم‌های بی‌شمار و درهم آن را می‌ستاید. واژهٔ «کلچ» به معنای پیچ و خم و شکن زلف به کار رفته است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "فری ز آن زلف مشکینش چو زنجیر\r\nفتاده صد هزاران کلچ بر کلچ",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفری ز آن زلف مشکینش چو زنجیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفتاده صد‌هزاران کلچ بر کلچ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "فری ز آن زلف مشکینش چو زنجیر",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آفرین بر آن زلف سیاه و خوشبوی او که مانند زنجیر است و صدها هزار پیچ و شکن روی هم در آن افتاده است."
     },
     {
       "VOrder": 2,

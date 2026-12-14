@@ -1,0 +1,56 @@
+{
+  "Id": 153822,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۹۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۹۹",
+  "FullUrl": "/taleb/divan/robaee/sh199",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی شکوهٔ عاشق از فراق است. شاعر می‌گوید در دوری از معشوق خورد و خواب را فراموش کرده و بی‌قراری‌اش از سیماب هم بیشتر است. در پایان، چشم را به گل و اشک را به گلاب مانند می‌کند و می‌گوید اگر این گل را بفشارد، مینای آسمان هم گنجایش گلاب اشک او را ندارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ابمنشود",
+      "PlainText": "دور از تو خیال خورد و خوابم نشود\r\nسیماب غلام اضطرابم نشود\r\nگر بی تو بیفشرم گل دیده خویش\r\nمینای فلک ظرف کلابم نشود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدور از تو خیال خورد و خوابم نشود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسیماب غلام اضطرابم نشود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر بی تو بیفشرم گل دیدهٔ خویش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمینای فلک ظرف کلابم نشود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دور از تو خیال خورد و خوابم نشود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در دوری از تو حتی به فکر خوردن و خوابیدن هم نمی‌افتم. بی‌قراری‌ام چنان است که سیماب (جیوه)، با همهٔ ناآرامی‌اش، حتی شایستهٔ غلامی بی‌قراری من نیست."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "سیماب غلام اضطرابم نشود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گر بی تو بیفشرم گل دیدهٔ خویش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر در نبودِ تو چشمم را که چون گل است بفشارم، گلابِ اشکم چنان فراوان است که شیشهٔ آسمان هم ظرفِ کافی برای آن نمی‌شود. یعنی اشکِ فراقم از گنجایش آسمان بیشتر است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "مینای فلک ظرف کلابم نشود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

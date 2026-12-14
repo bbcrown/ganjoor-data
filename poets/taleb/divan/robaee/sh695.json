@@ -1,0 +1,56 @@
+{
+  "Id": 154318,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۹۵",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۹۵",
+  "FullUrl": "/taleb/divan/robaee/sh695",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی می‌گوید از میکده برای خود جهانی تازه و از داربست تاک آسمانی تازه ساخته است. سپس می‌افزاید که اگر عمرش فرصت دهد، با رشتهٔ آه‌های مستانه‌اش کهکشانی دیگر هم خواهد ساخت. تصویرهای کیهانی (جهان، آسمان، کهکشان) با میخانه و آه پیوند خورده‌اند تا دنیای ساختهٔ مستی و سوز دل را نشان دهند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اندگری",
+      "PlainText": "از میکده ساختم جهان دگری\r\nدر طارم تاک آسمان دگری\r\nگر عمر امان دهد چو مستان سازم\r\nاز رشته آه کهکشان دگری",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز میکده ساختم جهان دگری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر طارم تاک آسمان دگری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر عمر امان دهد چو مستان سازم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز رشتهٔ آه کهکشان دگری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "از میکده ساختم جهان دگری",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من از میخانه برای خود جهانی دیگر ساختم و در داربست تاک (درخت انگور) آسمانی دیگر برپا کردم. یعنی جهان و آسمان من میکده و تاک است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در طارم تاک آسمان دگری",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گر عمر امان دهد چو مستان سازم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر عمر فرصت دهد، مانند مستان از رشتهٔ آه‌های خود کهکشانی دیگر می‌سازم. آه‌های پیوسته و درازِ او چون رشته‌ای درخشان در آسمان کشیده می‌شود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "از رشتهٔ آه کهکشان دگری",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh4",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق از دوری یار می‌نالد و می‌گوید یار هرچند از برابر چشم رفته، از دل بیرون نرفته است. غم عشق تنها محصول اوست و مجلسش بی چهرهٔ یار تیره شده است. گشایش کار خود را در گشودن زلف یار می‌داند و می‌گوید داغ عشق او حتی پس از مرگ از خاکش لاله می‌رویاند. در پایان، شاعر با تخلص «خاقان» آنچه را گل می‌نماید، خونِ جوشیده از دل خود می‌خواند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "رفتی اگر از مقابل ما\r\nرفتی و نرفتی از دل ما\r\nخرمن خرمن غم دل ما\r\nاین است ز عشق حاصل ما\r\nشد تیره چو روز روزه داران\r\nبی شمع رخ تو محفل ما\r\nبگشایی اگر گره ز زلفت\r\nحل می شود از تو مشکل ما\r\nبا داغ تو چون رویم جانا\r\nجز لاله نروید از گل ما\r\nدر عشق تو سعی ما عبث بود\r\nبی حاصلی  است حاصل ما\r\nخاقان نه گل است این که خون است\r\nجوشیده هم از گل دل ما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرفتی اگر از مقابل ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرفتی و نرفتی از دل ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخرمن خرمن غم دل ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین است ز عشق، حاصل ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشد تیره چو روزِ روزه‌داران\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی‌شمع رخ تو محفل ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبگشایی اگر گره ز زلفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحل می‌شود از تو مشکل ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا داغ تو چون رویم جانا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز لاله نروید از گل ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر عشق تو سعی ما عبث بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی‌حاصلی‌ است حاصل ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخاقان نه گل است این که خون است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجوشیده هم از گلِ دل ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "رفتی اگر از مقابل ما",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر از برابر چشم ما رفتی، تنها از پیش چشم رفتی و از دل ما بیرون نرفتی؛ یادت همچنان در دل ما مانده است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "خرمن خرمن غم دل ما",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دل ما خرمن‌خرمن غم انباشته است و همین غم، تنها محصولی است که از عشق به دست آورده‌ایم."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "شد تیره چو روزِ روزه‌داران",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بی چهرهٔ تو که چون شمع روشنی‌بخش است، مجلس ما مانند روزِ روزه‌داران که سخت و دلگیر می‌گذرد، تیره و بی‌فروغ شده است."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "بگشایی اگر گره ز زلفت",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر گره از زلف خود باز کنی، گرهِ کار ما نیز به دست تو گشوده می‌شود و مشکل ما حل می‌گردد."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "با داغ تو چون رویم جانا",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای جان، وقتی با داغ عشق تو از دنیا برویم، از خاکِ گور ما جز لالهٔ داغدار نخواهد رویید؛ یعنی داغ تو حتی پس از مرگ هم با ما می‌ماند."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "در عشق تو سعی ما عبث بود",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در راه عشق تو هرچه کوشیدیم بیهوده بود و تنها نتیجهٔ کار ما بی‌نتیجگی و ناکامی است."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "خاقان نه گل است این که خون است",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خاقان، شاعر، به خود می‌گوید: این که می‌بینی گل نیست، بلکه خونی است که از خاکِ دل ما جوشیده و بیرون زده است. «گل» هم به معنای گل و هم به معنای خاک به کار رفته است."
     },
     {
       "VOrder": 14,

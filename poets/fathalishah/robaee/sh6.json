@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/robaee/sh6",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: شاعر از معشوقی ستمگر و کینه‌جو می‌گوید که جانش را زار و چشمش را خونبار کرده است. دیگران او را به ترک این عشق پند می‌دهند، ولی او پاسخ می‌دهد که دلش گرفتار معشوق است و رهایی از این عشق در اختیار او نیست.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "یاری دارم که جور و کین کار وی است\r\nجان زار وی است و دیده خونبار وی است\r\nگویند به من که دست از این کار بدار\r\nدل را چه کنم که دل گرفتار وی\u00A0است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیاری دارم که جور و کین کار وی است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجان زار وی است و دیده خونبار وی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگویند به من که دست از این کار بدار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل را چه کنم که دل گرفتار وی\u00A0است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "یاری دارم که جور و کین کار وی است",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: معشوقی دارم که ستم و کینه‌ورزی کار همیشگی اوست. جانم به خاطر او زار و ناتوان است و چشمم در فراق یا از ستم او خون می‌گرید."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "گویند به من که دست از این کار بدار",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مردم به من می‌گویند که از این عشق دست بکش. اما با دل چه کنم، وقتی دلم اسیر و گرفتار اوست و در اختیار من نیست؟"
     },
     {
       "VOrder": 4,

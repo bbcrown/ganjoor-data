@@ -1,0 +1,40 @@
+{
+  "Id": 154568,
+  "CatId": 3502,
+  "Title": "شمارهٔ  ۴",
+  "FullTitle": "طالب آملی » افزوده‌ها از نسخ دیگر » ابیات پراکنده » شمارهٔ  ۴",
+  "FullUrl": "/taleb/divan2/abiat-prakndh/sh4",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت زندگی را دوره‌ای پیوسته از بیداری و بی‌قراری و رنج می‌شمارد. شاعر در پایان، مرگ را خطاب می‌کند و از او می‌خواهد بیاید، چون مرگ را زمان استراحت و آسودگی پس از این همه بی‌خوابی می‌بیند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ت",
+      "PlainText": "تمام عمر به بیداری حیات گذشت\r\nاجل بیا که کنون وقت استراحت هست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتمام عمر به بیداری حیات گذشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاجل بیا که کنون وقت استراحت هست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Takbeyt",
+      "CoupletsCount": 1
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "تمام عمر به بیداری حیات گذشت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همهٔ عمرم در بیداری و رنج و تکاپوی زندگی گذشت و آسایشی نداشتم. ای مرگ، بیا که اکنون هنگام آسودن و خواب راحت است؛ مرگ را مایهٔ آرامش پس از رنج زندگی می‌داند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "اجل بیا که کنون وقت استراحت هست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    }
+  ]
+}

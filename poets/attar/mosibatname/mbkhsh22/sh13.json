@@ -6,7 +6,7 @@
   "FullUrl": "/attar/mosibatname/mbkhsh22/sh13",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: در این شعر، نازنین شوریده با یک زاهد روبه‌رو می‌شود که از خداوند سلام می‌آورد. نازنین از او می‌خواهد که از فضولی دست بردارد و تأکید می‌کند که او از حقیقت و مقام الهی آگاهی ندارد. نازنین به زاهد می‌گوید که کار حق به او مربوط نیست و او نیازی به مداخله‌اش ندارد، زیرا حق خود می‌داند که چه می‌کند و نیازی به پیام‌رسانی ندارد.",
+  "PoemSummary": "هوش مصنوعی: زاهدی به دیوانه‌ای شوریده که بر درگاه حق بود می‌گوید خدا به تو سلام رسانده است. دیوانه این ادعای پیام‌رسانی را فضولی می‌شمارد و می‌گوید خداوند یکتا نیازی به واسطه و وکیلی چون زاهد ندارد و خود بی‌واسطه با بندهٔ عاشقش سخن می‌گوید. حکایت بر بی‌واسطگی پیوند عاشق با حق و رد خودنمایی زاهدانه تأکید دارد.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "نازنین شوریده درگاه بود\r\nپیشش آمد زاهدی در راه زود\r\nگفت میگوید خداوندت سلام\r\nنازنین گفتش که تو برگیر گام\r\nاز فضولی دست کن کوتاه تو\r\nزانکه هیچ از حق نه آگاه تو\r\nکار حق بر تو کجا مبنی بود\r\nکز وکیلی چون تو مستغنی بود\r\nتو برون شو از میان کان ذات فرد\r\nبی رسولی تو داند گفت و کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنازنین شوریدهٔ درگاه بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیشش آمد زاهدی در راه زود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت میگوید خداوندت سلام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنازنین گفتش که تو برگیر گام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز فضولی دست کن کوتاه تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزانکه هیچ از حق نهٔ آگاه تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکار حق بر تو کجا مبنی بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز وکیلی چون تو مستغنی بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو برون شو از میان کان ذات فرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی رسولی تو داند گفت و کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ود",
       "PlainText": "نازنین شوریده درگاه بود\r\nپیشش آمد زاهدی در راه زود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنازنین شوریدهٔ درگاه بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیشش آمد زاهدی در راه زود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ام",
       "PlainText": "گفت میگوید خداوندت سلام\r\nنازنین گفتش که تو برگیر گام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت میگوید خداوندت سلام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنازنین گفتش که تو برگیر گام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "اهتو",
       "PlainText": "از فضولی دست کن کوتاه تو\r\nزانکه هیچ از حق نه آگاه تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز فضولی دست کن کوتاه تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزانکه هیچ از حق نهٔ آگاه تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "نیبود",
       "PlainText": "کار حق بر تو کجا مبنی بود\r\nکز وکیلی چون تو مستغنی بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکار حق بر تو کجا مبنی بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز وکیلی چون تو مستغنی بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "رد",
       "PlainText": "تو برون شو از میان کان ذات فرد\r\nبی رسولی تو داند گفت و کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو برون شو از میان کان ذات فرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی رسولی تو داند گفت و کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: دختر عزیز و دلبر که همیشه در حال عشق و شوق است، در مسیرش ناگهان با یک عابد (زاهد) روبرو شد."
+      "CoupletSummary": "هوش مصنوعی: دیوانه‌ای عاشق و شوریده بود که بر درگاه حق سر نهاده بود؛ زاهدی در راه به‌شتاب پیش او آمد."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: خداوند به تو سلام می‌رساند و تو ای عزیز، به او پاسخ بده و قدمی بردار."
+      "CoupletSummary": "هوش مصنوعی: زاهد گفت: خداوندت به تو سلام می‌رساند. آن دیوانهٔ نازنین به او گفت: تو راهت را بگیر و برو."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: از کارهای بی‌مورد و فضولی پرهیز کن، زیرا تو از حقیقت و واقعیت هیچ اطلاع و درکی نداری."
+      "CoupletSummary": "هوش مصنوعی: دست از این فضولی و دخالت بی‌جا بکش، زیرا تو هیچ از حق و راز او آگاه نیستی."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: کار خداوند بر تو متکی نیست، چون تو نیازی به وکیلی مانند خودت نداری."
+      "CoupletSummary": "هوش مصنوعی: کار خداوند کی بر تو بنا شده است؟ خداوند از وکیل و واسطه‌ای مانند تو بی‌نیاز است."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: از میانه ی این وجود خارج شو، چون ذات یکتای خداوند نیازی به پیامبری ندارد و خود او می‌داند چه باید گفت و چه باید کرد."
+      "CoupletSummary": "هوش مصنوعی: تو از میان کنار برو، زیرا آن ذات یگانه بی‌آنکه تو پیام‌رسانش باشی، خود می‌تواند سخن بگوید و کار کند."
     },
     {
       "VOrder": 10,

@@ -1,0 +1,56 @@
+{
+  "Id": 153834,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۱۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۱۱",
+  "FullUrl": "/taleb/divan/robaee/sh211",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر از شرابی گله می‌کند که دیشب راهبِ دیر آورده بود و نوشیدنش به جان او نشئهٔ درد و شور نبخشید. در پایان با طنز می‌گوید که این شراب به‌جای مستی، لبِ باده‌نوش را به توبه آلود. گویی زاهد آن را در خمِ سرکه پرورده بود. این رباعی کنایه‌ای است به بی‌اثریِ هر چیزی که رنگ زهد خشک گرفته باشد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "رد",
+      "PlainText": "آن باده که دوش راهب دیر آورد\r\nخوردیم و نداد روح را نشاء درد\r\nآلوده توبه شد لب مشرب از او\r\nگویی به خم سر که زاهد پرورد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن باده که دوش راهب دیر آورد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخوردیم و نداد روح را نشاء درد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآلودهٔ توبه شد لب مشرب از او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگویی به خم سر که زاهد پرورد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آن باده که دوش راهب دیر آورد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شرابی را که دیشب راهبِ دیر برای ما آورد نوشیدیم، اما آن شراب به جان ما سرمستیِ دردِ عشق نبخشید."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "خوردیم و نداد روح را نشاء درد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "آلودهٔ توبه شد لب مشرب از او",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن شراب چنان بی‌اثر و ترش بود که لبِ باده‌نوش به‌جای مستی به توبه آلوده شد؛ گویی زاهد آن را در خمِ سرکه پرورده بود. یعنی شرابی که بوی زهد و پرهیز می‌داد، به‌جای شور و مستی، پشیمانی و هشیاری آورد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "گویی به خم سر که زاهد پرورد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

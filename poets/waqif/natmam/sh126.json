@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/natmam/sh126",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این غزل کوتاه از حال عاشقی غمگین و بی‌نوا سخن می‌گوید که اشکش گوهر است و گریه، خون دل و آب چشمش را از میان برده است. بخت سیاه او چون سرمه صدایش را گرفته و حتی توان ناله ندارد. در پایان، عاشق از یکدلی با معشوق می‌گوید؛ یکدلی‌ای که در آن نیاز عاشق به ناز بدل می‌شود.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "اشک عشاق تو ممتاز بود\r\nچشم این قوم گهرساز بود\r\nبی نواییم به غم خانه ما\r\nگر بود نغمه خدا ساز بود\r\nخون به دل آب به چشمم نگذاشت\r\nگریه یک خانه برانداز بود\r\nچون کنم ناله ازین بخت سیاه\r\nسرمه گیرنده آواز بود\r\nبا تو دارم ز ره یک جهتی\r\nآن نیازی که همه ناز بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاشک عشاق تو ممتاز بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچشم این قوم گهرساز بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی‌نواییم به غم خانهٔ ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر بود نغمه خدا ساز بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخون به دل آب به چشمم نگذاشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگریه یک خانه برانداز بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون کنم ناله ازین بخت سیاه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسرمه گیرندهٔ آواز بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا تو دارم ز ره یک جهتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن نیازی که همه ناز بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 30
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "اشک عشاق تو ممتاز بود",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اشک عاشقان تو از اشک دیگران برتر و ممتاز است، زیرا چشم این گروه گوهرساز است و اشکشان چون مروارید است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "بی‌نواییم به غم خانهٔ ما",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ما بی‌نوا هستیم، هم تهی‌دست و هم بی‌آواز. در غمخانهٔ ما اگر نغمه‌ای باشد، ساختهٔ خداست و خودجوش است، نه با ساز و آلات."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "خون به دل آب به چشمم نگذاشت",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گریه نه خونی در دلم باقی گذاشت و نه آبی در چشمم. گریه ویران‌کنندهٔ همهٔ خانه است و هر دو را از میان برد."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "چون کنم ناله ازین بخت سیاه",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از این بخت سیاه چگونه ناله کنم؟ سیاهی بخت مانند سرمه است و به باور قدیم، سرمه صدا را می‌گیرد و گلو را خاموش می‌کند."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "با تو دارم ز ره یک جهتی",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از راه یکدلی با تو چنان نیازی دارم که سراسر ناز است. در این یگانگی، نیاز عاشق و ناز معشوق یکی شده است."
     },
     {
       "VOrder": 10,

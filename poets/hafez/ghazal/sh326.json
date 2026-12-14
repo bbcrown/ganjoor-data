@@ -7,7 +7,7 @@
   "RhymeLetters": "شدارم",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر بیانگر عشق و شور زندگی شاعرانه است. شاعر در نهانخانه‌ای از عشق و خوشی‌ها، به زیبایی معشوق و جذابیت‌های او اشاره می‌کند. او خود را عاشقی رند و میخواره معرفی می‌کند که به خاطر عشقش دچار آشفتگی است. همچنین به زیبایی و زشت‌رویی معشوق پرداخته و تأکید می‌کند که در مواجهه با غم و شادی‌های جهان، بهتر است که به دنبال خوشی و آرامش در درون خود باشد. در کل شعر، حس شگفتی و عشق به زندگی به وضوح حس می‌شود.",
+  "PoemSummary": "هوش مصنوعی: عاشق از معشوقی زیبا در خلوت عشرت خود سخن می‌گوید که او را بی‌قرار کرده است و آشکارا به عاشقی و رندی و باده‌نوشی خود می‌بالد. سپس با معشوق گفت‌وگو می‌کند: آه سحرگاهی‌اش را در برابر جفای او می‌گذارد و او را با شعر شیرین و شراب ناب به خانهٔ رندان فرامی‌خواند. در پایان نتیجه می‌گیرد که چون غم و شادی جهان گذراست، باید دل را خوش نگه داشت.",
   "Metre": {
     "Id": 7,
     "Rhythm": "فعلاتن فعلاتن فعلاتن فعلن (رمل مثمن مخبون محذوف)"
@@ -19,10 +19,11 @@
       "SectionType": "WholePoem",
       "VerseType": "First",
       "RhymeLetters": "شدارم",
-      "PlainText": "در نهانخانه عشرت صنمی خوش دارم\r\nکز سر زلف و رخش نعل در آتش دارم\r\nعاشق و رندم و می خواره به آواز بلند\r\nوین همه منصب از آن حور\u00A0 پری وش دارم\r\nگر تو زین دست مرا بی سر و سامان داری\r\nمن به آه سحرت زلف مشوش دارم\r\nگر چنین چهره گشاید خط زنگاری دوست\r\nمن رخ زرد به خونابه منقش دارم\r\nگر به کاشانه رندان قدمی خواهی زد\r\nنقل شعر شکرین و می بی غش دارم\r\nناوک غمزه بیار و رسن زلف که من\r\nجنگ ها با دل مجروح بلاکش دارم\r\nحافظا چون غم و شادی جهان در گذر است\r\nبهتر آن است که من خاطر خود خوش دارم",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر نهانخانهٔ عشرت صنمی خوش دارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز سر زلف و رخش، نعل در آتش دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشق و رندم و می‌خواره به آواز بلند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین همه منصب از آن حور\u00A0 پری‌وش دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر تو زین دست، مرا بی سر و سامان داری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن به آه سحرت زلف، مشوش دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر چنین چهره گشاید خطِ زنگاریِ دوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن رخ زرد، به خونابه منقش دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر به کاشانهٔ رندان قدمی خواهی زد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنُقل شعر شِکرین و مِیِ بی‌غش دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eناوَک غمزه بیار و رَسَنِ زلف که من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجنگ‌ها با دل مجروح بلاکش دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحافظا چون غم و شادیِّ جهان در گذر است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبهتر آن است که من خاطر خود خوش دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PlainText": "در نهانخانه عشرت صنمی خوش دارم\r\nکز سر زلف و رخش نعل در آتش دارم\r\nعاشق و رندم و می خواره به آواز بلند\r\nوین همه منصب از آن حور پری وش دارم\r\nگر تو زین دست مرا بی سر و سامان داری\r\nمن به آه سحرت زلف مشوش دارم\r\nگر چنین چهره گشاید خط زنگاری دوست\r\nمن رخ زرد به خونابه منقش دارم\r\nگر به کاشانه رندان قدمی خواهی زد\r\nنقل شعر شکرین و می بی غش دارم\r\nناوک غمزه بیار و رسن زلف که من\r\nجنگ ها با دل مجروح بلاکش دارم\r\nحافظا چون غم و شادی جهان در گذر است\r\nبهتر آن است که من خاطر خود خوش دارم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر نهانخانهٔ عشرت صنمی خوش دارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز سر زلف و رخش، نعل در آتش دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشق و رندم و می‌خواره به آواز بلند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین همه منصب از آن حور پری‌وش دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر تو زین دست، مرا بی سر و سامان داری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن به آه سحرت زلف، مشوش دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر چنین چهره گشاید خطِ زنگاریِ دوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن رخ زرد، به خونابه منقش دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر به کاشانهٔ رندان قدمی خواهی زد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنُقل شعر شِکرین و مِیِ بی‌غش دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eناوَک غمزه بیار و رَسَنِ زلف که من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجنگ‌ها با دل مجروح بلاکش دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحافظا چون غم و شادیِّ جهان در گذر است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبهتر آن است که من خاطر خود خوش دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 7
     }
   ],
   "Verses": [
@@ -32,7 +33,7 @@
       "Text": "در نهانخانهٔ عشرت صنمی خوش دارم",
       "CoupletIndex": 0,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: در خلوتگاه لذت، محبوبی زیبا دارم که با مو و چهره‌اش، دلم را در آتش عشق می‌سوزاند."
+      "CoupletSummary": "هوش مصنوعی: در خلوتگاه شادی و عیش خود معشوقی زیبا دارم که از زلف و چهره‌اش بی‌قرار و ناآرامم. «نعل در آتش داشتن» کنایه از بی‌تابی و اضطراب عاشق است."
     },
     {
       "VOrder": 2,
@@ -47,12 +48,12 @@
       "Text": "عاشق و رندم و می‌خواره به آواز بلند",
       "CoupletIndex": 1,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: من عاشق و شیدا و اهل می‌گساری هستم و به طور بی‌پروا این حرف‌ها را می‌زنم، اما همه‌ی این ویژگی‌ها و مقام‌ها را به خاطر زیبایی و جذبه‌ی آن معشوق پرنسس مانند دارم."
+      "CoupletSummary": "هوش مصنوعی: آشکارا و با صدای بلند می‌گویم که عاشق و رند و باده‌نوشم و همهٔ این مقام‌ها را از آن معشوق حورمانند و پری‌چهره دارم."
     },
     {
       "VOrder": 4,
       "Position": "Left",
-      "Text": "وین همه منصب از آن حور\u00A0 پری‌وش دارم",
+      "Text": "وین همه منصب از آن حور پری‌وش دارم",
       "CoupletIndex": 1,
       "SectionIndex1": 0
     },
@@ -62,7 +63,7 @@
       "Text": "گر تو زین دست، مرا بی سر و سامان داری",
       "CoupletIndex": 2,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: اگر تو با این حال و روز مرا بی‌قرار و بی‌نظم نگه می‌داری، من هم در دل شب با آه و ناله‌های جانسوزم، موهایم را در هم و پریشان کرده‌ام."
+      "CoupletSummary": "هوش مصنوعی: اگر تو این‌گونه مرا پریشان و آواره نگه داری، من هم با آه سحرگاهی‌ام زلف تو را آشفته می‌کنم. یعنی آه عاشق در معشوق اثر می‌گذارد."
     },
     {
       "VOrder": 6,
@@ -77,7 +78,7 @@
       "Text": "گر چنین چهره گشاید خطِ زنگاریِ دوست",
       "CoupletIndex": 3,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: اگر دوستی با چهره همچون آفتاب جلودار شود، من هم با خدشه‌های زرد و نشانه‌های درد بر چهره‌ام نقاشی می‌کنم."
+      "CoupletSummary": "هوش مصنوعی: اگر خط سبزرنگ و تازه‌رسته بر چهرهٔ دوست این‌گونه زیبایی‌اش را آشکارتر کند، چهرهٔ زرد من از اشک خونین نقش‌دار و رنگین خواهد شد."
     },
     {
       "VOrder": 8,
@@ -92,7 +93,7 @@
       "Text": "گر به کاشانهٔ رندان قدمی خواهی زد",
       "CoupletIndex": 4,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: اگر قصد داری به خانهٔ رندها قدم بگذاری، من شعرهای شیرین و شراب خالصی دارم."
+      "CoupletSummary": "هوش مصنوعی: ای معشوق، اگر بخواهی به خانهٔ رندان قدم بگذاری، من برای پذیرایی‌ات شعر شیرین، به جای نقل، و شراب ناب و بی‌آمیزه آماده دارم."
     },
     {
       "VOrder": 10,
@@ -107,7 +108,7 @@
       "Text": "ناوَک غمزه بیار و رَسَنِ زلف که من",
       "CoupletIndex": 5,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: نخستین بار جذبه و نشانه‌ای از تو را بیاور و تار زلفت را به من بده که من به دل مجروح خود سختی‌های زیادی را تحمل کرده‌ام."
+      "CoupletSummary": "هوش مصنوعی: تیر نگاه و کمند زلفت را بیاور، زیرا من با این دل زخمی و بلاکشیده‌ام درگیری‌ها دارم. عاشق از معشوق می‌خواهد دل سرکش او را با غمزه و زلف خود اسیر و رام کند."
     },
     {
       "VOrder": 12,
@@ -122,7 +123,7 @@
       "Text": "حافظا چون غم و شادیِّ جهان در گذر است",
       "CoupletIndex": 6,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: ای حافظ، با توجه به این که غم و شادی در زندگی مداوم در حال تغییر و گذراندن هستند، بهتر است که من به فکر خوشحال کردن خودم باشم."
+      "CoupletSummary": "هوش مصنوعی: حافظ به خود می‌گوید: چون غم و شادی دنیا ماندنی نیست و می‌گذرد، بهتر است که من دل خود را شاد نگه دارم."
     },
     {
       "VOrder": 14,
@@ -130,6 +131,148 @@
       "Text": "بهتر آن است که من خاطر خود خوش دارم",
       "CoupletIndex": 6,
       "SectionIndex1": 0
+    }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 2,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 5,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 4,
+          "WordEnd": 4,
+          "ConceptId": 275
+        },
+        {
+          "SlotId": 6,
+          "CoupletIndex": 0,
+          "Misra": 0,
+          "ConceptId": 11
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 3,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 7,
+          "CoupletIndex": 0,
+          "Misra": 2,
+          "WordStart": 6,
+          "WordEnd": 8
+        },
+        {
+          "SlotId": 8,
+          "CoupletIndex": 0,
+          "Misra": 0,
+          "Text": "بی قرار و پریشان شدن"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 2,
+      "DeviceId": 3,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 7,
+          "CoupletIndex": 2,
+          "Misra": 0,
+          "Text": "بی سر و سامان داشتن کسی"
+        },
+        {
+          "SlotId": 8,
+          "CoupletIndex": 2,
+          "Misra": 0,
+          "Text": "پریشان و مشوش و بی قرار داشتن کسی"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 3,
+      "DeviceId": 3,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 7,
+          "CoupletIndex": 3,
+          "Misra": 2,
+          "WordStart": 5,
+          "WordEnd": 5
+        },
+        {
+          "SlotId": 8,
+          "CoupletIndex": 3,
+          "Misra": 0,
+          "Text": "اشک خونین"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 4,
+      "DeviceId": 1,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 1,
+          "CoupletIndex": 4,
+          "Misra": 2,
+          "WordStart": 2,
+          "WordEnd": 2,
+          "ConceptId": 714
+        },
+        {
+          "SlotId": 2,
+          "CoupletIndex": 4,
+          "Misra": 2,
+          "WordStart": 1,
+          "WordEnd": 1,
+          "ConceptId": 941
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 6,
+      "DeviceId": 1,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 1,
+          "CoupletIndex": 6,
+          "Misra": 0,
+          "ConceptId": 58
+        },
+        {
+          "SlotId": 2,
+          "CoupletIndex": 6,
+          "Misra": 0,
+          "ConceptId": 942
+        }
+      ]
     }
   ]
 }

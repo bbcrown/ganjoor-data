@@ -6,7 +6,7 @@
   "FullUrl": "/salman/jamkhor/sh74",
   "SourceName": "ساوه‌سرا",
   "SourceUrlSlug": "savehsara",
-  "PoemSummary": "هوش مصنوعی: شعر درباره جدایی و عشق است. شاعر به یاد شبی می‌افتد که معشوقش (بت نوشین) از او جدا شده و در سایه تاریکی احساس اندوه می‌کند. او به یاد می‌آورد که چگونه عشق باعث شگفتی و زیبایی در زندگی‌اش بوده و همچنین از درد فراق و بی‌وفایی می‌نالد. شاعر بررسی می‌کند که در میان آشنایان، نبودن یک فرد چه بلایی بر سر زندگی‌اش می‌آورد و به عشق از دست رفته‌اش می‌پردازد. او به زیبایی و لطافت معشوقش اشاره می‌کند و در مقایسه با زیبایی‌های طبیعی مانند گل و خورشید، احساساتش را توصیف می‌کند. در نهایت، شاعر به چالش‌ها و معضلات عشق و تبعات آن بر روی شخصیت و هویت انسان می‌پردازد.",
+  "PoemSummary": "هوش مصنوعی: شاعر در این قطعه به بیان احساسات عاشقانه و تنهایی ناشی از جدایی می‌پردازد. او از لحظاتی یاد می‌کند که یار خود را در شب رها کرده و از تاریکی و جدایی‌اش به روشنی عشق یاد می‌کند. با تصاویری از زیبایی‌های طبیعت، عشق و جفای زمان، به تداوم میل و گرایش به وصال می‌پردازد. این قطعه در نهایت به بیان غم و درد جدایی و همچنین داستان‌هایی از جذابیت و خطر‌های عشق در جوانی می‌رسد که می‌تواند به رسوایی و از دست رفتن آبرو منجر شود. عشق در این شعر به عنوان یک حس حیرت‌انگیز و پیچیده تجلی می‌کند که با زیبایی‌ها و همزمان با درد و جدایی همراه است.",
   "Metre": {
     "Id": 12,
     "Rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)"
@@ -21,7 +21,8 @@
       "PlainText": "شب دوشین بت نوشین لب من\r\nچو می کرد از برم عزم جدایی\r\nبدان تاریکی اش در برگرفتم\r\nچه گفتم گفتمش کای روشنایی\r\nچو آخر داشتی با آشنایان\r\nسر بیگانگی و بیوفایی\r\nمیان آشنایان روز اول\r\nچه بودی گر نبودی آشنایی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشب دوشین بت نوشین لب من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو می کرد از برم عزم جدایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبدان تاریکی‌اش در برگرفتم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچه گفتم گفتمش کای روشنایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو آخر داشتی با آشنایان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسر بیگانگی و بیوفایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمیان آشنایان روز اول\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچه بودی گر نبودی آشنایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ی",
       "PlainText": "شب دوشین بت نوشین لب من\r\nچو می کرد از برم عزم جدایی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشب دوشین بت نوشین لب من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو می کرد از برم عزم جدایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "چهگفتمگفتمشکایروشنایی",
       "PlainText": "بدان تاریکی اش در برگرفتم\r\nچه گفتم گفتمش کای روشنایی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبدان تاریکی‌اش در برگرفتم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچه گفتم گفتمش کای روشنایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "سربیگانگیوبیوفایی",
       "PlainText": "چو آخر داشتی با آشنایان\r\nسر بیگانگی و بیوفایی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو آخر داشتی با آشنایان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسر بیگانگی و بیوفایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ی",
       "PlainText": "میان آشنایان روز اول\r\nچه بودی گر نبودی آشنایی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمیان آشنایان روز اول\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچه بودی گر نبودی آشنایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ش",
       "PlainText": "ملک بوسید پای یار مهوش\r\nسبک از آب زد نقشی بر آتش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eملک بوسید پای یار مهوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسبک از آب زد نقشی بر آتش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 7,
@@ -81,7 +92,9 @@
       "RhymeLetters": "یش",
       "PlainText": "برفت آن عمر تیز آهنگ از پیش\r\nبه صوت نرم خواند این قطعه با خویش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرفت آن عمر تیز آهنگ از پیش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه صوت نرم خواند این قطعه با خویش:\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 8,
@@ -91,7 +104,9 @@
       "RhymeLetters": "روانهگشتومیشددرعماری",
       "PlainText": "به وقت صبح کآن خورشید بد مهر\r\nروانه گشت و می شد در عماری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه وقت صبح کآن خورشید بد مهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروانه گشت و می‌شد در عماری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 9,
@@ -101,7 +116,9 @@
       "RhymeLetters": "ی",
       "PlainText": "نقاب عنبرین از لاله برداشت\r\nز سنبل برگ سوسن کرد عاری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنقاب عنبرین از لاله برداشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز سنبل برگ سوسن کرد عاری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 10,
@@ -111,7 +128,9 @@
       "RhymeLetters": "ی",
       "PlainText": "به نرگس کرد سوی من اشارت\r\nکه چون تو بیش از این فرصت نداری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه نرگس کرد سوی من اشارت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه چون تو بیش از این فرصت نداری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 11,
@@ -121,7 +140,9 @@
       "RhymeLetters": "فمابعدالعشیةمنعراری",
       "PlainText": "تمتع من شمیم عرار نجد\r\nفما بعدالعشیة من عراری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتمتع من شمیم عرار نجد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفما بعدالعشیة من عراری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 12,
@@ -131,7 +152,9 @@
       "RhymeLetters": "و",
       "PlainText": "چمان شد بر لب آب آن سهی سرو\r\nبه جای آب یوسف رفت در دلو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچمان شد بر لب آب آن سهی سرو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه جای آب، یوسف رفت در دلو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 13,
@@ -141,7 +164,9 @@
       "RhymeLetters": "کش",
       "PlainText": "دگر بار آن مقنع ماه دلکش\r\nفتاد از چرخ گردان در کشاکش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگر بار آن مقنع ماه دلکش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفتاد از چرخ گردان در کشاکش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 14,
@@ -151,7 +176,9 @@
       "RhymeLetters": "ان",
       "PlainText": "ز چاه مصر شد تا چاه کنعان\r\nچنین باشد مدار چرخ گردان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز چاه مصر شد تا چاه کنعان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچنین باشد مدار چرخ گردان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 15,
@@ -161,7 +188,9 @@
       "RhymeLetters": "ا",
       "PlainText": "چو خورشید بلند عالم آرا\r\nتوجه کرد از این پستی به بالا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو خورشید بلند عالم آرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتوجه کرد از این پَستی به بالا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 16,
@@ -171,7 +200,9 @@
       "RhymeLetters": "شید",
       "PlainText": "صباحی گشت تاری روز جمشید\r\nکه رفتش بر سر دیوار خورشید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصباحی گشت تاری روز جمشید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه رفتش بر سر دیوار خورشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 17,
@@ -181,7 +212,9 @@
       "RhymeLetters": "هر",
       "PlainText": "پریشان از جفای گردش دهر\r\nز پای قلعه سر بنهاد در شهر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپریشان از جفای گردش دهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز پای قلعه سر بنهاد در شهر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 18,
@@ -191,7 +224,9 @@
       "RhymeLetters": "ا",
       "PlainText": "ز هر جنسی متاعی کرد پیدا\r\nز لعل و گوهر و دیبای زیبا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز هر جنسی متاعی کرد پیدا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز لعل و گوهر و دیبای زیبا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 19,
@@ -201,7 +236,9 @@
       "RhymeLetters": "پرد",
       "PlainText": "به مهراب جهان گردیده بسپرد\r\nکه پیش افسر این می بایدت برد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه مهراب جهان گردیده بسپرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه پیش افسر این می‌بایدت برد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 20,
@@ -211,7 +248,9 @@
       "RhymeLetters": "ر",
       "PlainText": "به افسر گو که این دیبا و گوهر\r\nز چین بهرم فرستاده ست مادر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه افسر گو که این دیبا و گوهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز چین بهرم فرستاده‌ست مادر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 21,
@@ -221,7 +260,9 @@
       "RhymeLetters": "ار",
       "PlainText": "اگر چه نیست حضرت را سزاوار\r\nدر آن درگه به شوخی کردم این کار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر چه نیست حضرت را سزاوار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر آن درگه به شوخی کردم این کار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 22,
@@ -231,7 +272,9 @@
       "RhymeLetters": "ین",
       "PlainText": "بر افسر شد آن صورتگر چین\r\nز هر جنسی حدیثی داشت رنگین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبَرِ افسر شد آن صورتگر چین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز هر جنسی حدیثی داشت رنگین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 23,
@@ -241,7 +284,9 @@
       "RhymeLetters": "رجمیکرد",
       "PlainText": "سخن در درج گوهر درج می کرد\r\nحکایت را به گوهر خرج می کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسخن در دُرج گوهر دَرج می‌کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحکایت را به گوهر خرج می‌کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 24,
@@ -251,7 +296,9 @@
       "RhymeLetters": "افت",
       "PlainText": "به هر دیبا حدیثی نغز می بافت\r\nبه تحسین در زه در گوش می یافت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه هر دیبا حدیثی نغز می‌بافت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه تحسین دُرّ زه در گوش می‌یافت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 25,
@@ -261,7 +308,9 @@
       "RhymeLetters": "ر",
       "PlainText": "هزارش قطعه بود از لعل و گوهر\r\nنهاد آن یک به یک در وجه افسر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهزارش قطعه بود از لعل و گوهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنهاد آن یک به یک در وجه افسر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 26,
@@ -271,7 +320,9 @@
       "RhymeLetters": "راورد",
       "PlainText": "ز هر جنسی برای افسر آورد\r\nبرش هر روز نقدی دیگر آورد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز هر جنسی برای افسر آورد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرش هر روز نقدی دیگر آورد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 27,
@@ -281,7 +332,9 @@
       "RhymeLetters": "ایهبخشید",
       "PlainText": "کنیزان را زر و پیرایه بخشید\r\nبه لالایان ز لؤلؤ مایه بخشید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکنیزان را زر و پیرایه بخشید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه لالایان ز لؤلؤ مایه بخشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 28,
@@ -291,7 +344,9 @@
       "RhymeLetters": "و",
       "PlainText": "شدی مهراب گه گه نزد بانو\r\nسخنها راندی از هر نوع با او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشدی مهراب گه گه نزد بانو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسخنها راندی از هر نوع با او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 29,
@@ -301,7 +356,9 @@
       "RhymeLetters": "شید",
       "PlainText": "دمی گفتی صفات حسن جمشید\r\nرسانیدی سخن را تا به خورشید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدمی گفتی صفات حسن جمشید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرسانیدی سخن را تا به خورشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 30,
@@ -311,7 +368,9 @@
       "RhymeLetters": "ورگفتی",
       "PlainText": "گه از قیصر گه از فغفور گفتی\r\nگه از نزدیک و گه از دور گفتی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگه از قیصر گه از فغفور گفتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگه از نزدیک و گه از دور گفتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 31,
@@ -321,7 +380,9 @@
       "RhymeLetters": "یخت",
       "PlainText": "چنان با مهر مهراب اندر آمیخت\r\nکه طوق شوق او در گردن آویخت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنان با مهر مهراب اندر آمیخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه طوق شوق او در گردن آویخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 32,
@@ -331,7 +392,9 @@
       "RhymeLetters": "الی",
       "PlainText": "شبی در خوش ترین وقتی و حالی\r\nبه افسر گفت من دارم سوالی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشبی در خوش‌ترین وقتی و حالی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه افسر گفت من دارم سوالی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 33,
@@ -341,7 +404,9 @@
       "RhymeLetters": "یدی",
       "PlainText": "ز خورشید آن مه تابان چه دیدی\r\nکزو یکبارگی دوری گزیدی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز خورشید آن مه تابان چه دیدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکزو یکبارگی دوری گزیدی؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 34,
@@ -351,7 +416,9 @@
       "RhymeLetters": "ور",
       "PlainText": "بود فرزند مقبل دیده را نور\r\nنشاید کرد نور از چشم خود دور",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود فرزند مقبل دیده را نور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنشاید کرد نور از چشم خود دور\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 35,
@@ -361,7 +428,9 @@
       "RhymeLetters": "انی",
       "PlainText": "چنان شمعی تو در کنجی نشانی\r\nکجا یابی فروغ شادمانی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنان شمعی تو در کنجی نشانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکجا یابی فروغ شادمانی ؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 36,
@@ -371,7 +440,9 @@
       "RhymeLetters": "وردارد",
       "PlainText": "چنان شمعی کسی بی نور دارد\r\nچنان روحی کس از خود دور دارد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنان شمعی کسی بی نور دارد؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچنان روحی کس از خود دور دارد؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 37,
@@ -381,7 +452,9 @@
       "RhymeLetters": "م",
       "PlainText": "چو خورشید تو باشد در چه غم\r\nبه دیدار که خواهی دید عالم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو خورشید تو باشد در چَهِ غم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه دیدار که خواهی دید عالم؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 38,
@@ -391,7 +464,9 @@
       "RhymeLetters": "چوبشنیدانفسونافسرزمهراب",
       "PlainText": "پاسخ افسر به مهراب بازرگان\r\nچو بشنید آن فسون افسر ز مهراب",
       "HtmlText": "\u003Cdiv class=\u0022n\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eپاسخ افسر به مهراب بازرگان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو بشنید آن فسون افسر ز مهراب\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 0
+      "CoupletsCount": 0,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 39,
@@ -401,7 +476,9 @@
       "RhymeLetters": "بهپاسخگفتایجانبرادر",
       "PlainText": "ز شبنم داد برگ لاله را آب\r\nبه پاسخ گفت ای جان برادر",
       "HtmlText": "\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز شبنم داد برگ لاله را آب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه پاسخ گفت ای جان برادر\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 40,
@@ -411,7 +488,9 @@
       "RhymeLetters": "ولیکنچونکنمکانسرومهوش",
       "PlainText": "مرا هست از فراقش جان پر آذر\r\nولیکن چون کنم کان سرو مهوش",
       "HtmlText": "\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرا هست از فراقش جان پُر آذر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eولیکن چون کنم کان سرو مهوش\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 41,
@@ -421,7 +500,9 @@
       "RhymeLetters": "چوابراندردلشغیرازهوانیست",
       "PlainText": "چو هموار است ناهموار و سرکش\r\nچو ابر اندر دلش غیر از هوا نیست",
       "HtmlText": "\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو هموار است ناهموار و سرکش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو ابر اندر دلش غیر از هوا نیست\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 42,
@@ -431,7 +512,9 @@
       "RhymeLetters": "بهمیپیوستهابرویریزد",
       "PlainText": "ولی یک ذره در رویش حیا نیست\r\nبه می پیوسته آب روی ریزد",
       "HtmlText": "\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eولی یک ذره در رویش حیا نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه می پیوسته آب روی ریزد\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 43,
@@ -441,7 +524,9 @@
       "RhymeLetters": "د",
       "PlainText": "چو نرگس مست خفته مست خیزد\r\nبنامیزد سهی سرویست آزاد",
       "HtmlText": "\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو نرگس مست خفته، مست خیزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبنامیزد سهی سرویست آزاد\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 44,
@@ -451,7 +536,9 @@
       "RhymeLetters": "نگاریدلکشاستازدسترفته",
       "PlainText": "هوای دل سرش را داد بر باد\r\nنگاری دلکش است از دست رفته",
       "HtmlText": "\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهوای دل سرش را داد بر باد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنگاری دلکش است از دست رفته\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 45,
@@ -461,7 +548,9 @@
       "RhymeLetters": "چوگلدرغنچهبایددختربکر",
       "PlainText": "شکاری سرکش است از شست رفته\r\nچو گل در غنچه باید دختر بکر",
       "HtmlText": "\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشکاری سرکش است از شست رفته\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو گل در غنچه باید دختر بکر\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 46,
@@ -471,7 +560,9 @@
       "RhymeLetters": "کندپنهانرخازخورشیدوازماه",
       "PlainText": "در دل بسته بر اندیشه و فکر\r\nکند پنهان رخ از خورشید و از ماه",
       "HtmlText": "\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر دل بسته بر اندیشه و فکر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکند پنهان رخ از خورشید و از ماه\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 47,
@@ -481,7 +572,9 @@
       "RhymeLetters": "اگردرگوششایدبانگبلبل",
       "PlainText": "نباشد باد را در پرده اش راه\r\nاگر در گوشش آید بانگ بلبل",
       "HtmlText": "\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنباشد باد را در پرده‌اش راه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر در گوشش آید بانگ بلبل\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 48,
@@ -491,7 +584,9 @@
       "RhymeLetters": "اگربابکرگرددباددمساز",
       "PlainText": "برآشوبد دلش از پرده چون گل\r\nاگر با بکر گردد باد دمساز",
       "HtmlText": "\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرآشوبد دلش از پرده چون گل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر با بکر گردد باد دمساز\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 49,
@@ -501,7 +596,9 @@
       "RhymeLetters": "ازانپسسربهرسواییکشدکار",
       "PlainText": "برو چون گل بدرد پرده راز\r\nاز آن پس سر به رسوایی کشد کار",
       "HtmlText": "\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرو چون گل بدرد پرده راز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز آن پس سر به رسوائی کشد کار\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 50,
@@ -511,7 +608,9 @@
       "RhymeLetters": "نمانددرجوانیرنگوبویش",
       "PlainText": "نهد راز دلش بر روی بازار\r\nنماند در جوانی رنگ و بویش",
       "HtmlText": "\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنهد راز دلش بر روی بازار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنماند در جوانی رنگ و بویش\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 51
     },
     {
       "Index": 51,
@@ -522,7 +621,8 @@
       "PlainText": "ملک بوسید پای یار مهوش\r\nسبک از آب زد نقشی بر آتش\r\nبرفت آن عمر تیز آهنگ از پیش\r\nبه صوت نرم خواند این قطعه با خویش\r\nبه وقت صبح کآن خورشید بد مهر\r\nروانه گشت و می شد در عماری\r\nنقاب عنبرین از لاله برداشت\r\nز سنبل برگ سوسن کرد عاری\r\nبه نرگس کرد سوی من اشارت\r\nکه چون تو بیش از این فرصت نداری\r\nتمتع من شمیم عرار نجد\r\nفما بعدالعشیة من عراری\r\nچمان شد بر لب آب آن سهی سرو\r\nبه جای آب یوسف رفت در دلو\r\nدگر بار آن مقنع ماه دلکش\r\nفتاد از چرخ گردان در کشاکش\r\nز چاه مصر شد تا چاه کنعان\r\nچنین باشد مدار چرخ گردان\r\nچو خورشید بلند عالم آرا\r\nتوجه کرد از این پستی به بالا\r\nصباحی گشت تاری روز جمشید\r\nکه رفتش بر سر دیوار خورشید\r\nپریشان از جفای گردش دهر\r\nز پای قلعه سر بنهاد در شهر\r\nز هر جنسی متاعی کرد پیدا\r\nز لعل و گوهر و دیبای زیبا\r\nبه مهراب جهان گردیده بسپرد\r\nکه پیش افسر این می بایدت برد\r\nبه افسر گو که این دیبا و گوهر\r\nز چین بهرم فرستاده ست مادر\r\nاگر چه نیست حضرت را سزاوار\r\nدر آن درگه به شوخی کردم این کار\r\nبر افسر شد آن صورتگر چین\r\nز هر جنسی حدیثی داشت رنگین\r\nسخن در درج گوهر درج می کرد\r\nحکایت را به گوهر خرج می کرد\r\nبه هر دیبا حدیثی نغز می بافت\r\nبه تحسین در زه در گوش می یافت\r\nهزارش قطعه بود از لعل و گوهر\r\nنهاد آن یک به یک در وجه افسر\r\nز هر جنسی برای افسر آورد\r\nبرش هر روز نقدی دیگر آورد\r\nکنیزان را زر و پیرایه بخشید\r\nبه لالایان ز لؤلؤ مایه بخشید\r\nشدی مهراب گه گه نزد بانو\r\nسخنها راندی از هر نوع با او\r\nدمی گفتی صفات حسن جمشید\r\nرسانیدی سخن را تا به خورشید\r\nگه از قیصر گه از فغفور گفتی\r\nگه از نزدیک و گه از دور گفتی\r\nچنان با مهر مهراب اندر آمیخت\r\nکه طوق شوق او در گردن آویخت\r\nشبی در خوش ترین وقتی و حالی\r\nبه افسر گفت من دارم سوالی\r\nز خورشید آن مه تابان چه دیدی\r\nکزو یکبارگی دوری گزیدی\r\nبود فرزند مقبل دیده را نور\r\nنشاید کرد نور از چشم خود دور\r\nچنان شمعی تو در کنجی نشانی\r\nکجا یابی فروغ شادمانی \r\nچنان شمعی کسی بی نور دارد\r\nچنان روحی کس از خود دور دارد\r\nچو خورشید تو باشد در چه غم\r\nبه دیدار که خواهی دید عالم\r\nپاسخ افسر به مهراب بازرگان\r\nچو بشنید آن فسون افسر ز مهراب\r\nز شبنم داد برگ لاله را آب\r\nبه پاسخ گفت ای جان برادر\r\nمرا هست از فراقش جان پر آذر\r\nولیکن چون کنم کان سرو مهوش\r\nچو هموار است ناهموار و سرکش\r\nچو ابر اندر دلش غیر از هوا نیست\r\nولی یک ذره در رویش حیا نیست\r\nبه می پیوسته آب روی ریزد\r\nچو نرگس مست خفته مست خیزد\r\nبنامیزد سهی سرویست آزاد\r\nهوای دل سرش را داد بر باد\r\nنگاری دلکش است از دست رفته\r\nشکاری سرکش است از شست رفته\r\nچو گل در غنچه باید دختر بکر\r\nدر دل بسته بر اندیشه و فکر\r\nکند پنهان رخ از خورشید و از ماه\r\nنباشد باد را در پرده اش راه\r\nاگر در گوشش آید بانگ بلبل\r\nبرآشوبد دلش از پرده چون گل\r\nاگر با بکر گردد باد دمساز\r\nبرو چون گل بدرد پرده راز\r\nاز آن پس سر به رسوایی کشد کار\r\nنهد راز دلش بر روی بازار\r\nنماند در جوانی رنگ و بویش\r\nبریزد پیش مردم آبرویش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eملک بوسید پای یار مهوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسبک از آب زد نقشی بر آتش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرفت آن عمر تیز آهنگ از پیش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه صوت نرم خواند این قطعه با خویش:\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه وقت صبح کآن خورشید بد مهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروانه گشت و می‌شد در عماری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنقاب عنبرین از لاله برداشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز سنبل برگ سوسن کرد عاری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه نرگس کرد سوی من اشارت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه چون تو بیش از این فرصت نداری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتمتع من شمیم عرار نجد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفما بعدالعشیة من عراری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچمان شد بر لب آب آن سهی سرو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه جای آب، یوسف رفت در دلو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn8\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگر بار آن مقنع ماه دلکش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفتاد از چرخ گردان در کشاکش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn9\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز چاه مصر شد تا چاه کنعان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچنین باشد مدار چرخ گردان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn10\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو خورشید بلند عالم آرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتوجه کرد از این پَستی به بالا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn11\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصباحی گشت تاری روز جمشید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه رفتش بر سر دیوار خورشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn12\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپریشان از جفای گردش دهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز پای قلعه سر بنهاد در شهر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn13\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز هر جنسی متاعی کرد پیدا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز لعل و گوهر و دیبای زیبا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn14\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه مهراب جهان گردیده بسپرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه پیش افسر این می‌بایدت برد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn15\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه افسر گو که این دیبا و گوهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز چین بهرم فرستاده‌ست مادر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn16\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر چه نیست حضرت را سزاوار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر آن درگه به شوخی کردم این کار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn17\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبَرِ افسر شد آن صورتگر چین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز هر جنسی حدیثی داشت رنگین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn18\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسخن در دُرج گوهر دَرج می‌کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحکایت را به گوهر خرج می‌کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn19\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه هر دیبا حدیثی نغز می‌بافت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه تحسین دُرّ زه در گوش می‌یافت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn20\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهزارش قطعه بود از لعل و گوهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنهاد آن یک به یک در وجه افسر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn21\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز هر جنسی برای افسر آورد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرش هر روز نقدی دیگر آورد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn22\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکنیزان را زر و پیرایه بخشید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه لالایان ز لؤلؤ مایه بخشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn23\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشدی مهراب گه گه نزد بانو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسخنها راندی از هر نوع با او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn24\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدمی گفتی صفات حسن جمشید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرسانیدی سخن را تا به خورشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn25\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگه از قیصر گه از فغفور گفتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگه از نزدیک و گه از دور گفتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn26\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنان با مهر مهراب اندر آمیخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه طوق شوق او در گردن آویخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn27\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشبی در خوش‌ترین وقتی و حالی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه افسر گفت من دارم سوالی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn28\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز خورشید آن مه تابان چه دیدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکزو یکبارگی دوری گزیدی؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn29\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود فرزند مقبل دیده را نور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنشاید کرد نور از چشم خود دور\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn30\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنان شمعی تو در کنجی نشانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکجا یابی فروغ شادمانی ؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn31\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنان شمعی کسی بی نور دارد؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچنان روحی کس از خود دور دارد؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn32\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو خورشید تو باشد در چَهِ غم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه دیدار که خواهی دید عالم؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022n\u0022 id=\u0022bn33\u0022\u003E\u003Cp\u003Eپاسخ افسر به مهراب بازرگان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn34\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو بشنید آن فسون افسر ز مهراب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز شبنم داد برگ لاله را آب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn35\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه پاسخ گفت ای جان برادر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرا هست از فراقش جان پُر آذر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn36\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eولیکن چون کنم کان سرو مهوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو هموار است ناهموار و سرکش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn37\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو ابر اندر دلش غیر از هوا نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eولی یک ذره در رویش حیا نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn38\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه می پیوسته آب روی ریزد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو نرگس مست خفته، مست خیزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn39\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبنامیزد سهی سرویست آزاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهوای دل سرش را داد بر باد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn40\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنگاری دلکش است از دست رفته\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشکاری سرکش است از شست رفته\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn41\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو گل در غنچه باید دختر بکر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر دل بسته بر اندیشه و فکر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn42\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکند پنهان رخ از خورشید و از ماه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنباشد باد را در پرده‌اش راه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn43\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر در گوشش آید بانگ بلبل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرآشوبد دلش از پرده چون گل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn44\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر با بکر گردد باد دمساز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرو چون گل بدرد پرده راز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn45\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز آن پس سر به رسوائی کشد کار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنهد راز دلش بر روی بازار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn46\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنماند در جوانی رنگ و بویش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبریزد پیش مردم آبرویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 45
+      "CoupletsCount": 45,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -533,7 +633,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: در شب گذشته، محبوب من با لبان شیرینش مرا همچون شراب شیفته خود کرد و از من جدا شدن را در دل داشت."
+      "CoupletSummary": "هوش مصنوعی: دیشب که معشوقِ شیرین‌لبم می‌خواست از کنارم برود و جدا شود،"
     },
     {
       "VOrder": 2,
@@ -550,7 +650,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: در دل تاریکی، به روشنی اشاره کردم و از او پرسیدم: ای روشنایی، تو چه هستی؟"
+      "CoupletSummary": "هوش مصنوعی: در آن تاریکی او را در آغوش گرفتم و به او گفتم: ای روشنایی من،"
     },
     {
       "VOrder": 4,
@@ -567,7 +667,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: وقتی که در پایان کار با دوستان و آشنایان خود، تنها احساس بیگانگی و عدم وفاداری را تجربه کردی."
+      "CoupletSummary": "هوش مصنوعی: اکنون که سرانجام با آشنایان خود قصد بیگانگی و بی‌وفایی داشتی،"
     },
     {
       "VOrder": 6,
@@ -584,7 +684,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: در آغاز آشنایی، اگر شما در این جمع نبودید، آن روز چه حال و هوایی داشت؟"
+      "CoupletSummary": "هوش مصنوعی: چه می‌شد اگر از همان روز نخست میان ما آشنایی پیدا نمی‌شد؟ یعنی بهتر بود از آغاز آشنا نمی‌شدیم تا جدایی این‌چنین دردناک نباشد."
     },
     {
       "VOrder": 8,
@@ -601,7 +701,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 51,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: پادشاه با احترام به پای محبوب دلربایش بوسه زد و نازک‌طبعی او باعث شد که تصویر زیبایی بر سطح آتش نقش ببندد."
+      "CoupletSummary": "هوش مصنوعی: شاهزاده پای یار ماه‌رو را بوسید و به‌شتاب با اشک خود بر آتش دلش نقشی زد؛ یعنی گریست و دلِ سوخته‌اش را با اشک تسکین داد."
     },
     {
       "VOrder": 10,
@@ -618,7 +718,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 51,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: زمانه با سرعت گذشت و عمر به سرعت سپری شد، در حالی که این قطعه با لحنی ملایم و آرام خوانده می‌شود."
+      "CoupletSummary": "هوش مصنوعی: آن یار که چون عمر شتابان می‌گذشت از پیش او رفت، و شاهزاده با آوازی آرام این قطعه را برای خود خواند:"
     },
     {
       "VOrder": 12,
@@ -635,7 +735,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 51,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: در صبح زود، خورشید مهربان به راه افتاد و به سمت آسمان می‌درخشید و نورش در فضا پخش می‌شد."
+      "CoupletSummary": "هوش مصنوعی: هنگام صبح که آن خورشیدِ بی‌وفا در کجاوه نشست و روانه شد،"
     },
     {
       "VOrder": 14,
@@ -652,7 +752,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 51,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: عطر دل‌انگیز و خوشبو را از گل لاله کنار زد و برگ‌های گل سوسن را از زینت خالی کرد."
+      "CoupletSummary": "هوش مصنوعی: نقاب خوشبو را از چهرهٔ لاله‌گونش برداشت و گیسوی سنبل‌وارش را از روی چهرهٔ سوسن‌مانندش کنار زد."
     },
     {
       "VOrder": 16,
@@ -669,7 +769,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 51,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: نرگس به من اشاره کرد که فرصتی بیشتر از این برای تو باقی نمانده است."
+      "CoupletSummary": "هوش مصنوعی: با چشم نرگس‌مانندش به من اشاره کرد که بیش از این فرصتی نداری."
     },
     {
       "VOrder": 18,
@@ -686,7 +786,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 51,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: از عطر و بوی عرار نجد لذت ببر، زیرا پس از عصر، دیگر عطر و بویی از آن وجود ندارد."
+      "CoupletSummary": "هوش مصنوعی: (به عربی:) از بوی گل عرار سرزمین نجد بهره بگیر، که پس از این شامگاه دیگر عراری نخواهد بود؛ یعنی فرصت دیدار را غنیمت بشمار که پس از این دیداری نیست."
     },
     {
       "VOrder": 20,
@@ -703,7 +803,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 51,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: در کنار آب، آن سرو زیبا مثل پرچم به رقص درآمد و در این بین، یوسف در دلو رفت."
+      "CoupletSummary": "هوش مصنوعی: آن سروِ بلندقامت خرامان به کنار آب رفت و به جای آب، آن یوسفِ زیبا در دلو نشست؛ یعنی معشوق را با دلو بالا کشیدند."
     },
     {
       "VOrder": 22,
@@ -720,7 +820,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 51,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: دوباره آن پوشش زیبا و دلربا از دایره گردان چرخ زمان در حال کشمکش افتاد."
+      "CoupletSummary": "هوش مصنوعی: بار دیگر آن ماهِ دلربای نقاب‌دار از گردش روزگار گرفتار کشمکش شد."
     },
     {
       "VOrder": 24,
@@ -737,7 +837,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 51,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: از چاه مصر تا چاه کنعان، چرخ زندگی به همین شکل در حال چرخش است."
+      "CoupletSummary": "هوش مصنوعی: از چاه مصر به چاه کنعان بازگشت (برعکسِ داستان یوسف)؛ گردش روزگار همین‌گونه است."
     },
     {
       "VOrder": 26,
@@ -754,7 +854,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 51,
       "SectionIndex2": 15,
-      "CoupletSummary": "هوش مصنوعی: هنگامی که خورشید، که بلندای عالم را زینت می‌بخشد، نگاهی از این پستی به بالا افکند، توجهش جلب شد."
+      "CoupletSummary": "هوش مصنوعی: چون آن خورشیدِ بلندمرتبه و آرایندهٔ جهان از این پایین رو به بالا رفت،"
     },
     {
       "VOrder": 28,
@@ -771,7 +871,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 51,
       "SectionIndex2": 16,
-      "CoupletSummary": "هوش مصنوعی: صبحی فرا رسید که روز جمشید شروع شد و او به بالای دیوار خورشید رفت."
+      "CoupletSummary": "هوش مصنوعی: روز جمشید به صبحی تاریک بدل شد، چون خورشیدش به بالای دیوار رفت."
     },
     {
       "VOrder": 30,
@@ -788,7 +888,7 @@
       "CoupletIndex": 15,
       "SectionIndex1": 51,
       "SectionIndex2": 17,
-      "CoupletSummary": "هوش مصنوعی: به خاطر بی‌رحمی و سختی‌های زندگی، از سختی‌ها و مشکلات رنجور شده و از دست و پا زدن در قلعه، احساس خستگی کرده و به شهر پناه آورده است."
+      "CoupletSummary": "هوش مصنوعی: جمشید که از ستم گردش روزگار پریشان بود، از پای قلعه راه شهر را در پیش گرفت."
     },
     {
       "VOrder": 32,
@@ -805,7 +905,7 @@
       "CoupletIndex": 16,
       "SectionIndex1": 51,
       "SectionIndex2": 18,
-      "CoupletSummary": "هوش مصنوعی: هر نوع ماده‌ای از زیبایی و ارزش‌ها در اینجا نمایان است؛ از سنگ‌های قیمتی و مروارید گرفته تا پارچه‌های زیبا و با کیفیت."
+      "CoupletSummary": "هوش مصنوعی: از هر نوع کالایی فراهم کرد، از لعل و گوهر و پارچه‌های زیبای ابریشمین."
     },
     {
       "VOrder": 34,
@@ -822,7 +922,7 @@
       "CoupletIndex": 17,
       "SectionIndex1": 51,
       "SectionIndex2": 19,
-      "CoupletSummary": "هوش مصنوعی: جهان را به دست کسی بسپار که شایسته است و می‌تواند بر افسران یا رهبران تأثیر گذار باشد."
+      "CoupletSummary": "هوش مصنوعی: آن‌ها را به مهرابِ جهان‌دیده سپرد و گفت این‌ها را باید نزد افسر ببری."
     },
     {
       "VOrder": 36,
@@ -839,7 +939,7 @@
       "CoupletIndex": 18,
       "SectionIndex1": 51,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: به افسر بگو که مادر این لباس زیبا و گوهرهای ارزشمند را از چین برای او فرستاده است."
+      "CoupletSummary": "هوش مصنوعی: به افسر بگو این دیبا و گوهر را مادرم از چین برایم فرستاده است."
     },
     {
       "VOrder": 38,
@@ -856,7 +956,7 @@
       "CoupletIndex": 19,
       "SectionIndex1": 51,
       "SectionIndex2": 21,
-      "CoupletSummary": "هوش مصنوعی: با وجود اینکه حضرت حق در آن مکان بزرگ و محترم جایی برای شوخی ندارد، من به طور جسورانه این عمل را انجام دادم."
+      "CoupletSummary": "هوش مصنوعی: اگرچه شایستهٔ مقام او نیست، با گستاخی و بی‌پروایی این هدیه را به درگاه او فرستادم."
     },
     {
       "VOrder": 40,
@@ -873,7 +973,7 @@
       "CoupletIndex": 20,
       "SectionIndex1": 51,
       "SectionIndex2": 22,
-      "CoupletSummary": "هوش مصنوعی: آن صنعت‌گر که چهره‌ای زیبا و زینتی دارد، از هر نوع جنسی داستانی جذاب و رنگی را روایت می‌کند."
+      "CoupletSummary": "هوش مصنوعی: آن نقاشِ چینی (مهراب) نزد افسر رفت و دربارهٔ هر کالا سخنی رنگین و دلنشین داشت."
     },
     {
       "VOrder": 42,
@@ -890,7 +990,7 @@
       "CoupletIndex": 21,
       "SectionIndex1": 51,
       "SectionIndex2": 23,
-      "CoupletSummary": "هوش مصنوعی: سخن مانند جواهر در جایی قرار داشت و روایت را به زیبایی و ارزش فراوان بیان می‌کرد."
+      "CoupletSummary": "هوش مصنوعی: سخنش را همراه گوهرها در صندوقچه می‌نهاد و داستان‌سرایی‌اش را در وصف گوهرها به کار می‌برد."
     },
     {
       "VOrder": 44,
@@ -907,7 +1007,7 @@
       "CoupletIndex": 22,
       "SectionIndex1": 51,
       "SectionIndex2": 24,
-      "CoupletSummary": "هوش مصنوعی: او با هنر و سلیقۀ خود، داستانی زیبا و دلنشین می‌سرود و همزمان از تعریف و تمجید دیگران بهره‌مند می‌شد."
+      "CoupletSummary": "هوش مصنوعی: برای هر پارچهٔ دیبا حکایتی زیبا می‌پرداخت و در برابر، تحسینی چون مروارید در گوشش می‌نشست."
     },
     {
       "VOrder": 46,
@@ -924,7 +1024,7 @@
       "CoupletIndex": 23,
       "SectionIndex1": 51,
       "SectionIndex2": 25,
-      "CoupletSummary": "هوش مصنوعی: هزاران قطعه از سنگ‌ها و گوهرهای قیمتی را یکی یکی بر روی پیشانی تاج قرار داد."
+      "CoupletSummary": "هوش مصنوعی: هزار قطعه لعل و گوهر داشت و آن‌ها را یکی‌یکی پیشکش افسر کرد."
     },
     {
       "VOrder": 48,
@@ -941,7 +1041,7 @@
       "CoupletIndex": 24,
       "SectionIndex1": 51,
       "SectionIndex2": 26,
-      "CoupletSummary": "هوش مصنوعی: هر روز برای سرهنگ از هر نوع کالا و مادیاتی چیزی می‌آوردند و او را راضی می‌کردند."
+      "CoupletSummary": "هوش مصنوعی: از هر نوع کالایی برای افسر آورد و هر روز هدیه‌ای تازه نزد او می‌برد."
     },
     {
       "VOrder": 50,
@@ -958,7 +1058,7 @@
       "CoupletIndex": 25,
       "SectionIndex1": 51,
       "SectionIndex2": 27,
-      "CoupletSummary": "هوش مصنوعی: کنیزان را با طلا و زیورآلات می‌آرایند و به نوازندگان خوش‌صدا از گوهرهای درخشان هدیه می‌دهند."
+      "CoupletSummary": "هوش مصنوعی: به کنیزان زر و زیور بخشید و به لَله‌ها و خدمتکاران مروارید داد."
     },
     {
       "VOrder": 52,
@@ -975,7 +1075,7 @@
       "CoupletIndex": 26,
       "SectionIndex1": 51,
       "SectionIndex2": 28,
-      "CoupletSummary": "هوش مصنوعی: تو در هر زمان در کنار آن بانو به گفتگو نشستی و از هر موضوعی با او سخن گفتی."
+      "CoupletSummary": "هوش مصنوعی: مهراب گاه‌به‌گاه نزد بانو (افسر) می‌رفت و از هر دری با او سخن می‌گفت."
     },
     {
       "VOrder": 54,
@@ -992,7 +1092,7 @@
       "CoupletIndex": 27,
       "SectionIndex1": 51,
       "SectionIndex2": 29,
-      "CoupletSummary": "هوش مصنوعی: مدتی صحبت‌هایی درباره‌ی ویژگی‌های زیبایی جمشید کردی که آنقدر زیبا و درخشان بود که سخنانت به درخشش خورشید رسید."
+      "CoupletSummary": "هوش مصنوعی: گاهی از زیبایی‌ها و صفات جمشید سخن می‌گفت و رشتهٔ سخن را کم‌کم به خورشید می‌کشاند."
     },
     {
       "VOrder": 56,
@@ -1009,7 +1109,7 @@
       "CoupletIndex": 28,
       "SectionIndex1": 51,
       "SectionIndex2": 30,
-      "CoupletSummary": "هوش مصنوعی: گاهی از قیصر و گاهی از فغفور صحبت می‌کنی، بعضی وقت‌ها هم از نزدیک و بعضی وقت‌ها از دور بحث می‌کنی."
+      "CoupletSummary": "هوش مصنوعی: گاه از قیصر روم و گاه از فغفور چین حکایت می‌کرد و از هر جای دور و نزدیک خبر می‌داد."
     },
     {
       "VOrder": 58,
@@ -1026,7 +1126,7 @@
       "CoupletIndex": 29,
       "SectionIndex1": 51,
       "SectionIndex2": 31,
-      "CoupletSummary": "هوش مصنوعی: به قدری عشق و محبت میان او و مهراب پیوسته است که شوق و اشتیاقش به او مانند گردن‌بند در گردن او آویخته شده است."
+      "CoupletSummary": "هوش مصنوعی: افسر چنان با مهر و دوستی مهراب درآمیخت که گویی گردن‌بند اشتیاق به او را به گردن خود آویخت و سخت به او دل بست."
     },
     {
       "VOrder": 60,
@@ -1043,7 +1143,7 @@
       "CoupletIndex": 30,
       "SectionIndex1": 51,
       "SectionIndex2": 32,
-      "CoupletSummary": "هوش مصنوعی: شبی در بهترین شرایط و زمانی، به افسر گفتم که سوالی دارم."
+      "CoupletSummary": "هوش مصنوعی: شبی در خوش‌ترین وقت و حال، مهراب به افسر گفت که پرسشی دارد."
     },
     {
       "VOrder": 62,
@@ -1060,7 +1160,7 @@
       "CoupletIndex": 31,
       "SectionIndex1": 51,
       "SectionIndex2": 33,
-      "CoupletSummary": "هوش مصنوعی: از نور و زیبایی خورشید چه چیز دیدی که ناگهان از آن دوری کردی؟"
+      "CoupletSummary": "هوش مصنوعی: از خورشید، آن ماه درخشان، چه دیدی که یکباره از او دوری گزیدی؟"
     },
     {
       "VOrder": 64,
@@ -1077,7 +1177,7 @@
       "CoupletIndex": 32,
       "SectionIndex1": 51,
       "SectionIndex2": 34,
-      "CoupletSummary": "هوش مصنوعی: فرزند محبوب دیدگان، چنان نوری است که نمی‌توان آن را از چشم خود دور کرد."
+      "CoupletSummary": "هوش مصنوعی: فرزند نیک‌بخت روشنی چشم است و روا نیست که آدمی نور را از چشم خود دور کند."
     },
     {
       "VOrder": 66,
@@ -1094,7 +1194,7 @@
       "CoupletIndex": 33,
       "SectionIndex1": 51,
       "SectionIndex2": 35,
-      "CoupletSummary": "هوش مصنوعی: تو همچون شمعی هستی که در گوشه‌ای قرار گرفته‌ای، حالا چه جایی می‌توانی نور شادی را پیدا کنی؟"
+      "CoupletSummary": "هوش مصنوعی: وقتی چنین شمعی را در گوشه‌ای می‌نشانی و از خود دور می‌کنی، از کجا روشنی شادمانی خواهی یافت؟"
     },
     {
       "VOrder": 68,
@@ -1111,7 +1211,7 @@
       "CoupletIndex": 34,
       "SectionIndex1": 51,
       "SectionIndex2": 36,
-      "CoupletSummary": "هوش مصنوعی: آیا کسی می‌تواند مثل شمع بدون نور باشد؟ آیا کسی می‌تواند روحی داشته باشد که از خود دور باشد؟"
+      "CoupletSummary": "هوش مصنوعی: آیا کسی چنین شمعی را بی‌روشنی رها می‌کند؟ آیا کسی چنین جانی را از خود دور نگه می‌دارد؟"
     },
     {
       "VOrder": 70,
@@ -1128,7 +1228,7 @@
       "CoupletIndex": 35,
       "SectionIndex1": 51,
       "SectionIndex2": 37,
-      "CoupletSummary": "هوش مصنوعی: اگر وجود تو مانند خورشیدی باشد که در دل چاه غم می‌درخشد، پس چه کسی را می‌خواهی ملاقات کنی تا این جهان را ببیند؟"
+      "CoupletSummary": "هوش مصنوعی: اگر خورشیدِ تو (دخترت) در چاه غم باشد، با دیدن چه کسی جهان را خواهی دید و روشن خواهی یافت؟"
     },
     {
       "VOrder": 72,
@@ -1145,7 +1245,7 @@
       "CoupletIndex": 36,
       "SectionIndex1": 51,
       "SectionIndex2": 38,
-      "CoupletSummary": "هوش مصنوعی: پاسخ مأمور به بازرگان مهراب"
+      "CoupletSummary": "هوش مصنوعی: عنوانِ بخش: پاسخ افسر به مهراب بازرگان."
     },
     {
       "VOrder": 74,
@@ -1154,7 +1254,7 @@
       "CoupletIndex": 37,
       "SectionIndex1": 51,
       "SectionIndex2": 38,
-      "CoupletSummary": "هوش مصنوعی: زمانی که افسر متوجه جادو و سحری که مهراب با خود دارد شد، از شبنم طبیعت درختان به برگ لاله آب داد."
+      "CoupletSummary": "هوش مصنوعی: افسر چون این سخنان افسون‌گر را از مهراب شنید، اشک بر چهرهٔ لاله‌گونش جاری شد؛ چنان‌که شبنم برگ لاله را آب دهد."
     },
     {
       "VOrder": 75,
@@ -1171,7 +1271,7 @@
       "CoupletIndex": 38,
       "SectionIndex1": 51,
       "SectionIndex2": 39,
-      "CoupletSummary": "هوش مصنوعی: برادر عزیزم، بدانی که به خاطر دوری او قلبم ز آتش پر شده است."
+      "CoupletSummary": "هوش مصنوعی: در پاسخ گفت: ای برادر جان، جان من از دوری او پر از آتش است."
     },
     {
       "VOrder": 77,
@@ -1188,7 +1288,7 @@
       "CoupletIndex": 39,
       "SectionIndex1": 51,
       "SectionIndex2": 40,
-      "CoupletSummary": "هوش مصنوعی: اما چگونه می‌توانم کاری کنم که این سرو زیبا که چون بی‌نظیر و سرکش است، در حالی که به نظر می‌رسد هموار باشد؟"
+      "CoupletSummary": "هوش مصنوعی: اما چه کنم که آن سروِ ماه‌روی، با آنکه قامتی هموار و موزون دارد، رفتاری ناهموار و سرکش دارد."
     },
     {
       "VOrder": 79,
@@ -1205,7 +1305,7 @@
       "CoupletIndex": 40,
       "SectionIndex1": 51,
       "SectionIndex2": 41,
-      "CoupletSummary": "هوش مصنوعی: او مانند ابر در دلش هیچ چیزی جز احساسات نیست، اما در ظاهرش هیچ نشانی از شرم و حیا ندارد."
+      "CoupletSummary": "هوش مصنوعی: دلش مانند ابر جز هوا (هوس و خواهش) چیزی ندارد و در چهره‌اش ذره‌ای شرم نیست."
     },
     {
       "VOrder": 81,
@@ -1222,7 +1322,7 @@
       "CoupletIndex": 41,
       "SectionIndex1": 51,
       "SectionIndex2": 42,
-      "CoupletSummary": "هوش مصنوعی: وقتی که به می گساری می‌پردازند، آب روی آن به مانند نرگسی مست و خواب‌آلود، از خواب بیدار می‌شود و دوباره سر حال می‌آید."
+      "CoupletSummary": "هوش مصنوعی: پیوسته با باده‌نوشی آبروی خود را می‌ریزد و مانند نرگس مست می‌خوابد و مست برمی‌خیزد."
     },
     {
       "VOrder": 83,
@@ -1239,7 +1339,7 @@
       "CoupletIndex": 42,
       "SectionIndex1": 51,
       "SectionIndex2": 43,
-      "CoupletSummary": "هوش مصنوعی: درختی زیبا و بلندپا به نام سروی تصاویر دل را به باد می‌سپارد و آزادی‌اش را به دیگران هدیه می‌کند."
+      "CoupletSummary": "هوش مصنوعی: خدا نگه دارد، سروی بلند و آزاده است، اما هوس دل سرش را به باد داده و او را تباه کرده است."
     },
     {
       "VOrder": 85,
@@ -1256,7 +1356,7 @@
       "CoupletIndex": 43,
       "SectionIndex1": 51,
       "SectionIndex2": 44,
-      "CoupletSummary": "هوش مصنوعی: معنای این بیت به این صورت است که زیبایی و جذابیت کسی که دل را می‌برد، همچون شکار زیبایی است که به راحتی از دست رفته و هیچ کنترلی بر آن نداریم. در واقع، این زیبایی، شبیه به شکارچی‌ای است که به دلیل سرکشی و نافرمانی‌اش، از چنگ ما خارج شده است."
+      "CoupletSummary": "هوش مصنوعی: زیبارویی دلرباست که از دست رفته، و شکاری سرکش است که از کمند و دام گریخته است."
     },
     {
       "VOrder": 87,
@@ -1273,7 +1373,7 @@
       "CoupletIndex": 44,
       "SectionIndex1": 51,
       "SectionIndex2": 45,
-      "CoupletSummary": "هوش مصنوعی: دختر جوان باید مانند گلی در غنچه باشد، یعنی باید در دل و اندیشه‌اش محافل و تفکرات درونی را حفظ کند و از جلوه‌گری و نمایان شدن زودهنگام خودداری کند."
+      "CoupletSummary": "هوش مصنوعی: دختر دوشیزه باید مانند گل در غنچه باشد و دلش را بسته و به اندیشه و خویشتن‌داری مشغول بدارد."
     },
     {
       "VOrder": 89,
@@ -1290,7 +1390,7 @@
       "CoupletIndex": 45,
       "SectionIndex1": 51,
       "SectionIndex2": 46,
-      "CoupletSummary": "هوش مصنوعی: پنهان کردن چهره‌اش از خورشید و ماه، به این معنی است که باد به‌راحتی نمی‌تواند از پشت پرده‌اش عبور کند."
+      "CoupletSummary": "هوش مصنوعی: باید چهره‌اش را حتی از خورشید و ماه بپوشاند و باد هم راهی به پرده‌اش نداشته باشد."
     },
     {
       "VOrder": 91,
@@ -1307,7 +1407,7 @@
       "CoupletIndex": 46,
       "SectionIndex1": 51,
       "SectionIndex2": 47,
-      "CoupletSummary": "هوش مصنوعی: اگر صدای بلبل را بشنود، دلش به مانند گل از پرده بیرون می‌آید و بی‌قراری می‌کند."
+      "CoupletSummary": "هوش مصنوعی: اگر آواز بلبل (سخن عاشق) به گوشش برسد، دلش آشفته می‌شود و مانند گل از پرده بیرون می‌آید."
     },
     {
       "VOrder": 93,
@@ -1324,7 +1424,7 @@
       "CoupletIndex": 47,
       "SectionIndex1": 51,
       "SectionIndex2": 48,
-      "CoupletSummary": "هوش مصنوعی: اگر باد مناسب و ملایم بوزد، همانند گل به زیبایی در دل دیگران نفوذ کن و رازها را بگشای."
+      "CoupletSummary": "هوش مصنوعی: اگر باد با دختر دوشیزه همدم شود، مانند گل پردهٔ راز او را می‌درد."
     },
     {
       "VOrder": 95,
@@ -1341,7 +1441,7 @@
       "CoupletIndex": 48,
       "SectionIndex1": 51,
       "SectionIndex2": 49,
-      "CoupletSummary": "هوش مصنوعی: پس از آن، او به خاطر رسوایی‌اش به سختی دچار مشکل می‌شود و راز دلش را به طور علنی و آشکار در معرض نمایش می‌گذارد."
+      "CoupletSummary": "هوش مصنوعی: از آن پس کار به رسوایی می‌کشد و راز دلش بر سر بازار و پیش همه آشکار می‌شود."
     },
     {
       "VOrder": 97,
@@ -1358,14 +1458,15 @@
       "CoupletIndex": 49,
       "SectionIndex1": 51,
       "SectionIndex2": 50,
-      "CoupletSummary": "هوش مصنوعی: در دوران جوانی، دیگر از زیبایی و جذابیتش چیزی باقی نمانده است."
+      "CoupletSummary": "هوش مصنوعی: در همان جوانی رنگ و بوی زیبایی و طراوتش از میان می‌رود."
     },
     {
       "VOrder": 99,
       "Position": "Left",
       "Text": "بریزد پیش مردم آبرویش",
       "CoupletIndex": 50,
-      "SectionIndex1": 51
+      "SectionIndex1": 51,
+      "CoupletSummary": "هوش مصنوعی: و آبرویش پیش مردم بر خاک ریخته می‌شود."
     }
   ]
 }

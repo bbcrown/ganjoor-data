@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh118",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: در این رباعی شاعر عشق را خطاب می‌کند و از آمدنش سپاس می‌گوید، زیرا دلش را شاد و سرشار از نشاط کرده است. نکتهٔ اصلی در بیت دوم است: شاعر آزادی از قید نیک‌نامی و پروای آبرو را بزرگ‌ترین هدیهٔ عشق می‌داند و بر آن آفرین می‌گوید.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "از آمدن تو شد دلم شاد ای عشق\r\nعالم عالم نشاط رو داد ای عشق\r\nکردی از بند نیک نام آزادم\r\nشاباش ای عشق آفرین ای عشق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز آمدن تو شد دلم شاد ای عشق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعالم عالم نشاط رو داد ای عشق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکردی از بند نیک نام آزادم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشاباش ای عشق آفرین ای عشق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "از آمدن تو شد دلم شاد ای عشق",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای عشق، با آمدن تو دلم شاد شد و شادی و نشاطی بی‌اندازه، به اندازهٔ جهان‌ها، به من روی آورد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "کردی از بند نیک نام آزادم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو مرا از بند نام نیک و دل‌مشغولی به آبرو و حرف مردم آزاد کردی؛ آفرین بر تو ای عشق. یعنی عاشق دیگر از بدنامی و ملامت نمی‌هراسد و همین را رهایی می‌داند."
     },
     {
       "VOrder": 4,

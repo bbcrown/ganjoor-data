@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh24",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این رباعی مناجاتی کوتاه است. شاعر نزد خدا اعتراف می‌کند که همیشه به بیراهه رفته و عمرش را در پیروی از نفس گمراه گذرانده است. سپس سخن را برمی‌گرداند و می‌گوید با آنکه گناه او را ناتوان کرده، از این بابت غمی ندارد، چون امیدش به عفو الهی استوار است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "یا رب کارم همیشه بی راه رویست\r\nویقتم صرف اطاعت نفس غویست\r\nگر من ز گناه ضعیف گشتم لیکن\r\nغم نیست که بر عفو ت وامید قولیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا رب کارم همیشه بی‌راه رویست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوئقتم صرف اطاعت نفس غویست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر من ز گناه ضعیف گشتم لیکن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغم نیست که بر عفو ت وامید قولیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "یا رب کارم همیشه بی‌راه رویست",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خدایا، کار من همیشه گمراهی و بیراهه رفتن است و وقتم را در فرمان‌برداری از نفس گمراه و سرکش صرف می‌کنم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "گر من ز گناه ضعیف گشتم لیکن",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگرچه از بار گناه ناتوان و درمانده شده‌ام، اندوهی ندارم، زیرا امیدم به بخشش تو استوار و نیرومند است."
     },
     {
       "VOrder": 4,

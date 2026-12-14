@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghazal/sh297",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: شاعر از دوری و تنهایی می‌نالد و می‌گوید صبر و قرارش از دست رفته است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ز بی یاری سروکارم به زاریست\r\nز بیکاری مرا صد زخم کاریست\r\nچه می پرسی ز صبر من که فوتی است\r\nچه گویم از قرار خود قراریست\r\nسکندر طالعی ای دل در آن بزم\r\nتو را گر منصب آیینه داریست\r\nز آب چشم من ای پاکدامن\r\nمکش دامن که از سرچشمه جاریست\r\nاگر واقف نبیند روی جانان\r\nبدانید ای رفیقان این چه خواریست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز بی‌یاری سروکارم به زاریست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز بیکاری مرا صد زخم کاریست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه می‌پرسی ز صبر من که فوتی است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچه گویم از قرار خود قراریست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسکندر طالعی ای دل در آن بزم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو را گر منصب آیینه‌داریست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز آب چشم من ای پاکدامن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمکش دامن که از سرچشمه جاریست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر واقف نبیند روی جانان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدانید ای رفیقان این چه خواریست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ز بی‌یاری سروکارم به زاریست",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چون یار ندارم، کارم همه ناله و زاری است. از بیکاری و تنهایی صد زخم کاری و عمیق بر دل دارم. «کاری» با «بیکاری» بازی لفظی دارد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "چه می‌پرسی ز صبر من که فوتی است",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از شکیبایی من چه می‌پرسی؟ صبرم مرده و از میان رفته است. از آرام و قرارم چه بگویم؟ گویی قرار بر این است که هیچ آرامی نداشته باشم."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "سکندر طالعی ای دل در آن بزم",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دل، اگر در مجلس معشوق کار آینه‌گردانی را به تو بسپارند و آینه را در برابر رویش بگیری، بختی همانند اسکندر داری. اشاره به آینهٔ اسکندر است و نیز به اینکه آینه‌دار روی یار را از نزدیک می‌بیند."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "ز آب چشم من ای پاکدامن",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای پاکدامن، دامنت را از اشک من کنار مکش، زیرا این آب از سرچشمه روان است و پاک است. «چشمه» با «چشم» بازی لفظی دارد و اشک را مانند آب چشمه پاک نشان می‌دهد."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "اگر واقف نبیند روی جانان",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دوستان، بدانید که اگر واقف روی معشوق را نبیند، چه خواری و ذلتی برایش خواهد بود."
     },
     {
       "VOrder": 10,

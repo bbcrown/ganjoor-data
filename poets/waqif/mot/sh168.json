@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/mot/sh168",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت می‌گوید که باغ بی‌بهار بی‌ارزش است، و بهار بی‌حضور یار نیز بی‌ارزش است. شاعر با این تکرار نشان می‌دهد که زیبایی طبیعت بی‌حضور معشوق دل را شاد نمی‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "در چمن گر بهار نیست چه سود\r\nور بهار است یار نیست چه سود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر چمن گر بهار نیست چه سود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eور بهار است یار نیست چه سود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "در چمن گر بهار نیست چه سود",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر در باغ بهار نباشد، باغ سودی ندارد؛ و اگر بهار هم باشد اما یار در کنارم نباشد، باز هم بهار سودی ندارد. یعنی شادی و لذت تنها با بودن بهار و یار با هم کامل می‌شود."
     },
     {
       "VOrder": 2,

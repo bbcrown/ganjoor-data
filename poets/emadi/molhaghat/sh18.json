@@ -6,6 +6,7 @@
   "FullUrl": "/emadi/molhaghat/sh18",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این دو بیت قطعه‌ای کوتاه در دعوت به بزم و باده‌نوشی است. شاعر می‌گوید روز شادی و عیش است و باید گل و میِ سرخ و خوش‌بو آورد. سپس ادعا می‌کند که میِ درخشان در سایهٔ نسرین از نعمت‌های بهشتی، یعنی سایهٔ طوبی و چشمهٔ کوثر، بهتر است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "چو روز عشرت لعل است روز عیش خوش است\r\nگل آر پیش و می خوش نسیم لعل گزین\r\nچو به ز سایه طوبی و چشمه کوثر\r\nمیی چو چشمه خورشید و سایه نسرین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو روز عشرت لعل است روز عیش خوش است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگل آر پیش و می خوش نسیم لعل‌گزین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو به ز سایه طوبی و چشمه کوثر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمیی چو چشمه خورشید و سایه نسرین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 3
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "چو روز عشرت لعل است روز عیش خوش است",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چون روزِ شادی و میِ سرخ است و روزگارِ عیش خوش و دلپذیر است، گل را پیش آور و میِ خوش‌بو و سرخ و برگزیده را بیاور."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "چو به ز سایه طوبی و چشمه کوثر",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: زیرا میی که مانند چشمهٔ خورشید درخشان باشد و در سایهٔ گل نسرین نوشیده شود، از سایهٔ درخت طوبی و چشمهٔ کوثر در بهشت بهتر است."
     },
     {
       "VOrder": 4,

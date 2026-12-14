@@ -1,0 +1,56 @@
+{
+  "Id": 154055,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۳۲ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۳۲ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh432",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی لحظهٔ میان پایان شب و برآمدن خورشید را وصف می‌کند. شاعر صبحِ بی‌خورشید را به انگشتری بی‌نگین تشبیه می‌کند. سپس روشنایی سپیده را به پنجه‌ای مانند می‌کند که گریبان آسمان را صدچاک کرده، در حالی که دستِ خورشید هنوز در آستین پنهان مانده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یناستهنوز",
+      "PlainText": "طی بشد شب و خور پرده نشین است هنوز\r\nانگشتر صبح بی نگین است هنوز\r\nسرپنجه خورشید گریبان سپهر\r\nصد چاک زد و در آستین است هنوز",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطی بشد شب و خور پرده نشین است هنوز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eانگشتر صبح بی نگین است هنوز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرپنجهٔ خورشید گریبان سپهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصد چاک زد، و در آستین است هنوز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "طی بشد شب و خور پرده نشین است هنوز",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شب به پایان رسیده، اما خورشید هنوز پشت پرده پنهان است و طلوع نکرده. صبح مانند انگشتری است که هنوز نگینش، یعنی خورشید، بر آن ننشسته است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "انگشتر صبح بی نگین است هنوز",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "سرپنجهٔ خورشید گریبان سپهر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: پرتوهای پیش از طلوع، مانند پنجهٔ خورشید، گریبان آسمان را صد بار دریده و افق را روشن کرده‌اند، ولی خودِ این دست هنوز در آستین پنهان است؛ یعنی روشنایی پیداست اما قرص خورشید هنوز بیرون نیامده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "صد چاک زد، و در آستین است هنوز",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

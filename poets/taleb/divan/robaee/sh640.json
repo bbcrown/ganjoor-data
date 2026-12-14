@@ -1,0 +1,56 @@
+{
+  "Id": 154263,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۴۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۴۰",
+  "FullUrl": "/taleb/divan/robaee/sh640",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف اسب گلگون معشوق است. شاعر رنگ و اندام اسب را به یاسمن و لاله و یالش را به سنبلِ حلقه‌حلقه مانند زره تشبیه می‌کند. سپس از سر عشق پیشنهاد می‌کند که برای آسیب ندیدن اسب در تاخت، دل شیشه‌ای او را زیر پای آن بگذارند. مصراع پایانی در متن آشفته است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ن",
+      "PlainText": "گلگرن تو آن سمن رخ لاله بدن\r\nآن سنبل بال کرده جوشن جوشن\r\nآسیب نیابد از زمین تک و تاز\r\nاز شیشه دل کنید آ نکه دل من",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگلگرن تو آن سمن رخ لاله بدن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن سنبل بال‌کرده جوشن جوشن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآسیب نیابد از زمین تک و تاز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز شیشهٔ دل کنید آ نکه دل من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گلگرن تو آن سمن رخ لاله بدن",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اسب گلگون تو، با چهره‌ای سپید چون یاسمن و تنی سرخ چون لاله، یالی دارد چون سنبل که حلقه‌حلقه و پیچ‌درپیچ مانند حلقه‌های زره است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "آن سنبل بال‌کرده جوشن جوشن",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "آسیب نیابد از زمین تک و تاز",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: برای آنکه تاخت‌وتاز آن اسب از زمینِ سخت آسیبی نبیند، زیر پایش را از شیشهٔ دل من بسازید. یعنی شاعر دل نازک خود را فرش راه یا نعل اسب یار می‌کند. متن مصراع دوم آشفته است و خوانش قطعی نیست."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "از شیشهٔ دل کنید آ نکه دل من",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

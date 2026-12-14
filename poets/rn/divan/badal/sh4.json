@@ -1,0 +1,56 @@
+{
+  "Id": 155095,
+  "CatId": 3530,
+  "Title": "شماره ۴",
+  "FullTitle": "رضی‌الدین نیشابوری » دیوان اشعار » رباعیات در نسخه بدل‌ها » شماره ۴",
+  "FullUrl": "/rn/divan/badal/sh4",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق در این رباعی از جست‌وجوی بی‌حاصل خود برای یافتن کوی معشوق می‌گوید. او همه جهان را گشته و نشان کوی یار را پرسیده و آرزو داشته از اهل آن کوی باشد. پایان رباعی این ناکامی را آشکار می‌کند: او حتی به ساکنان آن کوی هم نرسیده است، چه رسد به خود معشوق.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انکویت",
+      "PlainText": "گشتم همه عالم به کمال کویت\r\nجستم ز همه جهان نشان کویت\r\nگفتم مگر از کسان کویت باشم\r\nخود در نرسیدم به ساکنان کویت",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگشتم همه عالم به کمال کویت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجستم ز همه جهان نشان کویت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفتم مگر از کسان کویت باشم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخود در نرسیدم به ساکنان کویت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گشتم همه عالم به کمال کویت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سراسر جهان را با تمام توان و به‌طور کامل در جست‌وجوی کوی تو گشتم و از همه‌جای جهان نشانی کوی تو را پرسیدم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "جستم ز همه جهان نشان کویت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گفتم مگر از کسان کویت باشم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با خود گفتم شاید بتوانم یکی از اهل کوی تو شوم، اما حتی به ساکنان کوی تو هم نرسیدم، چه رسد به خود تو. یعنی دستیابی به معشوق و حتی نزدیکانش برایم ناممکن ماند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "خود در نرسیدم به ساکنان کویت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

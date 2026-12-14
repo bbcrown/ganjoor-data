@@ -1,0 +1,56 @@
+{
+  "Id": 154123,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۰۰ - ۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۰۰ - ۳",
+  "FullUrl": "/taleb/divan/robaee/sh500",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر از حسودان و بدگویانی شکوه می‌کند که هم‌صدا شعرش را رد می‌کنند و با سخنان بی‌ارزش، گوهر سخن او را خرد می‌کنند. او آزار پیوستهٔ آنان را نتیجهٔ هنر و فضل خود می‌داند و می‌گوید هنرمندی برایش بدیُمن و مایهٔ گرفتاری شده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "نم",
+      "PlainText": "جمعی همه یکزبان به رد سخنم\r\nوز سنگ غبار جمله گوهر شکنم\r\nهر لحظه هزار نیش و نوشم زین قوم\r\nاز شومی اینکه صاحب یکدو فنم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجمعی همه یکزبان به رد سخنم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز سنگ غبار جمله گوهر شکنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر لحظه هزار نیش و نوشم زین قوم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز شومی اینکه صاحب یکدو فنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "جمعی همه یکزبان به رد سخنم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گروهی همه هم‌صدا شده‌اند تا سخن و شعر مرا رد کنند و بی‌ارزش بشمارند. همهٔ آنان با سنگ‌هایی بی‌ارزش، چون سنگ‌ریزه و غبار، گوهرِ سخن مرا می‌شکنند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وز سنگ غبار جمله گوهر شکنم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "هر لحظه هزار نیش و نوشم زین قوم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر لحظه هزار نیش و هزار نوشِ آمیخته به زهر از این مردم به من می‌رسد. این گرفتاری از بدیُمنیِ آن است که من در یکی دو هنر استاد و صاحب‌کمالم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "از شومی اینکه صاحب یکدو فنم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

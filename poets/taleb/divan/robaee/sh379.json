@@ -1,0 +1,56 @@
+{
+  "Id": 154002,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۷۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۷۹",
+  "FullUrl": "/taleb/divan/robaee/sh379",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف ممدوح یا معشوقی تندخو و پرهیبت است. گل از همرنگی با خوی آتشین او می‌ترسد و سنبل از قیاس شدن با موی او پرهیز می‌کند. در پایان، تندی خشم او چنان است که وقتی سوار می‌شود، اسب سرکش هم از گرمای خوی او عرق می‌ریزد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ویتوکند",
+      "PlainText": "گل بیم ز همرنگی خوی تو کند\r\nسنبل حذر از نسبت موی تو کند\r\nچون مست غضب پای درآری بر کاب\r\nتوسن عرق از گرمی خوی تو کند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگل بیم ز همرنگی خوی تو کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسنبل حذر از نسبت موی تو کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون مست غضب پای درآری بر کاب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتوسن عرق از گرمی خوی تو کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گل بیم ز همرنگی خوی تو کند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گل سرخ از اینکه رنگش به خوی آتشین و تند تو شبیه باشد، می‌ترسد و سنبل نیز پرهیز می‌کند که او را به موی تو نسبت دهند. یعنی هیچ‌کدام تاب برابری با تو را ندارند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "سنبل حذر از نسبت موی تو کند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چون مست غضب پای درآری بر کاب",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هنگامی که با خشمی مستانه پا در رکاب می‌گذاری و سوار می‌شوی، اسب سرکش از گرمی و تندی خوی تو عرق می‌کند. در این بیت میان «خوی» به معنای سرشت و «خوی» به معنای عرق ایهام هست."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "توسن عرق از گرمی خوی تو کند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

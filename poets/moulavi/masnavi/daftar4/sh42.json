@@ -6,7 +6,7 @@
   "FullUrl": "/moulavi/masnavi/daftar4/sh42",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به بلقیس، ملکه سبا، اشاره دارد و از او دعوت می‌کند که به سرزمین یزدان بیاید و از نعمت‌های الهی بهره‌مند شود. شاعر به او می‌گوید که خواهرانش در چرخ سن destiny زندگی می‌کنند و او نباید فراموش کند که چه سلطانی به او و خواهرانش بخشش کرده است. بلقیس به شادی می‌پردازد و به شکوه سلطنت خود اشاره می‌کند.",
+  "PoemSummary": "هوش مصنوعی: در این بخش، دعوتِ رحمت الهی خطاب به بلقیس دنبال می‌شود و او را به دیدن پادشاهی حقیقی و چیدن مروارید از دریای خداوند فرامی‌خواند. مولانا بلقیس را سرزنش می‌کند که هم‌جنسانش در آسمان‌های بلند از بخشش‌های خداوند بهره‌مندند، اما او به فرمانروایی بر دنیای مُردارگونه دل خوش کرده است. در پایان، شادی و فخر او به پادشاهیِ «گلخن» دنیا را خوار و بی‌ارزش می‌شمارد.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "خیز بلقیسا بیا و ملک بین\r\nبر لب دریای یزدان در بچین\r\nخواهرانت ساکن چرخ سنی\r\nتو بمرداری چه سلطانی کنی\r\nخواهرانت را ز بخششهای راد\r\nهیچ می دانی که آن سلطان چه داد\r\nتو ز شادی چون گرفتی طبل زن\r\nکه منم شاه و رییس گولحن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخیز بلقیسا بیا و ملک بین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر لب دریای یزدان در بچین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخواهرانت ساکن چرخ سنی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو بمرداری چه سلطانی کنی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخواهرانت را ز بخششهای راد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهیچ می‌دانی که آن سلطان چه داد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو ز شادی چون گرفتی طبل‌زن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه منم شاه و رئیس گولحن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ین",
       "PlainText": "خیز بلقیسا بیا و ملک بین\r\nبر لب دریای یزدان در بچین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخیز بلقیسا بیا و ملک بین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر لب دریای یزدان در بچین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "نی",
       "PlainText": "خواهرانت ساکن چرخ سنی\r\nتو بمرداری چه سلطانی کنی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخواهرانت ساکن چرخ سنی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو بمرداری چه سلطانی کنی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "اد",
       "PlainText": "خواهرانت را ز بخششهای راد\r\nهیچ می دانی که آن سلطان چه داد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخواهرانت را ز بخششهای راد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهیچ می‌دانی که آن سلطان چه داد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ن",
       "PlainText": "تو ز شادی چون گرفتی طبل زن\r\nکه منم شاه و رییس گولحن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو ز شادی چون گرفتی طبل‌زن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه منم شاه و رئیس گولحن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: بلقیس، بیدار شو و به سرزمین رویایی برو و زیبایی‌های آن را از کنار دریای خداوند جمع کن."
+      "CoupletSummary": "هوش مصنوعی: ای بلقیس، برخیز و بیا و پادشاهی حقیقی را ببین؛ بر کنارهٔ دریای خداوند مروارید بچین، یعنی از معرفت و رحمت الهی بهره بگیر."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: خواهرانت در آسمان زندگی تو هستند، چگونه می‌توانی با مرگشان مقام و سلطنتی به دست آوری؟"
+      "CoupletSummary": "هوش مصنوعی: خواهرانت (یعنی جان‌های پاک و هم‌جنسان روحانی تو) در آسمان بلند ساکن‌اند، اما تو بر مُردار و دنیای پست چه پادشاهی‌ای می‌کنی؟"
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: آیا خواهران تو از بخشش‌های راد، چیزی می‌دانند که آن سلطان چه هدیه‌ای داد؟"
+      "CoupletSummary": "هوش مصنوعی: آیا هیچ می‌دانی که آن پادشاه حقیقی، یعنی خداوند، از بخشش‌های بزرگ خود چه چیزها به خواهرانت داده است؟"
     },
     {
       "VOrder": 6,
@@ -123,7 +132,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: تو از خوشحالی مانند طبل‌زن به صدا درآمده‌ای که من پادشاه و رئیس این جمع هستم."
+      "CoupletSummary": "هوش مصنوعی: تو از سر شادی و غرور طبل زده‌ای و فریاد می‌کنی که من پادشاه و سرور این گلخن‌ام؛ گلخن، یعنی آتشخانهٔ حمام، کنایه از دنیای تیره و پست است."
     },
     {
       "VOrder": 8,

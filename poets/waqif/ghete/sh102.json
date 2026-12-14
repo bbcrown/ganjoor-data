@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghete/sh102",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ دوبیتی سفارش می‌کند که عاشق، غم عشق را با شادی بپذیرد و حتی اگر ناکام بماند، خرسند بمیرد. شاعر عشق را هم‌پایهٔ دین و ایمان می‌داند و می‌گوید باید تا پایان عمر بر این باور ماند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "به غم عشق شاد باید مرد\r\nگر همه نامراد باید مرد\r\nعشق دین است عشق ایمان است\r\nبه همین اعتقاد باید مرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه غم عشق شاد باید مرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر همه نامراد باید مرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق دین است عشق ایمان است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه همین اعتقاد باید مرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "به غم عشق شاد باید مرد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: باید با غم عشق، شادمان جان داد؛ حتی اگر لازم باشد ناکام و بی‌آنکه به آرزو برسیم بمیریم، باز هم باید در این غم خرسند بود."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "عشق دین است عشق ایمان است",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عشق همان دین و ایمان آدمی است؛ پس باید بر همین باور استوار ماند و با همین عقیده از دنیا رفت."
     },
     {
       "VOrder": 4,

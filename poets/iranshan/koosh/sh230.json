@@ -6,7 +6,7 @@
   "FullUrl": "/iranshan/koosh/sh230",
   "SourceName": "چکامه",
   "SourceUrlSlug": "chekameh",
-  "PoemSummary": "هوش مصنوعی: قارن پس از بازگشت از سقلاب و روم، تمام مرزها و سرزمین‌ها را تحت کنترل خود درآورد. او به شرق و غرب سفر کرد و کشورها را در هم ریخت. در هر کشور فرماندهی را منصوب کرد و نامی از لشکریان شهیر گرفت. پس از پیروزی‌ها به درگاه شاه بازگشت و از هر قوم و کشوری سوغات و هدایایی آورد. قارن یک سال در کنار شاه آسوده بود و در این مدت به یادآوری جنگ‌ها و دلاوری‌های خود و همچنین درخشش شاه مشغول بود.",
+  "PoemSummary": "هوش مصنوعی: این بخش بازگشت پیروزمندانهٔ قارن، سردار فریدون، را از لشکرکشی به سقلاب و روم و خاور و باختر و بجه و نوبه روایت می‌کند. قارن در هر سرزمین فرمانروایی با سپاه گماشته و از همه باج و خراج گرفته است. سپس یک سال در کنار فریدون می‌آساید و ماجرای جنگ‌هایش را برای او بازمی‌گوید و شاه از کارهای او خشنود می‌شود.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "چو برگشت قارن ز سقلاب و روم\r\nگشاده به نیرو همه مرز و بوم\r\nرسیده سوی خاور و باختر\r\nشده بجه و نوبه زیر و زبر\r\nنشانده به هر کشوری مهتری\r\nسپرده بدو نامور لشکری\r\nبه پیروزی آمد به درگاه باز\r\nگرفته ز هر کشوری ساو و باز\r\nبرآسود یک سال نزدیک شاه\r\nبه گردون گردان کشیده کلاه\r\nهمه رزم ها کرد با شاه یاد\r\nبه کردار و دیدار او شاه شاد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو برگشت قارن ز سقلاب و روم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگشاده به نیرو همه مرز و بوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرسیده سوی خاور و باختر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشده بجّه و نوبه زیر و زبر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنشانده به هر کشوری مهتری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسپرده بدو نامور لشکری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه پیروزی آمد به درگاه باز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرفته ز هر کشوری ساو و باز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرآسود یک سال نزدیک شاه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه گردون گردان کشیده کلاه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمه رزم‌ها کرد با شاه یاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه کردار و دیدار او شاه شاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "وم",
       "PlainText": "چو برگشت قارن ز سقلاب و روم\r\nگشاده به نیرو همه مرز و بوم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو برگشت قارن ز سقلاب و روم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگشاده به نیرو همه مرز و بوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ر",
       "PlainText": "رسیده سوی خاور و باختر\r\nشده بجه و نوبه زیر و زبر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرسیده سوی خاور و باختر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشده بجّه و نوبه زیر و زبر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ری",
       "PlainText": "نشانده به هر کشوری مهتری\r\nسپرده بدو نامور لشکری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنشانده به هر کشوری مهتری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسپرده بدو نامور لشکری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "باز",
       "PlainText": "به پیروزی آمد به درگاه باز\r\nگرفته ز هر کشوری ساو و باز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه پیروزی آمد به درگاه باز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرفته ز هر کشوری ساو و باز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "اه",
       "PlainText": "برآسود یک سال نزدیک شاه\r\nبه گردون گردان کشیده کلاه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرآسود یک سال نزدیک شاه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه گردون گردان کشیده کلاه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -81,7 +92,9 @@
       "RhymeLetters": "اد",
       "PlainText": "همه رزم ها کرد با شاه یاد\r\nبه کردار و دیدار او شاه شاد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمه رزم‌ها کرد با شاه یاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه کردار و دیدار او شاه شاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -92,7 +105,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: وقتی قارن از سرزمین سکلا و روم به کشور خود بازگشت، به واسطه قدرتش تمام مرزها و سرزمین‌ها را گشوده و آزاد کرد."
+      "CoupletSummary": "هوش مصنوعی: هنگامی که قارن از سرزمین سقلاب و روم بازگشت، در حالی که با نیرو و زور همهٔ آن سرزمین‌ها را گشوده و فتح کرده بود."
     },
     {
       "VOrder": 2,
@@ -109,7 +122,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: به سرزمین‌های شرقی و غربی رسید و همه‌چیز به هم ریخته و آشفته شده است."
+      "CoupletSummary": "هوش مصنوعی: او به شرق و غرب جهان رسیده بود و سرزمین‌های بجه و نوبه را زیر و رو و ویران کرده بود."
     },
     {
       "VOrder": 4,
@@ -126,7 +139,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: او با مسئولیت و اقتدار در هر سرزمینی را به فردی برجسته سپرده و او را به عنوان فرمانده و رئیس لشکری معتبر معرفی کرده است."
+      "CoupletSummary": "هوش مصنوعی: در هر کشوری بزرگ و فرمانروایی گماشته و سپاهی نامدار به او سپرده بود."
     },
     {
       "VOrder": 6,
@@ -143,7 +156,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: به پیروزی رسید و درب خانه را باز کرد، به طوری که از هر سرزمینی، هدایایی و نعمت‌هایی آورده بودند."
+      "CoupletSummary": "هوش مصنوعی: با پیروزی به درگاه شاه بازگشت و از هر کشوری خراج و باج گرفته بود."
     },
     {
       "VOrder": 8,
@@ -160,7 +173,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: یک سال سپری شد که شاه به آسمان بلند نگریست و کلاهی را بر سر گذاشت."
+      "CoupletSummary": "هوش مصنوعی: یک سال در کنار شاه آسود و از سربلندی و افتخار، کلاهش به آسمان گردان رسیده بود."
     },
     {
       "VOrder": 10,
@@ -177,7 +190,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: همه نبردها را به یاد کردار و ملاقات آن شاه با شادی برگزار کرد."
+      "CoupletSummary": "هوش مصنوعی: قارن همهٔ جنگ‌هایش را برای شاه بازگفت و شاه از کارها و دیدار او شاد شد."
     },
     {
       "VOrder": 12,

@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal2/sh124",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق در این غزل ناقص از خود و عشقش سخن می‌گوید: بار هجران را تحمل کرده، دین و دنیا را فدای غمزهٔ معشوق کرده و آماده است در روز وصال جان بسپارد. او با لحنی ستایش‌آمیز بر طاقت و محبت خود آفرین می‌گوید و جان‌سپاری را گواه صداقت عشقش می‌داند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "بار هجرت کشیده ام بر دوش\r\nحبذا بر توان و طاقت من\r\nدین و دنیا به غمزه ات دادم\r\nمرحبا مرحبا محبت من\r\nروز وصل تو می سپارم جان\r\nتا مشخص شود دیانت من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبار هجرت کشیده‌ام بر دوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحبذا بر توان و طاقت من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدین و دنیا به غمزه‌ات دادم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرحبا مرحبا محبت من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروز وصل تو می‌سپارم جان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا مشخص شود دیانت من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "بار هجرت کشیده‌ام بر دوش",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بار سنگین دوری از تو را بر دوش خود کشیده و تحمل کرده‌ام؛ آفرین بر این توانایی و تاب و تحمل من."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "دین و دنیا به غمزه‌ات دادم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دین و دنیای خود را فدای ناز و کرشمهٔ چشم تو کردم؛ آفرین بر این عشق و محبت من که چنین از همه چیز گذشت."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "روز وصل تو می‌سپارم جان",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در روز وصال تو جانم را تسلیم می‌کنم تا راستی و وفاداری من در عشق آشکار و ثابت شود."
     },
     {
       "VOrder": 6,

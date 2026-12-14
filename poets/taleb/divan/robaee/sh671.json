@@ -1,0 +1,56 @@
+{
+  "Id": 154294,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۷۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۷۱",
+  "FullUrl": "/taleb/divan/robaee/sh671",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف رقص و سماع معشوق است. شاعر قامت او را به نهالی در باغ مانند می‌کند که در سماع دامن می‌افشاند. سپس می‌گوید جلوهٔ او چنان است که شایسته است آسمان، به رسم شاباش دادن به رقصنده، ماه و خورشید را مانند سکهٔ نقره و طلا بر پیشانی‌اش بچسباند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "شانیاو",
+      "PlainText": "چون جلوه کند نهال بستانی او\r\nهنگام سماع دامن افشانی او\r\nزیبد که فلک چو سیم و زر چسباند\r\nقرص مه و خورشید به پیشانی او",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون جلوه کند نهال بستانی او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهنگام سماع دامن افشانی او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزیبد که فلک چو سیم و زر چسباند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقرص مه و خورشید به پیشانی او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "چون جلوه کند نهال بستانی او",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هنگامی که معشوق که مانند نهالی در باغ است جلوه‌گری و خرامش می‌کند، و هنگامی که در سماع و رقص دامن خود را می‌افشاند و تکان می‌دهد..."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "هنگام سماع دامن افشانی او",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "زیبد که فلک چو سیم و زر چسباند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سزاوار است که آسمان قرص ماه و خورشید را مانند سکه‌های سیم و زر بر پیشانی او بچسباند. اشاره به رسم چسباندن سکه بر پیشانی رقصنده و خواننده به نشانهٔ تحسین و پاداش است؛ یعنی آسمان نیز باید به رقص او شاباش بدهد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "قرص مه و خورشید به پیشانی او",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

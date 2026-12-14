@@ -6,6 +6,7 @@
   "FullUrl": "/rownaghi/parakande/sh2",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این دو بیت وصفِ شراب است. شاعر روشنیِ شراب را چنان می‌داند که کنار خورشید از آن بازشناخته نمی‌شود. سپس تابشِ آن را در جام به عقیقِ سرخِ یمنی مانند می‌کند که در ستارهٔ درخشانِ سهیل نشسته باشد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "نبیدی که نشناسی از آفتاب\r\nچو با آفتابش کنی مقترن\r\nچنان تابد از جام گویی که هست\r\nعقیق یمن در سهیل یمن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنبیدی که نشناسی از آفتاب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو با آفتابش کنی مقترن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنان تابد از جام گویی که هست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعقیق یمن در سهیل یمن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -26,7 +28,9 @@
       "RhymeLetters": "چوباافتابشکنیمقترن",
       "PlainText": "نبیدی که نشناسی از آفتاب\r\nچو با آفتابش کنی مقترن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنبیدی که نشناسی از آفتاب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو با آفتابش کنی مقترن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -36,7 +40,9 @@
       "RhymeLetters": "عقیقیمندرسهیلیمن",
       "PlainText": "چنان تابد از جام گویی که هست\r\nعقیق یمن در سهیل یمن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنان تابد از جام گویی که هست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعقیق یمن در سهیل یمن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -46,7 +52,8 @@
       "Text": "نبیدی که نشناسی از آفتاب",
       "CoupletIndex": 0,
       "SectionIndex1": 0,
-      "SectionIndex2": 2
+      "SectionIndex2": 2,
+      "CoupletSummary": "هوش مصنوعی: شرابی چنان روشن و درخشان است که اگر آن را کنار خورشید بگذاری، نمی‌توانی آن را از خورشید بازشناسی."
     },
     {
       "VOrder": 2,
@@ -62,7 +69,8 @@
       "Text": "چنان تابد از جام گویی که هست",
       "CoupletIndex": 1,
       "SectionIndex1": 0,
-      "SectionIndex2": 3
+      "SectionIndex2": 3,
+      "CoupletSummary": "هوش مصنوعی: این شراب چنان از درون جام می‌درخشد که گویی عقیقِ سرخِ یمنی در دلِ ستارهٔ سهیلِ یمن جای گرفته است. سرخیِ شراب به عقیق و درخششِ آن به سهیل مانند شده است."
     },
     {
       "VOrder": 4,

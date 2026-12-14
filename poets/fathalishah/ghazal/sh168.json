@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh168",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل عاشقانه از زبان عاشقی است که دلش اسیر کمند معشوق و سرش پایمال اسب اوست. شاعر از چشم مست معشوق که ایمان جهانی را برده شکایت می‌کند، از او می‌خواهد نرود و خون خود را به گردن او می‌اندازد. سپس دل نالان خود را سرزنش می‌کند و در پایان، با تخلص «خاقان»، خود را یکی از هزاران خوشه‌چین خرمن معشوق می‌شمارد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "دل اسیر کمند پرفن تو\r\nسر من پایمال توسن تو\r\nحسرت خنجری دگر دارم\r\nدست من روز حشر و دامن تو\r\nنیست ای مرغ پر شکسته دل\r\nجز سر کوی او نشیمن تو\r\nکرده ایمان عالمی غارت\r\nداد از چشم مست پرفن تو\r\nبنشین جان من که می میرم\r\nمی روی خون من به گردن تو\r\nای دل این ناله تا به کی که بود\r\nعالمی در فغان ز شیون تو\r\nهمچو خاقان هزار می گردند\r\nخوشه چینان گرد خرمن تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل اسیر کمند پرفن تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسر من پایمال توسن تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحسرت خنجری دگر دارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدست من روز حشر و دامن تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیست ای مرغ پر شکسته دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز سر کوی او نشیمن تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکرده ایمان عالمی غارت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eداد از چشم مست پرفن تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبنشین جان من که می‌میرم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌روی خون من به گردن تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای دل این ناله تا به کی که بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعالمی در فغان ز شیون تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمچو خاقان هزار می‌گردند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخوشه‌چینان گرد خرمن تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "دل اسیر کمند پرفن تو",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلم گرفتار کمند پرنیرنگ تو شده و سرم زیر سم اسب سرکش تو لگدمال است. عاشق خود را شکارِ اسیر و خوارِ معشوقِ سوار می‌داند."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "حسرت خنجری دگر دارم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آرزوی زخم خنجر دیگری از تو را دارم، یعنی از کشته‌شدن به دست تو سیر نشده‌ام. روز قیامت دست من است و دامن تو و برای دادخواهی دامنت را می‌گیرم."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "نیست ای مرغ پر شکسته دل",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دل که چون پرنده‌ای بال‌شکسته‌ای، تو جایگاهی جز سر کوی معشوق نداری."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "کرده ایمان عالمی غارت",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چشم مست و پرنیرنگ تو دین و ایمان جهانی را به یغما برده است و از دست آن باید فریاد و دادخواهی کرد."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "بنشین جان من که می‌میرم",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای جان من، بنشین و نرو که دارم می‌میرم. اگر بروی، خون من به گردن تو خواهد بود."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "ای دل این ناله تا به کی که بود",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دل، این ناله را تا کی ادامه می‌دهی؟ از شیون تو جهانی به فریاد آمده است."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "همچو خاقان هزار می‌گردند",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هزاران خوشه‌چین مانند خاقان، یعنی خود شاعر، گرد خرمن تو می‌گردند. همهٔ عاشقان مانند او نیازمند بهره‌ای اندک از خرمن حسن و بخشش تو هستند."
     },
     {
       "VOrder": 14,

@@ -6,7 +6,7 @@
   "FullUrl": "/attar/elahiname/ebkhsh19/sh2",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: در این شعر، پدر به فرزندش می‌گوید که حرص و طمع او بر زندگی غالب شده است. او دلش به دنبال چیزهای دنیوی و زودگذر است که پر از فریب و دشمنی است. پدر اشاره می‌کند که دنیا مانند یک شکارچی با هفت پرده است که برای صید او آماده شده است. او از حرص فرزندش نگران است و به او توصیه می‌کند که مانند مرغی که در دام افتاده، آرام بگیرد. در انتها، پدر اشاره می‌کند که حرص باعث می‌شود انسان به خاک و خاکستر برسد و تنها از طریق رهایی از این حرص می‌تواند به آرامش و سیری حقیقی دست یابد.",
+  "PoemSummary": "هوش مصنوعی: این بخش پاسخ پدر به پسری است که خواهان کیمیا شده است. پدر این خواسته را نشانهٔ چیرگی آز می‌داند و دنیا را سرای فریب و دشمنی و پیرزنی آراسته برای شکار آدمی می‌خواند. سپس پسر را که چون پرنده‌ای در دام آز افتاده به آرامش فرا می‌خواند و یادآوری می‌کند که آزمند جز با خاک گور سیر نمی‌شود.",
   "Metre": {
     "Id": 12,
     "Rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)"
@@ -21,7 +21,8 @@
       "PlainText": "پدر گفتش که حرصت غالب آمد\r\nدلت زان کیمیا را طالب آمد\r\nچه خواهی کرد دنیای دنی را\r\nسرای مکر و جای دشمنی را\r\nکه دنیا هست زالی هفت پرده\r\nبرای صید تو هر هفت کرده\r\nهمی بینم ز حرصت رفته آرام\r\nبیارام ای چو مرغ افتاده در دام\r\nکه مرغ حرص را خاکست دانه\r\nز خاکش سیری آید جاودانه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپدر گفتش که حرصت غالب آمد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدلت زان کیمیا را طالب آمد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه خواهی کرد دنیای دَنی را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسرای مَکر و جای دشمنی را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه دنیا هست زالی هفت پرده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرای صیدِ تو هر هفت کرده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمی بینم ز حرصت رفته آرام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیارام ای چو مرغ افتاده در دام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه مرغ حرص را خاکست دانه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز خاکش سیری آید جاودانه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "البامد",
       "PlainText": "پدر گفتش که حرصت غالب آمد\r\nدلت زان کیمیا را طالب آمد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپدر گفتش که حرصت غالب آمد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدلت زان کیمیا را طالب آمد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "نیرا",
       "PlainText": "چه خواهی کرد دنیای دنی را\r\nسرای مکر و جای دشمنی را",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه خواهی کرد دنیای دَنی را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسرای مَکر و جای دشمنی را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "رده",
       "PlainText": "که دنیا هست زالی هفت پرده\r\nبرای صید تو هر هفت کرده",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه دنیا هست زالی هفت پرده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرای صیدِ تو هر هفت کرده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ام",
       "PlainText": "همی بینم ز حرصت رفته آرام\r\nبیارام ای چو مرغ افتاده در دام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمی بینم ز حرصت رفته آرام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیارام ای چو مرغ افتاده در دام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "دانه",
       "PlainText": "که مرغ حرص را خاکست دانه\r\nز خاکش سیری آید جاودانه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه مرغ حرص را خاکست دانه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز خاکش سیری آید جاودانه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: پدر به او گفت که طمع و حرص تو بر حسرت و آرزویت غلبه کرده و به همین خاطر به دنبال آن کیمیا هستی."
+      "CoupletSummary": "هوش مصنوعی: پدر به پسر گفت: آزمندی بر تو چیره شده و به همین سبب دلت خواهان آن کیمیا (دانش زرسازی) شده است."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: چه کار می‌خواهی بکنی با دنیایی که پر از فریب و مملو از دشمنی‌ها است؟"
+      "CoupletSummary": "هوش مصنوعی: با این دنیای پست چه می‌خواهی بکنی؟ دنیایی که خانهٔ فریب و جایگاه دشمنی است."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: دنیا مانند یک زالوی هفت پرده است که برای صید کردن تو هر هفت پرده را به کار گرفته است."
+      "CoupletSummary": "هوش مصنوعی: دنیا مانند پیرزنی است که هفت پرده و حجاب بر خود دارد و برای شکار کردن تو هر هفت قلم آرایش کرده است."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: من می‌بینم که از حرص و ولع تو، آرامش خود را از دست داده‌ای. ای کسی که مانند پرنده‌ای به دام افتاده‌ای، سعی کن آرامش را پیدا کنی."
+      "CoupletSummary": "هوش مصنوعی: می‌بینم که از آزمندی آرامشت از دست رفته است. ای کسی که مانند پرنده در دام افتاده‌ای، آرام بگیر."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: مرغ حرص وقتی دانه‌های خود را به خاک می‌سپارد، از آنجا همواره سیر خواهد شد."
+      "CoupletSummary": "هوش مصنوعی: دانهٔ پرندهٔ آز خاک است و تنها خاکِ گور است که او را برای همیشه سیر می‌کند؛ یعنی آدم آزمند تا نمیرد سیر نمی‌شود."
     },
     {
       "VOrder": 10,

@@ -1,0 +1,56 @@
+{
+  "Id": 154247,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۲۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۲۴",
+  "FullUrl": "/taleb/divan/robaee/sh624",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: گوینده می‌پذیرد که وسوسهٔ دلبستگی‌های دنیا همیشه با اوست، اما می‌گوید هرگز به خواست نفس خود قدم برنداشته است. او حال خود را به پاک‌تنی مانند می‌کند که در مستراحی خشک افتاده است. با این تشبیه تند و عامیانه نتیجه می‌گیرد که هرچند در میان پلیدی دنیا زندگی می‌کند، آلودگی آن به او نرسیده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ودهنیم",
+      "PlainText": "بی وسوسه تعلق آسوده نیم\r\nگامی به هوای خویش می سوده نیم\r\nچون پاک تنی فتاده در مبرز خشک\r\nآلوده دنیا نیم آلوده نیم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی وسوسهٔ تعلق آسوده نیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگامی به هوای خویش می‌سوده نیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون پاک تنی‌فتاده در مبرز خشک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآلوده دنیا نیم آلوده نیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "بی وسوسهٔ تعلق آسوده نیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هیچ‌گاه از وسوسه و دغدغهٔ دلبستگی‌های دنیا آسوده نیستم. با این همه، حتی یک گام هم به دلخواه و پیروی از هوای نفس خود برنداشته‌ام."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "گامی به هوای خویش می‌سوده نیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چون پاک تنی‌فتاده در مبرز خشک",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مانند آدم پاکیزه‌تنی هستم که در مستراحی خشک افتاده باشد: نجاست گرداگرد اوست، اما چون خشک است به او نمی‌چسبد. من نیز در میان پلیدی دنیا هستم، ولی آلودهٔ دنیا نشده‌ام."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "آلوده دنیا نیم آلوده نیم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

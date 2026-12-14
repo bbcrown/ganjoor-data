@@ -1,0 +1,56 @@
+{
+  "Id": 153808,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۸۵",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۸۵",
+  "FullUrl": "/taleb/divan/robaee/sh185",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر با این سخن مشهور بازی می‌کند که آدم کوتاه فتنه در پوست دارد. در پاسخ می‌گوید دست کوتاه او، که نشان ناتوانی‌اش در رسیدن به معشوق است، هیچ فتنه‌ای ندارد. در عوض زلف بلند معشوق سرچشمهٔ فتنه و آشوب عالم است؛ به این ترتیب آن سخن مشهور را با ظرافت وارونه می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وست",
+      "PlainText": "کوته گویند فتنه دارد در پوست\r\nگرهست چنین بهر چه یی نادره دوست\r\nدستم کوتاه و فتنه در وی نیست\r\nزلف تو دراز و عالمی فتنه در اوست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکوته گویند فتنه دارد در پوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرهست چنین بهر چه‌ئی نادره دوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدستم کوتاه و فتنهٔ در وی نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزلف تو دراز و عالمی فتنه در اوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "کوته گویند فتنه دارد در پوست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: می‌گویند آدم کوتاه فتنه و شیطنت در وجودش پنهان دارد. اگر چنین است، ای یار بی‌همتا، پس چرا با من دوستی می‌کنی و به من مهر داری؟"
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "گرهست چنین بهر چه‌ئی نادره دوست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "دستم کوتاه و فتنهٔ در وی نیست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دست من کوتاه است و هیچ فتنه‌ای در آن نیست، ولی زلف تو بلند است و فتنهٔ یک جهان در آن نهفته است؛ یعنی فتنه در درازی زلف توست، نه در کوتاهی من. «دست کوتاه» به ناتوانی عاشق در رسیدن به معشوق هم اشاره دارد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "زلف تو دراز و عالمی فتنه در اوست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

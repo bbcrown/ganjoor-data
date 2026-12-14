@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh472",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به نقیبان اشاره دارد که ارباب سرایر یعنی افرادی هستند که به اسرار و دلایل درونی آگاهند. آنها به عنوان نمایندگان باطن شناخته می‌شوند و توانایی کشف خفاهایی که باید آشکار شوند را دارند. این گروه تنها به این کار مشغول‌اند و تعدادشان به سیصد نفر می‌رسد.",
+  "PoemSummary": "هوش مصنوعی: این بخش در تعریف «نقیبان»، یکی از طبقات اولیای غیب در اصطلاح صوفیه است. شاعر می‌گوید نقیبان مظهر نام «باطن» خداوندند، از اسرار و ضمیرها آگاه‌اند و آنچه را آشکار کردنش لازم است آشکار می‌کنند. در پایان، کار ایشان را منحصر به همین دانسته و شمارشان را بنا بر قول مشهور سیصد تن می‌شمارد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "نقیبانند ارباب سرایر\r\nکه آگاهند ز اسرار و ضمایر\r\nمصادق شد بر ایشان اسم باطن\r\nاز آن وجهند مشرف بر بواطن\r\nخفایایی که واجب کشف آنهاست\r\nنمایند آشکارا وین هویداست\r\nجز اینشان نیست کاری هیچ در حد\r\nخود آن قومند می گویند سیصد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنقیبانند ارباب سرائر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه آگاهند ز اسرار و ضمایر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمصادق شد بر ایشان اسم باطن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز آن وجهند مشرف بر بواطن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخفایائی که واجب کشف آنهاست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنمایند آشکارا وین هویداست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجز اینشان نیست کاری هیچ در حد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخود آن قومند می‌گویند سیصد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ایر",
       "PlainText": "نقیبانند ارباب سرایر\r\nکه آگاهند ز اسرار و ضمایر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنقیبانند ارباب سرائر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه آگاهند ز اسرار و ضمایر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "اطن",
       "PlainText": "مصادق شد بر ایشان اسم باطن\r\nاز آن وجهند مشرف بر بواطن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمصادق شد بر ایشان اسم باطن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز آن وجهند مشرف بر بواطن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "است",
       "PlainText": "خفایایی که واجب کشف آنهاست\r\nنمایند آشکارا وین هویداست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخفایائی که واجب کشف آنهاست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنمایند آشکارا وین هویداست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "د",
       "PlainText": "جز اینشان نیست کاری هیچ در حد\r\nخود آن قومند می گویند سیصد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجز اینشان نیست کاری هیچ در حد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخود آن قومند می‌گویند سیصد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: نقیبان، افرادی هستند که به باطن و رازهای دل‌ها آگاهند و می‌توانند به خوبی از نیت‌ها و افکار پنهان دیگران باخبر شوند."
+      "CoupletSummary": "هوش مصنوعی: نقیبان کسانی‌اند که صاحب اسرار باطنی‌اند و از رازها و آنچه در دل‌های مردم پنهان است آگاه‌اند."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: این افراد به سوی حقایق درونی خود راه یافته‌اند و به همین خاطر، نام واقعی و درونی‌شان بر آنان مشهود شده است."
+      "CoupletSummary": "هوش مصنوعی: نام «باطن» از نام‌های الهی بر آنان صدق می‌کند و مظهر آن‌اند؛ از همین جهت بر درون و باطن چیزها و مردمان اشراف و آگاهی دارند."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اموری که باید به آنها پرده برداری شود، به وضوح نمایان می‌شوند و این موضوع کاملاً روشن است."
+      "CoupletSummary": "هوش مصنوعی: آن پنهانی‌هایی را که آشکار کردنشان لازم است، آشکار می‌سازند و این امری روشن است."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: تنها این افراد هستند که در حد و اندازه خودشان کار می‌کنند و نمی‌توانند بیشتر از آنچه که هستند، انجام دهند. آنها می‌گویند که سیصد نفر هستند."
+      "CoupletSummary": "هوش مصنوعی: در حدّ و مرتبهٔ خود جز این کاری ندارند، و می‌گویند شمار این گروه سیصد تن است."
     },
     {
       "VOrder": 8,

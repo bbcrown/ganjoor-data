@@ -6,6 +6,7 @@
   "FullUrl": "/shahid/parakande/sh10",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت پراکنده در ستایش ممدوحی جنگاور است. شاعر می‌گوید صف دشمنان، هرچند سراسر آهنین و زره‌پوش باشد، در برابر او پایداری نمی‌کند. ضبط مصراع دوم روشن نیست و معنای آن با اندکی تردید خوانده شده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "صف دشمن تو را ناستد پیش\r\nور همه آهنین تو را باشد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصفّ دشمن تو را ناستد پیش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eور همه آهنین تو را باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "صفّ دشمن تو را ناستد پیش",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: صف سپاه دشمن نمی‌تواند در برابر تو ایستادگی کند و تاب بیاورد، حتی اگر سراسر از آهن باشد، یعنی سپاهیانش همه زره‌پوش و استوار باشند. این بیت در ستایش دلاوری و چیرگی ممدوح است."
     },
     {
       "VOrder": 2,

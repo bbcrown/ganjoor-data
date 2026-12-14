@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal2/sh55",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق در این غزل معشوق را صیاد و پادشاه سرزمین زیبایی می‌خواند و گرفتاری در دام او را آزادی می‌داند. از بی‌اعتنایی و رخ‌پوشی معشوق گله می‌کند، چهره و قامتش را برتر از گل و سرو می‌شمارد و او را از شیرین و فرهاد افسانه‌ای برتر می‌نشاند. در پایان، شاعر با تخلص خاقان می‌پرسد که تا کی باید بی‌کام بماند و فریاد کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "از قید توام چه باک صیاد\r\nآزادان کاو به دامت افتاد\r\nتو پادشهی به کشور حسن\r\nپیش که برم ز دست تو داد\r\nما را همه دم به خاطری تو\r\nیک بار مرا نمی کنی یاد\r\nزاین سان که تو رو نمی نمایی\r\nهستی تو پری نه آدمیزاد\r\nای روی تو رشک لاله و گل\r\nوی قد تو به ز سرو و شمشاد\r\nقربان سرت هزار شیرین\r\nحیران رخت هزار فرهاد\r\nتا کی ندهی تو کام خاقان\r\nتا چند کند فغان و فریاد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز قید توام چه باک صیاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآزادان کاو به دامت افتاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو پادشهی به کشور حسن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیش که برم ز دست تو داد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما را همه دم به خاطری تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک بار مرا نمی‌کنی یاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزاین سان که تو رو نمی‌نمایی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهستی تو پری نه آدمیزاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای روی تو رشک لاله و گل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوی قد تو به ز سرو و شمشاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقربان سرت هزار شیرین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحیران رخت هزار فرهاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا کی ندهی تو کام خاقان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا چند کند فغان و فریاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "از قید توام چه باک صیاد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای صیاد، از گرفتار شدن در بند تو هیچ ترسی ندارم؛ زیرا هر کس در دام تو بیفتد در حقیقت آزاد است. اسارت در عشق تو عین آزادی است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "تو پادشهی به کشور حسن",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو در سرزمین زیبایی پادشاهی؛ پس از ستمی که از تو می‌کشم نزد چه کسی شکایت ببرم و دادخواهی کنم؟"
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "ما را همه دم به خاطری تو",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو همیشه و در هر لحظه در یاد و خاطر من هستی، اما تو حتی یک بار هم از من یاد نمی‌کنی."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "زاین سان که تو رو نمی‌نمایی",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با این شیوه که هرگز چهره‌ات را نشان نمی‌دهی، گویی پری هستی نه انسان؛ چون پری از چشم آدمیان پنهان است."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "ای روی تو رشک لاله و گل",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که چهره‌ات مایهٔ حسادت لاله و گل است و قامتت از سرو و شمشاد زیباتر است."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "قربان سرت هزار شیرین",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هزار زیباروی چون شیرین فدای تو باد و هزار عاشق چون فرهاد شیفته و حیران چهرهٔ تو هستند."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "تا کی ندهی تو کام خاقان",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا کی می‌خواهی آرزوی خاقان (شاعر) را برآورده نکنی؟ او تا چه زمانی باید ناله و فریاد کند؟"
     },
     {
       "VOrder": 14,

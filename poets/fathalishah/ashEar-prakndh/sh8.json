@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ashEar-prakndh/sh8",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه حال عاشقی را بیان می‌کند که شب‌ها از غم دوری معشوق گریه می‌کند و روزها چشم‌به‌راه اوست. شبانه‌روزش میان گریه و انتظار می‌گذرد و خواب را تنها نصیب دیگرانی می‌داند که درد عشق ندارند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "شام تا صبح ز غم گریه کنان\r\nصبح تا شام به راهت نگران\r\nچشم ما را کجا ز مهلت خواب\r\nخواب اگر هست به چشم دگران",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشام تا صبح ز غم گریه‌کنان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصبح تا شام به راهت نگران\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچشم ما را کجا ز مهلت خواب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخواب اگر هست به چشم دگران\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 7
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "شام تا صبح ز غم گریه‌کنان",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از شب تا صبح از اندوه دوری تو گریه می‌کنم و از صبح تا شب چشم‌به‌راه آمدنت هستم و انتظار می‌کشم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "چشم ما را کجا ز مهلت خواب",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چشم ما کجا فرصت خوابیدن دارد؟ اگر خوابی هست، از آنِ چشم دیگران است که گرفتار عشق و انتظار نیستند."
     },
     {
       "VOrder": 4,

@@ -1,0 +1,56 @@
+{
+  "Id": 153666,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۳",
+  "FullUrl": "/taleb/divan/robaee/sh43",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی درد و غم را ارزشمند می‌داند و آسوده‌شدن دل از غبار درد را دریغ می‌شمارد. شاعر خورشید را به گلی همیشه شکفته تشبیه می‌کند که هرگز غنچه نبوده است و از این راه می‌گوید شکفتن و شادی بی‌آنکه پیش از آن تنگی و رنج غنچه‌بودن چشیده شود، لذتی ندارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "فتنحیفاست",
+      "PlainText": "خاطر ز غبار درد رفتن حیف است\r\nجز بر سر نیش غصه خفتن حیف است\r\nدر باغ جهان چون گل خورشید مباش\r\nبی لذت غنچگی شکفتن حیف است",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخاطر ز غبار درد رفتن حیف است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز بر سر نیش غصه خفتن حیف است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر باغ جهان چون گل خورشید مباش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی‌لذت غنچگی شکفتن حیف است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "خاطر ز غبار درد رفتن حیف است",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: حیف است که دل از گرد و غبار درد پاک شود و خالی بماند؛ سزاوار است که انسان جز بر روی نیش غم و غصه نخوابد. یعنی درد و رنج مایهٔ ارزش دل است و آسودگی از آن دریغ است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "جز بر سر نیش غصه خفتن حیف است",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "در باغ جهان چون گل خورشید مباش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در باغ جهان مانند خورشید نباش که گلی است بی‌غنچه و همیشه شکفته؛ زیرا شکفتن بی‌آنکه لذت غنچه‌بودن، یعنی دل‌تنگی و درهم‌فشردگی، را چشیده باشی دریغ است. شکفتگی و گشایش تنها پس از تحمل تنگی و رنج ارزش دارد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بی‌لذت غنچگی شکفتن حیف است",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

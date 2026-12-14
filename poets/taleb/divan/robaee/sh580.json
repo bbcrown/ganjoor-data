@@ -1,0 +1,56 @@
+{
+  "Id": 154203,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۸۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۸۰",
+  "FullUrl": "/taleb/divan/robaee/sh580",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی فروتنی عاشقانه یا ارادت به ممدوح را بیان می‌کند. غمِ معشوق برای او مایهٔ شادی است و بندگی او مایهٔ پادشاهی. با آنکه عقل او را استاد می‌شمارد، خود را در برابر معشوق یا ممدوح تنها شاگرد می‌داند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ادیدارم",
+      "PlainText": "از نسبت غمهای تو شادی دارم\r\nوز بندگی تو کیقبادی دارم\r\nشاگرد توأم بلفظ و معنی هرچند\r\nکز عقل خطاب اوستادی دارم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز نسبت غمهای تو شادی دارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز بندگی تو کیقبادی دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاگرد توأم بلفظ و معنی هرچند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز عقل خطاب اوستادی دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "از نسبت غمهای تو شادی دارم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از اینکه غم‌هایم به تو نسبت دارد و غمِ عشق توست، شادمانم؛ و از بندگی و غلامی تو به مقام پادشاهی چون کیقباد رسیده‌ام."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وز بندگی تو کیقبادی دارم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "شاگرد توأم بلفظ و معنی هرچند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرچند عقل مرا استاد می‌خواند، در لفظ و معنی و به‌راستی شاگرد تو هستم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "کز عقل خطاب اوستادی دارم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

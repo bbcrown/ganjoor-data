@@ -6,7 +6,7 @@
   "FullUrl": "/nezami/5ganj/khosro-shirin/sh104",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: شخصی بیان می‌کند که خواب مثل این است که کسی خود را به آب نجاتی می‌اندازد. او تلاش زیادی می‌کند تا خود را نجات دهد، اما زحماتش بی‌فایده است. وقتی از خواب بیدار می‌شود، چشمش دوباره می‌ترسد و احساس نگرانی می‌کند.",
+  "PoemSummary": "هوش مصنوعی: این بخش نخستین تمثیلی است که موبدان در پاسخ به پرسش چگونگی رفتن جان از تن می‌آورند. موبد اول مرگ را به خوابی تشبیه می‌کند که در آن کسی خود را در گرداب می‌بیند و بیهوده برای رهایی دست و پا می‌زند. چون بیدار می‌شود، درمی‌یابد که آن همه هراس فقط خواب بوده است؛ پس مرگ بیداری از دنیایی خواب‌مانند است.",
   "Metre": {
     "Id": 12,
     "Rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)"
@@ -21,7 +21,8 @@
       "PlainText": "یکی گفتا بدان ماند که در خواب\r\nدر اندازد کسی خود را به غرقاب\r\nبسی کوشد که بیرون آورد رخت\r\nندارد سود ش از کوشیدن  سخت\r\nچو از خواب اندر آید تاب دیده\r\nهراسی باشد اندر خواب دیده",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی گفتا بدان مانَد که در خواب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر اندازد کسی خود را به غرقاب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبسی کوشد که بیرون آورَد رخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eندارد سود‌ش از کوشیدن ِ سخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو از خواب اندر آید تاب‌دیده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهراسی باشد اندر خواب دیده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "اب",
       "PlainText": "یکی گفتا بدان ماند که در خواب\r\nدر اندازد کسی خود را به غرقاب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی گفتا بدان مانَد که در خواب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر اندازد کسی خود را به غرقاب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "خت",
       "PlainText": "بسی کوشد که بیرون آورد رخت\r\nندارد سود ش از کوشیدن  سخت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبسی کوشد که بیرون آورَد رخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eندارد سود‌ش از کوشیدن ِ سخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ابدیده",
       "PlainText": "چو از خواب اندر آید تاب دیده\r\nهراسی باشد اندر خواب دیده",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو از خواب اندر آید تاب‌دیده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهراسی باشد اندر خواب دیده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -62,7 +69,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: یکی گفت که مانند این است که کسی در خواب خود را به داخل دریا بیندازد و غرق شود."
+      "CoupletSummary": "هوش مصنوعی: یکی از موبدان گفت: رفتن جان از تن مانند کسی است که در خواب خود را در آبی ژرف و گرداب می‌اندازد."
     },
     {
       "VOrder": 2,
@@ -79,7 +86,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: بسیاری تلاش می‌کنند تا چیزهایی را به دست آورند، اما اگر در این مسیر شایستگی یا ویژگی لازم را نداشته باشند، تمام تلاششان بی‌فایده خواهد بود."
+      "CoupletSummary": "هوش مصنوعی: او بسیار تلاش می‌کند که خود و دارایی‌اش را از آب بیرون بکشد، اما این تلاش سخت هیچ سودی برایش ندارد."
     },
     {
       "VOrder": 4,

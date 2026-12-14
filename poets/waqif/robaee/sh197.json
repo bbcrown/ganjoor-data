@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh197",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این رباعی گفت‌وگویی کوتاه است میان ناصحی و واقف. ناصح به او توصیه می‌کند که چون از آستان یار دور است، رو به کعبه کند. واقف پاسخ می‌دهد که او برای طواف کوی معشوق احرام بسته است و اگر ناصح هوای حج دارد، خودش برود؛ به این ترتیب کوی یار را برتر از کعبه می‌نشاند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "واقف که تو دور ز آستان یاری\r\nباید که به سوی کعبه خود رو آری\r\nمن خود احرام طوف کویش بستم\r\nبسم الله اگر تو هم سر حج داری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eواقف که تو دور ز آستان یاری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباید که به سوی کعبه خود رو آری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن خود احرام طوف کویش بستم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبسم‌الله اگر تو هم سر حج داری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "واقف که تو دور ز آستان یاری",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: کسی به واقف می‌گوید: ای واقف، حالا که از درگاه یار دور افتاده‌ای، بهتر است رو به کعبه بیاوری و به حج بروی."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "من خود احرام طوف کویش بستم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: واقف پاسخ می‌دهد: من خودم برای طواف کوی یار احرام بسته‌ام و کعبهٔ من همان‌جاست؛ اگر تو قصد حج داری، بفرما و برو."
     },
     {
       "VOrder": 4,

@@ -6,7 +6,7 @@
   "FullUrl": "/rahi/tarane/sh27",
   "SourceName": "تبیان",
   "SourceUrlSlug": "tebyan",
-  "PoemSummary": "هوش مصنوعی: این متن بیانگر احساس اندوه و بی‌کسی گوینده است. او خود را به‌عنوان یک ناله بی‌اثر، اشکی بر خاک و خاری بر دامن توصیف می‌کند که هیچ تاثیری بر قلب دیگری ندارد. گوینده از عجز و ناتوانی در رساندن احساساتش به دیگران سخن می‌گوید و از اینکه هیچ آرامشی نمی‌یابد و در آتش رنج و دردش می‌سوزد، شکایت می‌کند. او بارها از خود می‌پرسد که چه کرده است جز مهربانی، که این همه درد و غم را تحمل می‌کند. احساس ناامیدی و فقدان امید در کلام او مشهود است.",
+  "PoemSummary": "هوش مصنوعی: این ترانه شکوهٔ عاشقی ناکام است که خود را ناله‌ای بی‌اثر، اشکی بر خاک و موجی سرگردان می‌داند. او از خدا می‌پرسد که جز مهربانی چه گناهی کرده که چنین در آتش درد می‌سوزد. نه صبر جدایی از معشوق را دارد و نه بخت رهایی از غم، و معشوقِ بی‌درد هیچ اعتنایی به حال او ندارد. بندهای ترجیع‌گونه بر بی‌اثری ناله و پایان‌ناپذیری شب غم تأکید می‌کنند.",
   "Sections": [
     {
       "Index": 0,
@@ -27,7 +27,8 @@
       "RhymeLetters": "رم",
       "PlainText": "من آن ناله بی اثرم\r\nکه سوی دلی ره نبرم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن آن ناله بی اثرم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه سوی دلی، ره نبرم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +38,8 @@
       "RhymeLetters": "یزد",
       "PlainText": "منم آن اشکی که بر خاک ره فرو ریزد\r\nمنم آن خاری که بر دامانی نیاویزد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمنم آن اشکی که بر خاک ره، فرو ریزد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمنم آن خاری، که بر دامانی، نیاویزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +49,8 @@
       "RhymeLetters": "ایممن",
       "PlainText": "نوای دل بی نوایم من\r\nبه گوش تو ناآشنایم من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنوای دل بی نوایم من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه گوش تو، ناآشنایم من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +60,8 @@
       "RhymeLetters": "رمیگریزد",
       "PlainText": "از فغانم اثر میگریزد\r\nوز شب من سحر میگریزد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز فغانم، اثر میگریزد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز شب من، سحر میگریزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -67,7 +71,8 @@
       "RhymeLetters": "امم",
       "PlainText": "من آن موج بی صبر و آرامم\r\nکه سرگشته و بی سرانجامم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن آن موج بی صبر و آرامم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه سرگشته و بی سرانجامم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -77,7 +82,8 @@
       "RhymeLetters": "ردم",
       "PlainText": "خدایا خدایا به جز مهربانی چه کردم\r\nکه در آتش از داغ و دردم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخدایا، خدایا، به جز مهربانی چه کردم؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در آتش از داغ و دردم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -87,7 +93,8 @@
       "RhymeLetters": "اگردم",
       "PlainText": "نه صبری که از وی جدا گردم\r\nنه بختی که از غم رها گردم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنه صبری که از وی، جدا گردم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه بختی که از غم، رها گردم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -97,7 +104,8 @@
       "RhymeLetters": "رنکند",
       "PlainText": "چه حاصل از این نوای حزین که در دل او اثر نکند\r\nبه حال منش چه غم که شبی به تاب و تبی سحر نکند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه حاصل از این نوای حزین، که در دل او اثر نکند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه حال منش، چه غم که شبی، به تاب و تبی، سحر نکند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 10,
@@ -107,7 +115,8 @@
       "RhymeLetters": "ردممن",
       "PlainText": "به جز مهربانی چه کردم من\r\nکه در آتش از داغ و دردم من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه جز مهربانی چه کردم من؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در آتش از داغ و دردم من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 11,
@@ -117,7 +126,8 @@
       "RhymeLetters": "رمیگریزد",
       "PlainText": "از فغانم اثر میگریزد\r\nوز شب من سحر میگریزد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز فغانم، اثر میگریزد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز شب من، سحر میگریزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -128,7 +138,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: من انسانی هستم که ناله‌ام هیچ تاثیری ندارد و نمی‌توانم به جایی برسم که دل کسی را تحت تأثیر قرار دهم."
+      "CoupletSummary": "هوش مصنوعی: من همان ناله‌ای هستم که هیچ اثری ندارد و به هیچ دلی راه پیدا نمی‌کند."
     },
     {
       "VOrder": 2,
@@ -145,7 +155,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: من آن اشکی هستم که بر زمین می‌ریزد و آن خاری هستم که به دامن کسی می‌چسبد."
+      "CoupletSummary": "هوش مصنوعی: من اشکی هستم که بی‌ارزش بر خاک راه می‌ریزد و خاری هستم که حتی به دامن کسی هم نمی‌چسبد؛ یعنی هیچ‌کس به من اعتنایی نمی‌کند."
     },
     {
       "VOrder": 4,
@@ -162,7 +172,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: آوای دلbroken من به گوش تو می‌رسد، در حالی که من برای تو غریبه‌ام."
+      "CoupletSummary": "هوش مصنوعی: من آواز دلی بی‌سامان و تهیدستم و برای گوش تو صدایی ناآشنا و بیگانه‌ام."
     },
     {
       "VOrder": 6,
@@ -179,7 +189,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: از ناله‌ها و فریادهایم، نشانه‌ای باقی نمی‌ماند و از شب تاریک من، صبح و روشنایی فرار می‌کند."
+      "CoupletSummary": "هوش مصنوعی: اثر از فریاد و ناله‌ام دوری می‌کند و صبح از شب تار من می‌گریزد؛ ناله‌ام بی‌اثر است و شب غمم پایان ندارد."
     },
     {
       "VOrder": 8,
@@ -196,7 +206,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: من همچون موجی هستم که بی‌قرار و ناآرام است و در جستجوی هدفی می‌گردد، اما هنوز به مقصدی نرسیده‌ام."
+      "CoupletSummary": "هوش مصنوعی: من موجی بی‌قرار و ناآرامم که سرگردان است و به هیچ سرانجام و ساحلی نمی‌رسد."
     },
     {
       "VOrder": 10,
@@ -213,7 +223,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: خدایا، خدایا، من جز محبت و مهربانی چه کار دیگری انجام داده‌ام؟ که حالا در آتش غم و درد خود می‌سوزم."
+      "CoupletSummary": "هوش مصنوعی: خدایا، من جز مهربانی چه کرده‌ام که اکنون از داغ و درد در آتش می‌سوزم؟"
     },
     {
       "VOrder": 12,
@@ -230,7 +240,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: نه قادر به ترک صبر خود هستم و نه به قدرتی که بتوانم از اندوه آزاد شوم."
+      "CoupletSummary": "هوش مصنوعی: نه آن‌قدر صبر دارم که از معشوق جدا شوم و نه بخت یاری‌ام می‌کند که از غم رهایی یابم."
     },
     {
       "VOrder": 14,
@@ -247,7 +257,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: این آهنگ غمناک چه فایده‌ای دارد اگر در دل او تأثیری نگذارد و حال او را تغییر ندهد؟ چه دردی دارد که شبی به شدت به تلاطم بیفتد و صبح نتواند او را آرام کند؟"
+      "CoupletSummary": "هوش مصنوعی: این آواز غمگین چه فایده‌ای دارد وقتی در دل معشوق اثر نمی‌کند؟ او چه غمی از حال من دارد، او که حتی یک شب را با بی‌تابی و تب به صبح نرسانده است."
     },
     {
       "VOrder": 16,
@@ -264,7 +274,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: من جز محبت و مهربانی چه کرده‌ام؟ که در آتش نازک‌دلی و دردهایم سوخته‌ام."
+      "CoupletSummary": "هوش مصنوعی: من جز مهربانی چه کرده‌ام که اکنون از داغ و درد در آتش می‌سوزم؟"
     },
     {
       "VOrder": 18,
@@ -281,7 +291,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: از ناله‌هایم اثری نمی‌ماند و صبح از تاریکی شب من دور می‌شود."
+      "CoupletSummary": "هوش مصنوعی: تکرار بند پیشین: ناله‌ام بی‌اثر است و صبح از شب غم من می‌گریزد."
     },
     {
       "VOrder": 20,

@@ -1,0 +1,56 @@
+{
+  "Id": 153750,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۲۷",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۲۷",
+  "FullUrl": "/taleb/divan/robaee/sh127",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر خطاب به خود می‌گوید که اگر اهل درک باشد، خاک را پست نمی‌شمارد، چون جایگاه او در خاک همان بلندترین فلک است. دلیلش را از تصور قدما از فلک می‌آورد: آسمان گرداگرد زمین را گرفته و نیمی از آن زیر زمین است. پس به خاک رفتن، چه خاکساری باشد چه مرگ و گور، خود رسیدن به آسمان است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اکست",
+      "PlainText": "طالب اگرت نصیبی از ادراکست\r\nدر خاک مقامت فلک الافلاکست\r\nزوداکه منزلت رسانند بسپهر\r\nچون نیمه آسمان بزیر خاکست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E(طالب) اگرت نصیبی از ادراکست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر خاک مقامت فلک الافلاکست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزوداکه منزلت رسانند بسپهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون نیمهٔ آسمان بزیر خاکست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "(طالب) اگرت نصیبی از ادراکست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای طالب، اگر از فهم و دریافت بهره‌ای داری، بدان که جایگاهت در خاک (چه در خاکساری و چه در گور) در حقیقت همان بالاترین فلک است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در خاک مقامت فلک الافلاکست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "زوداکه منزلت رسانند بسپهر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: به‌زودی جایگاهت را به آسمان می‌رسانند، زیرا نیمی از گنبد آسمان زیر زمین است. پس کسی که به خاک می‌رود، در واقع به آسمان رسیده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چون نیمهٔ آسمان بزیر خاکست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

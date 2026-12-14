@@ -6,6 +6,7 @@
   "FullUrl": "/shahid/gh/sh5",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: شاعر در این قطعهٔ دوبیتی توضیح می‌دهد که چون خواجه او را فراموش کرده، با نامه‌ای خود را به یادش آورده است. سپس کار خود را با تمثیل کودک شیرخواره توجیه می‌کند که تا گریه نکند، مادرِ مهربان هم به او شیر نمی‌دهد؛ پس درخواست و یادآوری از بزرگان رواست.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "گر فراموش کرد خواجه مرا\r\nخویشتن را به رقعه دادم یاد\r\nکودک شیر خواره تا نگریست\r\nمادر او را به مهر شیر نداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر فراموش کرد خواجه مرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخویشتن را به رقعه دادم یاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکودک شیر‌خواره تا نگریست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمادر او را به مهر، شیر نداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "گر فراموش کرد خواجه مرا",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر خواجه (بزرگ و ممدوح) مرا از یاد برد، من با نوشتن نامه‌ای کوتاه خودم را به یاد او آوردم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "کودک شیر‌خواره تا نگریست",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چون کودک شیرخوار هم تا گریه نکند، مادر با همهٔ مهربانی‌اش به او شیر نمی‌دهد؛ یعنی خواستن و یادآوری لازم است تا نیاز برآورده شود."
     },
     {
       "VOrder": 4,

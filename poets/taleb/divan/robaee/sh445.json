@@ -1,0 +1,56 @@
+{
+  "Id": 154068,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۴۵ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۴۵ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh445",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف مرکبی تیزرو، به احتمال زیاد اسب، سروده شده است. شاعر سرعت آن را به سرعت اندیشه مانند می‌کند و می‌گوید خروشش رعد را می‌ترساند. چابکی‌اش چنان است که در مسابقه با برق، هم‌پای آن پیش می‌رود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وش",
+      "PlainText": "جولانی و هم سیرت آن معنی هوش\r\nآن زهره رعد خسته هنگام خروش\r\nباشد همه چابک سرو گردن در پیش\r\nبا برق اگر بتازیش گوش بکوش",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجولانی و هم سیرت آن معنی هوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن زهره رعد خسته هنگام خروش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباشد همه چابک سرو گردن در پیش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا برق اگر بتازیش گوش بکوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "جولانی و هم سیرت آن معنی هوش",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: این مرکب چنان جولان‌گر و تیزرو است که گویی خوی و سرشتش از جنس هوش و اندیشه است؛ و هنگامی که شیهه و خروش برمی‌آورد، زَهرهٔ تندر را می‌شکند و رعد را از ترس درمانده می‌کند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "آن زهره رعد خسته هنگام خروش",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "باشد همه چابک سرو گردن در پیش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سراسر چابک و چالاک است و سر و گردنش همیشه رو به پیش است؛ اگر او را با برق به مسابقه بتازانی، گوش‌به‌گوش و هم‌پای برق می‌رود و از آن عقب نمی‌ماند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "با برق اگر بتازیش گوش بکوش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

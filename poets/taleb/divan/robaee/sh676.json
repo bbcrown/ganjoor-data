@@ -1,0 +1,56 @@
+{
+  "Id": 154299,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۷۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۷۶",
+  "FullUrl": "/taleb/divan/robaee/sh676",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی حال عاشق را در دوری از روی یار وصف می‌کند: آه‌های او مانند خنجر دلش را پاره کرده است. نکتهٔ اصلی در بیت دوم است. مژه‌های بالا و پایین دو سپاه‌اند که هرگز به هم نمی‌رسند، اما همهٔ شب میانشان خون‌ریزی است. این تصویر هم بی‌خوابی عاشق را نشان می‌دهد و هم گریستن او با اشک خونین را.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اه",
+      "PlainText": "دور از رخ اوکه دور بادا ز نگاه\r\nچاکست سراپای دل از خنجر آه\r\nدر لشکر مژگان همه شب خونریزیست\r\nبا آنکه بهم نمیرسند این دو سپاه",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدور از رخ اوکه دور بادا ز نگاه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچاکست سراپای دل از خنجر آه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر لشکر مژگان همه‌شب خونریزیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا آنکه بهم نمیرسند این دو سپاه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دور از رخ اوکه دور بادا ز نگاه",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در دوری از چهرهٔ یار (که چشم بد از آن دور باد)، دل من از سر تا پا با خنجر آه‌هایم چاک‌چاک شده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "چاکست سراپای دل از خنجر آه",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "در لشکر مژگان همه‌شب خونریزیست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تمام شب در میان لشکر مژگانم خون‌ریزی است، یعنی اشک خونین می‌بارم؛ با آنکه این دو سپاه، یعنی مژه‌های بالا و پایین، به هم نمی‌رسند، چون از هجر یار خواب به چشمم نمی‌آید و پلک‌هایم بسته نمی‌شود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "با آنکه بهم نمیرسند این دو سپاه",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

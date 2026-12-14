@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh365",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این متن به توصیف نور الهی و تأثیر آن بر عقل و دانش می‌پردازد. می‌گوید که عقل خالص و هدایت شده، از تأیید الهی نشأت می‌گیرد و درک عمیق از علوم عالی به دوری از ناپاکی‌ها بستگی دارد. آن کس که از فهم محدود و ظاهری محفوظ است، بر اساس علم حقیقی و نسبت به آن علم می‌تواند درک عمیق‌تری داشته باشد. دل‌هایی که از تفرقه و جدایی پاک هستند، به صفای خود دلیلی برای حسن نیت و نیکوترین نتایج دارند. در نهایت، این متن بر اهمیت حسن آغاز و ختم تأکید می‌کند.",
+  "PoemSummary": "هوش مصنوعی: این بخش از فرهنگ منظوم اصطلاحات صوفیانه، اصطلاح «لبّ اللب» را تعریف می‌کند. آن را مادهٔ نور الهی می‌داند که عقل با یاری آن از اوهام پاک می‌شود و دانش‌هایی برتر از فهم دلِ وابسته به هستی مخلوق و برتر از دانش رسمی را درمی‌یابد. در پایان، دستیابی به این مقام را نشانهٔ عنایت ازلی و مایهٔ نیک‌فرجامی سالک می‌شمارد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "بود هم لب لبت در گواهی\r\nهمانا ماده نور الهی\r\nمؤید باشد از تأیید او عقل\r\nمصفا و ز قشور و هم و هم نقل\r\nکند درک علوم عالیات او\r\nز درک قلب دور از نایبات او\r\nبکونی کو مصون از فهم محجوب\r\nبعلم رسمی است ار هست منسوب\r\nبکونی هست آن دلرا تعلق\r\nکه محصونست از رسم تفرق\r\nز حسن سابقه این خود دلیل است\r\nبخیر خاتمه هم بس دخیل است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود هم لب لبت در گواهی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمانا ماده نور الهی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمؤید باشد از تأیید او عقل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمصفا و ز قشور و هم و هم نقل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکند درک علوم عالیات او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز درک قلب دور از نائبات او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبکونی کو مصون از فهم محجوب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبعلم رسمی است ار هست منسوب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبکونی هست آن دلرا تعلق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه محصونست از رسم تفرق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز حسن سابقه این خود دلیل است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبخیر خاتمه هم بس دخیل است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "هی",
       "PlainText": "بود هم لب لبت در گواهی\r\nهمانا ماده نور الهی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود هم لب لبت در گواهی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمانا ماده نور الهی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "قل",
       "PlainText": "مؤید باشد از تأیید او عقل\r\nمصفا و ز قشور و هم و هم نقل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمؤید باشد از تأیید او عقل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمصفا و ز قشور و هم و هم نقل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "اتاو",
       "PlainText": "کند درک علوم عالیات او\r\nز درک قلب دور از نایبات او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکند درک علوم عالیات او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز درک قلب دور از نائبات او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "وب",
       "PlainText": "بکونی کو مصون از فهم محجوب\r\nبعلم رسمی است ار هست منسوب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبکونی کو مصون از فهم محجوب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبعلم رسمی است ار هست منسوب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -67,7 +76,9 @@
       "RhymeLetters": "ق",
       "PlainText": "بکونی هست آن دلرا تعلق\r\nکه محصونست از رسم تفرق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبکونی هست آن دلرا تعلق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه محصونست از رسم تفرق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -77,7 +88,9 @@
       "RhymeLetters": "یلاست",
       "PlainText": "ز حسن سابقه این خود دلیل است\r\nبخیر خاتمه هم بس دخیل است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز حسن سابقه این خود دلیل است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبخیر خاتمه هم بس دخیل است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -88,7 +101,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: در کنار لبانت، گواهی بر وجود نور الهی وجود دارد."
+      "CoupletSummary": "هوش مصنوعی: شاعر در تعریف «لبّ اللب» می‌گوید که گواه و تعریف آن این است: لبّ اللب همان مایه و مادهٔ نور الهی است."
     },
     {
       "VOrder": 2,
@@ -105,7 +118,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: این بیت به این معناست که عقل پاک و روشنی که از تایید و تأیید او سرچشمه می‌گیرد، بهتر است زیرا از ظواهر و شرایط غیرضروری و همچنین از نقل و قول‌های بی‌فایده دور است."
+      "CoupletSummary": "هوش مصنوعی: عقل با یاری این نور تقویت می‌شود و از پوسته‌ها و آلودگی‌های وهم و نیز از دانش صرفاً نقلی و ظاهری پاک و صاف می‌گردد."
     },
     {
       "VOrder": 4,
@@ -122,7 +135,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: او از درک و فهم علوم عالی به خاطر دوری قلبش از حالات و تأثیرات درونی خود ناتوان است."
+      "CoupletSummary": "هوش مصنوعی: عقلِ یاری‌شده با این نور، دانش‌های والایی را درمی‌یابد که از دسترس فهم دل برترند، و از آسیب‌ها و آفت‌ها دور است."
     },
     {
       "VOrder": 6,
@@ -139,7 +152,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اگر کسی از درک دیگران دور باشد و دانشش تنها به یک علم رسمی محدود شود، در واقع او در قید و بند خودخواهی و انحصار قرار گرفته است."
+      "CoupletSummary": "هوش مصنوعی: این دانش‌ها از دریافت دلی که به عالم هستیِ مخلوق وابسته است برترند، و از فهم کسی که با دانش رسمی و ظاهری در حجاب مانده پوشیده و محفوظ‌اند."
     },
     {
       "VOrder": 8,
@@ -156,7 +169,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: دل‌هایی که در ارتباط با یکدیگر قرار دارند، از عادت‌های جدایی و تفرقه دور هستند."
+      "CoupletSummary": "هوش مصنوعی: دلِ صاحب این مقام به هستی‌ای پیوند دارد که از نشان پراکندگی و جدایی در امان است؛ یعنی دل او از تفرقه رسته و به جمعیت رسیده است."
     },
     {
       "VOrder": 10,
@@ -173,7 +186,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: زیبایی گذشته دلیل بر خوبی حال است و نیکوکاری در آینده نیز به این زیبایی مرتبط است."
+      "CoupletSummary": "هوش مصنوعی: رسیدن به این مقام نشانهٔ عنایت و سابقهٔ نیکوی ازلی است و در عاقبت‌به‌خیری و نیک‌فرجامی سالک نیز سهم بسیار دارد."
     },
     {
       "VOrder": 12,

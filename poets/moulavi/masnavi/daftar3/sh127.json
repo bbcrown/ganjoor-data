@@ -6,7 +6,7 @@
   "FullUrl": "/moulavi/masnavi/daftar3/sh127",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: نوح در بیابان کشتی ساخت و هر کسی نظری در مورد آن داشت. عده‌ای به او می‌گفتند که چرا در جایی که آب نیست کشتی می‌سازد و او پاسخ می‌داد که این کار به فرمان خداست و نگرانی از کمبود آب نخواهد بود. اینجا نشان‌دهنده نادانی کسانی است که به وی ایراد می‌گرفتند.",
+  "PoemSummary": "هوش مصنوعی: این بخش ماجرای کشتی ساختن نوح در بیابان بی‌آب را بازگو می‌کند که قومش با مثل‌ها و طعنه‌ها او را نادان می‌خواندند و می‌گفتند کشتی را بران یا برایش بال بساز. نوح در برابر این ریشخندها پاسخ می‌دهد که کارش به فرمان خداست و تمسخر دیگران از آن نمی‌کاهد. پیام آن این است که نباید با قیاس و مثل‌آوری عقل ظاهربین دربارهٔ کار الهی داوری کرد.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "نوح اندر بادیه کشتی بساخت\r\nصد مثل گو از پی تسخیر بتاخت\r\nدر بیابانی که چاه آب نیست\r\nمی کند کشتی چه نادان و ابلهیست\r\nآن یکی می گفت ای کشتی بتاز\r\nو آن یکی می گفت پرش هم بساز\r\nاو همی گفت این به فرمان خداست\r\nاین بچربکها نخواهد گشت کاست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنوح اندر بادیه کشتی بساخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصد مثل‌گو از پی تسخیر بتاخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر بیابانی که چاه آب نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌کند کشتی چه نادان و ابلهیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن یکی می‌گفت ای کشتی بتاز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو آن یکی می‌گفت پرش هم بساز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاو همی‌گفت این به فرمان خداست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین بچربکها نخواهد گشت کاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "اخت",
       "PlainText": "نوح اندر بادیه کشتی بساخت\r\nصد مثل گو از پی تسخیر بتاخت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنوح اندر بادیه کشتی بساخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصد مثل‌گو از پی تسخیر بتاخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "یست",
       "PlainText": "در بیابانی که چاه آب نیست\r\nمی کند کشتی چه نادان و ابلهیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر بیابانی که چاه آب نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌کند کشتی چه نادان و ابلهیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "از",
       "PlainText": "آن یکی می گفت ای کشتی بتاز\r\nو آن یکی می گفت پرش هم بساز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن یکی می‌گفت ای کشتی بتاز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو آن یکی می‌گفت پرش هم بساز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "است",
       "PlainText": "او همی گفت این به فرمان خداست\r\nاین بچربکها نخواهد گشت کاست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاو همی‌گفت این به فرمان خداست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین بچربکها نخواهد گشت کاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: نوح در بیابان، کشتی‌ای ساخت و صد نفر مانند او از پی تسخیر و پیروزی به حرکت درآمدند."
+      "CoupletSummary": "هوش مصنوعی: نوح در بیابان خشک کشتی ساخت و صدها نفر از قومش با مثل زدن و طعنه برای مسخره کردن او به سویش شتافتند."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: در بیابانی که آبی وجود ندارد، کوشش برای ساختن کشتی نشان دهنده بی‌خود بودن و نادانی فردی است."
+      "CoupletSummary": "هوش مصنوعی: آنان می‌گفتند: در بیابانی که حتی چاه آبی ندارد، کشتی می‌سازد؛ چه آدم نادان و ابلهی است!"
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: یکی می‌گفت حرکت کن و سفر را شروع کن، دیگری می‌گفت برای پرواز هم آماده شو."
+      "CoupletSummary": "هوش مصنوعی: یکی به ریشخند می‌گفت: ای کشتی، بتاز و حرکت کن! و دیگری می‌گفت: برایش بال و پر هم بساز تا پرواز کند."
     },
     {
       "VOrder": 6,
@@ -123,7 +132,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: او می‌گفت که این کار به اراده خداوند است و این بچه‌گربه‌ها هرگز ضعیف نخواهند شد."
+      "CoupletSummary": "هوش مصنوعی: نوح در پاسخ می‌گفت: این کار به فرمان خداست و با این ریشخندها و زبان‌بازی‌ها از ارزش و درستی آن چیزی کاسته نمی‌شود."
     },
     {
       "VOrder": 8,

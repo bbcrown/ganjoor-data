@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh9",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل شادمانی شبِ وصال را بیان می‌کند. یار آمده و کنار عاشق نشسته و غم را از او دور کرده است. عاشق که مانند هلال نزار بود، با رسیدن ماه‌رو کامل شده و خدا را برای این نعمت سپاس می‌گوید. در پایان خاقان جان خود را نثار یار می‌کند و همچنان از ناچیزی این هدیه شرمسار است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "بنشست به بر نگارم امشب\r\nبرخاست غم از کنارم امشب\r\nبگشاد میان نگارم امشب\r\nباز آمده در کنارم امشب\r\nاز بحث مرا امید نبود\r\nاز یار امیدوارم امشب\r\nبودم چو هلال زار ناگاه\r\nشد ماه رخی دچارم امشب\r\nشد نعمت وصل یار روزی\r\nمن شاکر کردگارم امشب\r\nاز نرگس مست پر خمارش\r\nدر مستی و در خمارم امشب\r\nاز بهر نثار یار خاقان\r\nجان دادم و شرمسارم امشب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبنشست به بر نگارم امشب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرخاست غم از کنارم امشب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبگشاد میان نگارم امشب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباز آمده در کنارم امشب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز بحث مرا امید نَبْوَد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز یار امیدوارم امشب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبودم چو هلال زار ناگاه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشد ماه‌رخی دچارم امشب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشد نعمت وصل یار روزی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن شاکر کردگارم امشب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز نرگس مست پر خمارش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر مستی و در خمارم امشب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز بهر نثار یار خاقان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجان دادم و شرمسارم امشب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "بنشست به بر نگارم امشب",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: امشب معشوق زیبایم کنارم نشست و با آمدنش غم از کنار من برخاست و رفت."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "بگشاد میان نگارم امشب",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: امشب یارم کمربند خود را گشود و دوباره به آغوش من بازگشته است."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "از بحث مرا امید نَبْوَد",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: امیدی به بحث و گفت‌وگو و استدلال ندارم، امشب تنها به یار امید بسته‌ام."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "بودم چو هلال زار ناگاه",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مانند ماه نو لاغر و نزار بودم که ناگهان امشب ماه‌رویی به من رسید. هلال در کنار ماه تمام نشسته است."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "شد نعمت وصل یار روزی",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نعمت وصال یار امشب روزی و نصیب من شد و برای همین سپاس‌گزار خداوندم."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "از نرگس مست پر خمارش",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از چشم مست و خمارآلود یار، امشب هم مستم و هم خمار."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "از بهر نثار یار خاقان",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خاقان (شاعر) می‌گوید جانم را نثار یار کردم، ولی امشب شرمنده‌ام، چون جان در برابر او هدیه‌ای ناچیز است."
     },
     {
       "VOrder": 14,

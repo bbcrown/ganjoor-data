@@ -1,0 +1,56 @@
+{
+  "Id": 153625,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲",
+  "FullUrl": "/taleb/divan/robaee/sh2",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی دلربایی چهرهٔ معشوق را با تصویر شکار بیان می‌کند. زلف زنجیری است که دل را در خود نگه می‌دارد. خال همچون دانه‌ای است که دل را به دام می‌کشد. نکتهٔ پایانی این است که چهرهٔ معشوق هنوز خط برنیاورده و دام خط را نگسترده، اما خالش به‌تنهایی دل را صید می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ارسازددلرا",
+      "PlainText": "خواهد چو رخت شکار سازد دل را\r\nدر سلسله پایدار سازد دل را\r\nننهاده هنوز دام خط بر بن گوش\r\nاز خال تو دانه وار سازد دل را",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخواهد چو رخت شکار سازد دل را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر سلسله پایدار سازد دل را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eننهاده هنوز دام خط بر بن گوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز خال تو دانه‌وار سازد دل را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "خواهد چو رخت شکار سازد دل را",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرگاه چهرهٔ تو بخواهد دل را شکار کند، آن را در زنجیر زلفت چنان گرفتار می‌کند که پایدار بماند و نتواند بگریزد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در سلسله پایدار سازد دل را",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "ننهاده هنوز دام خط بر بن گوش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هنوز دامِ خطِ نورسته بر بناگوشت گسترده نشده، که چهره‌ات خالِ تو را دانهٔ دام می‌کند و دل را با آن فریب می‌دهد و صید می‌کند. یعنی پیش از رسیدن خط، خال به‌تنهایی برای گرفتار کردن دل بس است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "از خال تو دانه‌وار سازد دل را",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

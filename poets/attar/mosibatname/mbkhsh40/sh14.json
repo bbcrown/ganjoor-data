@@ -6,7 +6,7 @@
   "FullUrl": "/attar/mosibatname/mbkhsh40/sh14",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: لقمان به پسرش می‌گوید که با وجود اینکه سخن فراوانی گفته، از آن پشیمان است. اما از سکوت و عدم گفتن هیچ چیزی هرگز احساس پشیمانی یا افسوس نکرده است.",
+  "PoemSummary": "هوش مصنوعی: این حکایت کوتاه اندرز لقمان حکیم به پسرش است. لقمان می‌گوید با آنکه سخنانش همچون زر ارزشمند بوده، از بسیار گفتن پشیمان شده است، ولی هیچ‌گاه از سکوت پشیمان و اندوهگین نشده است. نتیجهٔ حکایت برتری خاموشی بر پرگویی است، حتی برای حکیمی چون لقمان.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "با پسر لقمان چنین گفت ای پسر\r\nگرچه بسیاری سخن گفتم چوزر\r\nای عجب با آنکه لقمان آمدم\r\nاز بسی گفتن پشیمان آمدم\r\nلیک هرگز از خموشی کردنم\r\nنه پشیمان بود ونه غم خوردنم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا پسر لقمان چنین گفت ای پسر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرچه بسیاری سخن گفتم چوزر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای عجب با آنکه لقمان آمدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز بسی گفتن پشیمان آمدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلیک هرگز از خموشی کردنم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه پشیمان بود ونه غم خوردنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ر",
       "PlainText": "با پسر لقمان چنین گفت ای پسر\r\nگرچه بسیاری سخن گفتم چوزر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا پسر لقمان چنین گفت ای پسر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرچه بسیاری سخن گفتم چوزر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "مانامدم",
       "PlainText": "ای عجب با آنکه لقمان آمدم\r\nاز بسی گفتن پشیمان آمدم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای عجب با آنکه لقمان آمدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز بسی گفتن پشیمان آمدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ردنم",
       "PlainText": "لیک هرگز از خموشی کردنم\r\nنه پشیمان بود ونه غم خوردنم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلیک هرگز از خموشی کردنم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه پشیمان بود ونه غم خوردنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -62,7 +69,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ای پسر لقمان، به تو می‌گویم که هرچند سخنان زیادی را بیان کردم، اما هنوز نکات مهمی از رازداری باقی مانده است."
+      "CoupletSummary": "هوش مصنوعی: لقمان به پسرش گفت: ای پسر، هرچند سخنان بسیاری گفتم که مانند زر گران‌بها و ارزشمند بود،"
     },
     {
       "VOrder": 2,
@@ -79,7 +86,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: عجب است که با وجود اینکه من تجربه و دانشی مانند لقمان دارم، از بسیار گفتن و توضیح دادن خسته و پشیمان شدم."
+      "CoupletSummary": "هوش مصنوعی: شگفتا که با اینکه من لقمانِ حکیمم، از پرگویی و سخن بسیار گفتن پشیمان شده‌ام."
     },
     {
       "VOrder": 4,
@@ -96,7 +103,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اما من هیچ‌گاه از سکوت کردنم نه پشیمان شدم و نه نگران بودم."
+      "CoupletSummary": "هوش مصنوعی: اما هرگز از خاموشی و سکوت خود نه پشیمان شدم و نه اندوهی خوردم."
     },
     {
       "VOrder": 6,

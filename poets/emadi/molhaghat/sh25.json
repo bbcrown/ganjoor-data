@@ -6,6 +6,7 @@
   "FullUrl": "/emadi/molhaghat/sh25",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه در وصف شراب و معشوق است. شاعر روی یار را به خورشید و شراب را به خورشید مانند می‌کند و می‌گوید شرابِ صاف لشکر غم را پراکنده می‌کند. در پایان می‌گوید چون دلش همیشه پر از عشق یار است، جام و دستش هرگز از باده خالی نمی‌ماند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "فروزان همچو رویت روی خورشید\r\nمی خورشید وش بیش از خیالی\r\nپریشان حال شد غم چون برآمد\r\nصف غم را می صاف از حوالی\r\nنیم خالی ز عشقت زآن ندانم\r\nنه جام از می نه دست از جام خالی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفروزان همچو رویت روی خورشید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی خورشید‌وش بیش از خیالی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپریشان حال شد غم چون برآمد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصف غم را می صاف از حوالی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیم خالی ز عشقت زآن ندانم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه جام از می نه دست از جام خالی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "فروزان همچو رویت روی خورشید",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چهرهٔ خورشید مانند روی تو درخشان است، و شرابِ خورشیدگون هم چیزی بیش از خیال و پرتوی از آن روشنی است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "پریشان حال شد غم چون برآمد",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی شراب صاف از هر سو به صف لشکر غم یورش برد، غم پراکنده و پریشان شد. یعنی شراب اندوه را از میان می‌برد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "نیم خالی ز عشقت زآن ندانم",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چون هیچ‌گاه دلم از عشق تو خالی نیست، نه جام را بی‌شراب می‌گذارم و نه دستم را بی‌جام. عشق تو مرا به باده‌نوشیِ پیوسته وامی‌دارد."
     },
     {
       "VOrder": 6,

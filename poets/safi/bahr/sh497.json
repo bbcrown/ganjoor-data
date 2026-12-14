@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh497",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به توصیف خداوند می‌پردازد و بر این نکته تأکید می‌کند که خداوند، ذات حق و مطلق است که هیچ چیز دیگری شایسته وصف او نیست. او یگانه و جامع صفات نیکوست و وجود او نه تنها مستقل از دیگران، بلکه در خود غنی و بی‌نیاز است. با وجود اینکه خداوند صفات مختلفی دارد، اما این صفات همه از ذات او ناشی می‌شوند و او در ذات خود غنی و یک‌تافته است.",
+  "PoemSummary": "هوش مصنوعی: این بخش از بحرالحقایق صفاتی را برمی‌شمارد که تنها سزاوار ذات حق است. شاعر «جمع احدی» را اصل همهٔ صفات می‌داند و وجوب ذاتی و غنای ذاتی خداوند از جهانیان را از صفات ذات او برمی‌شمارد. در پایان تأکید می‌کند که با وجود کثرت صفات، ذات او یگانه، بی‌نیاز و واجب‌الوجود است.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "ز وصفی باز بشنو کوست للحق\r\nنه لایق جز ذات حق مطلق\r\nیکی جمع الاحد کاصل صفات است\r\nوجوب ذاتیش هم وصف ذاتست\r\nغنای ذاتیش هم بالیقین است\r\nبذات خود غنی از عالمین است\r\nبهر وصفی است گرچه ذو صفات او\r\nغنی است و احد واجب بذات او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز وصفی باز بشنو کوست للحق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه لایق جز ذات حق مطلق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی جمع الاحد کاصل صفات است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوجوب ذاتیش هم وصف ذاتست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغنای ذاتیش هم بالیقین است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبذات خود غنی از عالمین است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبهر وصفی است گرچه ذو صفات او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغنی است و احد واجب بذات او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ق",
       "PlainText": "ز وصفی باز بشنو کوست للحق\r\nنه لایق جز ذات حق مطلق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز وصفی باز بشنو کوست للحق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه لایق جز ذات حق مطلق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ست",
       "PlainText": "یکی جمع الاحد کاصل صفات است\r\nوجوب ذاتیش هم وصف ذاتست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی جمع الاحد کاصل صفات است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوجوب ذاتیش هم وصف ذاتست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "یناست",
       "PlainText": "غنای ذاتیش هم بالیقین است\r\nبذات خود غنی از عالمین است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغنای ذاتیش هم بالیقین است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبذات خود غنی از عالمین است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "اتاو",
       "PlainText": "بهر وصفی است گرچه ذو صفات او\r\nغنی است و احد واجب بذات او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبهر وصفی است گرچه ذو صفات او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغنی است و احد واجب بذات او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: از توصیف کسی بشنو که تنها شایسته‌ی وصف خدای مطلق است و نه چیز دیگری."
+      "CoupletSummary": "هوش مصنوعی: اکنون دربارهٔ صفتی بشنو که ویژهٔ حق است و جز ذات مطلق حق شایستهٔ هیچ کس دیگر نیست."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: یک وجود یگانه وجود دارد که تمام صفات را در خود جمع کرده است و وجود ضروری آن نیز از صفات ذاتیش به شمار می‌آید."
+      "CoupletSummary": "هوش مصنوعی: یکی از این صفات «جمع احدی» است که ریشه و اصل همهٔ صفات است؛ و واجب‌بودنِ ذاتیِ او نیز صفتی از ذات اوست."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: ذات او به یقین غنی است و از دو جهان بی‌نیاز است."
+      "CoupletSummary": "هوش مصنوعی: بی‌نیازیِ ذاتیِ او نیز یقینی است؛ او به ذات خود از همهٔ جهانیان بی‌نیاز است."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: هر وصفی که درباره او بکار رود، به خاطر اینکه او ذاتش بی‌نیاز و یگانه است، لازم نیست که به تمام صفاتش اشاره کند."
+      "CoupletSummary": "هوش مصنوعی: هرچند او دارای صفات گوناگون است و به هر صفتی موصوف می‌شود، اما در ذات خود بی‌نیاز، یگانه و واجب‌الوجود است."
     },
     {
       "VOrder": 8,

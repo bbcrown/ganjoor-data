@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh51",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: غزلی عاشقانه در وصف زیبایی معشوق است: عرق چهره، لب سرخ و چشم مست و خمار او که اشک عاشق را خونین می‌کند و زهد پیر و جوان را از میان می‌برد. در پایان، شاعر با تخلص «خاقان» سخن خود را به مرواریدهایی تشبیه می‌کند که برای نثار قدم یار می‌افشاند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "از گل رخ گلاب می ریزد\r\nاختر از آفتاب می ریزد\r\nاز غم لعل مست میگونش\r\nاشک گلگون کباب می ریزد\r\nای صنم گر روی به سوی حرم\r\nزهد از شیخ و شاب می ریزد\r\nبس که مست غرور حسن شده است\r\nچشم مستت شراب می ریزد\r\nچشم مستت چو نیم خواب شود\r\nفتنه از چشم خواب می ریزد\r\nاز سخن بحر خاطر خاقان\r\nهر زمان در ناب می ریزد\r\nاز برای نثار مقدم تو\r\nگوهر بی حساب می ریزد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز گلِ رخ گلاب می‌ریزد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاختر از آفتاب می‌ریزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز غم لعلِ مستِ میگونش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاشکِ گلگون کباب می‌ریزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای صنم گر روی به سوی حرم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزهد از شیخ و شاب می‌ریزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبس که مست غرور حسن شده است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچشم مستت شراب می‌ریزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچشم مستت چو نیم‌خواب شود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفتنه از چشم خواب می‌ریزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز سخن بحرِ خاطرِ خاقان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر زمان درّ ناب می‌ریزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز برای نثار مقدم تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگوهر بی‌حساب می‌ریزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "از گلِ رخ گلاب می‌ریزد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از چهرهٔ گل‌مانند معشوق قطره‌های عرق چون گلاب می‌چکد، گویی از خورشیدِ رویش ستاره فرو می‌ریزد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "از غم لعلِ مستِ میگونش",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عاشق از غم لب سرخ و مستی‌آور یار چنان می‌سوزد که دلِ کباب‌شده‌اش اشک خونین می‌ریزد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "ای صنم گر روی به سوی حرم",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای بت زیبا، اگر به سوی کعبه بروی، پیر و جوان با دیدن تو زهد و پارسایی خود را از دست می‌دهند."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "بس که مست غرور حسن شده است",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چشم مست تو آن‌قدر از غرور زیبایی سرمست شده که گویی از آن شراب می‌چکد."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "چشم مستت چو نیم‌خواب شود",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی چشم مست تو خمار و نیم‌بسته می‌شود، از آن چشم خواب‌آلود آشوب و فتنه برمی‌خیزد."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "از سخن بحرِ خاطرِ خاقان",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دریای اندیشهٔ خاقان، یعنی خود شاعر، هر لحظه مروارید ناب سخن بیرون می‌ریزد."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "از برای نثار مقدم تو",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: این گوهرهای بی‌شمار سخن را برای نثار کردن به پیشواز قدوم تو فرو می‌ریزد."
     },
     {
       "VOrder": 14,

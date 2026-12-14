@@ -1,0 +1,56 @@
+{
+  "Id": 153703,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۸۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۸۰",
+  "FullUrl": "/taleb/divan/robaee/sh80",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف زلف معشوق است. در بیت نخست، زلف جان‌ها را زخمی و دل‌ها را خونین کرده است. در بیت دوم، شاعر پریشانیِ تارهای زلف را به لشکری شکست‌خورده مانند می‌کند که هر سربازش به سویی پراکنده شده است. ظرافت تصویر در این است که همین زلفِ «شکست‌خورده» خود دل‌ها را شکسته و خونین کرده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ستهداردزلفت",
+      "PlainText": "جانها مجروح و خسته دارد زلفت\r\nدلها در خون نشسته دارد زلفت\r\nهر تاری زو کند بسویی آهنگ\r\nخوی سپه شکسته دارد زلفت",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجانها مجروح و خسته دارد زلفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدلها در خون نشسته دارد زلفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر تاری زو کند بسوئی آهنگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخوی سپه شکسته دارد زلفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "جانها مجروح و خسته دارد زلفت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: زلف تو جان‌های عاشقان را زخمی و خسته کرده و دل‌ها را به خون نشانده است؛ یعنی عاشقان از زلف تو در رنج و اندوه‌اند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "دلها در خون نشسته دارد زلفت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "هر تاری زو کند بسوئی آهنگ",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر تار از زلف تو به سویی می‌رود و پراکنده است؛ زلف تو مانند لشکری شکست‌خورده است که سربازانش هر یک به طرفی می‌گریزند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "خوی سپه شکسته دارد زلفت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

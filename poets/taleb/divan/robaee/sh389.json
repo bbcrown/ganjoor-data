@@ -1,0 +1,56 @@
+{
+  "Id": 154012,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۸۹ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۸۹ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh389",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی با لحنی طعنه‌آمیز از رفتار مردم با خود گله می‌کند. می‌گوید همه او را شرمنده کردند و بر گریه‌اش خندیدند. سپس به‌ظاهر از یکایک مردم سپاس می‌گوید، اما مقصودش این است که هر کس با دامن خود آتش درد او را تیزتر کرد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ندهنکرد",
+      "PlainText": "از دولت دل مرا که شرمنده نکرد\r\nوین گریه که دید کو شکر خنده نکرد\r\nاز خلق یکان یکان بجا ممنونم\r\nدامان که آتش مرا زنده نکرد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز دولت دل مرا که شرمنده نکرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین گریه که دید کو شکر خنده نکرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز خلق یکان یکان بجا ممنونم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدامان که آتش مرا زنده نکرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "از دولت دل مرا که شرمنده نکرد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: به‌سبب داراییِ دلم (عشق و درد درونم)، کیست که مرا شرمنده نکرده باشد؟ و کیست که گریهٔ مرا دید و به آن خندهٔ شیرین (از سر تمسخر) نزد؟ یعنی همه مرا خجل کردند و بر اشکم خندیدند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وین گریه که دید کو شکر خنده نکرد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "از خلق یکان یکان بجا ممنونم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از تک‌تک مردم به‌راستی سپاسگزارم؛ زیرا کیست که با دامن خود آتش درونم را باد نزد و شعله‌ورتر نکرد؟ این سپاس طعنه‌آمیز است: همه به‌جای تسلی، سوز و درد او را بیشتر کردند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "دامان که آتش مرا زنده نکرد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

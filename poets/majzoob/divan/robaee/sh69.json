@@ -6,6 +6,7 @@
   "FullUrl": "/majzoob/divan/robaee/sh69",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی خود را با تخلص «مجذوب» اندرز می‌دهد. از او می‌خواهد مانند سایه افتاده و بی‌خود باشد، غم‌های دنیا را جز یاد مرگ فراموش کند و جز به گریستن، از همه چیز خاموش بماند. پیام آن فروتنی، یاد مرگ و کناره‌گیری از گفت‌وگوهای بیهوده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "مجذوب تو را به سایه همدوشی به\r\nیعنی که فتادگی و بی هوشی به\r\nجز مرگ به هر غمی فراموشی به\r\nجز گریه ز هر چه هست خاموشی به",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمجذوب تو را به سایه همدوشی به\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیعنی که فتادگی و بی‌هوشی به\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجز مرگ به هر غمی فراموشی به\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز گریه ز هر چه هست خاموشی به\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "مجذوب تو را به سایه همدوشی به",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای مجذوب، برای تو بهتر است که همدوش و همراه سایه باشی؛ یعنی مانند سایه افتاده و خاکسار و بی‌خود از خویش بودن برایت بهتر است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "جز مرگ به هر غمی فراموشی به",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همهٔ غم‌ها را جز اندیشهٔ مرگ بهتر است از یاد ببری، و از هر چیزی جز گریستن بهتر است خاموش بمانی."
     },
     {
       "VOrder": 4,

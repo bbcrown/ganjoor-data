@@ -6,7 +6,7 @@
   "FullUrl": "/soofi/10name/sh20",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این شعر، خادمه مانند گل بهار ظاهر شده و از زیبایی و لطف یار سخن می‌گوید. او به جوان می‌گوید که غم دلش تمام شده و از یار خود سلامی دریافت کرده است. او وعده دیداری از یار گرفته و احساس خوشبختی و نعمت می‌کند. در ادامه، به این نکته اشاره می‌شود که کار او از دوستش نظامی گرفته شده و به صوفی بیچاره توصیه می‌کند که شاد باشد و از غم جدایی رها شود.",
+  "PoemSummary": "هوش مصنوعی: در این بخش از «ده نامه»، خدمتکاری که پیام عاشق را نزد معشوق برده بود، شادمان بازمی‌گردد. او سلام معشوق و وعدهٔ دیدار را به عاشق می‌رساند و به او می‌گوید که کارش سامان یافته و باید گریه را کنار بگذارد. در پایان شاعر با تخلص «صوفی» خود را به شادی و رهایی از غم هجران فرامی‌خواند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "خادمه آمد چو گل نوبهار\r\nروی شکفته ز سخنهای یار\r\nگفت جوانا غم دل شد تمام\r\nزآن بت عیار تو بر خوان سلام\r\nوعده دیدار ازو یافتم\r\nدولت هموار ازو یافتم\r\nکار تو از دوست نظامی گرفت\r\nرو مژه را ساز تو از گریه هفت\r\nصوفی بیچاره برو شاد باش\r\nاز غم هجران دگر آزاد باش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخادمه آمد چو گل نوبهار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروی شکفته ز سخنهای یار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت جوانا غم دل شد تمام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآن بت عیار، تو بر خوان سلام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوعده دیدار ازو یافتم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدولت هموار ازو یافتم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکار تو از دوست نظامی گرفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرو مژه را ساز تو از گریه هفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصوفی بیچاره برو شاد باش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز غم هجران دگر آزاد باش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 19
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ار",
       "PlainText": "خادمه آمد چو گل نوبهار\r\nروی شکفته ز سخنهای یار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخادمه آمد چو گل نوبهار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروی شکفته ز سخنهای یار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ام",
       "PlainText": "گفت جوانا غم دل شد تمام\r\nزآن بت عیار تو بر خوان سلام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت جوانا غم دل شد تمام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآن بت عیار، تو بر خوان سلام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ارازویافتم",
       "PlainText": "وعده دیدار ازو یافتم\r\nدولت هموار ازو یافتم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوعده دیدار ازو یافتم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدولت هموار ازو یافتم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "فت",
       "PlainText": "کار تو از دوست نظامی گرفت\r\nرو مژه را ساز تو از گریه هفت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکار تو از دوست نظامی گرفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرو مژه را ساز تو از گریه هفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -67,7 +76,9 @@
       "RhymeLetters": "ادباش",
       "PlainText": "صوفی بیچاره برو شاد باش\r\nاز غم هجران دگر آزاد باش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصوفی بیچاره برو شاد باش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز غم هجران دگر آزاد باش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -78,7 +89,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: خدمتکار مانند گلی تازه و شکفته در بهار وارد شد و روی او به‌خاطر صحبت‌های محبوبش به زیبایی درخشید."
+      "CoupletSummary": "هوش مصنوعی: خدمتکار، مانند گل بهاری، با چهره‌ای شاد و شکفته از سخنانی که از یار شنیده بود، نزد عاشق بازگشت."
     },
     {
       "VOrder": 2,
@@ -95,7 +106,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: جوانی گفت که غم و اندوه دل به طور کامل از بین رفته است، به خاطر آن زن زیبا و فریبنده. تو بر سر سفرهٔ سلام و خوش آمدی."
+      "CoupletSummary": "هوش مصنوعی: به عاشق گفت: ای جوان، غم دلت به پایان رسید؛ از سوی آن معشوق زیبا و چالاک سلام آورده‌ام، آن را بشنو و پاسخ ده."
     },
     {
       "VOrder": 4,
@@ -112,7 +123,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: من به ملاقات او امیدوار شدم و از او خوشبختی و راحتی را به دست آوردم."
+      "CoupletSummary": "هوش مصنوعی: از او وعدهٔ دیدار گرفتم و از جانب او بخت و اقبالی آسان و بی‌دردسر برایت به دست آوردم."
     },
     {
       "VOrder": 6,
@@ -129,7 +140,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: کار تو از دوست ظاهری به نظامی نیاز دارد، اما واقعیت این است که مژگان تو همچون ساز موزون، از اندوه و اشک演奏 می‌کند."
+      "CoupletSummary": "هوش مصنوعی: کار تو از سوی دوست سامان و نظم یافت؛ پس برو و مژگانت را از گریه پاک کن و دیگر اشک مریز."
     },
     {
       "VOrder": 8,
@@ -146,7 +157,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: ای صوفی بیچاره، برو و شاد باش. دیگر از غم جدایی رنج نبر و آزاد باش."
+      "CoupletSummary": "هوش مصنوعی: ای صوفی بیچاره (شاعر خود را خطاب می‌کند)، برو و شادمان باش و از این پس از غم دوری آزاد باش."
     },
     {
       "VOrder": 10,

@@ -6,7 +6,7 @@
   "FullUrl": "/aghakhan/bastan/sh45",
   "SourceName": "چکامه",
   "SourceUrlSlug": "chekameh",
-  "PoemSummary": "هوش مصنوعی: در این بیت‌ها، فردی به نام \u0022ارزاس\u0022 تاج الماس را بر تخت می‌نهد و به عنوان شاهی حکمرانی می‌کند. او فرزندی خردسال دارد، اما به خاطر کینه‌ای که در دل دارد، به دشمنی به نام \u0022گواس\u0022 حمله می‌کند. پس از دو سال حکمرانی، با اطلاع از نقشه‌های گواس، او را می‌کشد و همه قدرت و تخت سلطنت را به چنگ می‌آورد.",
+  "PoemSummary": "هوش مصنوعی: این بخش کوتاه سرگذشت ارزاس، پسر خردسال شاه کشته‌شده، را روایت می‌کند. گواس، که پیش‌تر شاه را کشته بود، ارزاس را بر تخت نشاند و دیگر شاهزادگان را از میان برداشت. پس از دو سال که ارزاس با او دشمنی آغاز کرد، گواس او را هم کشت و خود همهٔ قدرت شاهی را به دست گرفت.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "بیاراست پس تاج الماس را\r\nنشانید بر تخت ارزاس را\r\nکه شه را یکی پور بد خردسال\r\nدگر دوده را کشت آن بد سگال\r\nچو سالی دو ارزاس شاهی نمود\r\nبه دل کینه با گواسش فزود\r\nچو آگه شد ارزاس را هم بکشت\r\nهمه تخت شاهیش آمد به مشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبیاراست پس تاج الماس را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنشانید بر تخت ارزاس را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه شه را یکی پور بد خردسال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدگر دوده را کشت آن بد سگال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو سالی دو ارزاس شاهی نمود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه دل کینه با گواسش فزود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو آگه شد ارزاس را هم بکشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه تخت شاهیش آمد به مشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "اسرا",
       "PlainText": "بیاراست پس تاج الماس را\r\nنشانید بر تخت ارزاس را",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبیاراست پس تاج الماس را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنشانید بر تخت ارزاس را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ال",
       "PlainText": "که شه را یکی پور بد خردسال\r\nدگر دوده را کشت آن بد سگال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه شه را یکی پور بد خردسال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدگر دوده را کشت آن بد سگال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ود",
       "PlainText": "چو سالی دو ارزاس شاهی نمود\r\nبه دل کینه با گواسش فزود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو سالی دو ارزاس شاهی نمود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه دل کینه با گواسش فزود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "شت",
       "PlainText": "چو آگه شد ارزاس را هم بکشت\r\nهمه تخت شاهیش آمد به مشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو آگه شد ارزاس را هم بکشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه تخت شاهیش آمد به مشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: تاج الماس را با زیبایی بیارایید و آن را بر تخت ارزنده قرار دهید."
+      "CoupletSummary": "هوش مصنوعی: پس از کشته شدن شاه، گواس (همان کسی که شاه را کشته بود) تاج الماس‌نشان را آراست و ارزاس را بر تخت شاهی نشاند."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: یک پسر نابخرد از یک پادشاه به دنیا آمد، در حالی که فرزند دیگرش، به خاطر نیت شوم، نسل و خاندانی را نابود کرد."
+      "CoupletSummary": "هوش مصنوعی: شاه پسری کم‌سال داشت که او را به شاهی برداشت، و آن بدخواه دیگر افراد خاندان شاهی را کشت تا رقیبی نماند."
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: شاهد در این بیت می‌گوید که وقتی سالی گذشت، حسد و کین در دل او بیشتر شد و به آن اضافه گردید."
+      "CoupletSummary": "هوش مصنوعی: چون ارزاس یکی دو سال پادشاهی کرد، در دلش کینه و دشمنی با گواس افزون شد."
     },
     {
       "VOrder": 6,
@@ -123,7 +132,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: وقتی که ارزاس متوجه شد، همه‌ی تخت سلطنت او را از دست داد و به دستش افتاد."
+      "CoupletSummary": "هوش مصنوعی: گواس چون از کینهٔ ارزاس آگاه شد، او را نیز کشت و همهٔ قدرت و تخت شاهی در چنگ او افتاد."
     },
     {
       "VOrder": 8,

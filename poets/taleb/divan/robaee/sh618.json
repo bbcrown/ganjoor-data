@@ -1,0 +1,56 @@
+{
+  "Id": 154241,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۱۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۱۸",
+  "FullUrl": "/taleb/divan/robaee/sh618",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: رباعی‌ای عاشقانه و طنزآمیز در وصف معشوق است. شاعر می‌گوید برای دریافت لطف سخن و شیرینی لب معشوق باید خود را لطیف کند و از خود بگذرد. در پایان با اغراقی بامزه می‌گوید با وجود چشم سالم، برای دیدن کمر باریک‌تر از موی معشوق ناچار عینک می‌زند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انشبینم",
+      "PlainText": "نازک شوم و حسن بیانش بینم\r\nاز خود روم و شور لبانش بینم\r\nبا آنکه بجاست قوه باصره ام\r\nعینک نهم و موی میانش بینم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنازک شوم و حسن بیانش بینم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز خود روم و شور لبانش بینم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا آنکه بجاست قوهٔ باصره‌ام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعینک نهم و موی میانش بینم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "نازک شوم و حسن بیانش بینم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خودم را ظریف و لطیف می‌کنم تا زیبایی سخن گفتن معشوق را دریابم، و از خود بی‌خود می‌شوم تا شیرینی و شور لب‌های او را ببینم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "از خود روم و شور لبانش بینم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "با آنکه بجاست قوهٔ باصره‌ام",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با اینکه نیروی بینایی‌ام سالم است، عینک به چشم می‌زنم تا کمر او را که از باریکی مانند مو است ببینم. این اغراقی شوخ‌طبعانه در باریکی میان معشوق است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "عینک نهم و موی میانش بینم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

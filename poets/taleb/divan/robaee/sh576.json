@@ -1,0 +1,56 @@
+{
+  "Id": 154199,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۷۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۷۶",
+  "FullUrl": "/taleb/divan/robaee/sh576",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی بیان جان‌بازی عاشق در راه معشوق است. عاشق می‌گوید سرمایهٔ عمر و جان خود را در طلب معشوق داده است. در پایان اوج این دلدادگی را نشان می‌دهد: برای کمترین خبر یا نشانه‌ای از معشوق، خود را مژدگانی آورندهٔ آن می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انیدادم",
+      "PlainText": "در راه تو نقد زندگانی دادم\r\nجان در طلبت چنانکه دانی دادم\r\nآنکس که سیمی از تو آورد بمن\r\nاول خود را بمژدگانی دادم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر راه تو نقد زندگانی دادم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجان در طلبت چنانکه دانی دادم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنکس که سیمی از تو آورد بمن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاول خود را بمژدگانی دادم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "در راه تو نقد زندگانی دادم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در راه تو سرمایهٔ زندگی‌ام را خرج کردم و همان‌گونه که خود می‌دانی، جانم را در جست‌وجوی تو فدا کردم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "جان در طلبت چنانکه دانی دادم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "آنکس که سیمی از تو آورد بمن",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر کس که اندک نشانه یا پیامی (یا چیزی ناچیز چون سیمی) از سوی تو برایم آورد، پیش از هر چیز خودم را به‌عنوان مژدگانی به او بخشیدم. یعنی کمترین خبر از معشوق آن‌قدر ارزشمند است که عاشق خود را پاداش آورندهٔ آن می‌کند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "اول خود را بمژدگانی دادم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

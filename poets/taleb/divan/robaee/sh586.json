@@ -1,0 +1,56 @@
+{
+  "Id": 154209,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۸۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۸۶",
+  "FullUrl": "/taleb/divan/robaee/sh586",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: گوینده از گریهٔ سخت بامدادی خود سخن می‌گوید که از فراوانی اشک خونین چون گلزار شده است. سپس از این‌که با آغوش باز از خواب برخاسته، فال می‌زند که امروز روز وداع با یار است. در این رباعی حالتی جسمانی و ناخودآگاه نشانهٔ جدایی پیش رو دانسته شده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ارشدم",
+      "PlainText": "صبح از مژه چون ابر گهربار شدم\r\nچندان نگریستم که گلزار شدم\r\nامروز مگر روز وداعست که من\r\nاز خواب بغل گشوده بیدار شدم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصبح از مژه چون ابر گهربار شدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچندان نگریستم که گلزار شدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eامروز مگر روز وداعست که من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز خواب بغل گشوده بیدار شدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "صبح از مژه چون ابر گهربار شدم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بامدادان از مژه‌هایم مانند ابری که مروارید می‌بارد اشک ریختم؛ چنان گریستم که از اشک‌های خونین سرخ‌فام چون گلزار شدم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "چندان نگریستم که گلزار شدم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "امروز مگر روز وداعست که من",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گویا امروز روز جدایی و خداحافظی است، زیرا با آغوشی گشوده از خواب بیدار شدم؛ یعنی آغوش گشوده برای در آغوش گرفتن یار در هنگام وداع نشانهٔ فرارسیدن جدایی است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "از خواب بغل گشوده بیدار شدم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

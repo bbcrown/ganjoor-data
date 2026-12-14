@@ -6,7 +6,7 @@
   "FullUrl": "/ouhadi/mantegholoshagh/sh67",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این شعر، شاعر به اهمیت برخورد نرم و ملایم با دیگران، به ویژه با افرادی که شیرین زبان و خوش‌صحبت هستند، اشاره می‌کند. او بیان می‌کند که در برابر مشکلات باید صبر کرد و از برخوردهای تند و خشن با خوبان دوری کرد، زیرا در غیر این صورت نمی‌توان رابطه‌ای مثبت برقرار کرد.",
+  "PoemSummary": "هوش مصنوعی: این بخش کوتاه نتیجهٔ داستان پیشین، یعنی رسیدن نامهٔ عاشق به معشوق، را در قالب اندرز بیان می‌کند. شاعر می‌گوید چون عاشق از دیدار معشوق ناگزیر است، نباید با هر سختی از او ببرد. باید با معشوق شیرین‌زبان به نرمی و شیرینی سخن گفت، زیرا عاشق توان ستیز با زیبارویان را ندارد و درشتی با آنان روا نیست.",
   "Metre": {
     "Id": 12,
     "Rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)"
@@ -21,7 +21,8 @@
       "PlainText": "ز بهر آنکه ناچارست دیدن\r\nبه هر سختی نمی شاید بریدن\r\nاگر در بند آن شیرین زبانی\r\nسخن باید که جز شیرین نرانی\r\nچو با خوبان نباشی مرد کشتی\r\nنباید کرد با ایشان درشتی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز بهر آنکه ناچارست دیدن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه هر سختی نمی‌شاید بریدن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر در بند آن شیرین زبانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسخن باید که جز شیرین نرانی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو با خوبان نباشی مرد کشتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنباید کرد با ایشان درشتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "یدن",
       "PlainText": "ز بهر آنکه ناچارست دیدن\r\nبه هر سختی نمی شاید بریدن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز بهر آنکه ناچارست دیدن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه هر سختی نمی‌شاید بریدن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "انی",
       "PlainText": "اگر در بند آن شیرین زبانی\r\nسخن باید که جز شیرین نرانی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر در بند آن شیرین زبانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسخن باید که جز شیرین نرانی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "شتی",
       "PlainText": "چو با خوبان نباشی مرد کشتی\r\nنباید کرد با ایشان درشتی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو با خوبان نباشی مرد کشتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنباید کرد با ایشان درشتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -62,7 +69,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: به خاطر اینکه مجبور به مشاهده و تحمل شرایط سخت هستیم، نمی‌توانیم در مقابل مشکلات به آسانی تسلیم شویم."
+      "CoupletSummary": "هوش مصنوعی: چون دیدن معشوق ناگزیر است و عاشق بی دیدار او نمی‌تواند زیست، روا نیست که با هر سختی و رنجی که از او می‌رسد از او جدا شوی و پیوند را بگسلی."
     },
     {
       "VOrder": 2,
@@ -79,7 +86,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: اگر می‌خواهی با کسی که زبانش شیرین است صحبت کنی، باید خودت هم از زبان شیرین استفاده کنی."
+      "CoupletSummary": "هوش مصنوعی: اگر گرفتار آن معشوق شیرین‌سخن هستی، باید جز سخن شیرین و نرم بر زبان نیاوری."
     },
     {
       "VOrder": 4,
@@ -96,7 +103,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: وقتی که با افراد نیکو نیستی، نباید با آن‌ها به تندی رفتار کنی."
+      "CoupletSummary": "هوش مصنوعی: چون تو حریف زورآزمایی و کشتی گرفتن با زیبارویان نیستی و از پس آنان برنمی‌آیی، نباید با آنان درشتی و تندی کنی."
     },
     {
       "VOrder": 6,

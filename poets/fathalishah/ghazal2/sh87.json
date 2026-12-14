@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal2/sh87",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق از حال تلخ و نیمه‌جانِ خود می‌گوید که با همین ناکامی زندگی می‌کند. سپس باد صبا را پیک می‌کند تا به کوی معشوقِ بی‌اعتنا برود. اگر معشوق از حال خاقان پرسید، صبا بگوید که او با همان نیم‌جانی که مانده، هنوز جان‌فشانی می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "تلخ کامی کام رانی می کند\r\nجسم بی جان زندگانی می کند\r\nای صبا گر بگذری بر کوی دوست\r\nآن که با من سرگرانی می کند\r\nگر بپرسد حال خاقان را بگو\r\nنیم جانی جان فشانی می کند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتلخ‌کامی کام‌رانی می‌کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجسم بی‌جان زندگانی می‌کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای صبا گر بگذری بر کوی دوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن که با من سرگرانی می‌کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر بپرسد حال خاقان را بگو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیم‌جانی جان‌فشانی می‌کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 6
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "تلخ‌کامی کام‌رانی می‌کند",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تلخ‌کام و ناکام، کامرانی می‌کند و تنِ بی‌جان زندگی می‌کند؛ یعنی عاشقِ ناکام و بی‌جان شده با همین تلخی و نیمه‌جانی روزگار می‌گذراند. این سخن متناقض‌نما حالِ خودِ عاشق را می‌نمایاند."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "ای صبا گر بگذری بر کوی دوست",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای باد صبا، اگر از کوی دوست گذشتی، همان دوستی که با من سرسنگین است و بی‌اعتنایی و ناز می‌کند،"
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "گر بپرسد حال خاقان را بگو",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر از حال خاقان (شاعر) پرسید، به او بگو: نیمه‌جانی است که همان نیم‌جانِ خود را در راه تو فدا می‌کند."
     },
     {
       "VOrder": 6,

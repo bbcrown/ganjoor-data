@@ -6,6 +6,7 @@
   "FullUrl": "/nowras/ghazal/sh357",
   "SourceName": "حسین آقایی",
   "SourceUrlSlug": "aghaei",
+  "PoemSummary": "هوش مصنوعی: عاشق در این غزل خود را شهید ممتاز عشق می‌داند که رنگ چهره‌اش بی‌سخن رازش را فاش می‌کند. او اوج کمال خود را در خاکساری می‌بیند و از ناز معشوق می‌گوید که دل را به بازی می‌برد و با ناز پس می‌دهد. در پایان، ناله‌اش را چنان پرطنین می‌خواند که ماه و خورشید را چون زنگ کاروان به فغان می‌آورد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "کشته ی اشک بسمل نازم\r\nاز شهیدان عشق ممتازم\r\nبویی از عشق می دهد رنگم\r\nبی سخن فاش می شود رازم\r\nچه قدر ها فروتنی دارم\r\nخاکساری است او ج پروازم\r\nمی برد دل به بازی از دستم\r\nباز دل می دهد به صد نازم\r\nمهر و مه چون جرس فغان سازند\r\nنورس از ناله فلک سازم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکشته ی اشک بسمل نازم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز شهیدان عشق ممتازم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبویی از عشق می دهد رنگم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی سخن فاش می شود رازم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه قدر ها فروتنی دارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخاکساری است او ج پروازم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی برد دل به بازی از دستم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباز دل می دهد به صد نازم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمهر و مه چون جرس فغان سازند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنورس از ناله فلک سازم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "کشته ی اشک بسمل نازم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کشتهٔ اشکِ آن معشوقِ نازنینی هستم که خود چون مرغ بسمل در تپش است؛ از همین رو در میان شهیدان عشق برتری و امتیاز دارم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "بویی از عشق می دهد رنگم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: رنگِ رخسارم (زردی چهره‌ام) نشان عشق را با خود دارد؛ بی‌آنکه سخنی بگویم، رازِ عشقم آشکار می‌شود."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "چه قدر ها فروتنی دارم",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چه اندازه فروتنم؛ اوجِ پروازِ من در خاکساری و افتادگی است."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "می برد دل به بازی از دستم",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: معشوق به بازی و شوخی دلم را از دستم می‌رباید و سپس با صد ناز آن را به من بازمی‌گرداند."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "مهر و مه چون جرس فغان سازند",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر خطاب به خود می‌گوید: ای نورس، ناله‌ام چنان بلند است که تا آسمان می‌رسد و خورشید و ماه را مانند زنگِ کاروان به فغان درمی‌آورد؛ گویی ساز و نوای فلک را من با ناله‌ام می‌سازم."
     },
     {
       "VOrder": 10,

@@ -1,0 +1,56 @@
+{
+  "Id": 153974,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۵۱ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۵۱ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh351",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از دل‌گرفتگی سخت خود می‌گوید که حتی تماشای باغ و گل و نسیم بهاری هم آن را نمی‌گشاید. در پایان دلش را به غنچه‌ای با دهان آهنین مانند می‌کند که هیچ نسیمی آن را نمی‌شکفاند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ننگشاید",
+      "PlainText": "چشمم بتماشای چمن نگشاید\r\nچینم زجبین گل و سمن نگشاید\r\nازهیچ نسیمی دل من نگشاید\r\nاین غنچه آهنین دهن نگشاید",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچشمم بتماشای چمن نگشاید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچینم زجبین گل و سمن نگشاید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eازهیچ نسیمی دل من نگشاید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین غنچه آهنین دهن نگشاید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "چشمم بتماشای چمن نگشاید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چشمم برای تماشای باغ و سبزه باز نمی‌شود و دیدن گل و یاسمن هم گره و چین اندوه را از پیشانی‌ام نمی‌گشاید."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "چینم زجبین گل و سمن نگشاید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "ازهیچ نسیمی دل من نگشاید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هیچ نسیمی دل گرفتهٔ مرا شاد و گشاده نمی‌کند؛ دلم مانند غنچه‌ای است که دهانش از آهن است و هرگز باز و شکفته نمی‌شود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "این غنچه آهنین دهن نگشاید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal2/sh73",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل شکوهٔ عاشقی است که معشوقی را که روزی مانند جان در سینه پرورده بود، اکنون بلای جان و آتش‌زنندهٔ ایمان خود می‌بیند. شاعر از حیرانی در روی یار، زندان‌شدن باغ در غیاب او و روان‌شدن خون دل از دیده در هجران سخن می‌گوید. در پایان، خاقان می‌گوید فریادش چنان بلند بود که آسمان را هم به ناله واداشت.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "غم جانان بلای جان من شد\r\nبلای جان من جانان من شد\r\nچو جان در سینه اش پروردم اول\r\nولی آخر بلای جان من شد\r\nمسلمانان حذر زآن نامسلمان\r\nکه عشقش آتش ایمان من شد\r\nچنان حیران رویش ماند چشمم\r\nکه چشم آسمان حیران من شد\r\nبگو ای باد آن سرو چمان را\r\nچمن بی روی تو زندان من شد\r\nز هجرت خون دل چون رود جیحون\r\nروان از دیده بر دامان من شد\r\nز بس کردم فغان و ناله خاقان\r\nفلک در ناله از افغان من شد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغم جانان بلای جان من شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبلای جان من جانان من شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو جان در سینه‌اش پروردم اول\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eولی آخر بلای جان من شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمسلمانان حذر زآن نامسلمان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه عشقش آتش ایمان من شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنان حیران رویش ماند چشمم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه چشم آسمان حیران من شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبگو ای باد آن سرو چمان را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچمن بی‌روی تو زندان من شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز هجرت خون دل چون رود جیحون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروان از دیده بر دامان من شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز بس کردم فغان و ناله خاقان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفلک در ناله از افغان من شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "غم جانان بلای جان من شد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اندوه عشق محبوب مایهٔ رنج و آفت جان من شد؛ در واقع خود محبوبم بلای جانم شد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "چو جان در سینه‌اش پروردم اول",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در آغاز او را مانند جان در سینه‌ام پروراندم و عزیز داشتم، اما سرانجام همو آفت جانم شد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "مسلمانان حذر زآن نامسلمان",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای مسلمانان، از آن معشوق بی‌رحم و کافرکیش برحذر باشید، زیرا عشق او ایمان مرا سوزاند و از میان برد."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "چنان حیران رویش ماند چشمم",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چشمم چنان در تماشای رخسار او حیران و خیره ماند که آسمان هم از حیرانی من به شگفتی افتاد."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "بگو ای باد آن سرو چمان را",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای باد، به آن محبوب خرامانِ سروقامت بگو که بی دیدار روی تو، باغ و چمن برای من مانند زندان شده است."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "ز هجرت خون دل چون رود جیحون",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از درد دوری تو، خون دلم مانند رود جیحون از چشمانم بر دامنم روان شد."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "ز بس کردم فغان و ناله خاقان",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خاقان (شاعر خطاب به خود) می‌گوید: از بس ناله و فریاد کردم، آسمان نیز از فریاد من به ناله افتاد."
     },
     {
       "VOrder": 14,

@@ -6,6 +6,7 @@
   "FullUrl": "/majzoob/divan/robaee/sh34",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی اندرزی دربارهٔ غفلت از مرگ است. شاعر نخست مخاطب را سرزنش می‌کند که دلش از مرگ بی‌خبر است و سرگرم سامان دادن زندگی دنیاست. سپس با تصویر دم و بازدم هشدار می‌دهد که هیچ نفسی را بی‌توبه فرو نبرد، زیرا ممکن است بیرون دادن همان نفس با مرگ یکی باشد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "تا چند دلت بی خبر از مرگ بود\r\nتا کی به سرت فکر سر و برگ بود\r\nبی توبه فروبرده نفس را نکشی\r\nشاید که برون آمدنش مرگ بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا چند دلت بی‌خبر از مرگ بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا کی به سرت فکر سر و برگ بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی‌توبه فروبرده نفس را نکشی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشاید که برون آمدنش مرگ بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "تا چند دلت بی‌خبر از مرگ بود",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا کی دلت از مرگ غافل خواهد بود و تا کی فکر و ذهنت گرفتار ساز و برگ و اسباب زندگی دنیا خواهد بود؟"
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "بی‌توبه فروبرده نفس را نکشی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نفسی را که فرو می‌بری، بی‌توبه به درون نکش؛ زیرا شاید بیرون آمدن همین نفس همان لحظهٔ مرگ تو باشد. پس در هر دم توبه کن، چون معلوم نیست نفس بعدی را بکشی."
     },
     {
       "VOrder": 4,

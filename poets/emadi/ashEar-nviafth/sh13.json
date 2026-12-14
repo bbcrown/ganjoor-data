@@ -6,6 +6,7 @@
   "FullUrl": "/emadi/ashEar-nviafth/sh13",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این قطعه مدحی کوتاه در ستایش ممدوحی است که دانای رازها و فرمانروای فلک وصف شده است. شاعر نگین فرخندهٔ او را رشک ماه و زهره می‌خواند، دوست و دشمنش را معیار خجستگی و نحوست می‌داند و بخشش او را چنان فراگیر می‌شمارد که به دشمنان هم می‌رسد. در بیت پایانی با تخلص «سلطانی» به‌ظرافت مقرری خود را از ممدوح درخواست می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ای همه رازها تو را معلوم\r\nرای تو حاکم و فلک محکوم\r\nزآرزوی نگین فرخ تو\r\nزهره و مه شدند حاسد موم\r\nتا نبودند دوست و دشمن تو\r\nنامد آوازه مبارک و شوم\r\nاز کمال کرم نمی خواهی\r\nدشمنان را ز جود خود محروم\r\nزآرزویی که داشت سلطانی\r\nهیچ باقی نماند جز مرسوم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای همه رازها تو را معلوم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرای تو حاکم و فلک محکوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزآرزوی نگین فرخ تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزهره و مه شدند حاسد موم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا نبودند دوست و دشمن تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنامد آوازه مبارک و شوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز کمال کرم نمی‌خواهی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدشمنان را ز جود خود محروم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزآرزویی که داشت سلطانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهیچ باقی نماند جز مرسوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ای همه رازها تو را معلوم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای ممدوحی که همهٔ رازها را می‌دانی؛ رأی و ارادهٔ تو فرمانرواست و حتی آسمان فرمانبر توست."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "زآرزوی نگین فرخ تو",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ستارهٔ زهره و ماه، از آرزوی اینکه نقش نگین خجستهٔ تو بر آنها بنشیند، به موم حسد بردند؛ زیرا مهر انگشتری تو بر موم زده می‌شود و موم این افتخار را دارد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "تا نبودند دوست و دشمن تو",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا دوست و دشمن تو پدید نیامده بودند، نام «مبارک» و «شوم» در جهان شنیده نمی‌شد؛ یعنی دوست تو نمونهٔ خجستگی و دشمنت نمونهٔ نحوست است."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "از کمال کرم نمی‌خواهی",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از کمال بزرگواری حتی دشمنانت را هم از بخشش خود بی‌بهره نمی‌خواهی."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "زآرزویی که داشت سلطانی",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از همهٔ آرزوهایی که سلطانی (شاعر) داشت، چیزی جز مقرری و وظیفهٔ معمولش برآورده‌نشده باقی نمانده است؛ یعنی شاعر به‌ظرافت مقرری خود را از ممدوح طلب می‌کند."
     },
     {
       "VOrder": 10,

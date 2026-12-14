@@ -6,6 +6,7 @@
   "FullUrl": "/majzoob/divan/robaee/sh68",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: شاعر بلبل را خطاب می‌کند و می‌گوید که درد دوری از گل چنان است که لحظه‌ای سکوت در برابر آن ناروا است. سپس دلیل می‌آورد که جای گل او هیچ‌گاه خالی نمی‌ماند، پس ناله‌های بسیار بلبل هم برای این غم کافی نیست. بلبل در این رباعی نماد عاشق است و گل نماد معشوق.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "بلبل چو تو راز دوری گل الم است\r\nخاموش اگر دمی نشینی ستم است\r\nچون جای گل تو نفسی خالی نیست\r\nنالیدن بسیار تو بسیار کم است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبلبل چو تو راز دوری گل الم است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخاموش اگر دمی نشینی ستم است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون جای گل تو نفسی خالی نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنالیدن بسیار تو بسیار کم است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "بلبل چو تو راز دوری گل الم است",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای بلبل، چون تو از دوری گل رنج و درد داری، اگر لحظه‌ای خاموش بنشینی و ننالی، ستم و ناروایی کرده‌ای."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "چون جای گل تو نفسی خالی نیست",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چون جای گل تو حتی یک لحظه خالی نیست و دیگران همواره آن را پر کرده‌اند، ناله‌های فراوان تو در برابر این درد هنوز بسیار اندک است."
     },
     {
       "VOrder": 4,

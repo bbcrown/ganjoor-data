@@ -6,6 +6,7 @@
   "FullUrl": "/emadi/molhaghat/sh15",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت در وصف معشوق است. شاعر غمزهٔ یار را به سبزه‌ای تشبیه می‌کند که آهوی جان را به خود می‌کشد و زلف او را به دامی که روباهِ تن را شکار می‌کند. حاصل سخن این است که جان و تن عاشق هر دو اسیر جاذبهٔ معشوق شده‌اند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "غمزه تو سبزه آهوی جان\r\nطره تو تله روبان تن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغمزه تو سبزه آهوی جان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطره تو تله روبان تن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "غمزه تو سبزه آهوی جان",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: کرشمه و نگاه تو مانند سبزه و چراگاهی است که آهوی جان عاشق را به سوی خود می‌کشد و فریب می‌دهد. زلف تو نیز مانند دامی است که روباهِ تن را گرفتار می‌کند. یعنی هم جان و هم تن عاشق در بند زیبایی تو اسیرند."
     },
     {
       "VOrder": 2,

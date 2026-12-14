@@ -6,6 +6,7 @@
   "FullUrl": "/shaker/parakande/sh23",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت پراکنده خطابی به عشق است که شاعر آن را از خود می‌راند. او عشق را مایهٔ رنج پیوسته می‌داند و آن را به زگیلی سخت در بالای چشم تشبیه می‌کند که هم آزاردهنده و آشکار است و هم کندنش دشوار.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ای عشق زمن دور که بر من همه رنجی\r\nهمچون زبر چشم یکی محکم بالو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای عشق زمن دور که بر من همه رنجی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمچون زبر چشم یکی محکم‌بالو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 10
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ای عشق زمن دور که بر من همه رنجی",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای عشق، از من دور شو، زیرا برای من سراسر رنج و آزاری؛ مانند زگیلی سخت و ریشه‌دار که بالای چشم روییده باشد و پیوسته آزار دهد و نتوان از آن رها شد."
     },
     {
       "VOrder": 2,

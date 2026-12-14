@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/natmam/sh222",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: عاشقی بیمار و دردمند از حال خود سخن می‌گوید: همدمش اشک خونین است و سال‌ها در بستر بیماری عشق افتاده است. دل را آینه کرده تا معشوق خودبین به او بنگرد، و پیشانی‌اش از پیوند با زلف پرچین یار پرچین شده است. در پایان از شمع، یعنی معشوق سوزنده، می‌خواهد که در سوزاندن زیاده‌روی نکند، چون دل او مانند موم نرم است و زود می‌گدازد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "همدم از گریه خونین دارم\r\nوه چه هم صحبت رنگین دارم\r\nعمرها شد که ز بیماری دل\r\nکار با بستر و بالین دارم\r\nاز صفا آیینه کردم دل را\r\nروی در دلبر خودبین دارم\r\nلله الحمد ز اسباب جهان\r\nهیچ اگر نیست دل و دین دارم\r\nسروکاریست به آن زلف مرا\r\nزین سبب جبه پرچین دارم\r\nگرمی از حد مبر ای مشع که من\r\nمی گدازم دل مومین دارم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمدم از گریهٔ خونین دارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوه چه هم‌صحبت رنگین دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعمرها شد که ز بیماری دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکار با بستر و بالین دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز صفا آیینه کردم دل را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروی در دلبر خودبین دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلله الحمد ز اسباب جهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهیچ اگر نیست دل و دین دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسروکاریست به آن زلف مرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزین سبب جبهٔ پرچین دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرمی از حد مبر ای مشع که من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌گدازم دل مومین دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 30
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "همدم از گریهٔ خونین دارم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همدم و یار من گریهٔ خونین است. با شگفتی می‌گوید: چه هم‌نشین رنگینی دارم! «رنگین» به سرخی اشک خونین اشاره دارد و طنزی تلخ در آن هست."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "عمرها شد که ز بیماری دل",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سال‌هاست که به سبب بیماری دل، یعنی رنج عشق، بستری و بیمارم و همه‌اش با بستر و بالش سروکار دارم."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "از صفا آیینه کردم دل را",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلم را با پاکی و صفا مانند آینه کردم، چون معشوقم خودبین است و دوست دارد خود را ببیند. با این آینه رو به او دارم تا به من بنگرد."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "لله الحمد ز اسباب جهان",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خدا را شکر که اگر از دارایی‌های دنیا هیچ ندارم، دست‌کم دل و دینم را دارم."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "سروکاریست به آن زلف مرا",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با آن زلف پرچین معشوق سروکار دارم. به همین سبب پیشانی‌ام هم پرچین است؛ یعنی از غم و پریشانی چین بر جبین دارم."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "گرمی از حد مبر ای مشع که من",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای شمع، در گرمی و سوزاندن از اندازه بیرون مرو، چون دل من از موم است و زود آب می‌شود. شمع در این بیت نمادی از معشوق سوزنده است."
     },
     {
       "VOrder": 12,

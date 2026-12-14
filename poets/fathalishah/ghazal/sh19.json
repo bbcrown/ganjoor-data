@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh19",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: در این غزل عاشق در هر بیت کسی یا چیزی را خطاب می‌کند: دلبر، جنون، بخت، دل، باده‌نوشان، چشم و دوستان. به هر یک می‌گوید اکنون نوبت کاری است که از او برمی‌آید. سخن از ربوده شدن دل آغاز می‌شود و به دوری و حسادت به رقیب می‌رسد، سپس امید به آمدن یار در شب پیش می‌آید. غزل با بیمار شدن خاقان از فراق و درخواست پرستاری از دوستان پایان می‌یابد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "دلبرا نوبت دلداری هاست\r\nصنما وقت وفاداری هاست\r\nبرد لیلی وشی از من دل و جان\r\nای جنون نوبت سرشاری هاست\r\nیار رفت از بر و ماندم مهجور\r\nبخت هی وقت مددکاری هاست\r\nیار با غیر به می خوردن شد\r\nباز دل نوبت خون خواری هاست\r\nمی دهد باده ز لعل لب خود\r\nمی کشان اول هشیاری هاست\r\nیار امشب به برت می آید\r\nدیده هی نوبت بیداری هاست\r\nشده خاقان ز فراقش بیمار\r\nدوستان وقت پرستاری هاست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدلبرا نوبت دلداری‌هاست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصنما وقت وفاداری‌هاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرد لیلی‌وشی از من دل و جان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای جنون نوبت سرشاری‌هاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیار رفت از بر و ماندم مهجور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبخت هی وقت مددکاری‌هاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیار با غیر به می خوردن شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباز دل نوبت خون‌خواری‌هاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌دهد باده ز لعل لب خود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌کشان اول هشیاری‌هاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیار امشب به برت می‌آید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدیده هی نوبت بیداری‌هاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشده خاقان ز فراقش بیمار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدوستان وقت پرستاری‌هاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 30
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "دلبرا نوبت دلداری‌هاست",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دلبر، اکنون نوبت دلجویی و مهربانی کردن توست. ای معشوق زیبا، اکنون وقت وفاداری است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "برد لیلی‌وشی از من دل و جان",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: معشوقی همچون لیلی دل و جانم را برد. ای جنون، اکنون نوبت آن است که لبریز شوی و به اوج برسی، یعنی من هم مانند مجنون دیوانهٔ عشق شوم."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "یار رفت از بر و ماندم مهجور",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: یار از کنارم رفت و من دور و تنها ماندم. ای بخت، اکنون وقت آن است که به یاری‌ام بیایی."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "یار با غیر به می خوردن شد",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: یار با رقیب به باده‌نوشی نشست. ای دل، باز نوبت آن است که از غم خون بخوری و رنج بکشی."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "می‌دهد باده ز لعل لب خود",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: معشوق از لب سرخ و یاقوتگون خود باده می‌بخشد. ای باده‌نوشان، اکنون باید بیش از همیشه هشیار باشید تا این فرصت را از دست ندهید."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "یار امشب به برت می‌آید",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: امشب یار به نزدت می‌آید. ای چشم، اکنون نوبت بیدار ماندن است تا دیدار او را از دست ندهی."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "شده خاقان ز فراقش بیمار",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر (خاقان) از دوری یار بیمار شده است. ای دوستان، اکنون وقت پرستاری و تیمار کردن اوست."
     },
     {
       "VOrder": 14,

@@ -1,0 +1,56 @@
+{
+  "Id": 153639,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۶",
+  "FullUrl": "/taleb/divan/robaee/sh16",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی وصف حال شاعری است که اندوه با سرشتش آمیخته است: جانش دل غمگین را می‌خواهد و ابرویش از چین آستین هم پرچین‌تر است. در پایان با مبالغه می‌گوید تلخی کامش چنان است که بوسهٔ لب شیرین معشوق را نیز به زهر بدل می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ینرا",
+      "PlainText": "جانم کند آرزو دل غمگین را\r\nابرویم ز آستین رباید چین را\r\nآن تلخ مذاقم که ملاقات لبم\r\nزهر آب کند شراب لب شیرین را",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجانم کند آرزو دل غمگین را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eابرویم، ز آستین رباید، چین را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن تلخ مذاقم که ملاقات لبم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزهر آب کند شراب لب شیرین را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "جانم کند آرزو دل غمگین را",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: جان من خود آرزومند دلی اندوهگین است و غم را دوست دارد. ابرویم چنان همیشه درهم کشیده است که چین را از آستین می‌رباید؛ یعنی پیشانی و ابروی من از چین‌های آستین هم پرچین‌تر است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "ابرویم، ز آستین رباید، چین را",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "آن تلخ مذاقم که ملاقات لبم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من چنان تلخ‌کام و ناخوشنودم که اگر لبم به لب شیرین معشوق برسد، شراب گوارای آن لب را به زهر بدل می‌کنم. تلخی درون من حتی شیرین‌ترین کامیابی را تلخ می‌سازد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "زهر آب کند شراب لب شیرین را",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

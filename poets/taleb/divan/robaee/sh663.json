@@ -1,0 +1,56 @@
+{
+  "Id": 154286,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۶۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۶۳",
+  "FullUrl": "/taleb/divan/robaee/sh663",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی دنیا را به باغی تشبیه می‌کند که زیبایی ظاهرش خار و رنجی پنهان در خود دارد و سرانجامش آزار است. سپس می‌گوید آسایش در این باغ درختی است که برگ و بارش در عدم نهفته است؛ پس از دنیا نباید چشم آسودگی داشت.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ارنهان",
+      "PlainText": "عالم چمنی است گلشن خار نهان\r\nدر عاقبتش جهانی آزار نهان\r\nراحت نخلیست ز آن چمن کو راهست\r\nدر شاخ عدم برگ نهان بار نهان",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعالم چمنی است گلشن خار نهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر عاقبتش جهانی آزار نهان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eراحت نخلیست ز آن چمن کو راهست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر شاخ عدم، برگ نهان، بار نهان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "عالم چمنی است گلشن خار نهان",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دنیا مانند چمنی است که گلزارش خارهای پنهان دارد. در پایانِ آن، رنج و آزاری به وسعت یک جهان پنهان شده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در عاقبتش جهانی آزار نهان",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "راحت نخلیست ز آن چمن کو راهست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آسایش در این جهان درختی از همان چمن است که برگ و میوه‌اش در شاخهٔ نیستی پنهان مانده است. یعنی آسایشِ دنیا هرگز پدیدار نمی‌شود و در واقع وجود ندارد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "در شاخ عدم، برگ نهان، بار نهان",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

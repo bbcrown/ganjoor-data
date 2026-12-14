@@ -6,7 +6,7 @@
   "FullUrl": "/khosro/gozide/khosro-shirin2/sh2",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به ستایش خداوند و آفرینش‌های او می‌پردازد. شاعر از زندگی و طبیعت صحبت می‌کند و به حکمت و بخشندگی خدا اشاره می‌کند که جان‌های پاک را به بندگی خود دعوت می‌کند. او زیبایی‌های جهان را به باغی تشبیه می‌کند و به رموز عقل و خرد اشاره می‌نماید. همچنین به بصیرت و شناخت عمیق انسان‌ها در زندگی اشاره کرده و جواهرات و روشنی‌هایی که خداوند در جهان آفریده را توصیف می‌کند.",
+  "PoemSummary": "هوش مصنوعی: این بخش آغاز توحیدیهٔ منظومهٔ خسرو و شیرین است که با نام خدا شروع می‌شود. شاعر خدا را بخشندهٔ جان، حکمت، معرفت و بینایی می‌خواند و دو جهان و نُه فلک را در برابر قدرت او ناچیز می‌شمارد. در پایان، آفرینندگی او را در آسمان (آراستن ستارگان) و در ژرفای دریا (پدیدآوردن گوهرهای درخشان) نشان می‌دهد.",
   "Metre": {
     "Id": 12,
     "Rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)"
@@ -21,7 +21,8 @@
       "PlainText": "به نام آنکه جان را زندگی داد\r\nطبیعت را به جان پایندگی داد\r\nخداوندیکه حکمت بخش خاکست\r\nکمینه بخشش او جان پاکست\r\nدو کون از صنع او یک گل به باغی\r\nز ملکش نه فلک یک شب چراغی\r\nرموز آموز عقل نکته پیوند\r\nشناسایی ده جان خردمند\r\nبصارت بخش چشم پیش بینان\r\nتمنای درون شب نشینان\r\nجواهر بند ناهید از ثریا\r\nچراغ افروز در قعر دریا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه نام آنکه جان را زندگی داد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطبیعت را به جان پایندگی داد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخداوندیکه حکمت بخش خاکست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکمینه بخشش او جان پاکست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو کون از صنع او یک گل به باغی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز ملکش نه فلک یک شب چراغی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرموز آموز عقل نکته پیوند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشناسائی ده جان خردمند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبصارت بخش چشم پیش بینان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتمنای درون شب نشینان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجواهر بند ناهید از ثریا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچراغ افروز در قعر دریا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ندگیداد",
       "PlainText": "به نام آنکه جان را زندگی داد\r\nطبیعت را به جان پایندگی داد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه نام آنکه جان را زندگی داد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطبیعت را به جان پایندگی داد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "اکست",
       "PlainText": "خداوندیکه حکمت بخش خاکست\r\nکمینه بخشش او جان پاکست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخداوندیکه حکمت بخش خاکست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکمینه بخشش او جان پاکست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "اغی",
       "PlainText": "دو کون از صنع او یک گل به باغی\r\nز ملکش نه فلک یک شب چراغی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو کون از صنع او یک گل به باغی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز ملکش نه فلک یک شب چراغی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ند",
       "PlainText": "رموز آموز عقل نکته پیوند\r\nشناسایی ده جان خردمند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرموز آموز عقل نکته پیوند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشناسائی ده جان خردمند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ینان",
       "PlainText": "بصارت بخش چشم پیش بینان\r\nتمنای درون شب نشینان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبصارت بخش چشم پیش بینان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتمنای درون شب نشینان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -81,7 +92,9 @@
       "RhymeLetters": "ریا",
       "PlainText": "جواهر بند ناهید از ثریا\r\nچراغ افروز در قعر دریا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجواهر بند ناهید از ثریا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچراغ افروز در قعر دریا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -92,7 +105,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: به نام کسی که زندگی را به روح بخشید و به طبیعت، طول عمر و پایداری عطا کرد."
+      "CoupletSummary": "هوش مصنوعی: به نام خدایی آغاز می‌کنم که به جان زندگی بخشید و به سرشت و طبیعت، به‌واسطهٔ جان، پایداری و ماندگاری داد."
     },
     {
       "VOrder": 2,
@@ -109,7 +122,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: خداوندی که به خاکی‌ها حکمت می‌بخشد، بخشش او موجب زندگی پاک و معنوی است."
+      "CoupletSummary": "هوش مصنوعی: خداوندی که به خاکِ بی‌جان (انسان خاکی) حکمت و دانایی می‌بخشد و کمترین بخشش او جانِ پاک است."
     },
     {
       "VOrder": 4,
@@ -126,7 +139,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: دو جهان به دست آفریدگار، یک گل در باغی از ملک او روییده است و آسمان هم یک شب چراغی روشن کرده است."
+      "CoupletSummary": "هوش مصنوعی: دو جهان (دنیا و آخرت) در برابر آفرینش او مانند یک گل در باغی است، و نُه فلک در قلمرو پادشاهی او همچون چراغی است که تنها یک شب می‌سوزد؛ یعنی همه در برابر عظمت او ناچیز و گذرایند."
     },
     {
       "VOrder": 6,
@@ -143,7 +156,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: رازهای فهم و دانش را بشناس و به هسته وجودی خود آگاه باش، زیرا این آگاهی برای انسان خردمند بسیار مهم است."
+      "CoupletSummary": "هوش مصنوعی: او به عقلِ نکته‌سنج رازها را می‌آموزد و به جانِ خردمند شناخت و معرفت می‌بخشد."
     },
     {
       "VOrder": 8,
@@ -160,7 +173,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: زندگی کسانی که به دور از هیاهوی روزمره در تاریکی‌ها می‌نشینند و به عمق احساسات خود می‌پردازند، به آنها بینش و روشنایی می‌بخشد."
+      "CoupletSummary": "هوش مصنوعی: او به چشمِ آینده‌نگران و دوراندیشان بینایی می‌دهد و آرزو و مقصودِ دلِ شب‌زنده‌داران و عابدانِ شب است."
     },
     {
       "VOrder": 10,
@@ -177,7 +190,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: جواهرات ناهید (سیاره زهره) مانند نورافشانی هستند که از ارتفاعات ثریا (ستاره سه‌گانه) می‌تابند و در عمق دریا درخششی دلنشین ایجاد می‌کنند."
+      "CoupletSummary": "هوش مصنوعی: او از ستارهٔ ثریا گوهری بر ناهید (زهره) می‌آراید و در ژرفای دریا چراغ می‌افروزد، یعنی گوهر و مروارید درخشان را در قعر دریا پدید می‌آورد."
     },
     {
       "VOrder": 12,

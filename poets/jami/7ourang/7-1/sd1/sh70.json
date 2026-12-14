@@ -6,7 +6,7 @@
   "FullUrl": "/jami/7ourang/7-1/sd1/sh70",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این بیت، شخصی در حال عبور است که ناگهان با فردی سر به هوا مواجه می‌شود. آن فرد از او می‌خواهد که نام و نام خانوادگی‌اش را بگوید. فرد پاسخ می‌دهد که پدرش او را \u0022قلتبان\u0022 نامیده و درخواست می‌کند که نام پدر و مادرش نیز ذکر شود. او همچنین اشاره می‌کند که درگیر کارهای خودش است و وقت زیادی برای صحبت کردن ندارد.",
+  "PoemSummary": "هوش مصنوعی: در این تمثیل، فضولی رهگذر شتابانی را نگه می‌دارد و از نام او و نسب پدر و مادرش می‌پرسد. رهگذر با پاسخی تلخ و طعنه‌آمیز می‌گوید پدرش او را «قلتبان» نامیده و بقیه را خودش حدس بزند، و سپس می‌گوید سرگرم کار خویش است و وقت گفت‌وگو ندارد. حکایت نکوهش کنجکاوی بیهوده در کار و احوال دیگران است و زمینه‌ساز بخش بعد دربارهٔ پرداختن به عیب خود به جای عیب دیگران.‌",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "به رهی تیز می گذشت کسی\r\nدامنش را گرفت بوالهوسی\r\nکه روان باش نام خویش بگوی\r\nلقب باب و مام خویش بگوی\r\nگفت روزی که زادم از مادر\r\nنام من قلتبان نهاد پدر\r\nنام خود گفتمت تو هم به قیاس\r\nنام آن هر دو را ازین بشناس\r\nبسته خاطر به کار خویشتنم\r\nبیش ازین نیست فرصت سخنم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه رهی تیز می گذشت کسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدامنش را گرفت بوالهوسی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه روان باش نام خویش بگوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلقب باب و مام خویش بگوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت روزی که زادم از مادر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنام من قلتبان نهاد پدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنام خود گفتمت تو هم به قیاس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنام آن هر دو را ازین بشناس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبسته خاطر به کار خویشتنم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیش ازین نیست فرصت سخنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "سی",
       "PlainText": "به رهی تیز می گذشت کسی\r\nدامنش را گرفت بوالهوسی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه رهی تیز می گذشت کسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدامنش را گرفت بوالهوسی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "امخویشبگوی",
       "PlainText": "که روان باش نام خویش بگوی\r\nلقب باب و مام خویش بگوی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه روان باش نام خویش بگوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلقب باب و مام خویش بگوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "در",
       "PlainText": "گفت روزی که زادم از مادر\r\nنام من قلتبان نهاد پدر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت روزی که زادم از مادر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنام من قلتبان نهاد پدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "اس",
       "PlainText": "نام خود گفتمت تو هم به قیاس\r\nنام آن هر دو را ازین بشناس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنام خود گفتمت تو هم به قیاس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنام آن هر دو را ازین بشناس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "نم",
       "PlainText": "بسته خاطر به کار خویشتنم\r\nبیش ازین نیست فرصت سخنم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبسته خاطر به کار خویشتنم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیش ازین نیست فرصت سخنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: کسی در راه به سرعت در حال عبور بود که ناگهان دامن او را گرفت و او را به خود جلب کرد."
+      "CoupletSummary": "هوش مصنوعی: کسی با شتاب از راهی می‌گذشت که آدمی هوس‌باز و فضول دامنش را گرفت و نگهش داشت."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: شخص باید با آزادگی و آمادگی، نام خود را بیان کند و همچنین القاب پدر و مادرش را هم بگوید."
+      "CoupletSummary": "هوش مصنوعی: فضول به او گفت زود باش، نامت را بگو و لقب پدر و مادرت را هم بگو."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: روزی که به دنیا آمدم، پدرم نامم را قلتبان گذاشت."
+      "CoupletSummary": "هوش مصنوعی: رهگذر گفت روزی که از مادر به دنیا آمدم، پدرم نام مرا «قلتبان» یعنی بی‌غیرت و دیوث گذاشت."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: من نام خود را به تو گفتم، تو هم با توجه به نام من، هر دوی ما را از این طریق بشناس."
+      "CoupletSummary": "هوش مصنوعی: نام خودم را به تو گفتم؛ تو هم از روی همین قیاس کن و بفهم که پدر و مادرم چه کسانی بوده‌اند. یعنی پدری که پسرش را چنین بنامد خود بی‌غیرت است و مادر نیز بدنام؛ پاسخی نیش‌دار به پرسش بی‌جای فضول."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: من بیش از این نمی‌توانم به کارهای خودم فکر کنم و فرصتی برای حرف زدن ندارم."
+      "CoupletSummary": "هوش مصنوعی: دلم به کار خودم مشغول است و بیش از این فرصت حرف زدن ندارم؛ یعنی مرا به حال خود بگذار و سرت به کار خودت باشد."
     },
     {
       "VOrder": 10,

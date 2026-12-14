@@ -6,6 +6,7 @@
   "FullUrl": "/majzoob/divan/robaee/sh80",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی نخست قرآن را راهنمای دین و آگاه از همهٔ احوال مردم می‌داند. سپس به سخن منسوب به امام علی اشاره می‌کند که خود را قرآن ناطق خوانده است. شاعر دلیل این سخن را آن می‌داند که قرآن آشکارترین معجزهٔ پیامبر است و علی نیز چنین جایگاهی دارد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "قرآن که بود به راه دین رهبر ما\r\nآگاه بود ز حال خشک و تر ما\r\nقرآن خود را علی از آن گفت که بود\r\nظاهرتر معجزات پیغمبر ما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقرآن که بود به راه دین رهبر ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآگاه بود ز حال خشک و تر ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقرآن خود را علی از آن گفت که بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eظاهرتر معجزات پیغمبر ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "قرآن که بود به راه دین رهبر ما",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: قرآن که در راه دین راهنمای ماست، از همهٔ احوال ما، از کوچک و بزرگ و خوب و بد («خشک و تر»)، آگاه است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "قرآن خود را علی از آن گفت که بود",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: علی خود را «قرآن» (قرآن ناطق) خواند، چون قرآن آشکارترین معجزهٔ پیامبر ما بود؛ یعنی علی نیز همچون قرآن، روشن‌ترین نشانه و معجزهٔ پیامبر است."
     },
     {
       "VOrder": 4,

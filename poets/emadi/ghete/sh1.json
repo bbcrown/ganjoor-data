@@ -6,6 +6,7 @@
   "FullUrl": "/emadi/ghete/sh1",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: شاعر در این قطعهٔ کوتاه نخست به خدای آفرینندهٔ آسمان‌ها و طبایع و بوها و رنگ‌ها سوگند می‌خورد. سپس می‌گوید که جدایی معشوق خاک اندوه و آتش غم بر سرش ریخته است. در پایان این رنج را کار روزگار می‌داند که نمی‌توان با آن درافتاد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "به خدایی که از میان دو حرف\r\nهفت چرخ و چهار طبع انگیخت\r\nبوی کافور و عود و مشک آورد\r\nرنگ طاووس و کبک و زاغ آمیخت\r\nکه مرا دست هجر تو بر سر\r\nخاک اندوه و آتش غم بیخت\r\nاین چنین کارها زمانه کند\r\nبا زمانه نمی توان آمیخت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه خدایی که از میان دو حرف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهفت چرخ و چهار طبع انگیخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبوی کافور و عود و مشک آورد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرنگ طاووس و کبک و زاغ آمیخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه مرا دست هجر تو بر سر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخاک اندوه و آتش غم بیخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین چنین کارها زمانه کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا زمانه نمی‌توان آمیخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "به خدایی که از میان دو حرف",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سوگند به خدایی که از میان دو حرف (کاف و نون، یعنی فرمان «کُن») هفت آسمان و چهار طبع (گرمی، سردی، تری و خشکی) را پدید آورد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "بوی کافور و عود و مشک آورد",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همان خدایی که بوی خوش کافور و عود و مشک را آفرید و رنگ‌های گوناگون طاووس و کبک و زاغ را در هم آمیخت."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "که مرا دست هجر تو بر سر",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سوگند می‌خورم که دست جدایی تو بر سر من خاک اندوه و آتش غم را پاشید و ریخت."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "این چنین کارها زمانه کند",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چنین کارهایی از روزگار برمی‌آید و نمی‌توان با زمانه درافتاد یا با آن سازگار شد؛ پس باید به ستم روزگار تن داد."
     },
     {
       "VOrder": 8,

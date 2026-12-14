@@ -1,0 +1,56 @@
+{
+  "Id": 153831,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۰۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۰۸",
+  "FullUrl": "/taleb/divan/robaee/sh208",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف زلف سیاه معشوق است. زلف همچون ماری بر رخ نقاب افکنده و بوی مشک آن بر زخم نگاه عاشقان پاشیده می‌شود. در پایان، شاعر اغراق می‌کند که آسمان سیاهی شب را از روی زلف یار نسخه‌برداری می‌کند تا آن را سرمهٔ چشم خورشید سازد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ابافشاند",
+      "PlainText": "زلفت که برخ مار نقاب افشاند\r\nبر زخم نظاره مشک ناب افشاند\r\nگردون برد از سواد او نسخه شام\r\nتا سرمه بچشم آفتاب افشاند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزلفت که برخ مار نقاب افشاند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر زخم نظاره مشک ناب افشاند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگردون برد از سواد او نسخهٔ شام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا سرمه بچشم آفتاب افشاند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "زلفت که برخ مار نقاب افشاند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: زلف تو که مانند ماری بر چهره‌ات نقاب افکنده است، بر زخمِ نگاهِ تماشاگران مشک خالص می‌پاشد؛ یعنی زلف سیاه و خوشبوی تو هم چهره را می‌پوشاند و هم دل عاشقانِ زخم‌خوردهٔ نگاه را مرهم می‌نهد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بر زخم نظاره مشک ناب افشاند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گردون برد از سواد او نسخهٔ شام",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آسمان از سیاهی زلف تو نسخه‌ای برای ساختن شب برمی‌دارد تا با آن سرمه در چشم خورشید بکشد؛ یعنی تاریکی شب از سیاهی زلف تو گرفته شده و شب، سرمهٔ چشم خورشید است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تا سرمه بچشم آفتاب افشاند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

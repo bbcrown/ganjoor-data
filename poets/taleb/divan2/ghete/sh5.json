@@ -1,0 +1,56 @@
+{
+  "Id": 154407,
+  "CatId": 3500,
+  "Title": "شمارهٔ  ۵",
+  "FullTitle": "طالب آملی » افزوده‌ها از نسخ دیگر » قطعات » شمارهٔ  ۵",
+  "FullUrl": "/taleb/divan2/ghete/sh5",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه درخواستی از ممدوحی بخشنده است. شاعر می‌گوید قلمش از دست رفته و بی‌قلم نمی‌تواند شعر بنویسد، پس از او یکی دو قلم خوب می‌خواهد. در پایان با بازی میان سفیدی دفتر نانوشته و روسیاهی و شرمندگی خود، خواهشش را مؤثرتر بیان می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "هشوم",
+      "PlainText": "دریا کفا قلم عدمی جلوه شد چه سان\r\nگوهر طراز خامه بخون شبه شوم\r\nگر هست یک دو منتخبم لطف کن مرا\r\nدفتر سفید مانده و من رو سیه شوم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدریا کفا، قلم عدمی جلوه شد چه‌سان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگوهر طراز خامه بخون شبه شوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر هست یک دو منتخبم، لطف کن مرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدفتر سفید مانده و من رو سیه شوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghete",
+      "CoupletsCount": 2,
+      "MetreId": 1
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دریا کفا، قلم عدمی جلوه شد چه‌سان",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای بخشنده‌ای که دستت چون دریاست، قلمم از میان رفته و ناپیدا شده است؛ پس چگونه با جوهر سیاه چون شبه گوهرنگار و نکته‌پرداز شوم؟ یعنی بی‌قلم نمی‌توانم شعر زیبا بنویسم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "گوهر طراز خامه بخون شبه شوم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گر هست یک دو منتخبم، لطف کن مرا",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر یکی دو قلم برگزیده داری، لطف کن و به من ببخش؛ وگرنه دفترم سفید و نانوشته می‌ماند و من شرمنده و روسیاه می‌شوم. سفیدی دفتر و سیاهی روی شاعر در برابر هم آمده‌اند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "دفتر سفید مانده و من رو سیه شوم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

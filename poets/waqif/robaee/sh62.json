@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh62",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: عاشق در این رباعی به معشوق یادآوری می‌کند که جوانی و روزگار کامرانی گذشته و فرصت اندک است. سپس از او می‌خواهد که ستم و جفا را کنار بگذارد و پیش از آنکه خبر مرگ عاشق را بشنود، به وصال او بشتابد. تکرار «بگذشت» گذر جوانی را به گذشتن از جهان پیوند می‌دهد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "دریاب که موسم جوانی بگذشت\r\nبشتاب که وقت کامرانی بگذشت\r\nای شوخ بیا بگذر ازین جور و جفا\r\nزان بیش که بشنوی فلانی بگذشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدریاب که موسم جوانی بگذشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبشتاب که وقت کامرانی بگذشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای شوخ بیا بگذر ازین جور و جفا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزان بیش که بشنوی فلانی بگذشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "دریاب که موسم جوانی بگذشت",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دریاب و غنیمت بشمار که فصل جوانی سپری شد؛ شتاب کن که روزگار کامیابی و خوش‌گذرانی از دست رفت."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "ای شوخ بیا بگذر ازین جور و جفا",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق شوخ و بی‌پروا، بیا و از این ستم و بی‌وفایی دست بردار، پیش از آنکه خبر بشنوی که فلانی (یعنی عاشق، خود شاعر) از دنیا رفت."
     },
     {
       "VOrder": 4,

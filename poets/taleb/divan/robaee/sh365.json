@@ -1,0 +1,56 @@
+{
+  "Id": 153988,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۶۵",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۶۵",
+  "FullUrl": "/taleb/divan/robaee/sh365",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف معشوق است و او را با عیسی، که با دم خود مرده را زنده می‌کرد، همانند می‌کند. شاعر خندهٔ شیرین او را چنان روشن می‌داند که صد صبح سپید بندهٔ آن می‌شوند. در پایان، نفَس معشوق را به گلشنی تشبیه می‌کند که در آن باده‌ای هست که چراغ خاموش را دوباره روشن می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ندهکند",
+      "PlainText": "عیسی نفس من چو شکر خنده کند\r\nصد صبح سفید پوست را بنده کند\r\nدر گلشن انفاس مسیحای منست\r\nباده که چراغ مرده را زنده کند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعیسی نفس من چو شکر خنده کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصد صبح سفید پوست را بنده کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر گلشن انفاس مسیحای منست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباده که چراغ مرده را زنده کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "عیسی نفس من چو شکر خنده کند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: معشوق من که دمش مانند دم عیسی جان‌بخش است، وقتی شیرین و دلنشین می‌خندد، صد صبح سپید را بندهٔ خود می‌کند. یعنی خندهٔ روشن او از خندهٔ سپیدهٔ صبح درخشان‌تر است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "صد صبح سفید پوست را بنده کند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "در گلشن انفاس مسیحای منست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: باده‌ای که حتی چراغ خاموش را دوباره روشن و زنده می‌کند، در گلزارِ نفَس‌های معشوقِ مسیحادَمِ من یافت می‌شود. یعنی نفَس او چنان گرم و جان‌بخش است که مرده را زنده می‌کند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "باده که چراغ مرده را زنده کند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,7 +6,7 @@
   "FullUrl": "/ghasem/anis/sh15",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این متن به موضوعات مربوط به حب دنیا و تأثیرات آن بر نفس انسان پرداخته شده است. بیان می‌شود که زمانی که محبت به دنیای مادی در دل انسان جا می‌گیرد، شانس و بخت او هم تحت تأثیر قرار می‌گیرد. همچنین، حب دینی به عنوان کانون شک و شبهه معرفی می‌شود. در ادامه، اصل حب دنیایی به خاطر تمایلات نفسانی قلمداد می‌گردد و می‌گوید که حقیقت و راستی در این موارد با درد همراه است. در نهایت، جهل به عنوان عامل اصلی در مشکلات انسانی معرفی می‌شود و به قهر خداوند به عنوان دلیل این جهل اشاره می‌شود.",
+  "PoemSummary": "هوش مصنوعی: این بخش ریشه‌های بخل را به ترتیب برمی‌شمارد: بخل از شک و شبهه برمی‌خیزد، شک از دوستی دنیا، و دوستی دنیا از هوای نفس. سرانجام همهٔ این زنجیره به نادانی سرشتی آدمی بازمی‌گردد که نتیجهٔ قهر الهی دانسته شده است. گوینده با خطاب «ای پسر» به شیوهٔ پند و تعلیم سخن می‌گوید و این درد را بیماری‌ای سخت با درمانی اندک می‌شمارد.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "چون هوی بر حب دنیی شد مزید\r\nبختت اندر نفس شوم آمد پدید\r\nشبهه و شک اصل بخلستای پسر\r\nباتو گویم اصلها را سربسر\r\nحب دینی اصل شک وشبهه دان\r\nچون بدانی با تو گویم بعد ازان\r\nاصل حب دنیی دون از هواست\r\nراستی را سخت درد کم دواست\r\nپرتو جهل جبلی باشد این\r\nجهل شخص از قهر رب العالمین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون هوی بر حب دنیی شد مزید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبختت اندر نفس شوم آمد پدید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشبهه و شک اصل بخلست،ای پسر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباتو گویم اصلها را سربسر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحب دینی اصل شک وشبهه دان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون بدانی با تو گویم بعد ازان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاصل حب دنیی دون از هواست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eراستی را سخت درد کم دواست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپرتو جهل جبلی باشد این\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجهل شخص از قهر رب العالمین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ید",
       "PlainText": "چون هوی بر حب دنیی شد مزید\r\nبختت اندر نفس شوم آمد پدید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون هوی بر حب دنیی شد مزید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبختت اندر نفس شوم آمد پدید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "پسر",
       "PlainText": "شبهه و شک اصل بخلستای پسر\r\nباتو گویم اصلها را سربسر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشبهه و شک اصل بخلست،ای پسر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباتو گویم اصلها را سربسر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ان",
       "PlainText": "حب دینی اصل شک وشبهه دان\r\nچون بدانی با تو گویم بعد ازان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحب دینی اصل شک وشبهه دان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون بدانی با تو گویم بعد ازان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "واست",
       "PlainText": "اصل حب دنیی دون از هواست\r\nراستی را سخت درد کم دواست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاصل حب دنیی دون از هواست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eراستی را سخت درد کم دواست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ین",
       "PlainText": "پرتو جهل جبلی باشد این\r\nجهل شخص از قهر رب العالمین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپرتو جهل جبلی باشد این\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجهل شخص از قهر رب العالمین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: زمانی که تمایل به دنیا بر عشق تکیه کند، در سرنوشتت درون خودت، چیزهای ناخوشایند نمایان می‌شود."
+      "CoupletSummary": "هوش مصنوعی: هنگامی که هوای نفس بر دلبستگی به دنیا افزوده شود، صفت بخل در نفسِ شوم و بدفرجام آدمی پدید می‌آید."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: شک و تردید بنیادی از بخل است؛ ای پسر، می‌خواهم تمام این مسائل را با تو در میان بگذارم."
+      "CoupletSummary": "هوش مصنوعی: ای فرزند، شبهه و شک ریشهٔ بخل است. اکنون همهٔ ریشه‌ها را یکایک برایت بازمی‌گویم."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: محبت به دین، منبع هر تردید و شبهه است. وقتی که این موضوع را درک کردی، بعداً با تو سخن می‌گویم."
+      "CoupletSummary": "هوش مصنوعی: بدان که دوستی دنیا ریشهٔ شک و شبهه است. چون این را دریافتی، باقی سخن را پس از آن به تو می‌گویم."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: محبت به دنیا در واقع از هوا و خواسته‌های نفسانی ناشی می‌شود و حقیقتاً این درد بسیار عمیق و کم‌درمان است."
+      "CoupletSummary": "هوش مصنوعی: ریشهٔ دوستی دنیای پست، هوای نفس است. به راستی که این دردی سخت است که درمانش اندک و دشوار است."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: نور جهل همیشه ناشی از کوه‌های نادانی است و این جهل شخص به دلیل خشم خداوند بر اوست."
+      "CoupletSummary": "هوش مصنوعی: این همه پرتوی از نادانی سرشتی و ذاتی آدمی است، و نادانی هر کس از قهر پروردگار جهانیان سرچشمه می‌گیرد."
     },
     {
       "VOrder": 10,

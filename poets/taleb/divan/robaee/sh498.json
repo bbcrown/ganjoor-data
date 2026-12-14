@@ -1,0 +1,56 @@
+{
+  "Id": 154121,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۹۸ - ۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۹۸ - ۳",
+  "FullUrl": "/taleb/divan/robaee/sh498",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: گوینده در این رباعی خود را آدمی دگرگون‌شونده و تابع خواهش دل معرفی می‌کند. او گاهی بت می‌پرستد و گاهی بت می‌شکند، و هم زاهد صومعه‌نشین است و هم در جمع برهمنان جای دارد. این تناقض‌ها یا نشان سرگردانی و بی‌ثباتی نفس است، یا نشان فراتر رفتن از مرز کفر و دین، به شیوهٔ رندان.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "نم",
+      "PlainText": "آنم که بکام خواهش خویشتم\r\nگه سجده بر کنشت و گه بت شکنم\r\nزهادم در صومعه زهادم\r\nتسبیحم و در سلسله برهمنم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که بکام خواهش خویشتم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگه سجده بر کنشت و گه بت شکنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزهادم در صومعهٔ زهادم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتسبیحم و در سلسلهٔ برهمنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنم که بکام خواهش خویشتم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که به میل و خواستهٔ خودم رفتار می‌کنم؛ گاهی در بتکده سجده می‌کنم و گاهی بت‌ها را می‌شکنم. یعنی پایبند یک حال و یک آیین نیستم و دلم هر بار مرا به سویی می‌برد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "گه سجده بر کنشت و گه بت شکنم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "زهادم در صومعهٔ زهادم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در صومعهٔ زاهدان، خودم زاهدم و در دست آنان مانند تسبیحم، و در عین حال در حلقه و زنجیرهٔ برهمنان هم جای دارم؛ یعنی هم با اهل زهد و عبادت همراهم و هم با بت‌پرستان، و در هر جمعی رنگ همان جمع را می‌گیرم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تسبیحم و در سلسلهٔ برهمنم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

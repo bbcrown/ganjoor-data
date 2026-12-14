@@ -6,6 +6,7 @@
   "FullUrl": "/hafez/montasab/sh97",
   "SourceName": "حمیدرضا محمدی",
   "SourceUrlSlug": "hrm",
+  "PoemSummary": "هوش مصنوعی: این رباعی دعایی است در حق مخاطب. شاعر آرزو می‌کند که تا تقدیر آسمانی پابرجاست، مخاطب همیشه کامروا باشد. سپس آرزو می‌کند جامی که از دست یار می‌نوشد، سرمایهٔ شادی جاودان او شود.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "تا حکم قضای آسمانی باشد\r\nکار تو همیشه کامرانی باشد\r\nجامی که ز دست یاد خود نوش کنی\r\nسرمایه عیش جاودانی باشد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا حکم قضای آسمانی باشد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکار تو همیشه کامرانی باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجامی که ز دست یاد خود نوش کنی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسرمایهٔ عیش جاودانی باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "تا حکم قضای آسمانی باشد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا وقتی که فرمان و تقدیر آسمانی برقرار است، کار تو همیشه با کامیابی و رسیدن به آرزو همراه باشد. این بیت دعای خیر و آرزوی دوام کامروایی برای مخاطب است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "جامی که ز دست یاد خود نوش کنی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: جام شرابی که از دست یار خود بنوشی، مایه و سرمایهٔ شادی و خوشیِ همیشگی باشد."
     },
     {
       "VOrder": 4,

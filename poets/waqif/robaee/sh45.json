@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh45",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این رباعی از دوری عاشق از کوی معشوق سخن می‌گوید که روزگار بر او تحمیل کرده است. تن عاشق دور افتاده، اما دلش همچنان اسیر و در کنار معشوق است. در پایان، بزرگ‌ترین داغ عاشق را حسرت لحظهٔ جدایی می‌داند: اینکه پیش از رفتن، روی یار را سیر ندیده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "گرچه فلکم دور فکند از کویت\r\nدل مانده همان اسیر در پهلویت\r\nآن روز که از توام جدا می کردند\r\nداغم که چرا سیر ندیدم رویت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرچه فلکم دور فکند از کویت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل مانده همان اسیر در پهلویت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن روز که از توام جدا می‌کردند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eداغم که چرا سیر ندیدم رویت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "گرچه فلکم دور فکند از کویت",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرچند روزگار و بخت مرا از کوی تو دور انداخت، دلم همچنان اسیر تو مانده و در کنار تو جا دارد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "آن روز که از توام جدا می‌کردند",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در آن روزی که مرا از تو جدا می‌کردند، حسرت و اندوهم این بود که چرا روی تو را سیر و به‌اندازهٔ کافی تماشا نکردم."
     },
     {
       "VOrder": 4,

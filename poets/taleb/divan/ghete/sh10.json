@@ -1,0 +1,56 @@
+{
+  "Id": 151874,
+  "CatId": 3493,
+  "Title": "شمارهٔ  ۱۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » قطعات » شمارهٔ  ۱۰",
+  "FullUrl": "/taleb/divan/ghete/sh10",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این قطعه هجوی کوتاه در پاسخ به کسی است که گفته بود به شعر علاقه‌ای ندارد. طالب او را حیوان و خر می‌خواند و می‌گوید شعر هم به او اعتنایی ندارد. سپس با جناس «شعر» و «شعیر» نتیجه می‌گیرد که خوراک خران جو است نه شعر، پس بی‌رغبتی چنین کسی به شعر عجیب نیست.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "رینداردهیچ",
+      "PlainText": "سری ندارم گفتی بشعر خوش گفتی\r\nکه شعر هم بتو حیوان سری ندارد هیچ\r\nشعیر درخور خرهای عالمست نه شعر\r\nچه شد بشعر سری گر خری ندارد هیچ",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسری ندارم گفتی بشعر، خوش گفتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه شعر هم بتو حیوان سری ندارد هیچ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشعیر درخور خرهای عالمست نه شعر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچه شد بشعر سری گر خری ندارد هیچ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghete",
+      "CoupletsCount": 2,
+      "MetreId": 3
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "سری ندارم گفتی بشعر، خوش گفتی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گفتی که به شعر میل و رغبتی ندارم؛ خوب گفتی، زیرا شعر هم به تو ای حیوان هیچ اعتنا و میلی ندارد. شاعر با بازی با «سر داشتن» به معنای علاقه داشتن، مخاطب را تحقیر می‌کند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "که شعر هم بتو حیوان سری ندارد هیچ",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "شعیر درخور خرهای عالمست نه شعر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آنچه درخور خران عالم است جو (شعیر) است نه شعر؛ پس چه باک اگر خری به شعر علاقه‌ای نداشته باشد. شاعر با جناس شعر و شعیر، مخاطبِ بی‌ذوق را خر می‌خواند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چه شد بشعر سری گر خری ندارد هیچ",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

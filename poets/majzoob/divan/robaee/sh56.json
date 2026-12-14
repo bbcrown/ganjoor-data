@@ -6,6 +6,7 @@
   "FullUrl": "/majzoob/divan/robaee/sh56",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق در این رباعی می‌گوید اشک خونینش راز پنهان عشق را فاش کرده است. سپس علت آن را بیان می‌کند: تنها یاد چهرهٔ یار او را به شور و دیوانگی کشانده است، چنان‌که بوی گل مایهٔ جنون می‌شود.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "چشمم که سرشک لاله گون می آرد\r\nرازیست که از پرده برون می آید\r\nیاد رخ او کردم در شور شدم\r\nاینجاست که بوی گل جنون می آرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچشمم که سرشک لاله‌گون می‌آرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرازیست که از پرده برون می‌آید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیاد رخ او کردم در شور شدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاینجاست که بوی گل جنون می‌آرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "چشمم که سرشک لاله‌گون می‌آرد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اشک سرخ و خونینی که از چشمم می‌ریزد، رازِ پنهانِ عشق من است که از پرده بیرون افتاده و آشکار شده است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "یاد رخ او کردم در شور شدم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چهرهٔ یار را به یاد آوردم و به شور و بی‌قراری افتادم. اینجاست که معلوم می‌شود بوی گل (یاد روی یار) آدمی را دیوانه می‌کند."
     },
     {
       "VOrder": 4,

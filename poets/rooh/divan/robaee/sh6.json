@@ -1,0 +1,56 @@
+{
+  "Id": 155482,
+  "CatId": 3542,
+  "Title": "شمارهٔ  ۶",
+  "FullTitle": "روح عطار » دیوانچهٔ اشعار » رباعیات » شمارهٔ  ۶",
+  "FullUrl": "/rooh/divan/robaee/sh6",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی گفت‌وگویی کوتاه میان عاشق و معشوق است. دل عاشق او را وامی‌دارد که از لب شادی‌بخش معشوق بوسه بخواهد. اما معشوق با بازی‌ای ظریف بر واژهٔ «لب» او را بازمی‌گرداند و می‌گوید برو تا جانت به لب نرسد؛ یعنی خواستهٔ عاشق به جای کامروایی، به رنج و جان‌دادن او می‌انجامد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "لب",
+      "PlainText": "با آنکه بود مایه شادی و طرب\r\nدل گفت که از لعل لبش بوسه طلب\r\nگفتم نفسی لب به لب من برسان\r\nگفتا که برو تا نرسد جانت به لب",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا آنکه بود مایه شادی و طرب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل گفت که از لعل لبش بوسه طلب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفتم نفسی لب به لب من برسان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفتا که برو تا نرسد جانت به لب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "با آنکه بود مایه شادی و طرب",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: لب لعل‌گون معشوق مایهٔ شادی و خوشی است، و از همین رو دلم به من گفت که از آن لب بوسه‌ای بخواه."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "دل گفت که از لعل لبش بوسه طلب",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گفتم نفسی لب به لب من برسان",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: به معشوق گفتم لحظه‌ای لبت را به لب من برسان؛ گفت برو، مبادا جانت به لب برسد. شاعر با واژهٔ «لب» بازی کرده است: به جای آنکه لب معشوق به لب عاشق برسد، معشوق او را از رسیدن جان به لب، یعنی به جان آمدن و مردن، می‌ترساند و می‌راند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "گفتا که برو تا نرسد جانت به لب",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

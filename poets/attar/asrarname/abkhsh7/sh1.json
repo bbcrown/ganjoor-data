@@ -6,7 +6,7 @@
   "FullUrl": "/attar/asrarname/abkhsh7/sh1",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: این متن به بررسی مفهوم حقیقت و پیش‌اندیشی می‌پردازد. در آن تاکید شده که برای درک حقیقت، انسان باید از خودگذشتگی کند و با درون خود ارتباط برقرار نماید. وقتی که انسان از قید و بندهای مادی جدا شود، می‌تواند به درک عمیق‌تری از عالم وجود برسد و زیبایی‌های واقعی را مشاهده کند. همچنین اشاره می‌شود که در این یگانگی با حقیقت، انسان نباید به نعمت‌های ظاهری فریب بخورد، چرا که آنها بدون حق و نور واقعی معنایی ندارند.",
+  "PoemSummary": "هوش مصنوعی: این آغاز مقالهٔ هفتم اسرارنامه است. عطار حقیقت را گذشتن از خود تعریف می‌کند و می‌گوید اگر جان از قالب تن رها شود، دو جهان دیگر پرده نیست و جان از ماه و خورشید روشن‌تر می‌شود. در پایان هشدار می‌دهد که سالک نباید به حور و بهشت دل ببندد، زیرا بهشت بی حضور حق نوری ندارد.",
   "Metre": {
     "Id": 12,
     "Rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)"
@@ -21,7 +21,8 @@
       "PlainText": "حقیقت چیست پیش اندیش بودن\r\nز خود بگذشتن و با خویش بودن\r\nاگر جانت برون آید ز صورت\r\nببینی هرچ می دانی ضرورت\r\nحجاب تو نیاید هر دو عالم\r\nببینی هر دو عالم را به یک دم\r\nاز این صورت اگر بیرون شوی تو\r\nمه و خورشید محجوبون شوی تو\r\nچو جانت را مقام نور دادند\r\nسر چشم تو سوی حور دادند\r\nمشو مغرور حور و خلد هرگز\r\nکه بی حق نور ندهد خلد هرگز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحقیقت چیست پیش‌اندیش بودن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز خود بگذشتن و با خویش بودن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر جانت برون آید ز صورت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eببینی هرچ می‌دانی ضرورت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحجاب تو نیاید هر دو عالم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eببینی هر دو عالم را به یک دم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز این صورت اگر بیرون شوی تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمه و خورشید محجوبون شوی تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو جانت را مقام نور دادند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسر چشم تو سوی حور دادند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمشو مغرور حور و خلد هرگز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه بی حق نور ندهد خلد هرگز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "یشبودن",
       "PlainText": "حقیقت چیست پیش اندیش بودن\r\nز خود بگذشتن و با خویش بودن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحقیقت چیست پیش‌اندیش بودن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز خود بگذشتن و با خویش بودن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ورت",
       "PlainText": "اگر جانت برون آید ز صورت\r\nببینی هرچ می دانی ضرورت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر جانت برون آید ز صورت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eببینی هرچ می‌دانی ضرورت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "م",
       "PlainText": "حجاب تو نیاید هر دو عالم\r\nببینی هر دو عالم را به یک دم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحجاب تو نیاید هر دو عالم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eببینی هر دو عالم را به یک دم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ونشویتو",
       "PlainText": "از این صورت اگر بیرون شوی تو\r\nمه و خورشید محجوبون شوی تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز این صورت اگر بیرون شوی تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمه و خورشید محجوبون شوی تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "وردادند",
       "PlainText": "چو جانت را مقام نور دادند\r\nسر چشم تو سوی حور دادند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو جانت را مقام نور دادند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسر چشم تو سوی حور دادند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -81,7 +92,9 @@
       "RhymeLetters": "خلدهرگز",
       "PlainText": "مشو مغرور حور و خلد هرگز\r\nکه بی حق نور ندهد خلد هرگز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمشو مغرور حور و خلد هرگز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه بی حق نور ندهد خلد هرگز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -92,7 +105,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: حقیقت در این است که انسان باید از خود عبور کند و به افکار و آگاهیش توجه کند. باید بدانیم که برای رسیدن به درک عمیق‌تر، باید فراتر از خود و نظراتمان برویم و به دنیای درونی خود نظر کنیم."
+      "CoupletSummary": "هوش مصنوعی: حقیقت یعنی به عاقبت و آینده اندیشیدن، از خودپرستی و خواهش‌های نفس گذشتن و در عین حال با خود حقیقی و آگاه همراه بودن."
     },
     {
       "VOrder": 2,
@@ -109,7 +122,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: اگر جانت از جسمت جدا شود، هر آنچه که نیاز داری و می‌دانی را خواهی دید."
+      "CoupletSummary": "هوش مصنوعی: اگر جانت از قالب و ظاهر جسم آزاد شود، آنچه را اکنون فقط می‌دانی، به ضرورت و آشکارا خواهی دید."
     },
     {
       "VOrder": 4,
@@ -126,7 +139,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اگر پرده حجاب تو کنار برود، می‌توانی هر دو جهان را در یک لحظه ببینی."
+      "CoupletSummary": "هوش مصنوعی: در آن حال، دنیا و آخرت دیگر پرده و مانع تو نمی‌شوند و هر دو جهان را در یک لحظه می‌بینی."
     },
     {
       "VOrder": 6,
@@ -143,7 +156,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اگر از این شکل و ظاهرت خارج شوی، مانند مه و خورشید پوشیده خواهی شد."
+      "CoupletSummary": "هوش مصنوعی: اگر از این قالب جسمانی بیرون بروی، چنان نورانی می‌شوی که ماه و خورشید در برابر تو پوشیده و بی‌فروغ می‌شوند."
     },
     {
       "VOrder": 8,
@@ -160,7 +173,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: وقتی که جان تو را جایگاه نور بخشیدند، نگاه تو هم به سوی زیبایی‌ها و دلبران معطوف شد."
+      "CoupletSummary": "هوش مصنوعی: هنگامی که جانت به مقام نور برسد، چشمت را به سوی حوریان بهشت متوجه می‌کنند و آنان را به تو نشان می‌دهند."
     },
     {
       "VOrder": 10,
@@ -177,7 +190,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: به خودت نباید مغرور بشوی به خاطر زیبایی‌های بهشت و حوری‌ها، زیرا بهشت بدون حق و تلاش نخواهد بود و نور و خوشبختی واقعی از آن به دست نمی‌آید."
+      "CoupletSummary": "هوش مصنوعی: هرگز فریفتهٔ حور و بهشت نشو، زیرا بهشت بدون حق هیچ نور و روشنایی ندارد و مقصود اصلی خود خداست."
     },
     {
       "VOrder": 12,

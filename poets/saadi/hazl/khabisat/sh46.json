@@ -6,6 +6,7 @@
   "FullUrl": "/saadi/hazl/khabisat/sh46",
   "SourceName": "سایر",
   "SourceUrlSlug": "sayer",
+  "PoemSummary": "هوش مصنوعی: این شعر از خبیثات سعدی و هزلی کوتاه است دربارهٔ نوجوان زیبایی که روزگاری دل‌ها را می‌برد و از عاشقان می‌گریخت. اکنون که ریش درآورده، بازگشته و ناز می‌کند و هدیه می‌خواهد، اما شاعر به او بی‌اعتناست و او را مسخره می‌کند. در پایان سعدی می‌گوید که او خط سبز و نرم نوخط را دوست دارد، نه موی زبر و درشت را.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "می رفت و هزار دیده با او\r\nهمچون شکری لبی و پوزی\r\n باز آمد و عارضش دمیده\r\n مانند شبی به روی روزی\r\n چندان که نشاط کرد و بازی\r\n در من اثری ندید و سوزی\r\n گفتا شکرم بیار و بادام\r\n گفتم نخرم سرت به گوزی\r\n تو پار گریختی چو آهو\r\n و امسال بیامدی چو یوزی\r\n سعدی خط سبز دوست دارد\r\n نه هر الف جوالدوزی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌رفت و هزار دیده با او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمچون شکری لبی و پوزی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E‌باز آمد و عارضش دمیده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E‌مانند شبی به روی روزی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E‌چندان که نشاط کرد و بازی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E‌در من اثری ندید و سوزی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E‌گفتا شکرم بیار و بادام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E‌گفتم نخرم سرت به گوزی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E‌تو پار گریختی چو آهو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E‌و امسال بیامدی چو یوزی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E‌سعدی خط سبز دوست دارد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E‌نه هر الف جوالدوزی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "می‌رفت و هزار دیده با او",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن نوجوان زیبا که لب و دهانی شیرین چون شکر داشت، می‌رفت و هزار چشم شیفته به دنبالش بود."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "‌باز آمد و عارضش دمیده",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: پس از مدتی بازگشت، در حالی که بر گونه‌اش موی ریش روییده بود؛ گویی شبی سیاه روی روزی روشن را پوشانده بود."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "‌چندان که نشاط کرد و بازی",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرچه شادی و ناز و بازیگوشی کرد، در من هیچ اثری و هیچ سوز عشقی ندید."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "‌گفتا شکرم بیار و بادام",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گفت برایم شکر و بادام (هدیه) بیاور؛ گفتم سرت را حتی به یک گردو هم نمی‌خرم. «گوز» در اینجا به معنای گردو است و تمسخرآمیز به کار رفته."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "‌تو پار گریختی چو آهو",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو پارسال مانند آهو از من می‌گریختی و امسال مثل یوزپلنگ به سراغم آمده‌ای؛ یعنی آن وقت که زیبا بودی رم می‌کردی و اکنون که ریش درآورده‌ای خودت دنبال عاشق می‌گردی. یوز به خال‌خال بودن چهرهٔ پرموی او نیز اشاره دارد."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "‌سعدی خط سبز دوست دارد",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سعدی سبزهٔ نورسته و نرم کنار گونه را دوست دارد، نه هر موی زبر و سیخ‌مانندی را که چون جوالدوز است."
     },
     {
       "VOrder": 12,

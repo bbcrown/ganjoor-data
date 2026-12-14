@@ -6,7 +6,7 @@
   "FullUrl": "/rahi/tarane/sh16",
   "SourceName": "تبیان",
   "SourceUrlSlug": "tebyan",
-  "PoemSummary": "هوش مصنوعی: در این شعر، شاعر به محبوب خود شکایت می‌کند که چرا به او جفا کرده و دامن خود را از او کشیده است. او از رنج و درد ناشی از بی‌وفایی معشوق سخن می‌گوید و می‌گوید که حتی با وجود عشق عمیقش، هیچ نشانه‌ای از محبت و توجه از سوی محبوبش دریافت نکرده است. شاعر در نهایت به ندامت و افسوس می‌رسد و از اینکه به محبوبش وفا کرده، اما او به عهدش پشت کرده، ابراز پشیمانی می‌کند. در این شعر، احساسات عمیق عاشقانه و درد ناشی از خیانت و جدایی به وضوح بیان شده است.",
+  "PoemSummary": "هوش مصنوعی: این ترانه گلایهٔ عاشقی است از معشوقی که پس از ربودن دلش ناگهان از او گریخته است. عاشق وفاداری و گذشت خود را با جفا و بی‌اعتنایی معشوق مقایسه می‌کند و می‌پرسد از او چه بدی دیده است. در پایان از وفاداری و گرفتار شدنش پشیمان است، اما تأکید می‌کند که خودش همان عاشق پیشین مانده و این معشوق است که پیمان شکسته و آن نبوده که می‌نمود.",
   "Sections": [
     {
       "Index": 0,
@@ -26,7 +26,8 @@
       "RhymeLetters": "یدی",
       "PlainText": "ز ما ای گل چه دیدی\r\nکه دامن در کشیدی\r\nجفا کردی بخشیدم\r\nوفا کردم رنجیدی\r\nعتاب تو بشنیدم\r\nفغان من نشنیدی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز ما ای گل چه دیدی؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه دامن در کشیدی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجفا کردی، بخشیدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوفا کردم، رنجیدی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعتاب تو، بشنیدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفغان من، نشنیدی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 2,
@@ -36,7 +37,8 @@
       "RhymeLetters": "",
       "PlainText": "ندیدم جز خواری\r\nولی در عشقت از جهان بریدم\r\nچه دیدی جز یاری\r\nکه چون بخت از من ناگهان رمیدی\r\nاگر با تو وفا کردم\r\nخطا کردم خطا کردم\r\nچو دیدم خویت را\r\nچرا در کویت آشیان گرفتم\r\nچو دیدی مهرم را\r\nچرا آخر از آشیان پریدی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eندیدم جز خواری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eولی در عشقت از جهان بریدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه دیدی جز یاری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه چون بخت از من ناگهان رمیدی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر با تو، وفا کردم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخطا کردم خطا کردم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو دیدم خویت را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچرا در کویت آشیان گرفتم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو دیدی مهرم را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچرا آخر از آشیان پریدی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -46,7 +48,8 @@
       "RhymeLetters": "ودی",
       "PlainText": "چو دل از من ربودی\r\nنه آن یاری که بودی\r\nچو مهر من افزون شد\r\nبه جور خود افزودی\r\nنه از دردم پرسیدی\r\nنه بر آهم بخشودی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو دل از من ربودی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه آن یاری که بودی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو مهر من افزون شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه جور خود افزودی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنه از دردم پرسیدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه بر آهم بخشودی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -56,7 +59,8 @@
       "RhymeLetters": "",
       "PlainText": "گمان بردم اول\r\nکه گر جان خواهم نشکنی دلم را\r\nندانستم ای گل\r\nکه عهد مرا بشکنی به زودی\r\nاگر صید تو شد جانم\r\nپشیمانم پشیمانم\r\nز مهرم دل کندی\r\nولی آن که می گفتمت همانم\r\nبه عهدت دل بستم\r\nولی آن که می گفتیم نبودی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگمان بردم اول\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه گر جان خواهم، نشکنی دلم را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eندانستم ای گل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه عهد مرا بشکنی به زودی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر صید تو شد جانم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپشیمانم، پشیمانم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز مهرم دل کندی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eولی آن که می گفتمت همانم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه عهدت دل بستم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eولی آن که می گفتیم نبودی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -66,7 +70,8 @@
       "RhymeLetters": "",
       "PlainText": "نگارا\r\nدلدارا\r\nنگارا\r\nدلدارا",
       "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eنگارا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn2\u0022\u003E\u003Cp\u003Eدلدارا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn3\u0022\u003E\u003Cp\u003Eنگارا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn4\u0022\u003E\u003Cp\u003Eدلدارا\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -77,7 +82,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 1,
-      "CoupletSummary": "هوش مصنوعی: ای گل، تو از ما چه چیز دیده‌ای که از کنار ما رفته‌ای و دامن خود را بالا کشیده‌ای؟"
+      "CoupletSummary": "هوش مصنوعی: ای محبوب گل‌مانند، از من چه بدی دیدی که از من کناره گرفتی و دامنت را از دست من بیرون کشیدی؟"
     },
     {
       "VOrder": 2,
@@ -94,7 +99,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 1,
-      "CoupletSummary": "هوش مصنوعی: تو به من آسیب زدی، اما من بخشیدمت. من به تو وفا کردم، اما تو از من آزرده شدی."
+      "CoupletSummary": "هوش مصنوعی: تو به من ستم کردی و من تو را بخشیدم؛ من به تو وفا کردم و تو از من رنجیدی."
     },
     {
       "VOrder": 4,
@@ -111,7 +116,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 1,
-      "CoupletSummary": "هوش مصنوعی: تنبیه و سرزنش تو را شنیدم، اما صدا و ناله من را نشنیدی."
+      "CoupletSummary": "هوش مصنوعی: من سرزنش و خشم تو را شنیدم و تحمل کردم، اما تو ناله و فریاد مرا نشنیدی."
     },
     {
       "VOrder": 6,
@@ -128,7 +133,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: ای دلبر، تو روشنی بخش دل و جان منی."
+      "CoupletSummary": "هوش مصنوعی: ای محبوب زیبا (خطاب به معشوق)."
     },
     {
       "VOrder": 8,
@@ -137,7 +142,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: جز ذلت و خواری چیزی از عشق تو ندیدم، اما به خاطر عشق تو از دنیا چشم پوشیدم."
+      "CoupletSummary": "هوش مصنوعی: از تو جز خواری و بی‌اعتنایی ندیدم، با این همه به خاطر عشق تو از همهٔ جهان دل بریدم."
     },
     {
       "VOrder": 9,
@@ -154,7 +159,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: چه دیدی جز یاری که ناگهان مثل بخت از من دور شد؟"
+      "CoupletSummary": "هوش مصنوعی: تو از من جز یاری و محبت چه دیدی که مانند بخت و اقبالم ناگهان از من گریختی؟"
     },
     {
       "VOrder": 11,
@@ -171,7 +176,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: اگر در حق تو نیکی کردم، ممکن است که اشتباه کرده باشم."
+      "CoupletSummary": "هوش مصنوعی: اگر به تو وفادار ماندم، اشتباه کردم؛ وفاداری به تو خطا بود."
     },
     {
       "VOrder": 13,
@@ -188,7 +193,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: وقتی که زیبایی تو را دیدم، چرا در محله‌ات جاگیر شدم؟"
+      "CoupletSummary": "هوش مصنوعی: وقتی اخلاق و رفتار تو را دیده بودم، چرا باز در کوی تو آشیانه و مسکن گزیدم؟"
     },
     {
       "VOrder": 15,
@@ -205,7 +210,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: وقتی دیدی که به من علاقه‌مند هستم، چرا در نهایت از خانه و زندگی‌ام دور شدی؟"
+      "CoupletSummary": "هوش مصنوعی: تو که محبت مرا دیدی، چرا سرانجام از آشیانهٔ مشترکمان پر کشیدی و رفتی؟"
     },
     {
       "VOrder": 17,
@@ -222,7 +227,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: دلبر عزیز، تو برای من مانند نوری هستی که در تاریکی می‌تابد و زندگی‌ام را روشن می‌کند."
+      "CoupletSummary": "هوش مصنوعی: ای دلدار (خطاب به معشوق)."
     },
     {
       "VOrder": 19,
@@ -231,7 +236,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: وقتی که قلب من را از من گرفتی، دیگر آن دوست و همراهی که قبلاً بودی، نیستی."
+      "CoupletSummary": "هوش مصنوعی: همین که دلم را به دست آوردی، دیگر آن یار مهربان سابق نبودی."
     },
     {
       "VOrder": 20,
@@ -248,7 +253,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: وقتی که عشق و محبت من بیشتر شد، تو به سختی و بی‌رحمی خود اضافه کردی."
+      "CoupletSummary": "هوش مصنوعی: هرچه محبت من بیشتر شد، تو بر ستم و بی‌مهری‌ات افزودی."
     },
     {
       "VOrder": 22,
@@ -265,7 +270,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: نه از حال بد من خبری گیر، نه دردی را که دارم تسکین دادی."
+      "CoupletSummary": "هوش مصنوعی: نه حال دردم را پرسیدی و نه بر آه و ناله‌ام رحم کردی."
     },
     {
       "VOrder": 24,
@@ -282,7 +287,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: ای محبوب، تو زیبایی و ناز و لطافتی که دل را می‌رباید."
+      "CoupletSummary": "هوش مصنوعی: ای محبوب زیبا (خطاب به معشوق)."
     },
     {
       "VOrder": 26,
@@ -291,7 +296,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: در ابتدا فکر می‌کردم که اگر جانم را بخواهم، دل مرا نخواهی شکست."
+      "CoupletSummary": "هوش مصنوعی: در آغاز گمان می‌کردم که اگر حتی جانم را هم بخواهی، دلم را نمی‌شکنی."
     },
     {
       "VOrder": 27,
@@ -308,7 +313,7 @@
       "CoupletIndex": 15,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: نمی‌دانستم ای گل، که به زودی عهد و وفای مرا خواهی شکست."
+      "CoupletSummary": "هوش مصنوعی: ای گل، نمی‌دانستم که به این زودی پیمان مرا می‌شکنی."
     },
     {
       "VOrder": 29,
@@ -325,7 +330,7 @@
       "CoupletIndex": 16,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اگر تو به قلب من نفوذ کنی و مرا به خود جذب کنی، احساس پشیمانی و ندامت می‌کنم."
+      "CoupletSummary": "هوش مصنوعی: از اینکه جانم شکار و گرفتار تو شد، سخت پشیمانم."
     },
     {
       "VOrder": 31,
@@ -342,7 +347,7 @@
       "CoupletIndex": 17,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: دل را از محبت من جدا کردی، اما من همانی هستم که همیشه به تو می‌گفتم."
+      "CoupletSummary": "هوش مصنوعی: تو از محبت من دل کندی، اما من همان کسی هستم که به تو وعده داده بودم و تغییری نکرده‌ام."
     },
     {
       "VOrder": 33,
@@ -359,7 +364,7 @@
       "CoupletIndex": 18,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: دل به قول و پیمان تو سپردم، اما تو را که وعده داده بودیم، در کنار خود نیافتم."
+      "CoupletSummary": "هوش مصنوعی: من به پیمان تو دل بستم، اما تو آن کسی که از او سخن می‌گفتیم و می‌پنداشتیم نبودی."
     },
     {
       "VOrder": 35,
@@ -376,7 +381,7 @@
       "CoupletIndex": 19,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: دلدارم، تو آن نور و روشنی هستی که زندگی‌ام را پر می‌کند و به من آرامش می‌بخشد. عشق و محبت تو چون نوری در تاریکی‌ام می‌درخشد و حس می‌کنم که بدون تو نمی‌توانم زندگی کنم."
+      "CoupletSummary": "هوش مصنوعی: ای دلدار (خطاب به معشوق)."
     }
   ]
 }

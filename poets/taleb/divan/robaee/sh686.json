@@ -1,0 +1,56 @@
+{
+  "Id": 154309,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۸۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۸۶",
+  "FullUrl": "/taleb/divan/robaee/sh686",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی خود را در سوز عشق از پروانه برتر می‌داند، تا آنجا که پروانه در برابرش از سوختن سخن نمی‌گوید. در پایان خود را به کرم شب‌تاب مانند می‌کند که نورش از خود اوست. پس او هم شمع است و هم پروانه، یعنی هم آتش عشق در خود اوست و هم سوزندهٔ آن آتش خود اوست.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "مپروانه",
+      "PlainText": "پیشم نزند ز سوز دم پروانه\r\nمثلم بجهان کم است کم پروانه\r\nچون کرم شب افروز بکاشانه خویش\r\nعمریست که هم شمعم و هم پروانه",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیشم نزند ز سوز دم پروانه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمثلم بجهان کم است کم پروانه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون کرم شب‌افروز بکاشانهٔ خویش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعمریست که هم شمعم و هم پروانه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "پیشم نزند ز سوز دم پروانه",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: پروانه در برابر من از سوختن و سوز عشق دم نمی‌زند، چون سوز من از او بیشتر است. پروانه‌ای مانند من در جهان کم یافت می‌شود."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "مثلم بجهان کم است کم پروانه",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چون کرم شب‌افروز بکاشانهٔ خویش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مانند کرم شب‌تاب که در خانهٔ خود هم روشنی می‌دهد و هم موجودی پرنده است، من نیز سال‌هاست که هم شمعم و هم پروانه. یعنی هم سوزانندهٔ خود و هم سوزنده‌ام و آتش عشقم از درون خودم است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "عمریست که هم شمعم و هم پروانه",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

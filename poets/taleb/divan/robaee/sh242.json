@@ -1,0 +1,56 @@
+{
+  "Id": 153865,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۴۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۴۲",
+  "FullUrl": "/taleb/divan/robaee/sh242",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر از ظهور زیبایی معشوق می‌گوید که برق عشق را بر جانش زد و کفر و ایمانش را یکسره سوزاند. سپس با حسرت اعتراف می‌کند که خود، دیگران را به بلای عشق می‌کشاند و اکنون در همان راه گرفتار شده است. نکتهٔ پایانی این رباعی آن است که کسی که دیگران را به رنج عشق می‌انداخت، خود اسیر همان رنج شد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انمزد",
+      "PlainText": "حسن آمد و برق عشق برجانم زد\r\nآتش بنهاد کفر و ایمانم زد\r\nبیغم را بلا کشان می کردم\r\nفریاد که آخر ره ایشانم زد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحسن آمد و برق عشق برجانم زد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآتش بنهاد کفر و ایمانم زد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبیغم را بلا کشان می کردم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفریاد که آخر ره ایشانم زد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "حسن آمد و برق عشق برجانم زد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: زیبایی معشوق پدیدار شد و آذرخش عشق را بر جانم فرود آورد. این آتش هم کفر و هم ایمانم را سوزاند، یعنی همهٔ باورها و حال پیشینم را از میان برد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "آتش بنهاد کفر و ایمانم زد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بیغم را بلا کشان می کردم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من پیش‌تر آدم‌های بی‌غم را به رنج‌کشیدن و بلاکشی می‌کشاندم. دریغا که سرانجام خودم در همان راهی که ایشان را در آن انداخته بودم گرفتار شدم و راهم زده شد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "فریاد که آخر ره ایشانم زد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

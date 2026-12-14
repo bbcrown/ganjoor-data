@@ -1,0 +1,56 @@
+{
+  "Id": 153845,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۲۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۲۲",
+  "FullUrl": "/taleb/divan/robaee/sh222",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: گوینده در این رباعی خود را کسی می‌داند که با غم انس گرفته و از شادی بیگانه است. به گفتهٔ او، بی‌غم حتی آب حیات هم به کامش گوارا نیست. در پایان می‌گوید که اگر شبی غم بر بالینش نباشد، خوابش نمی‌برد؛ پس غم برای او مایهٔ آرامش شده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اننشود",
+      "PlainText": "آنم که لبم بعیش خندان نشود\r\nبی غم بکلویم آب حیوان نشود\r\nیکشب اگرم غم نبود بربالین\r\nمژگان تن آشنا بمژگان نشود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که لبم بعیش خندان نشود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی‌غم بکلویم آب‌حیوان نشود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکشب اگرم غم نبود بربالین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمژگان تن، آشنا بمژگان نشود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنم که لبم بعیش خندان نشود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که لبم با شادی و خوشی به خنده باز نمی‌شود؛ اگر غم همراهم نباشد، حتی آب حیات هم از گلویم پایین نمی‌رود و به کامم گوارا نیست."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بی‌غم بکلویم آب‌حیوان نشود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "یکشب اگرم غم نبود بربالین",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر شبی غم بر بالینم نباشد، مژه‌هایم به هم نمی‌رسند و خوابم نمی‌برد؛ یعنی چنان با غم خو گرفته‌ام که بی آن آرام و خواب ندارم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "مژگان تن، آشنا بمژگان نشود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

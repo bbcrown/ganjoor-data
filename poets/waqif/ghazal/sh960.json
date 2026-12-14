@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghazal/sh960",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: عاشق با تکرار پرسش «چه شود» از معشوقِ بی‌وفا خواهش‌هایی ساده دارد: یار و غمگسارش باشد، شب تارش را روشن کند، خمارش را با شراب درمان کند، اندکی مهر بورزد و شبی به‌رغم رقیب تا سحر کنارش بماند. خواهش او حتی تا پس از مرگ می‌رسد که معشوق چراغ مزارش باشد. در پایان می‌گوید اگر معشوق نالهٔ زارش را بشنود از حال او آگاه خواهد شد و با تخلص «واقف» بازی می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "چه شود گر تو یار من باشی\r\nیار من غمگسار من باشی\r\nچه شود گر ز روی دل سوزی\r\nشمع شب های تار من باشی\r\nچه شود گر به یک دو پیمانه\r\nچاره ساز خمار من باشی\r\nچه شود گر تو ای وفا دشمن\r\nقدری دوستدار من باشی\r\nچه شود گر شنبی به رغم رقیب\r\nتا سحر در کنار من باشی\r\nچه شود گر پس از فنا گشتن\r\nتو چراغ مزار من باشی\r\nناله زار من اگر شنوی\r\nواقف از حال زار من باشی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه شود گر تو یار من باشی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیار من غمگسار من باشی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه شود گر ز روی دل سوزی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشمع شب‌های تار من باشی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه شود گر به یک دو پیمانه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچاره‌ساز خمار من باشی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه شود گر تو ای وفا دشمن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقدری دوستدار من باشی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه شود گر شنبی به‌رغم رقیب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا سحر در کنار من باشی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه شود گر پس از فنا گشتن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو چراغ مزار من باشی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنالهٔ زار من اگر شنوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eواقف از حال زار من باشی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "چه شود گر تو یار من باشی",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عاشق از معشوق می‌پرسد چه می‌شود اگر یار من باشی؛ یاری که غم مرا بخورد و تسلی‌ام دهد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "چه شود گر ز روی دل سوزی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چه می‌شود اگر از سر دلسوزی و مهربانی، مانند شمعی شب‌های تاریک مرا روشن کنی."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "چه شود گر به یک دو پیمانه",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چه می‌شود اگر با یکی دو پیمانه شراب، درمان خماری و سردرد پس از مستی من باشی."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "چه شود گر تو ای وفا دشمن",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که با وفا دشمنی و بی‌وفایی، چه می‌شود اگر اندکی دوستدار من باشی."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "چه شود گر شنبی به‌رغم رقیب",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چه می‌شود اگر شبی برخلاف میل رقیب، تا سحر در آغوش من بمانی."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "چه شود گر پس از فنا گشتن",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چه می‌شود اگر پس از مرگم، تو چراغ روشن‌کنندهٔ مزار من باشی و به سراغ گورم بیایی."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "نالهٔ زار من اگر شنوی",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر نالهٔ زار مرا بشنوی، از حال پریشان من آگاه می‌شوی. «واقف» هم تخلص شاعر است و هم به معنای آگاه، یعنی اگر بشنوی گویی خود واقف (آگاه و هم‌حال من) می‌شوی."
     },
     {
       "VOrder": 14,

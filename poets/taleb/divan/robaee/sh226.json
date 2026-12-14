@@ -1,0 +1,56 @@
+{
+  "Id": 153849,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۲۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۲۶",
+  "FullUrl": "/taleb/divan/robaee/sh226",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی دو برتری را مقایسه می‌کند: جنون عاشقانه بهتر از هوشیاری حسابگرانه است و بی‌خردی بهتر از خودپسندی. در بیت دوم، ناامیدی را باغی بی‌بهره از هر شادی می‌داند و نتیجه می‌گیرد که سوختن در آتش آرزو، مانند اسپند، بر یأس برتری دارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ندیبهبود",
+      "PlainText": "آشوب جنون ز هوشمندی به بود\r\nوآن بیخردی ز خود پسندی به بود\r\nدرگلشن یأس شبنم ذوقی نیست\r\nبر آتش آرزو سپندی به بود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآشوب جنون ز هوشمندی به بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوآن بیخردی ز خود پسندی به‌بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرگلشن یأس شبنم ذوقی نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر آتش آرزو سپندی به‌بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آشوب جنون ز هوشمندی به بود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آشفتگی و شور دیوانگیِ عاشقانه از عاقلی و حسابگری بهتر است، و آن بی‌عقلی (بی‌خبری از خود) از خودپسندی و غرور بهتر است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وآن بیخردی ز خود پسندی به‌بود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "درگلشن یأس شبنم ذوقی نیست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در باغِ ناامیدی حتی قطره‌ای شبنمِ شادی و لذت نیست. پس سوختن مانند اسپند بر آتشِ آرزو بهتر است، یعنی امید داشتن و در آرزو سوختن از ناامیدی بهتر است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بر آتش آرزو سپندی به‌بود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

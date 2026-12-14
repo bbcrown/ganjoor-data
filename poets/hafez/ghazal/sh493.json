@@ -7,7 +7,7 @@
   "RhymeLetters": "ایی",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر غم و اندوه تنهایی را به تصویر کشیده و به معشوق دعوت می‌کند تا بازگردد. شاعر به زندگی گذرا و زودگذر گل‌ها اشاره کرده و از معشوق می‌خواهد تا در زمان قدرت و توانایی خود به نیازمندان کمک کند. او احساساتی چون شوق و دوری را بیان می‌کند و به یاد معشوق در تنهایی خود اشاره دارد. شاعر بر تسلیم در برابر سرنوشت تأکید کرده و از خودبینی و خودرایی پرهیز می‌کند. در نهایت، او با امید به وصال معشوق، شادمانی را جشن می‌گیرد.",
+  "PoemSummary": "این غزل از غزل‌های بسیار زیبای حافظه؛ غزلی که در ظاهر با شکایت از دوری و تنهایی معشوق شروع می‌شه، اما کم‌کم از اشتیاق و بی‌قراری عاشق عبور می‌کنه و به یکی از عمیق‌ترین مفاهیم عرفانی حافظ می‌رسه: رها کردن خودبینی و تسلیم شدن در برابر اراده معشوق.در این غزل، حافظ چند چهره از عشق رو کنار هم قرار می‌ده: دلتنگی، ناپایداری فرصت، جست‌وجوی حقیقت، تسلیم و در نهایت امید به وصال.",
   "Metre": {
     "Id": 11,
     "Rhythm": "مفعول مفاعیلن مفعول مفاعیلن (هزج مثمن اخرب)"
@@ -19,192 +19,433 @@
       "SectionType": "WholePoem",
       "VerseType": "First",
       "RhymeLetters": "ایی",
-      "PlainText": "ای پادشه خوبان داد از غم تنهایی\r\nدل بی  تو به جان آمد وقت است که بازآیی\r\nدایم گل این بستان شاداب نمی ماند\r\nدریاب ضعیفان را در وقت توانایی\r\nدیشب گله زلفش با باد همی کردم\r\nگفتا غلطی بگذر زین فکرت سودایی\r\nصد باد صبا این جا با سلسله می رقصند\r\nاین است حریف ای دل تا باد نپیمایی\r\nمشتاقی و مهجوری دور از تو چنانم کرد\r\nکز دست بخواهد شد پایاب شکیبایی\r\nیا رب به  که شاید گفت این نکته که در عالم\r\nرخساره به کس ننمود آن شاهد هرجایی\r\nساقی چمن گل را بی  روی تو رنگی نیست\r\nشمشاد خرامان کن تا باغ بیارایی\r\nای درد توام درمان در بستر ناکامی\r\nوی یاد توام مونس در گوشه تنهایی\r\nدر دایره قسمت ما نقطه تسلیمیم\r\nلطف آن چه تو اندیشی حکم آن چه تو فرمایی\r\nفکر خود و رای خود در عالم رندی نیست\r\nکفر است در این مذهب خودبینی و خودرایی\r\nزین دایره مینا خونین جگرم می ده\r\nتا حل کنم این مشکل در ساغر مینایی\r\nحافظ شب هجران شد بوی خوش وصل آمد\r\nشادیت مبارک باد ای عاشق شیدایی",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاِی پادِشَهِ خوبان! داد از غَمِ تَنْهایی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدِل، بی‌‌تو، به جان آمَد؛ وَقْت است کِه بازآیی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدائم، گُلِ این بُسْتان، شاداب نمی‌مانَد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدَریاب ضَعیفان را دَر وَقْتِ تَوانایی!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدیشَب، گِلِهٔ زُلْفَش با باد، هَمی کَرْدَم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگُفْتا: «غَلَطی! بُگْذَر زین فِکْرَتِ سودایی!»\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصَد بادِ صَبا، این‌جا، با سِلْسِلِه می‌رَقْصَنْد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین است حَریف ای دِل! تا باد نَپِیمایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمُشْتاقی و مَهْجوری، دور از تو چُنانم کَرْد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکَز دَسْت بِخواهَد شُد پایابِ شَکیبایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا رَب! بِه‌ کِه شایَد گُفْت این نُکْتِه که در عالَم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرُخْساره به کَس نَنْمود آن شاهِدِ هَرجایی؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eساقی! چَمَنِ گُل را بی‌‌رویِ تو، رَنْگی نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشِمْشاد، خُرامان کُن! تا باغ بیارایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn8\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاِی دَرْدِ تواَم دَرْمان در بَسْتَرِ ناکامی!\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوِی یادِ تواَم مونِس در گوشِهٔ تَنهایی!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn9\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدَر دایِرِهٔ قِسْمَت، ما، نُقْطِهٔ تَسْلیمیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلُطْف، آن‌چه تو اَنْدیشی؛ حُکْم، آن‌چه تو فَرمایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn10\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفِکْرِ خود و رایِ خود در عالَم رِنْدی نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکُفْر است در این مَذْهَب، خودبینی و خودرایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn11\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزین دایِرِهٔ مینا، خونین‌جِگَرَم، مِی دِه!\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا حَل کنم این مُشْکِل دَر ساغَرِ مینایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn12\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«حافِظ»! شَبِ هِجْران شُد، بویِ خوشِ وَصْل آمَد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشادیْت، مُبارَک باد! اِی عاشِقِ شِیدایی!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PlainText": "ای پادشه خوبان داد از غم تنهایی\r\nدل بی تو به جان آمد وقت است که بازآیی\r\nدایم گل این بستان شاداب نمی ماند\r\nدریاب ضعیفان را در وقت توانایی\r\nدیشب گله زلفش با باد همی کردم\r\nگفتا غلطی بگذر زین فکرت سودایی\r\nصد باد صبا این جا با سلسله می رقصند\r\nاین است حریف ای دل تا باد نپیمایی\r\nمشتاقی و مهجوری دور از تو چنانم کرد\r\nکز دست بخواهد شد پایاب شکیبایی\r\nیا رب به که شاید گفت این نکته که در عالم\r\nرخساره به کس ننمود آن شاهد هرجایی\r\nساقی چمن گل را بی روی تو رنگی نیست\r\nشمشاد خرامان کن تا باغ بیارایی\r\nای درد توام درمان در بستر ناکامی\r\nوی یاد توام مونس در گوشه تنهایی\r\nدر دایره قسمت ما نقطه تسلیمیم\r\nلطف آن چه تو اندیشی حکم آن چه تو فرمایی\r\nفکر خود و رای خود در عالم رندی نیست\r\nکفر است در این مذهب خودبینی و خودرایی\r\nزین دایره مینا خونین جگرم می ده\r\nتا حل کنم این مشکل در ساغر مینایی\r\nحافظ شب هجران شد بوی خوش وصل آمد\r\nشادیت مبارک باد ای عاشق شیدایی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای پادشه خوبان! داد از غم تنهایی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل بی تو به جان آمد؛ وقت است که بازآیی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدائم، گل این بستان، شاداب نمی‌ماند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدریاب ضعیفان را در وقت توانایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدیشب، گلهٔ زلفش با باد، همی کردم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفتا: «غلطی! بگذر زین فکرَت سودایی!»\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصد باد صبا، این‌جا، با سلسله می‌رقصند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین است حریف ای دل! تا باد نپیمایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمشتاقی و مهجوری، دور از تو چنانم کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز دست بخواهد شد پایاب شکیبایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا رب! به که شاید گفت این نکته که در عالم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرخساره به کس ننمود آن شاهدِ هرجایی؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eساقی! چمنِ گل را بی روی تو رنگی نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشمشاد، خرامان کن! تا باغ بیارایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn8\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای درد تواَم درمان در بستر ناکامی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوِی یاد تواَم مونس در گوشهٔ تنهایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn9\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر دایرهٔ قسمت، ما نقطهٔ تسلیمیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلطف، آن‌چه تو اندیشی؛ حکم، آن‌چه تو فرمایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn10\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفکر خود و رایِ خود در عالَم رندی نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکفر است در این مذهب، خودبینی و خودرایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn11\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزین دایرهٔ مینا، خونین‌جگرم، مِی ده!\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا حل کنم این مشکل در ساغر مینایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn12\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«حافظ»! شب هجران شد؛ بوی خوشِ وصل آمد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشادیت، مبارک باد! ای عاشق شیدایی!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 12
+      "CoupletsCount": 12,
+      "MetreId": 11
     }
   ],
   "Verses": [
     {
       "VOrder": 1,
       "Position": "Right",
-      "Text": "اِی پادِشَهِ خوبان! داد از غَمِ تَنْهایی",
+      "Text": "ای پادشه خوبان! داد از غم تنهایی",
       "CoupletIndex": 0,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: ای پادشاه زیبا رویان، دل من از غم تنهایی به شدت رنج می‌کشد و جانم به لب رسیده است. اکنون وقت آن است که دوباره به نزد من بازگردی."
+      "CoupletSummary": "هوش مصنوعی: ای فرمانروای زیبارویان، از رنج تنهایی به فریاد آمده‌ام. دلم در دوری تو به ستوه آمده است و اکنون هنگام آن است که بازگردی."
     },
     {
       "VOrder": 2,
       "Position": "Left",
-      "Text": "دِل، بی‌‌تو، به جان آمَد؛ وَقْت است کِه بازآیی",
+      "Text": "دل بی تو به جان آمد؛ وقت است که بازآیی",
       "CoupletIndex": 0,
       "SectionIndex1": 0
     },
     {
       "VOrder": 3,
       "Position": "Right",
-      "Text": "دائم، گُلِ این بُسْتان، شاداب نمی‌مانَد",
+      "Text": "دائم، گل این بستان، شاداب نمی‌ماند",
       "CoupletIndex": 1,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: این باغ همیشه سرسبز و شاداب نمی‌ماند، پس در زمانی که قدرت و توانایی داری، به کمک و حمایت افراد ضعیف و نیازمند بپرداز."
+      "CoupletSummary": "گل این باغ همیشه تازه و شاداب نمی‌ماند. پس وقتی توانایی و فرصت داری، به حال ناتوانان و عاشقان رسیدگی کن."
     },
     {
       "VOrder": 4,
       "Position": "Left",
-      "Text": "دَریاب ضَعیفان را دَر وَقْتِ تَوانایی!",
+      "Text": "دریاب ضعیفان را در وقت توانایی",
       "CoupletIndex": 1,
       "SectionIndex1": 0
     },
     {
       "VOrder": 5,
       "Position": "Right",
-      "Text": "دیشَب، گِلِهٔ زُلْفَش با باد، هَمی کَرْدَم",
+      "Text": "دیشب، گلهٔ زلفش با باد، همی کردم",
       "CoupletIndex": 2,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: شب گذشته به زلف او در کنار باد شکایت کردم. او گفت: «غلط می‌کنی، از این فکر دیوانه‌وار بگذر!»"
+      "CoupletSummary": "دیشب از زلف معشوق به باد شکایت می‌کردم و از آشفتگی آن، پیچیدگی راه عشق و دشواری رسیدن به حقیقت،\u00A0 گله داشتم. باد به من گفت اشتباه می‌کنی! این خیال آشفته و بیهوده را رها کن."
     },
     {
       "VOrder": 6,
       "Position": "Left",
-      "Text": "گُفْتا: «غَلَطی! بُگْذَر زین فِکْرَتِ سودایی!»",
+      "Text": "گفتا: «غلطی! بگذر زین فکرَت سودایی!»",
       "CoupletIndex": 2,
       "SectionIndex1": 0
     },
     {
       "VOrder": 7,
       "Position": "Right",
-      "Text": "صَد بادِ صَبا، این‌جا، با سِلْسِلِه می‌رَقْصَنْد",
+      "Text": "صد باد صبا، این‌جا، با سلسله می‌رقصند",
       "CoupletIndex": 3,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: در اینجا صدای نسیم‌های لطیف و دلپذیر در حال رقصدن است. ای دل، این زیبایی‌ها را تجربه کن و تا زمانی که فرصت داری از آن لذت ببر."
+      "CoupletSummary": "هوش مصنوعی: صدها باد صبا در این‌جا با زنجیر زلف یار بازی می‌کنند و می‌رقصند. ای دل، حریف و رقیب تو این است؛ پس بیهوده کار مکن و باد مپیمای."
     },
     {
       "VOrder": 8,
       "Position": "Left",
-      "Text": "این است حَریف ای دِل! تا باد نَپِیمایی",
+      "Text": "این است حریف ای دل! تا باد نپیمایی",
       "CoupletIndex": 3,
       "SectionIndex1": 0
     },
     {
       "VOrder": 9,
       "Position": "Right",
-      "Text": "مُشْتاقی و مَهْجوری، دور از تو چُنانم کَرْد",
+      "Text": "مشتاقی و مهجوری، دور از تو چنانم کرد",
       "CoupletIndex": 4,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: عاشق و غمگین بودن و فاصله‌ای که از تو دارم، به قدری حال مرا بد کرده که دیگر نشانه‌ای از صبر و تحمل در من نمانده است."
+      "CoupletSummary": "اشتیاق دیدار و دوری از تو چنان مرا بی‌قرار کرده که دیگر چیزی از توان صبرم باقی نمانده و عن‌قریب است که اختیار شکیبایی از دستم خارج شود."
     },
     {
       "VOrder": 10,
       "Position": "Left",
-      "Text": "کَز دَسْت بِخواهَد شُد پایابِ شَکیبایی",
+      "Text": "کز دست بخواهد شد پایاب شکیبایی",
       "CoupletIndex": 4,
       "SectionIndex1": 0
     },
     {
       "VOrder": 11,
       "Position": "Right",
-      "Text": "یا رَب! بِه‌ کِه شایَد گُفْت این نُکْتِه که در عالَم",
+      "Text": "یا رب! به که شاید گفت این نکته که در عالم",
       "CoupletIndex": 5,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: پروردگارا، چه کسی می‌تواند بگوید که این راز را که در جهان، تنها بر چهره کسی ظاهر نمی‌شود، آن شاهد میهمان هر جا است؟"
+      "CoupletSummary": "خدایا! این راز را به چه کسی می‌توان گفت که آن معشوقی که در همه جای جهان حضور دارد، چهره واقعی خود را به هیچ‌کس نشان نداده است؟"
     },
     {
       "VOrder": 12,
       "Position": "Left",
-      "Text": "رُخْساره به کَس نَنْمود آن شاهِدِ هَرجایی؟",
+      "Text": "رخساره به کس ننمود آن شاهدِ هرجایی؟",
       "CoupletIndex": 5,
       "SectionIndex1": 0
     },
     {
       "VOrder": 13,
       "Position": "Right",
-      "Text": "ساقی! چَمَنِ گُل را بی‌‌رویِ تو، رَنْگی نیست",
+      "Text": "ساقی! چمنِ گل را بی روی تو رنگی نیست",
       "CoupletIndex": 6,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: ای ساقی! بدون وجود تو، چمن و گل هیچ رنگ و زیبایی ندارند. بیا با خمیدگی و زیبایی خود، باغ را زینت بدهی."
+      "CoupletSummary": "ای ساقی! باغ گل بدون چهره تو هیچ زیبایی و طراوتی ندارد. بیا و آن شمشاد بلندبالا و خرامان را به حرکت درآور تا باغ دوباره زیبا و آراسته شود."
     },
     {
       "VOrder": 14,
       "Position": "Left",
-      "Text": "شِمْشاد، خُرامان کُن! تا باغ بیارایی",
+      "Text": "شمشاد، خرامان کن! تا باغ بیارایی",
       "CoupletIndex": 6,
       "SectionIndex1": 0
     },
     {
       "VOrder": 15,
       "Position": "Right",
-      "Text": "اِی دَرْدِ تواَم دَرْمان در بَسْتَرِ ناکامی!",
+      "Text": "ای درد تواَم درمان در بستر ناکامی",
       "CoupletIndex": 7,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: ای دردی که تو باعث درمانم هستی در زمانی که به ناامیدی دچارم و یاد تو هم به من آرامش می‌دهد در ساعات تنهایی‌ام."
+      "CoupletSummary": "ای کسی که حتی درد عشق تو برای من درمان است، در حالی که در بستر ناکامی افتاده‌ام! و ای کسی که یاد تو در گوشه تنهایی همدم و همراه من است!"
     },
     {
       "VOrder": 16,
       "Position": "Left",
-      "Text": "وِی یادِ تواَم مونِس در گوشِهٔ تَنهایی!",
+      "Text": "وِی یاد تواَم مونس در گوشهٔ تنهایی",
       "CoupletIndex": 7,
       "SectionIndex1": 0
     },
     {
       "VOrder": 17,
       "Position": "Right",
-      "Text": "دَر دایِرِهٔ قِسْمَت، ما، نُقْطِهٔ تَسْلیمیم",
+      "Text": "در دایرهٔ قسمت، ما نقطهٔ تسلیمیم",
       "CoupletIndex": 8,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: ما در دایرهٔ سرنوشت خود پذیرفته‌ایم که تسلیم خواسته‌هایمان باشیم و فقط به آنچه تو فکر می‌کنی و آنچه تو دستور می‌دهی، عمل کنیم."
+      "CoupletSummary": "در دایره تقدیر و سرنوشت، ما همچون نقطه‌ای کوچک تسلیم هستیم. هر لطف و محبتی که تو صلاح بدانی و هر حکمی که صادر کنی، همان را می‌پذیریم."
     },
     {
       "VOrder": 18,
       "Position": "Left",
-      "Text": "لُطْف، آن‌چه تو اَنْدیشی؛ حُکْم، آن‌چه تو فَرمایی",
+      "Text": "لطف، آن‌چه تو اندیشی؛ حکم، آن‌چه تو فرمایی",
       "CoupletIndex": 8,
       "SectionIndex1": 0
     },
     {
       "VOrder": 19,
       "Position": "Right",
-      "Text": "فِکْرِ خود و رایِ خود در عالَم رِنْدی نیست",
+      "Text": "فکر خود و رایِ خود در عالَم رندی نیست",
       "CoupletIndex": 9,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: اگر کسی فقط به فکر خود و نظر خودش باشد، در دنیای فریب و نیرنگ، این عمل نشانه‌ی کفر است و نشان‌دهنده‌ی خودخواهی و خودپرستی است."
+      "CoupletSummary": "در جهان رندی و آزادگی، تکیه مطلق بر فکر و رأی شخصی جایی ندارد. در این مذهب، خودبینی و خودرأیی مانند کفر است."
     },
     {
       "VOrder": 20,
       "Position": "Left",
-      "Text": "کُفْر است در این مَذْهَب، خودبینی و خودرایی",
+      "Text": "کفر است در این مذهب، خودبینی و خودرایی",
       "CoupletIndex": 9,
       "SectionIndex1": 0
     },
     {
       "VOrder": 21,
       "Position": "Right",
-      "Text": "زین دایِرِهٔ مینا، خونین‌جِگَرَم، مِی دِه!",
+      "Text": "زین دایرهٔ مینا، خونین‌جگرم، مِی ده!",
       "CoupletIndex": 10,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: خون دل من از این دایرهٔ مینا ریخته شده، بیا و به من شراب بده تا بتوانم این مشکل را در جام مینا حل کنم."
+      "CoupletSummary": "ای ساقی! از این گردش آسمان و سرنوشت، دلم خون شده است. به من شرابی بده تا این مشکل پیچیده را در جام آبی‌رنگ حل کنم."
     },
     {
       "VOrder": 22,
       "Position": "Left",
-      "Text": "تا حَل کنم این مُشْکِل دَر ساغَرِ مینایی",
+      "Text": "تا حل کنم این مشکل در ساغر مینایی",
       "CoupletIndex": 10,
       "SectionIndex1": 0
     },
     {
       "VOrder": 23,
       "Position": "Right",
-      "Text": "«حافِظ»! شَبِ هِجْران شُد، بویِ خوشِ وَصْل آمَد",
+      "Text": "«حافظ»! شب هجران شد؛ بوی خوشِ وصل آمد",
       "CoupletIndex": 11,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: شب جدایی به پایان رسید و عطر خوش وصال در فضا پخش شده است. امیدوارم این لحظه خوشی و شادی تو، ای عاشق دلی شیدا، مملو از خوشحالی باشد."
+      "CoupletSummary": "ای حافظ! شب جدایی به پایان رسیده و نشانه‌های خوش وصال به مشام می‌رسد. شادی و خوشبختی‌ات مبارک باد، ای عاشق شوریده و دلباخته!"
     },
     {
       "VOrder": 24,
       "Position": "Left",
-      "Text": "شادیْت، مُبارَک باد! اِی عاشِقِ شِیدایی!",
+      "Text": "شادیت، مبارک باد! ای عاشق شیدایی!",
       "CoupletIndex": 11,
       "SectionIndex1": 0
+    }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 3,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 7,
+          "CoupletIndex": 0,
+          "Misra": 2,
+          "WordStart": 3,
+          "WordEnd": 5
+        },
+        {
+          "SlotId": 8,
+          "CoupletIndex": 0,
+          "Misra": 0,
+          "Text": "به ستوه آمدن"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 1,
+      "DeviceId": 2,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 5,
+          "CoupletIndex": 1,
+          "Misra": 1,
+          "WordStart": 2,
+          "WordEnd": 4,
+          "ConceptId": 1241
+        },
+        {
+          "SlotId": 6,
+          "CoupletIndex": 1,
+          "Misra": 0,
+          "ConceptId": 1242
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 3,
+      "DeviceId": 2,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 5,
+          "CoupletIndex": 3,
+          "Misra": 1,
+          "WordStart": 6,
+          "WordEnd": 6,
+          "ConceptId": 115
+        },
+        {
+          "SlotId": 6,
+          "CoupletIndex": 3,
+          "Misra": 0,
+          "ConceptId": 1243
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 3,
+      "DeviceId": 3,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 7,
+          "CoupletIndex": 3,
+          "Misra": 0,
+          "Text": "باد پیمودن"
+        },
+        {
+          "SlotId": 8,
+          "CoupletIndex": 3,
+          "Misra": 0,
+          "Text": "کار بی فایده و بیهوده کردن"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 4,
+      "DeviceId": 4,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 9,
+          "CoupletIndex": 4,
+          "Misra": 2,
+          "WordStart": 5,
+          "WordEnd": 5
+        },
+        {
+          "SlotId": 10,
+          "CoupletIndex": 4,
+          "Misra": 0,
+          "ConceptId": 1244
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 6,
+      "DeviceId": 4,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 9,
+          "CoupletIndex": 6,
+          "Misra": 1,
+          "WordStart": 2,
+          "WordEnd": 2
+        },
+        {
+          "SlotId": 10,
+          "CoupletIndex": 6,
+          "Misra": 0,
+          "ConceptId": 36
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 8,
+      "DeviceId": 1,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 1,
+          "CoupletIndex": 8,
+          "Misra": 1,
+          "WordStart": 3,
+          "WordEnd": 3,
+          "ConceptId": 580
+        },
+        {
+          "SlotId": 2,
+          "CoupletIndex": 8,
+          "Misra": 1,
+          "WordStart": 2,
+          "WordEnd": 2,
+          "ConceptId": 420
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 8,
+      "DeviceId": 1,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 1,
+          "CoupletIndex": 8,
+          "Misra": 1,
+          "WordStart": 6,
+          "WordEnd": 6,
+          "ConceptId": 567
+        },
+        {
+          "SlotId": 2,
+          "CoupletIndex": 8,
+          "Misra": 1,
+          "WordStart": 5,
+          "WordEnd": 5,
+          "ConceptId": 675
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 10,
+      "DeviceId": 2,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 5,
+          "CoupletIndex": 10,
+          "Misra": 1,
+          "WordStart": 2,
+          "WordEnd": 3,
+          "ConceptId": 1245
+        },
+        {
+          "SlotId": 6,
+          "CoupletIndex": 10,
+          "Misra": 0,
+          "ConceptId": 284
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 10,
+      "DeviceId": 3,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 7,
+          "CoupletIndex": 10,
+          "Misra": 1,
+          "WordStart": 4,
+          "WordEnd": 4
+        },
+        {
+          "SlotId": 8,
+          "CoupletIndex": 10,
+          "Misra": 0,
+          "Text": "غم و غصه داشتن"
+        }
+      ]
     }
   ]
 }

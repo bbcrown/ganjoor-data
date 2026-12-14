@@ -1,0 +1,56 @@
+{
+  "Id": 155241,
+  "CatId": 3534,
+  "Title": "شماره ۱۱۲",
+  "FullTitle": "رضی‌الدین نیشابوری » رضی نامه (اشعار نویافته) » رباعیات » شماره ۱۱۲",
+  "FullUrl": "/rn/raziname/robaee/sh112",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق در این رباعی بی‌تاب خبر گرفتن از معشوق است و از هر رهگذری سراغ او را می‌گیرد. ولی از ترس آنکه دشمنِ بدخواه از رازشان باخبر شود، احوال یار را پنهانی و غیرمستقیم و از زبان دیگران می‌پرسد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ریمیپرسم",
+      "PlainText": "از دوست به هر رهگذری می پرسم\r\nوز هر که ببینم خبری می پرسم\r\nتا دشمن بدسگال واقف نشود\r\nدرد دل وی از دگری می پرسم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز دوست به هر رهگذری می‌پرسم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز هر که ببینم خبری می‌پرسم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا دشمن بدسگال واقف نشود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدرد دل وی از دگری می‌پرسم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "از دوست به هر رهگذری می‌پرسم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از هر رهگذری سراغ دوست را می‌گیرم و از هر کسی که می‌بینم خبری از او می‌پرسم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وز هر که ببینم خبری می‌پرسم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "تا دشمن بدسگال واقف نشود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: برای اینکه دشمنِ بدخواه از رابطهٔ ما آگاه نشود، حالِ دل و درد او را مستقیم نمی‌پرسم، بلکه به بهانهٔ کسی دیگر و از دیگری جویا می‌شوم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "درد دل وی از دگری می‌پرسم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

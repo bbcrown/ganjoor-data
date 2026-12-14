@@ -1,0 +1,56 @@
+{
+  "Id": 153692,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۹",
+  "FullUrl": "/taleb/divan/robaee/sh69",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: در این رباعی طالب آملی به شاعری خودستا پاسخ می‌دهد که مدعی بود در سخن‌وری همتا ندارد و شیوه‌اش در هیچ دیاری نظیر ندارد. طالب او را دعوت می‌کند که به ترانه‌های او گوش دهد، چون سخن او نیز طرز و سبکی ویژه دارد. لحن شعر فروتنانه‌نما اما در واقع ادعای برابری و هماوردی است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "رزینیست",
+      "PlainText": "گفتی بجهان چو من سخن ورزی نیست\r\nوین طرز بهیچ بومی و مرزی نیست\r\nگوشی به ترانه های طالب بگشای\r\nکین زمزمه نیز خالی از طرزی نیست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفتی بجهان چو من سخن ورزی نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین طرز بهیچ بومی و مرزی نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگوشی به ترانه‌های (طالب) بگشای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکین زمزمه نیز خالی از طرزی نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گفتی بجهان چو من سخن ورزی نیست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو (شاعری مدعی) گفتی که در جهان کسی مانند من در سخن‌سرایی چیره‌دست نیست و این شیوهٔ شاعری من در هیچ سرزمین و دیاری یافت نمی‌شود."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وین طرز بهیچ بومی و مرزی نیست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گوشی به ترانه‌های (طالب) بگشای",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر به آن مدعی می‌گوید: گوش به سروده‌های طالب بسپار، که این زمزمه‌ها نیز از شیوه و سبکی ویژه بی‌بهره نیست. یعنی ادعای یگانگی تو درست نیست و طالب هم سبک خاص خود را دارد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "کین زمزمه نیز خالی از طرزی نیست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

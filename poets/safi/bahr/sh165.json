@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh165",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: شاعر در این ابیات به وصف شخصی نیکوخصال می‌پردازد که نماینده generosity و بخشندگی است. او را مظهر اسم \u0022جواد\u0022 می‌داند و بر این باور است که هر کس این صفات را داشته باشد، قلبش پر از عشق و اشتیاق به بخشش است. چنین افرادی هیچ مانعی برای دیگران ایجاد نمی‌کنند و همواره دعاهایشان جلد اجابت می‌شود.",
+  "PoemSummary": "هوش مصنوعی: این بخش از بحرالحقایق اصطلاح صوفیانهٔ «صبیح‌الوجه» را شرح می‌دهد: انسان کاملی که مظهر نام «جواد» خداوند است و مانند خورشید بی‌دریغ می‌بخشد. دل او مشتاق بخشش است، درش به روی کسی بسته نیست و سائلی را نومید نمی‌کند. در پایان گفته می‌شود که شفیع قرار دادن چنین کسی نزد خدا سبب اجابت دعاها می‌شود.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "صبیح الوجه شمس بذل و داد است\r\nحقیقت مظهر اسم جواد است\r\nکسی کو این صفت را هست مصداق\r\nبود قلبش ببذل وجود مشتاق\r\nنباشد باب خودش بر کسی سد\r\nنگردد سایلی از حضرتش رد\r\nکسی کارد شفیع او را خدایش\r\nرساند بر اجابت هر دعایش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصبیح‌الوجه شمس بذل و داد است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحقیقت مظهر اسم جواد است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکسی کو این صفت را هست مصداق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود قلبش ببذل وجود مشتاق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنباشد باب خودش بر کسی سد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنگردد سائلی از حضرتش رد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکسی کارد شفیع او را خدایش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرساند بر اجابت هر دعایش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "اداست",
       "PlainText": "صبیح الوجه شمس بذل و داد است\r\nحقیقت مظهر اسم جواد است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصبیح‌الوجه شمس بذل و داد است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحقیقت مظهر اسم جواد است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "اق",
       "PlainText": "کسی کو این صفت را هست مصداق\r\nبود قلبش ببذل وجود مشتاق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکسی کو این صفت را هست مصداق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود قلبش ببذل وجود مشتاق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "د",
       "PlainText": "نباشد باب خودش بر کسی سد\r\nنگردد سایلی از حضرتش رد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنباشد باب خودش بر کسی سد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنگردد سائلی از حضرتش رد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "ایش",
       "PlainText": "کسی کارد شفیع او را خدایش\r\nرساند بر اجابت هر دعایش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکسی کارد شفیع او را خدایش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرساند بر اجابت هر دعایش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: چهره زیبا و درخشان او مانند خورشید است که دائماً نعمت و بخشش می‌کند و واقعاً نماد اسم بخشنده است."
+      "CoupletSummary": "هوش مصنوعی: «صبیح‌الوجه» (خوش‌روی) در اصطلاح صوفیان کسی است که مانند خورشید بخشش و دهش دارد؛ او در حقیقت جلوه‌گاه نام «جواد» (بخشنده) از نام‌های خداوند است."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: کسی که این ویژگی را دارد، قلبش مملو از عشق و عطوفت است و آماده است که وجود خود را با سادگی و شوق در اختیار دیگران بگذارد."
+      "CoupletSummary": "هوش مصنوعی: کسی که مصداق این صفت باشد، دلش مشتاق بخشیدن وجود و هستی (و نیز جود و بخشش) به دیگران است."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اگر کسی درخواستی داشته باشد، درب رحمت او بسته نیست و هیچ سائلی از کمک او محروم نمی‌ماند."
+      "CoupletSummary": "هوش مصنوعی: در خانه‌اش به روی هیچ‌کس بسته نیست و هیچ خواهنده‌ای از درگاه او ناامید بازنمی‌گردد."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: کسی وجود دارد که دعای او مورد قبول خداوند قرار می‌گیرد و به هر خواسته‌اش پاسخ داده می‌شود؛ انگار که او همچون شفیعی برایش عمل می‌کند."
+      "CoupletSummary": "هوش مصنوعی: هرکس او را نزد خدا شفیع و واسطه قرار دهد، خداوند همهٔ دعاهایش را به اجابت می‌رساند."
     },
     {
       "VOrder": 8,

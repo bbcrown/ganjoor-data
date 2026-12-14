@@ -6,7 +6,7 @@
   "FullUrl": "/sanaee/hadighe/hdgh09/sh49",
   "SourceName": "محمودرضا رجایی",
   "SourceUrlSlug": "mrr",
-  "PoemSummary": "هوش مصنوعی: این متن به توضیح هفت سیاره درنجوم قدیم می‌پردازد. از این هفت سیاره، دو سیاره نحس (بد) هستند که در هر زمان آثار منفی دارند. دو سیاره دیگر به ویژگی‌های مثبت و خیر اشاره دارند و منابع برکت محسوب می‌شوند. دو سیاره دیگر خاصیت متعادل دارند و هم خوب و هم بد هستند. شمس یا خورشید به عنوان رهبری در آسمان معرفی شده و سایر سیارات به مانند ستاره‌های کوچکی در کنار او قرار دارند. همچنین اشاره شده که به نظر سعد (سعید) راهی به سمت خوشبختی و تسلیس (بد) است.",
+  "PoemSummary": "هوش مصنوعی: سنایی در این بخش از حدیقه، باورهای اخترشناسی زمان خود را دربارهٔ هفت سیاره بیان می‌کند: دو سیاره نحس، دو سیاره سعد و دو سیاره میانه‌اند و خورشید فرمانروای آسمان است. سپس از گردش سیارگان در دوازده برج و از نظرهای سعد و نحس میان ستارگان، چون تسدیس، سخن می‌گوید.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "دو ازین هفتگانه نحس نهند\r\nدر همه وقتها بد و تبهند\r\nدو ازو در نهاد مسعودند\r\nفاعل خیر و منبع جودند\r\nدو از این معتدل به خیر و به شر\r\nمتوسط به حال یکدیگر\r\nشمس خود کدخدای گردونست\r\nنیرست از کواکبان چونست\r\nهمه زین قبه بلند چو درج\r\nدرشو و آی این دوازده برج\r\nنظر سعد راه تسدیس است\r\nوآن دگر نحس راه و تسلیس است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو ازین هفتگانه نحس نهند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر همه وقتها بَد و تبهند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو ازو در نهاد مسعودند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفاعل خیر و منبع جودند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو از این معتدل به خیر و به شر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمتوسّط به حال یکدیگر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشمس خود کدخدای گردونست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیرّست از کواکبان چونست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمه زین قبهٔ بلند چو دُرج\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدرشو و آی این دوازده برج\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنظر سعد راه تسدیس است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوآن دگر نحس راه و تسلیس است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "هند",
       "PlainText": "دو ازین هفتگانه نحس نهند\r\nدر همه وقتها بد و تبهند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو ازین هفتگانه نحس نهند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر همه وقتها بَد و تبهند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ودند",
       "PlainText": "دو ازو در نهاد مسعودند\r\nفاعل خیر و منبع جودند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو ازو در نهاد مسعودند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفاعل خیر و منبع جودند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ر",
       "PlainText": "دو از این معتدل به خیر و به شر\r\nمتوسط به حال یکدیگر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو از این معتدل به خیر و به شر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمتوسّط به حال یکدیگر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ونست",
       "PlainText": "شمس خود کدخدای گردونست\r\nنیرست از کواکبان چونست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشمس خود کدخدای گردونست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیرّست از کواکبان چونست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "رج",
       "PlainText": "همه زین قبه بلند چو درج\r\nدرشو و آی این دوازده برج",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمه زین قبهٔ بلند چو دُرج\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدرشو و آی این دوازده برج\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -81,7 +92,9 @@
       "RhymeLetters": "یساست",
       "PlainText": "نظر سعد راه تسدیس است\r\nوآن دگر نحس راه و تسلیس است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنظر سعد راه تسدیس است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوآن دگر نحس راه و تسلیس است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -92,7 +105,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: دو عدد از این هفت چیز نحس در هر زمانی بد و تباه هستند."
+      "CoupletSummary": "هوش مصنوعی: از این هفت سیاره، دو را نحس (بدیُمن) می‌دانند که در همه حال بدی و تباهی می‌آورند؛ مقصود زحل و مریخ است."
     },
     {
       "VOrder": 2,
@@ -109,7 +122,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: دو نفر در وجود مسعود حضور دارند که همواره نیکی می‌کنند و منشأ سخاوت هستند."
+      "CoupletSummary": "هوش مصنوعی: دو سیارهٔ دیگر در سرشت خود سعد و خجسته‌اند و کارشان نیکی‌رسانی است و سرچشمهٔ بخشش‌اند؛ یعنی مشتری و زهره."
     },
     {
       "VOrder": 4,
@@ -126,7 +139,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: دو نفر در حالت معتدل و متوازن به خوبی و بدی یکدیگر توجه دارند و در روابطشان وسط قرار می‌گیرند."
+      "CoupletSummary": "هوش مصنوعی: دو سیارهٔ دیگر در خیر و شر میانه‌رو و معتدل‌اند و حالشان در میان آن دو گروه است و بسته به همراهی با دیگران سعد یا نحس می‌شوند؛ یعنی عطارد و ماه."
     },
     {
       "VOrder": 6,
@@ -143,7 +156,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: شمس، همانند یک فرمانروای بزرگ، در آسمان می‌درخشد و نوری که از ستاره‌ها به او می‌رسد، او را پرنورتر می‌سازد."
+      "CoupletSummary": "هوش مصنوعی: خورشید خود فرمانروا و سرپرست آسمان است و در میان ستارگان، نورانی‌ترین آن‌هاست."
     },
     {
       "VOrder": 8,
@@ -160,7 +173,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: همه از این گنبد بلند می‌آیند مثل درهایی که به سوی دوازده برج باز می‌شوند."
+      "CoupletSummary": "هوش مصنوعی: همهٔ این سیارگان در این گنبد بلند که مانند صندوقچهٔ جواهر است، پیوسته به این دوازده برج درمی‌آیند و از آن بیرون می‌روند."
     },
     {
       "VOrder": 10,
@@ -177,7 +190,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: نگاه سعد به مانند راهی است که سرشار از خوشبختی و سعادت است، اما نگاه دیگر که تیره و ناپسند است، راهی است که به مشکلات و ناامیدی منتهی می‌شود."
+      "CoupletSummary": "هوش مصنوعی: نظر سعد و نیک میان ستارگان، نظر تسدیس (فاصلهٔ شصت درجه) است و نظر دیگر که در متن «تسلیس» آمده، راه نحوست شمرده شده است."
     },
     {
       "VOrder": 12,

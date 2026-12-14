@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh178",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: عاشق در این رباعی از غم جدایی به دوست شکایت می‌کند. دوری را بندگی و اسارت می‌شمارد و خود را ویرانه‌ای می‌بیند که باید دوباره آباد شود. در پایان از دوست می‌خواهد که به اندازهٔ فراموش‌شدنش، او را شاد کند و از یاد نبرد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ای دوست بسی غمین شدم شادم کن\r\nاز بندگی فراق آزادم کن\r\nبسیار خراب گشتم آبادم کن\r\nچندان که فراموش توام شادم کن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای دوست بسی غمین شدم شادم کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز بندگی فراق آزادم کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبسیار خراب گشتم آبادم کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچندان که فراموش توام شادم کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ای دوست بسی غمین شدم شادم کن",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دوست، بسیار غمگین شده‌ام؛ مرا شاد کن و از اسارت و بندگیِ دوری و جدایی آزادم کن."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "بسیار خراب گشتم آبادم کن",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بسیار ویران و پریشان شده‌ام؛ مرا آباد کن. به همان اندازه که از یاد تو رفته‌ام و فراموشم کرده‌ای، اکنون مرا شاد کن و جبران کن."
     },
     {
       "VOrder": 4,

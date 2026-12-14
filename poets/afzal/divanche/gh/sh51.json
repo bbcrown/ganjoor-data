@@ -1,0 +1,41 @@
+{
+  "Id": 154662,
+  "CatId": 3506,
+  "Title": "شمارهٔ  ۵۱",
+  "FullTitle": "افضل‌الدین کرمانی » دیوانچهٔ اشعار » قصاید و قطعات » شمارهٔ  ۵۱",
+  "FullUrl": "/afzal/divanche/gh/sh51",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ یک‌بیتی خطاب به کسی است که شاعر از او بخشش و جوانمردی چشم دارد. شاعر بخل دیگران را بیماری می‌خواند و مخاطب را در مروت تندرست می‌داند، و به این شکل او را از جمع بخیلان جدا می‌کند و به بخشش برمی‌انگیزد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "توباریدرمروتتندرستی",
+      "PlainText": "گرفتم دیگران بیمار بخلند\r\nتو باری در مروت تندرستی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرفتم دیگران بیمار بخلند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو باری در مروت تندرستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghete",
+      "CoupletsCount": 1,
+      "MetreId": 12
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گرفتم دیگران بیمار بخلند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: فرض کنیم دیگران به بیماری بخل گرفتارند؛ تو دست‌کم در جوانمردی و بخشندگی سالم و تندرستی. شاعر ممدوح یا مخاطب را از بخیلان جدا می‌کند و با تعبیری پزشکانه، بخل را بیماری و مروت را تندرستی می‌شمارد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "تو باری در مروت تندرستی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    }
+  ]
+}

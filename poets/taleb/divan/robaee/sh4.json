@@ -1,0 +1,56 @@
+{
+  "Id": 153627,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴",
+  "FullUrl": "/taleb/divan/robaee/sh4",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی شکایتی است از سیاهی بخت. شاعر می‌گوید روز روشن او نیز داغی تیره است و ستارهٔ اقبالش از خال سیاه‌تر است. در پایان با تصویری غریب، روشنایی صبح را به لکهٔ پیسی بر پیشانی شب تشبیه می‌کند و می‌گوید شب او حتی همین لکهٔ روشن را هم ندارد؛ یعنی شبش هرگز به صبح نمی‌رسد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "بما",
+      "PlainText": "ماییم که داغ ادهمست اشهب ما\r\nبر خال زند ز تیرگی کوکب ما\r\nآن ما نمیانیم که عکس گل صبح\r\nداغ برص است بر جبین شب ما",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eماییم که داغ ادهمست اشهب ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر خال زند ز تیرگی کوکب ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن ما نمیانیم که عکس گل صبح\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eداغ برص است بر جبین شب ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ماییم که داغ ادهمست اشهب ما",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ما کسانی هستیم که حتی اسب سپید ما، یعنی روز روشن ما، در برابر سیاهی بخت مانند داغی بر اسب سیاه است. ستارهٔ بخت ما در تیرگی از خال سیاه هم پیشی می‌گیرد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بر خال زند ز تیرگی کوکب ما",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "آن ما نمیانیم که عکس گل صبح",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ما از آن کسان نیستیم که پرتو گل صبح، مانند لکهٔ سپید پیسی، بر پیشانی شبشان بنشیند. یعنی شب سیاه ما هیچ نشانی از سپیده و روشنایی ندارد و صبحی در پی آن نمی‌آید."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "داغ برص است بر جبین شب ما",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

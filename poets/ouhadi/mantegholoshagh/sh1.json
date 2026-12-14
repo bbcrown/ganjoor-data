@@ -6,7 +6,7 @@
   "FullUrl": "/ouhadi/mantegholoshagh/sh1",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این متن به ستایش خداوند و پیامبر اسلام، ابوالقاسم (پیامبر محمد) پرداخته است. در آن به نکاتی چون بخشش نام و زبان فصیح به انسان‌ها، نورانی کردن دل‌ها و سوختن دل‌ها توسط بیدلی اشاره شده است. همچنین، بر اهمیت یادکرد از پیامبر و خانواده‌اش تأکید شده و ایشان را به عنوان راهنمایی برای انسان‌ها معرفی کرده است. متن با تحسین و درود بر پیامبر و اهل بیت او به پایان می‌رسد.",
+  "PoemSummary": "هوش مصنوعی: این آغازِ مثنوی منطق‌العشاق (ده‌نامه) است که با ستایش خداوند شروع می‌شود؛ خدایی که نام و فصاحت زبان بخشیده و دل را هم روشن می‌کند و هم به آتش عشق می‌سوزاند. سپس شاعر بر پیامبر و خاندانش درود می‌فرستد و پیامبر را کسی می‌داند که جهان به طفیل او پدید آمده و آسمان تنها دهلیزی برای پیشروان اوست.",
   "Metre": {
     "Id": 12,
     "Rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)"
@@ -21,7 +21,8 @@
       "PlainText": "به نام آنکه ما را نام بخشید\r\nزبان را در فصاحت کام بخشید\r\nبه نور خود بر افروزنده دل\r\nبه نار بیدلی سوزنده دل\r\nسر هر نامه ای از نام او خوش\r\nجهان جان ز عکس جام او هوش\r\nدرود از ما سلام از حضرت او\r\nدمادم بر رسول و عترت او\r\nابوالقاسم که شد عالم طفیلش\r\nفلک دهلیز چاوشان خیلش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه نام آنکه ما را نام بخشید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزبان را در فصاحت کام بخشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه نور خود بر افروزندهٔ دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه نار بیدلی سوزندهٔ دل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسر هر نامه‌ای از نام او خوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجهان جان ز عکس جام او هوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرود از ما، سلام از حضرت او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدمادم بر رسول و عترت او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eابوالقاسم، که شد عالم طفیلش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفلک دهلیز چاوشان خیلش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "امبخشید",
       "PlainText": "به نام آنکه ما را نام بخشید\r\nزبان را در فصاحت کام بخشید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه نام آنکه ما را نام بخشید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزبان را در فصاحت کام بخشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "وزندهدل",
       "PlainText": "به نور خود بر افروزنده دل\r\nبه نار بیدلی سوزنده دل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه نور خود بر افروزندهٔ دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه نار بیدلی سوزندهٔ دل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "وش",
       "PlainText": "سر هر نامه ای از نام او خوش\r\nجهان جان ز عکس جام او هوش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسر هر نامه‌ای از نام او خوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجهان جان ز عکس جام او هوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "رتاو",
       "PlainText": "درود از ما سلام از حضرت او\r\nدمادم بر رسول و عترت او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرود از ما، سلام از حضرت او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدمادم بر رسول و عترت او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "یلش",
       "PlainText": "ابوالقاسم که شد عالم طفیلش\r\nفلک دهلیز چاوشان خیلش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eابوالقاسم، که شد عالم طفیلش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفلک دهلیز چاوشان خیلش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: به نام کسی که به ما نام داد و به زبان ما زیبایی و فصاحت بخشید."
+      "CoupletSummary": "هوش مصنوعی: آغاز می‌کنم به نام خدایی که به ما نام و هستی داد و به زبان توانایی و کامیابی در سخن‌گفتنِ فصیح و رسا عطا کرد."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: با روشنایی خود، دل را روشن می‌کند و با آتش ناامیدی، دل را می‌سوزاند."
+      "CoupletSummary": "هوش مصنوعی: خدایی که دل را با نور خود روشن می‌کند و همو دل را با آتش عشق و بی‌دلی می‌سوزاند؛ یعنی هم روشنی‌بخش دل است و هم سوزانندهٔ آن در عشق."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: هر نامه‌ای که با نام او آغاز می‌شود، برای جهان شادی‌افزا است و جان انسان از تماشای زیبایی‌های او به فکر واداشته می‌شود."
+      "CoupletSummary": "هوش مصنوعی: آغاز هر نامه و نوشته‌ای با نام او خوش و نیکو می‌شود، و عالم جان از پرتو و بازتاب جام معرفت او هوش و آگاهی می‌یابد."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: درود و سلام ما به پیامبر و خاندان او همواره و پیوسته نثار می‌شود."
+      "CoupletSummary": "هوش مصنوعی: از سوی ما درود و از درگاه خداوند سلام، پیوسته و پیاپی بر پیامبر و خاندان او باد."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: ابوالقاسم، که زمانی عالم بزرگی بود، به قدری درخشان و با شکوه است که عالم هستی به خاطر او مانند آستانه‌ای مهم و جویای Honor به نظر می‌رسد."
+      "CoupletSummary": "هوش مصنوعی: پیامبر، ابوالقاسم، کسی است که جهان به طفیل و برای خاطر او آفریده شد، و آسمان همچون دهلیز و راهروی است برای جارچیان و پیشروان سپاه و همراهان او؛ یعنی مقامش از آسمان برتر است."
     },
     {
       "VOrder": 10,

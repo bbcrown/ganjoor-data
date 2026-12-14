@@ -1,0 +1,56 @@
+{
+  "Id": 154228,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۰۵",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۰۵",
+  "FullUrl": "/taleb/divan/robaee/sh605",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از وارستگی خود سخن می‌گوید: دلش از بند جهان آزاد است و دیگر نه به امید پاداش است و نه بیم کیفر دارد. سپس این آزادی را از برکت عشق می‌داند که او را در شمار مجردان درآورده و همنشین فرشتگان کرده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اصیدارم",
+      "PlainText": "از قید جهان دل خلاصی دارم\r\nنی فکرجزایی نه قصاصی دارم\r\nدرسلک مجر دانم از دولت عشق\r\nباهرملکی صحبت خاصی دارم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز قید جهان دل خلاصی دارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنی فکرجزائی نه قصاصی دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرسلک مجر دانم از دولت عشق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباهرملکی صحبت خاصی‌دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "از قید جهان دل خلاصی دارم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلم از بند و گرفتاری‌های دنیا رها شده است؛ نه در اندیشهٔ پاداش و جزا هستم و نه بیم کیفر و قصاص دارم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "نی فکرجزائی نه قصاصی دارم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "درسلک مجر دانم از دولت عشق",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: به برکت عشق در رشتهٔ وارستگان و تجردپیشگان درآمده‌ام و از این رو با هر فرشته‌ای همنشینی و انس ویژه دارم. یعنی عشق مرا از تعلقات پاک کرده و به مقام فرشتگان نزدیک ساخته است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "باهرملکی صحبت خاصی‌دارم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

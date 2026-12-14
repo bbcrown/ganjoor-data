@@ -1,0 +1,56 @@
+{
+  "Id": 153971,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۴۸ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۴۸ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh348",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی از دو چیز سخن می‌گوید: کسی که مانند شاعر از باغ فنا بهره برده، به کارهای پست دنیا رو نمی‌آورد. سپس شاعر سوز فراق را در دل خود چنان شدید می‌داند که حتی دودِ فراق با دیدن آن، سوگ شعله‌های خاموش را رها می‌کند. متن در چند جا آشفته است و خوانش آن قطعی نیست.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "د",
+      "PlainText": "آنکو چو من از باغ فنا گل چیند\r\nخس روبی گلخن بقضا نگزیند\r\nگردود فراق خاطر من بیند\r\nدر مانم شعله و شرر ننشید",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنکو چو من از باغ فنا گل چیند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخس روبی گلخن بقضا نگزیند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگردود فراق خاطر من بیند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر مانم شعله و شرر ننشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنکو چو من از باغ فنا گل چیند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: کسی که مانند من از باغ فنا (نیستی و گذشتن از خود) گل می‌چیند، دیگر به حکم تقدیر کارِ پست و بی‌ارزشی چون جاروکردن خس و خاشاکِ گلخن را برنمی‌گزیند. یعنی کسی که به مقام فنا رسیده، به امور پست دنیا تن نمی‌دهد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "خس روبی گلخن بقضا نگزیند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گردود فراق خاطر من بیند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر دودِ فراق دلِ سوختهٔ مرا ببیند، دیگر در سوگ شعله و شرارهٔ خاموش‌شده نمی‌نشیند، چون آتشی بزرگ‌تر و پایدارتر در دل من می‌یابد. مقصود شدت سوز هجران در دل شاعر است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "در مانم شعله و شرر ننشید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

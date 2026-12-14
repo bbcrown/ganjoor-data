@@ -6,6 +6,7 @@
   "FullUrl": "/ashtari/divan/ghazal/sh103",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
+  "PoemSummary": "هوش مصنوعی: این غزل اندرزی در ستایش پدر و سفارش به جلب خشنودی اوست. شاعر لبخند، چهره، صدا و پندهای پدر را از گلزار و بوستان و آواز بلبل برتر می‌داند و حتی خشم پدر را، که از مهر او برمی‌خیزد، از مهربانی دیگران بهتر می‌شمارد. در پایان می‌گوید که حتی با فدا کردن صدها جان نیز نمی‌توان حق ذره‌ای از لطف پدر را ادا کرد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ای که جستی بجان رضای پدر\r\nدستگیرت شود دعای پدر\r\nسیر گلزار دلگشا نبود\r\nپیش لبخند دلگشای پدر\r\nاز صفای هزار بستان به\r\nچهر پر مهر با صفای پدر\r\nاز نوای هزار دستان به\r\nبانگ پر شور و پندهای پدر\r\nصد ره از مهر دیگران اولی\r\nبر پسر خشم مهر زای پدر\r\nپاس یکذره لطف او نبود\r\nگر دو صد جان کنی فدای پدر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای که جستی بجان رضای پدر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدستگیرت شود دعای پدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسیر گلزار، دلگشا نبود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیش لبخند دلگشای پدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز صفای هزار بستان به\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچهر پر مهر با صفای پدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز نوای هزار دستان به\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبانگ پر شور و پندهای پدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصد ره از مهر دیگران اولی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر پسر خشم مهر زای پدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپاس یکذره لطف او نبود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر دو صد جان کنی فدای پدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ای که جستی بجان رضای پدر",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که با همهٔ وجود در پی جلب خشنودی پدرت بوده‌ای، دعای پدر یار و یاورت خواهد شد و از تو دستگیری خواهد کرد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "سیر گلزار، دلگشا نبود",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گردش در گلزار در برابر لبخند دلنشین و شادی‌آفرین پدر، دل را آن‌قدر شاد و گشاده نمی‌کند."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "از صفای هزار بستان به",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چهرهٔ مهربان و باصفای پدر از صفا و خرمی هزار باغ و بوستان بهتر است."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "از نوای هزار دستان به",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: صدای پرشور پدر و اندرزهای او از آواز بلبل خوش‌تر و بهتر است. «هزاردستان» نام بلبل است و با «هزار بستان» در بیت پیش جناس دارد."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "صد ره از مهر دیگران اولی",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خشم پدر بر پسر، چون از مهر او برمی‌خیزد و مهر به بار می‌آورد، صد بار از مهربانی دیگران برتر و سزاوارتر است."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "پاس یکذره لطف او نبود",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر دویست جان هم فدای پدر کنی، باز حق ذره‌ای از لطف و محبت او را ادا نکرده‌ای."
     },
     {
       "VOrder": 12,

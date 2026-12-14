@@ -6,7 +6,7 @@
   "FullUrl": "/attar/asrarname/abkhsh12/sh2",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: این شعر درباره یک دیوانه است که در خیابان به مردم می‌گوید چرا باید در جهت‌های مختلف بدوند در حالی که فقط یک راه وجود دارد. او استدلال می‌کند که با یک دل نمی‌توان چندین کار انجام داد، و به این ترتیب به اهمیت تمرکز بر یک عشق و هدف اشاره می‌کند. در نهایت، او به این نتیجه می‌رسد که باید با یک دل به سوی عشق یار رفت و در آن هدف واحد تلاش کرد.",
+  "PoemSummary": "هوش مصنوعی: در این حکایت، دیوانه‌ای مردمی را می‌بیند که هر کدام به سویی می‌روند و فریاد می‌زند که باید تنها یک راه را برگزید، زیرا کسی که به صد سو برود به جایی نمی‌رسد. سپس سخن به خطاب با انسان می‌رسد: آدمی یک دل دارد و نمی‌تواند آن را میان صد یار و صد کار تقسیم کند. نتیجهٔ حکایت این است که عاشق راستین باید یک‌دل باشد و از پراکندگی دل دوری کند.",
   "Metre": {
     "Id": 12,
     "Rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)"
@@ -21,7 +21,8 @@
       "PlainText": "یکی دیوانه ای استاد در کوی\r\nجهانی خلق می رفتند هر سوی\r\nفغان برداشت این دیوانه ناگاه\r\nکه از یک سوی باید رفت و یک راه\r\nبه هر سویی چرا باید دویدن  \r\nبه صد سو هیچ جا نتوان رسیدن\r\nتویی با یک دل ای مسکین و صد یار\r\nبه یک دل چون توانی کرد صد کار \r\nچو در یک دل بود صد گونه کارت\r\nتو صد دل باش اندر عشق یار ت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی دیوانه‌ای اِستاد در کوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجهانی خلق می‌رفتند هر سوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفغان برداشت این دیوانه ناگاه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه از یک سوی باید رفت و یک راه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه هر سویی چرا باید دویدن‌‌؟!\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه صد سو هیچ جا نتوان رسیدن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتویی با یک دل ای مسکین و صد یار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه یک دل چون توانی کرد صد کار‌؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو در یک‌دل بوَد صد‌گونه کارت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو صد‌دل باش اندر عشقِ یار‌ت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "وی",
       "PlainText": "یکی دیوانه ای استاد در کوی\r\nجهانی خلق می رفتند هر سوی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی دیوانه‌ای اِستاد در کوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجهانی خلق می‌رفتند هر سوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "اه",
       "PlainText": "فغان برداشت این دیوانه ناگاه\r\nکه از یک سوی باید رفت و یک راه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفغان برداشت این دیوانه ناگاه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه از یک سوی باید رفت و یک راه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "یدن",
       "PlainText": "به هر سویی چرا باید دویدن  \r\nبه صد سو هیچ جا نتوان رسیدن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه هر سویی چرا باید دویدن‌‌؟!\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه صد سو هیچ جا نتوان رسیدن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ار",
       "PlainText": "تویی با یک دل ای مسکین و صد یار\r\nبه یک دل چون توانی کرد صد کار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتویی با یک دل ای مسکین و صد یار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه یک دل چون توانی کرد صد کار‌؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ارت",
       "PlainText": "چو در یک دل بود صد گونه کارت\r\nتو صد دل باش اندر عشق یار ت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو در یک‌دل بوَد صد‌گونه کارت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو صد‌دل باش اندر عشقِ یار‌ت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: یک نفر دیوانه در خیابان ایستاده بود و مردم دنیا هر کدام به سویی می‌رفتند."
+      "CoupletSummary": "هوش مصنوعی: دیوانه‌ای در کوچه‌ای ایستاده بود و انبوهی از مردم را می‌دید که هر کدام به سویی می‌رفتند."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: این دیوانه ناگهان ناله‌ای سر داد؛ زیرا متوجه شد که از یک طرف باید برود و تنها یک مسیر وجود دارد."
+      "CoupletSummary": "هوش مصنوعی: این دیوانه ناگهان فریاد برآورد که باید از یک سو و در یک راه رفت."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: چرا باید دائم در حال دویدن باشیم؟ در هر مسیری که برویم، هیچ‌گاه به جایی نخواهیم رسید."
+      "CoupletSummary": "هوش مصنوعی: چرا باید به هر طرف دوید؟ کسی که به صد سو برود به هیچ مقصدی نمی‌رسد."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: تو فقط یک دل داری، ای بیچاره، اما صد دوست داری. با این حال چطور می‌توانی کارهای زیاد را با یک دل انجام دهی؟"
+      "CoupletSummary": "هوش مصنوعی: ای بیچاره، تو یک دل بیشتر نداری و صد یار و دلبستگی داری؛ با یک دل چگونه می‌توانی از عهدهٔ صد کار برآیی؟"
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: زمانی که یک دل و یک‌نواخت نسبت به کارهای مختلف خود داری، بهتر است در عشق معشوقت با صد دل عشق بورزی."
+      "CoupletSummary": "هوش مصنوعی: وقتی در یک دل صد گونه کار و دلمشغولی داری، در عشق یارت پراکنده‌دل و صددله خواهی بود. به طعنه یعنی با این پراکندگی، یک‌دلی در عشق ممکن نیست؛ پس باید دل را تنها به یک یار سپرد."
     },
     {
       "VOrder": 10,

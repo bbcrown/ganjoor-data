@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/mot/sh284",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت شکوه‌ای است از بی‌کسی: شاعر می‌گوید چنان تنها و بی‌یار است که پس از مرگش نه کسی نوحه و فریاد سر می‌دهد و نه کسی به رسم عزاداران موی پریشان می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "از مردن ما نوحه و افغان نکند کس\r\nدر ماتم ما موی پریشان نکند کس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز مردن ما نوحه و افغان نکند کس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر ماتم ما موی پریشان نکند کس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 10
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "از مردن ما نوحه و افغان نکند کس",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر ما بمیریم، کسی برایمان شیون و زاری نمی‌کند و در سوگ ما کسی موی خود را پریشان نمی‌کند. شاعر از بی‌کسی و تنهایی خود و از اینکه کسی به او دلبسته نیست شکوه می‌کند."
     },
     {
       "VOrder": 2,

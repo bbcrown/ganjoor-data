@@ -6,7 +6,7 @@
   "FullUrl": "/mohtasham/divan-moh/ghete-moh/sh120",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به ستایش و وصف شخصیتی والا و بزرگ می‌پردازد که مانند سلیمان، دارای جود و بخشش بسیار است. شاعر از خداوند می‌خواهد که اگر حتی ضعفی کوچک مانند مورچه‌ای به درگاه او برسد، او را با گوش شنوا و امیدی پر از بشارت بشنود تا ناامید نشود. به طور کلی، این شعر بر اهمیت بخشش و امید تأکید دارد.",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه درخواستی است از ممدوحی بلندمرتبه و بخشنده. شاعر نخست او را به بلندی بخت و گنجینهٔ کرم می‌ستاید و سپس او را به خدایی سوگند می‌دهد که شکوهی سلیمان‌وار به او داده است. آنگاه خود را چون موری ناتوان در برابر این سلیمان می‌نهد و می‌خواهد که اگر عریضه‌اش به او رسید، امیدش را ناامید نکند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "ای بلند اختر سپهر وجود\r\nوی گران گوهر خزانه جود\r\nبه خدایی که داشت ارزانی\r\nبه تو در ملک خود سلیمانی\r\nکه اگر زین فتاده مور ضعیف\r\nبرسد عرضه ای به سمع شریف\r\nآنچنان کن کز استماع نوید\r\nنشود نا امید هوش امید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای بلند اختر سپهر وجود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوی گران گوهر خزانه جود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه خدایی که داشت ارزانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه تو در ملک خود سلیمانی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه اگر زین فتاده مور ضعیف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرسد عرضه‌ای به سمع شریف\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنچنان کن کز استماع نوید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنشود نا امید هوش امید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "جود",
       "PlainText": "ای بلند اختر سپهر وجود\r\nوی گران گوهر خزانه جود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای بلند اختر سپهر وجود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوی گران گوهر خزانه جود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "انی",
       "PlainText": "به خدایی که داشت ارزانی\r\nبه تو در ملک خود سلیمانی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه خدایی که داشت ارزانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه تو در ملک خود سلیمانی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "یف",
       "PlainText": "که اگر زین فتاده مور ضعیف\r\nبرسد عرضه ای به سمع شریف",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه اگر زین فتاده مور ضعیف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرسد عرضه‌ای به سمع شریف\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "ید",
       "PlainText": "آنچنان کن کز استماع نوید\r\nنشود نا امید هوش امید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنچنان کن کز استماع نوید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنشود نا امید هوش امید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ای ستاره برجسته در آسمان وجود، تو گوهری باارزش هستی و خزانه‌ای از بخشش و generosity."
+      "CoupletSummary": "هوش مصنوعی: ای کسی که در آسمانِ هستی، ستارهٔ بخت و مقامت بلند است، و ای گوهرِ گران‌بهای گنجینهٔ بخشش و کرم."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: به خدای عزیزی که به تو در سرزمین خود، مثل سلیمان نعمت و برکت بخشیده است."
+      "CoupletSummary": "هوش مصنوعی: تو را سوگند می‌دهم به خدایی که در قلمرو خود، فرمانروایی و شکوهی همچون سلیمان به تو بخشیده است."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اگر موجودی ضعیف و کوچکی مثل مورچه به شما پیامی برساند، باید به آن توجه کنید و آن را جدی بگیرید."
+      "CoupletSummary": "هوش مصنوعی: که اگر از این من، که چون موری ناتوان و افتاده‌ام، درخواست و عریضه‌ای به گوش شریف تو برسد،"
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: آنقدر خوش خبر باش که ناامیدی به دل‌ها راه پیدا نکند."
+      "CoupletSummary": "هوش مصنوعی: چنان رفتار کن که امیدِ من با شنیدن خبرِ خوش و پاسخ تو ناامید نشود و درخواستم برآورده شود."
     },
     {
       "VOrder": 8,

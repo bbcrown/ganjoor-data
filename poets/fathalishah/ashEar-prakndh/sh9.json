@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ashEar-prakndh/sh9",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت شکایتی است از بی‌انصافی روزگار. شاعر با تمثیل گوزنی که سزاوار شیر بود و به چنگ روباه افتاد، نشان می‌دهد که سپهر گاهی چیز ارجمند را به فرومایگان می‌دهد و بزرگان را بی‌بهره می‌گذارد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "گوزنی که بودی سزاوار شیر\r\nسپهرش به چنگال روباه داد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگوزنی که بودی سزاوار شیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسپهرش به چنگال روباه داد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "گوزنی که بودی سزاوار شیر",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گوزنی که شایستهٔ آن بود که شکار شیر شود، روزگار آن را به چنگ روباهی سپرد. یعنی چرخ گردون کار را به نااهل داد و چیزی ارزشمند را که درخور مردی بزرگ و دلیر بود، نصیب فرومایه‌ای حیله‌گر کرد."
     },
     {
       "VOrder": 2,

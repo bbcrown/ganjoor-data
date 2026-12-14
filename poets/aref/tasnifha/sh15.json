@@ -6,7 +6,7 @@
   "FullUrl": "/aref/tasnifha/sh15",
   "SourceName": "همراهان گنجور",
   "SourceUrlSlug": "hamrahan",
-  "PoemSummary": "هوش مصنوعی: این شعر به بیان احساس ناامیدی و بی‌خبری مردم در مورد وضعیت خود و قدرت‌های دیگر می‌پردازد. شاعر به تضاد میان خواسته‌های انسانی و قدرت خدا اشاره می‌کند و از ناکامی‌های ناشی از نادانی و غفلت مردم می‌گوید. او بر نگرانی از سوءاستفاده صاحبان قدرت از ملت‌ها تأکید می‌کند و بر ضرورت اتحاد و همدلی به جای تفرقه و نفاق تاکید می‌کند. در نهایت، شاعر از وضعیت بغرنج و نگران‌کننده جامعه و ضرورت بیداری و آگاهی مردم سخن می‌گوید.",
+  "PoemSummary": "هوش مصنوعی: این شعر به وضعیت پریشان ملت و رابطه آن با خدا و تقدیر اشاره دارد. شاعر از ناتوانی بشر در برابر حوادث و تقدیر سخن می‌گوید و بر غفلت و خواب‌زدگی مردم تأکید می‌کند. او ویژگی‌های انسانی مثل حرص و طمع را مورد انتقاد قرار می‌دهد و می‌پرسد که چرا انسان‌ها در برابر ظلم و ستم خاموشند. در ادامه، او به ضرورت اتحاد و همبستگی میان مردم تأکید می‌کند و از زندگی پرغصه و دردناک خود ناله می‌کند، در حالی که دعوت به نفی نفاق و توجه به وحدت دارد. شاعر به عمق درد و مشکلات اجتماعی اشاره کرده و بر لزوم بیداری و اقدام تأکید می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -26,7 +26,8 @@
       "RhymeLetters": "است",
       "PlainText": "ترک چشمش ار فتنه کرد راست\r\nبین دو صد از این خدا فتنه فتنه خواست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eترک چشمش ار فتنه کرد راست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبین دو صد از این (خدا) فتنه، فتنه خواست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 2,
@@ -36,7 +37,8 @@
       "RhymeLetters": "دستدیگریخدارویدستهاست",
       "PlainText": "ای صبا زبردست را بگوی\r\nدست دیگری خدا روی دست هاست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای صبا زبردست را بگوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدست دیگری (خدا) روی دست‌هاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -46,7 +48,8 @@
       "RhymeLetters": "از",
       "PlainText": "حرص بین و آز\r\nپنجه کرده باز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحرص بین و آز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپنجه کرده باز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -56,7 +59,8 @@
       "RhymeLetters": "پنجۀقضاست",
       "PlainText": "خدا پنجۀ قضاست\r\nامان پنجۀ قضاست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E(خدا پنجۀ قضاست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eامان پنجۀ قضاست)\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -66,7 +70,8 @@
       "RhymeLetters": "ابیم",
       "PlainText": "ما خرابیم چو صفر اندر حسابیم\r\nچو صید اندر طنابیم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما خرابیم چو صفر اندر حسابیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو صید اندر طنابیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -76,7 +81,8 @@
       "RhymeLetters": "",
       "PlainText": "جهان را برده آب و ما به خوابیم\r\nهمه بدخواه خود از شیخ و شابیم\r\n\r\n\r\nدر حقوق خویش نعره ها زدیم\r\nکس نگفت که این خدا ناله از چه جاست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجهان را برده آب و ما به خوابیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه بدخواه خود از شیخ و شابیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E***\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E***\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر حقوق خویش نعره‌ها زدیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکس نگفت که این (خدا) ناله از چه جاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -86,7 +92,8 @@
       "RhymeLetters": "پسحقوقبینالمللکجاست",
       "PlainText": "هان چه شد که فریاد می کند\r\nپس حقوق بین الملل کجاست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهان چه شد که فریاد می‌کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپس حقوق بین الملل کجاست؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -96,7 +103,8 @@
       "RhymeLetters": "",
       "PlainText": "سر به سر جهان\r\nبرده رایگان\r\nتنگ دیدگان\r\nبین طمع که باز چشمشان به ماست\r\nخدا چشمشان به ماست\r\nجانم چشمشان به ماست\r\nما چه هستیم\r\nعجب بی پا و دستیم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسر به سر جهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرده رایگان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتنگ دیدگان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبین طمع که باز چشمشان به ماست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E(خدا! چشمشان به ماست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجانم چشمشان به ماست)\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما چه هستیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعجب بی پا و دستیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -106,7 +114,8 @@
       "RhymeLetters": "ستیم",
       "PlainText": "ز نادانی و غفلت زیر دستیم\r\nبه رغم دوست با دشمن نشستیم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز نادانی و غفلت زیر دستیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه رغم دوست با دشمن نشستیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 10,
@@ -116,7 +125,8 @@
       "RhymeLetters": "کاینهمههیاهوسرشماست",
       "PlainText": "فکر خود کنید ملت ضعیف\r\nکاین همه هیاهو سر شماست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفکر خود کنید ملت ضعیف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکاین همه هیاهو سر شماست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 11,
@@ -126,7 +136,8 @@
       "RhymeLetters": "ویلهلموژرژیاکهنیکلاست",
       "PlainText": "هر که بهر خویش تیشه می زند\r\nویلهلم و ژرژ یا که نیکلاست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که بهر خویش تیشه می‌زند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E«ویلهلم» و «ژرژ» یا که «نیکلا»ست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 12,
@@ -136,7 +147,8 @@
       "RhymeLetters": "ند",
       "PlainText": "مانده در کمند\r\nملتی نژند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمانده در کمند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eملتی نژند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 13,
@@ -146,7 +158,8 @@
       "RhymeLetters": "است",
       "PlainText": "خدا مرغ و کیمیاست\r\nمرغ و کیمیاست\r\nوقت جوش است\r\nچه شد دل پرده پوش است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخدا! مرغ و کیمیاست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرغ و کیمیاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوقت جوش است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچه شد دل پرده‌پوش است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 14,
@@ -156,7 +169,8 @@
       "RhymeLetters": "وشاست",
       "PlainText": "به بیع قطع ایران در فروش است\r\nز دشمن پر سرای داریوش است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه بیع قطع، ایران در فروش است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز دشمن پر سرای داریوش است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 15,
@@ -166,7 +180,8 @@
       "RhymeLetters": "است",
       "PlainText": "کفر و دین به هم در مقاتله است\r\nپیشرفت کفر در نفاق ماست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکفر و دین به هم در مقاتله است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیشرفت کفر در نفاق ماست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 16,
@@ -176,7 +191,8 @@
       "RhymeLetters": "ت",
       "PlainText": "کعبه یک خدا یک کتاب یک\r\nاین همه دوییت کجا رواست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکعبه یک، خدا یک، کتاب یک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین همه دوئیت کجا رواست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 17,
@@ -186,7 +202,8 @@
       "RhymeLetters": "اد",
       "PlainText": "بگذر از عناد\r\nباید این که داد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبگذر از عناد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباید این که داد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 18,
@@ -196,7 +213,8 @@
       "RhymeLetters": "است",
       "PlainText": "خدا دست مصطفی است\r\nامان دست مصطفی است\r\nوقت کار است\r\nدل از غم بی قرار است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخدا! دست مصطفی است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eامان! دست مصطفی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوقت کار است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل از غم بی‌قرار است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 19,
@@ -206,7 +224,8 @@
       "RhymeLetters": "اراست",
       "PlainText": "مرا زین زندگی ای مرگ عار است\r\nغمش چون کوه و عارف بردبار است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرا زین زندگی ای مرگ عار است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغمش چون کوه و عارف بردبار است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 20,
@@ -216,7 +235,8 @@
       "RhymeLetters": "",
       "PlainText": "خدا فتنه خواست\r\nجانم روی دستهاست\r\nبهر صعوه باز\r\nبی خبر ز سر پنجه قضاست\r\nچو صید اندر طنابیم\r\nچو صید اندر طنابیم\r\nجانم ناله از چه جاست\r\nوای ملل کجاست\r\nچه شد مخمور و مستیم\r\nهمه عاجزکش و دشمن پرستیم\r\n\r\nوای سر شماست\r\nخدا که نیکلا ست\r\nحس در این نژاد\r\nداستان سیمرغ و کیمیاست\r\nخمود است و خموش است\r\nبنال ای چنگ هنگام خروش است\r\n\r\nخدا در نفاق ماست\r\nوای کجا رواست\r\nدست اتحاد\r\nکز لحد برون خدا دست مصطفی است\r\nغم دل بی شمار است\r\nمدد کن ناله دل اندر فشار است",
       "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003E(خدا فتنه خواست)\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn2\u0022\u003E\u003Cp\u003E(جانم روی دستهاست)\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn3\u0022\u003E\u003Cp\u003Eبهر صعوه باز\u003C/p\u003E\r\n\u003Cp\u003Eبی‌خبر ز سر پنجهٔ قضاست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn4\u0022\u003E\u003Cp\u003Eچو صید اندر طنابیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn5\u0022\u003E\u003Cp\u003Eچو صید اندر طنابیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn6\u0022\u003E\u003Cp\u003E(جانم ناله از چه جاست)\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn7\u0022\u003E\u003Cp\u003E(وای ملل کجاست)\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn8\u0022\u003E\u003Cp\u003Eچه شد مخمور و مستیم\u003C/p\u003E\r\n\u003Cp\u003Eهمه عاجزکش و دشمن‌پرستیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn9\u0022\u003E\u003Cp\u003E***\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn10\u0022\u003E\u003Cp\u003E(وای سر شماست)\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn11\u0022\u003E\u003Cp\u003E(خدا که «نیکلا» ست)\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn12\u0022\u003E\u003Cp\u003Eحس در این نژاد\u003C/p\u003E\r\n\u003Cp\u003Eداستان سیمرغ و کیمیاست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn13\u0022\u003E\u003Cp\u003Eخمود است و خموش است\u003C/p\u003E\r\n\u003Cp\u003Eبنال ای چنگ هنگام خروش است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn14\u0022\u003E\u003Cp\u003E****\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn15\u0022\u003E\u003Cp\u003E(خدا در نفاق ماست)\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn16\u0022\u003E\u003Cp\u003E(وای کجا رواست)\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn17\u0022\u003E\u003Cp\u003Eدست اتحاد\u003C/p\u003E\r\n\u003Cp\u003Eکز لحد برون (خدا) دست مصطفی است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn18\u0022\u003E\u003Cp\u003Eغم دل بی‌شمار است\u003C/p\u003E\r\n\u003Cp\u003Eمدد کن ناله، دل اندر فشار است\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 18
+      "CoupletsCount": 18,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -227,7 +247,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 1,
-      "CoupletSummary": "هوش مصنوعی: اگر نگاه او باعث فتنه و آشفتگی شود، از خداوند، که حقیقتی راست و مطلق است، می‌توان انتظار داشت که چنین فتنه‌ای امری خواسته و مدنظر باشد."
+      "CoupletSummary": "هوش مصنوعی: اگر چشم ترک‌وار و فتنه‌انگیز او آشوبی به پا کرد، درست است؛ اما ببین که خدا خود دویست فتنهٔ بزرگ‌تر از این را خواسته و پیش آورده است."
     },
     {
       "VOrder": 2,
@@ -244,7 +264,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: خداوند خواسته که فتنه‌ای به‌وجود آید."
+      "CoupletSummary": "هوش مصنوعی: تکرار ترجیع آواز: خدا خودش فتنه را خواسته است."
     },
     {
       "VOrder": 4,
@@ -253,7 +273,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ای نسیم، به کسی که بالای دست‌هاست بگو که دست دیگری (خدا) بر روی دست‌ها قرار دارد."
+      "CoupletSummary": "هوش مصنوعی: ای باد صبا، به زورمند و ستمگر بگو که بالای هر دستی دست دیگری هست و قدرت او بی‌رقیب نیست."
     },
     {
       "VOrder": 5,
@@ -270,7 +290,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: این جمله به این معناست که کسی بسیار عزیز و با ارزش برای گوینده است، به گونه‌ای که گوینده حاضر است او را به شکل ویژه‌ای در آغوش بگیرد یا از او مراقبت کند. این بیان حس عمیق محبت و وابستگی به شخصی را می‌رساند."
+      "CoupletSummary": "هوش مصنوعی: تکرار ترجیع: دست دیگری بالای دست‌هاست."
     },
     {
       "VOrder": 7,
@@ -279,7 +299,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: حرص و آز همچون دو نیروی قوی هستند که بر انسان چنگال می‌زنند و او را درگیر می‌کنند."
+      "CoupletSummary": "هوش مصنوعی: حرص و طمع را ببین که پنجه‌اش را برای شکار گشوده است."
     },
     {
       "VOrder": 8,
@@ -296,7 +316,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: برای شکار پرنده‌ای، باز به طور ناخواسته و بدون آگاهی از قدرت و نفوذ قضا (سرنوشت) عمل می‌کند."
+      "CoupletSummary": "هوش مصنوعی: باز شکاری برای گرفتن گنجشکی ناتوان پنجه گشوده و نمی‌داند که پنجهٔ تقدیر بالای سر خود اوست؛ اشاره به قدرت‌های طماعی که به ملت‌های ضعیف چشم دوخته‌اند."
     },
     {
       "VOrder": 10,
@@ -313,7 +333,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: خداوند نیرویی است که سرنوشت را شکل می‌دهد و هر چیزی به اراده او اتفاق می‌افتد. "
+      "CoupletSummary": "هوش مصنوعی: تکرار ترجیع: پنجهٔ تقدیر در کار است و باید از آن پروا کرد."
     },
     {
       "VOrder": 12,
@@ -330,7 +350,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: ما همچون صید گرفتار در دام هستیم."
+      "CoupletSummary": "هوش مصنوعی: ما مانند شکاری هستیم که در بند و دام گرفتار شده است."
     },
     {
       "VOrder": 14,
@@ -339,7 +359,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: ما در حالت نابسامانی و بی‌ثباتی هستیم، مثل عدد صفر که ارزشی در حساب ندارد. همچنین، مانند یک شکار شده‌ایم که در دام گرفتار شده است."
+      "CoupletSummary": "هوش مصنوعی: ما ویران و درمانده‌ایم، مثل صفر در حساب بی‌ارزش و بی‌اثریم و مانند شکار در بند اسیریم."
     },
     {
       "VOrder": 15,
@@ -356,7 +376,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: ما مانند صیدی هستیم که در دام گرفتار شده‌ایم."
+      "CoupletSummary": "هوش مصنوعی: تکرار: چون شکاری در دام گرفتاریم."
     },
     {
       "VOrder": 17,
@@ -365,7 +385,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: جهان به دلیل مشکلات و خطراتی که دارد در حال نابودی است و ما در خواب غفلت به سر می‌بریم. همه به جای کمک به یکدیگر، در دل به همدیگر حسرت می‌خوریم و بدخواه هم هستیم."
+      "CoupletSummary": "هوش مصنوعی: سیل حوادث دنیا را برده و ما در خواب غفلتیم؛ همهٔ ما، از پیر تا جوان، بدخواه و دشمن خویشیم."
     },
     {
       "VOrder": 18,
@@ -399,7 +419,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: ما در دفاع از حقوق خود آواز بلند کردیم، اما کسی نپرسید که این ناله و فریاد از کجا نشأت می‌گیرد."
+      "CoupletSummary": "هوش مصنوعی: برای گرفتن حقوق خود فریادها زدیم، اما هیچ‌کس نپرسید این ناله از کجا و برای چیست."
     },
     {
       "VOrder": 22,
@@ -416,7 +436,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: من از کجا دلم به درد می‌آید و ناله می‌کنم؟"
+      "CoupletSummary": "هوش مصنوعی: تکرار ترجیع: این ناله از کجاست؟"
     },
     {
       "VOrder": 24,
@@ -425,7 +445,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: چه اتفاقی افتاده که فریاد می‌زند؟ پس حقوق بین‌الملل کجاست؟"
+      "CoupletSummary": "هوش مصنوعی: کسی نپرسید چه شده که این ملت فریاد می‌زند؛ پس آن حقوق بین‌الملل که از آن دم می‌زنند کجاست؟ طعنه‌ای به ادعای عدالت در میان کشورهاست."
     },
     {
       "VOrder": 25,
@@ -442,7 +462,7 @@
       "CoupletIndex": 15,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: این جمله به نوعی از ناامیدی و درد از وضعیت کنونی ملل اشاره دارد، و نشان می‌دهد که در جستجوی حقیقت و آزادی، جایی در میان این مشکلات و برداشت‌های نادرست گم شده‌اند. در واقع، سوالی است درباره اینکه در میان همه این مصائب و چالش‌ها، انسانیت و همبستگی کجا رفته‌اند؟"
+      "CoupletSummary": "هوش مصنوعی: تکرار ترجیع با افسوس: ملت‌ها و حقوقشان کجا هستند؟"
     },
     {
       "VOrder": 27,
@@ -451,7 +471,7 @@
       "CoupletIndex": 16,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: همه چیز در جهان تحت تأثیر قرار گرفته و به طور رایگان مورد استفاده قرار می‌گیرد."
+      "CoupletSummary": "هوش مصنوعی: سراسر جهان را بی‌هیچ بهایی به چنگ آورده‌اند."
     },
     {
       "VOrder": 28,
@@ -468,7 +488,7 @@
       "CoupletIndex": 17,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: افراد تنگ‌نظر و محدود که فقط در پی منافع خود هستند، در حالی که انتظار دارند همیشه به ما دسترسی داشته باشند و از ما بهره‌برداری کنند."
+      "CoupletSummary": "هوش مصنوعی: این تنگ‌چشمان آزمند را ببین که با این همه هنوز طمع دارند و چشمشان به سرزمین ماست."
     },
     {
       "VOrder": 30,
@@ -485,7 +505,7 @@
       "CoupletIndex": 18,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: خدا! آن‌ها به ما نگاه می‌کنند و امیدشان به ماست."
+      "CoupletSummary": "هوش مصنوعی: تکرار ترجیع: خدایا، چشم طمعشان به ماست."
     },
     {
       "VOrder": 32,
@@ -502,7 +522,7 @@
       "CoupletIndex": 19,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: ما چه موجوداتی هستیم که بدون قدرت و ابزار هستیم."
+      "CoupletSummary": "هوش مصنوعی: ما چه کسانی هستیم؟ عجب ناتوان و بی‌دست‌وپا شده‌ایم."
     },
     {
       "VOrder": 34,
@@ -519,7 +539,7 @@
       "CoupletIndex": 20,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: چه شده که ما همگی در حال سرخوشی و مستی و ضعف و ناتوانی هستیم و به دشمنان خود احترام می‌گذاریم؟"
+      "CoupletSummary": "هوش مصنوعی: چه شده که مست و خمارآلود و بی‌خبریم؟ همه ناتوان‌کش و دشمن‌پرست شده‌ایم."
     },
     {
       "VOrder": 36,
@@ -536,7 +556,7 @@
       "CoupletIndex": 21,
       "SectionIndex1": 0,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: به خاطر نادانی و بی‌خبری، تحت تأثیر قرار داریم و در حالی که باید با دوستان باشیم، خود را در کنار دشمنان قرار داده‌ایم."
+      "CoupletSummary": "هوش مصنوعی: از نادانی و غفلت زیردست و مغلوب دیگرانیم و برخلاف خواست دوستان با دشمن همنشین شده‌ایم."
     },
     {
       "VOrder": 38,
@@ -561,7 +581,7 @@
       "CoupletIndex": 23,
       "SectionIndex1": 0,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: به فکر خودتان باشید و از آسیب‌پذیری‌تان آگاه باشید، زیرا این همه سر و صدا و جنجال به خاطر شماست."
+      "CoupletSummary": "هوش مصنوعی: ای ملت ناتوان، به فکر خودتان باشید؛ زیرا همهٔ این جنگ و جنجال بر سر شما و سرزمین شماست."
     },
     {
       "VOrder": 41,
@@ -578,7 +598,7 @@
       "CoupletIndex": 24,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: این جمله به نوعی اشاره به نگرانی یا دل مشغولی نسبت به وضعیت یا عملکرد فردی دارد. به معنای این است که فرد در وضعیت سخت یا نامناسبی قرار دارد و این شرایط می‌تواند به او آسیب برساند."
+      "CoupletSummary": "هوش مصنوعی: برگردان: افسوس که این دعوا بر سر شماست."
     },
     {
       "VOrder": 43,
@@ -587,7 +607,7 @@
       "CoupletIndex": 25,
       "SectionIndex1": 0,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: هرکس که به خود آسیب می‌زند، در واقع شبیه به شخصیت‌های تاریخی و شناخته‌شده‌ای چون «ویلهلم»، «ژرژ» یا «نیکلا» است."
+      "CoupletSummary": "هوش مصنوعی: هر کدام از این قدرت‌ها، چه ویلهلم (امپراتور آلمان)، چه ژرژ (پادشاه انگلیس) و چه نیکلا (تزار روس)، فقط برای سود خودش کار می‌کند و به فکر شما نیست."
     },
     {
       "VOrder": 44,
@@ -604,7 +624,7 @@
       "CoupletIndex": 26,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: خداوندی که خوب و نیکوست."
+      "CoupletSummary": "هوش مصنوعی: برگردان: خدایا، آن هم نیکلاست؛ یعنی حتی تزار روس هم در این میان به فکر منافع خود است."
     },
     {
       "VOrder": 46,
@@ -613,7 +633,7 @@
       "CoupletIndex": 27,
       "SectionIndex1": 0,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: در اینجا به وضوح نشان داده شده که فردی در زندگی گرفتار و اسیر یک ملت ناراحت و ناامید است. این وضعیت به نوعی بیانگر احساس درماندگی و وابستگی به جمعیتی است که در آن زندگی می‌کند."
+      "CoupletSummary": "هوش مصنوعی: در این میان، ملتی اندوهگین و درمانده در دام گرفتار مانده است."
     },
     {
       "VOrder": 47,
@@ -630,7 +650,7 @@
       "CoupletIndex": 28,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: در این نسل، احساسات و احساسات عمیق به داستان سیمرغ و کیمیا تعلق دارد."
+      "CoupletSummary": "هوش مصنوعی: احساس و غیرت در این قوم مانند سیمرغ و کیمیا افسانه‌ای است و وجود ندارد."
     },
     {
       "VOrder": 49,
@@ -647,7 +667,7 @@
       "CoupletIndex": 29,
       "SectionIndex1": 0,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: خدا! پرنده و طلاست، پرنده و طلاست."
+      "CoupletSummary": "هوش مصنوعی: برگردان: خدایا، این غیرت مانند سیمرغ و کیمیا نایاب است."
     },
     {
       "VOrder": 51,
@@ -664,7 +684,7 @@
       "CoupletIndex": 30,
       "SectionIndex1": 0,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: زمانی که احساسات به اوج می‌رسد، چرا دل هنوز در پس پرده پنهان است؟"
+      "CoupletSummary": "هوش مصنوعی: اکنون زمان جوشش و برخاستن است؛ چرا دل احساسش را پنهان می‌کند؟"
     },
     {
       "VOrder": 53,
@@ -681,7 +701,7 @@
       "CoupletIndex": 31,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: سکوت و آرامش حاکم است، اما ای چنگ، در این زمان که زمان فریاد و شور و هیجان است، باید ناله کنی."
+      "CoupletSummary": "هوش مصنوعی: دل افسرده و خاموش است؛ ای چنگ، ناله کن که زمان فریاد و خروش است."
     },
     {
       "VOrder": 55,
@@ -698,7 +718,7 @@
       "CoupletIndex": 32,
       "SectionIndex1": 0,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: ایران به منظور فروش به دشمن، از دنیای پهناور داریوش جدا شده است."
+      "CoupletSummary": "هوش مصنوعی: ایران به بیع قطعی، یعنی برای همیشه، فروخته می‌شود و سرزمین داریوش پر از دشمن شده است."
     },
     {
       "VOrder": 57,
@@ -724,7 +744,7 @@
       "CoupletIndex": 34,
       "SectionIndex1": 0,
       "SectionIndex2": 15,
-      "CoupletSummary": "هوش مصنوعی: درگیری و رقابت بین عدم ایمان و ایمان وجود دارد و در این میان، پیشرفت عدم ایمان ناشی از نفاق و دورویی ماست."
+      "CoupletSummary": "هوش مصنوعی: کفر و دین با هم در جنگ‌اند و پیشروی کفر به سبب اختلاف و دودستگی میان ماست."
     },
     {
       "VOrder": 60,
@@ -741,7 +761,7 @@
       "CoupletIndex": 35,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: خدا در باورها و رفتار دوگانه ما وجود دارد."
+      "CoupletSummary": "هوش مصنوعی: برگردان: خدایا، علت آن اختلاف میان ماست."
     },
     {
       "VOrder": 62,
@@ -750,7 +770,7 @@
       "CoupletIndex": 36,
       "SectionIndex1": 0,
       "SectionIndex2": 16,
-      "CoupletSummary": "هوش مصنوعی: کعبه یکی است، خدا یکی است، کتاب آسمانی هم یکی است، پس چرا باید اختلاف و دوگانگی در میان باشد؟"
+      "CoupletSummary": "هوش مصنوعی: قبلهٔ ما یکی، خدای ما یکی و کتاب ما یکی است؛ پس این همه جدایی و دوگانگی میان مسلمانان چگونه رواست؟"
     },
     {
       "VOrder": 63,
@@ -767,7 +787,7 @@
       "CoupletIndex": 37,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: آه، در کجا این کار درست است؟"
+      "CoupletSummary": "هوش مصنوعی: برگردان: افسوس، این جدایی چگونه رواست؟"
     },
     {
       "VOrder": 65,
@@ -776,7 +796,7 @@
       "CoupletIndex": 38,
       "SectionIndex1": 0,
       "SectionIndex2": 17,
-      "CoupletSummary": "هوش مصنوعی: باید از لجاجت و stubbornness گذر کرد و به حقوق دیگران احترام گذاشت."
+      "CoupletSummary": "هوش مصنوعی: دشمنی و لجاجت را کنار بگذار؛ باید دست داد،"
     },
     {
       "VOrder": 66,
@@ -793,7 +813,7 @@
       "CoupletIndex": 39,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: دست اتحاد که از گور بیرون آمده، دست پیامبر است."
+      "CoupletSummary": "هوش مصنوعی: دست اتحاد باید داد، زیرا گویی دست پیامبر از گور بیرون آمده و مسلمانان را به یگانگی فرا می‌خواند."
     },
     {
       "VOrder": 68,
@@ -810,7 +830,7 @@
       "CoupletIndex": 40,
       "SectionIndex1": 0,
       "SectionIndex2": 18,
-      "CoupletSummary": "هوش مصنوعی: ای خدا! تنها دست پیامبر است که نجات‌دهنده ماست!"
+      "CoupletSummary": "هوش مصنوعی: برگردان: خدایا، این دست پیامبر است؛ امان، دست پیامبر است که به یاری خوانده است."
     },
     {
       "VOrder": 70,
@@ -827,7 +847,7 @@
       "CoupletIndex": 41,
       "SectionIndex1": 0,
       "SectionIndex2": 18,
-      "CoupletSummary": "هوش مصنوعی: زمان انجام کار فرا رسیده و دل در حالتی ناآرام و پر از نگرانی است."
+      "CoupletSummary": "هوش مصنوعی: اکنون زمان کار و کوشش است و دل از غم آرام ندارد."
     },
     {
       "VOrder": 72,
@@ -844,7 +864,7 @@
       "CoupletIndex": 42,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: غم‌های دل بسیار زیاد است، کمک کن تا بتوانم ناله کنم، زیرا قلبم تحت فشار است."
+      "CoupletSummary": "هوش مصنوعی: غم دل بی‌شمار است؛ ای ناله، یاری کن که دل در فشار و تنگناست."
     },
     {
       "VOrder": 74,
@@ -861,7 +881,7 @@
       "CoupletIndex": 43,
       "SectionIndex1": 0,
       "SectionIndex2": 19,
-      "CoupletSummary": "هوش مصنوعی: زندگی برای من بی‌فایده است و مرگ برایم ننگ محسوب می‌شود، چرا که غم من به اندازه کوه بزرگ و عارفان صبور هستند."
+      "CoupletSummary": "هوش مصنوعی: ای مرگ، از این زندگی ننگ دارم؛ غم آن مانند کوه سنگین است و عارف آن را صبورانه تحمل می‌کند."
     },
     {
       "VOrder": 76,

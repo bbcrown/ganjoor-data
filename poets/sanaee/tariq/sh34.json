@@ -6,7 +6,7 @@
   "FullUrl": "/sanaee/tariq/sh34",
   "SourceName": "طریق التحقیق دکتر مؤذنی",
   "SourceUrlSlug": "tariqmo",
-  "PoemSummary": "هوش مصنوعی: این ابیات به توصیف کسانی می‌پردازد که تمام وجودشان در پی وصل و ارتباط با خداوند است. این افراد در حالی که در جهان زندگی می‌کنند، به طور کامل از آن بی‌خبرند و تنها غم و اندوهشان، غم وصال اوست. آنان از جسم و جان خود آزاد شده‌اند و تنها به ذکر و یاد او مشغولند، مانند پرگاری که همیشه در حال حرکت است و از صبح تا شام در پی هدف خود هستند.",
+  "PoemSummary": "هوش مصنوعی: این بخش در وصف اهل طریقت است: سالکانی که برای وصال حق بر درگاه او معتکف‌اند. آنان از جهان و غم‌های آن بی‌خبرند و جز غم دوست غمی ندارند؛ در میان جهان‌اند ولی دل به آن نبسته‌اند و از تن و جان خود گذشته‌اند. در پایان، با تشبیه به پرگار، سرسپردگی و پیوستگی شبانه‌روزی آنان در سلوک را نشان می‌دهد.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "رهروانی که وصل اوجویند\r\nمعتکف جمله بر در اویند \r\n از وجود جهان خبر شان نیست\r\n جز غم او غم دگر شان نیست\r\n در جهانند و از جهان فارغ\r\n همه با او زجسم و جان فارع\r\n سرقدم ساخته چو پرگارند \r\n لاجرم صبح و شام در کارند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرهروانی که وصل اوجویند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمعتکف جمله بر در اویند \u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E از وجود جهان خبر‌شان نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E جز غم او غم دگر‌شان نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E در جهانند و از جهان فارغ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E همه با او، زجسم و جان فارع\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E سرقدم ساخته چو پرگارند \u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E لاجرم صبح و شام در کارند \u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ویند",
       "PlainText": "رهروانی که وصل اوجویند\r\nمعتکف جمله بر در اویند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرهروانی که وصل اوجویند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمعتکف جمله بر در اویند \u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "رشاننیست",
       "PlainText": "از وجود جهان خبر شان نیست\r\n جز غم او غم دگر شان نیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E از وجود جهان خبر‌شان نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E جز غم او غم دگر‌شان نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ع",
       "PlainText": "در جهانند و از جهان فارغ\r\n همه با او زجسم و جان فارع",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E در جهانند و از جهان فارغ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E همه با او، زجسم و جان فارع\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ارند",
       "PlainText": "سرقدم ساخته چو پرگارند \r\n لاجرم صبح و شام در کارند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E سرقدم ساخته چو پرگارند \u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E لاجرم صبح و شام در کارند \u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: کسانی که در جستجوی وصال او هستند، همه در کنار درگاه او گرد آمده‌اند و به عبادت مشغولند."
+      "CoupletSummary": "هوش مصنوعی: سالکانی که خواهان رسیدن به وصال حق‌اند، همگی بر درگاه او معتکف شده و از آن دور نمی‌شوند."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: آن‌ها از اوضاع و احوال دنیا بی‌خبرند و تنها غم و اندوهشان به خاطر اوست. هیچ غم دیگری برایشان وجود ندارد."
+      "CoupletSummary": "هوش مصنوعی: آنان از هستی جهان بی‌خبرند و هیچ غمی جز غم عشق او ندارند."
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: همه در این دنیا حضور دارند، اما از آنچه که به این دنیا تعلق دارد، بی‌خبر و جدا هستند. آنها از قید و بندهای جسم و روح رها شده‌اند و تنها به او می‌اندیشند."
+      "CoupletSummary": "هوش مصنوعی: در جهان زندگی می‌کنند اما دلشان از جهان آزاد است؛ همه با حق‌اند و از تن و جان خود رها شده‌اند."
     },
     {
       "VOrder": 6,
@@ -123,7 +132,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: چون پرگار به دقت و درستی در کار خود عمل می‌کند، صبح و شب همواره تلاش می‌کنند و در پی هدف خود هستند."
+      "CoupletSummary": "هوش مصنوعی: مانند پرگار سر را به جای پا ساخته‌اند، یعنی با تمام وجود و سرسپردگی در راه گام برمی‌دارند و بر یک محور می‌گردند؛ از این رو شب و روز در کار و سلوک‌اند."
     },
     {
       "VOrder": 8,

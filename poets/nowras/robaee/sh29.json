@@ -6,6 +6,7 @@
   "FullUrl": "/nowras/robaee/sh29",
   "SourceName": "حسین آقایی",
   "SourceUrlSlug": "aghaei",
+  "PoemSummary": "هوش مصنوعی: عاشق شبی از کوی معشوق بازمی‌گردد و از ترس فتنهٔ روزگار آهسته گام برمی‌دارد. در بیت دوم، هیاهوی رقیبانی را که همه جا صدایشان بلند است به پارس سگان مانند می‌کند و بدین‌سان با زبانی طنزآمیز آنان را تحقیر می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "از کوی تو بنده یک شبک می آمد\r\nآهسته ز فتنه ی فلک می آمد\r\nآواز رقیبان همه جا بود بلند\r\nاز هر طرفی صدای سگ می آمد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز کوی تو بنده یک شبک می آمد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآهسته ز فتنه ی فلک می آمد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآواز رقیبان همه جا بود بلند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز هر طرفی صدای سگ می آمد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "از کوی تو بنده یک شبک می آمد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شبی من (بنده) از کوی معشوق برمی‌گشتم و از ترس آشوب و بلای روزگار آهسته و پاورچین راه می‌رفتم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "آواز رقیبان همه جا بود بلند",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: فریاد و هیاهوی رقیبان در همه جا بلند بود؛ گویی از هر سو صدای پارس سگ می‌آمد. شاعر با طنز رقیبان را به سگانی تشبیه می‌کند که بر در کوی معشوق پاس می‌دهند و پارس می‌کنند."
     },
     {
       "VOrder": 4,

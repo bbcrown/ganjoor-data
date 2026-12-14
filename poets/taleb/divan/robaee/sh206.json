@@ -1,0 +1,56 @@
+{
+  "Id": 153829,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۰۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۰۶",
+  "FullUrl": "/taleb/divan/robaee/sh206",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی طنزی بر زاهدِ خشک‌اندیش است که مجلس بزم را برهم می‌زند و دلِ می‌خوارانِ توبه‌شکن را می‌آزارد. شاعر در پایان با اغراقی طنزآمیز می‌گوید غیرتِ زاهد در ستیز با شراب چنان است که اگر از خاکش خمِ باده بسازند، آن خم خودش را می‌شکند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "نراشکنند",
+      "PlainText": "زاهد که بساط انجمن را شکنند\r\nوز توبه دل توبه شکن را شکنند\r\nآنمایه غیورست که گر از خاکش\r\nسازی خم باده خویشتن راشکنند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزاهد که بساط انجمن را شکنند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز توبه‌دل توبه شکن را شکنند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنمایه غیورست که گر از خاکش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسازی خم‌باده خویشتن راشکنند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "زاهد که بساط انجمن را شکنند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: زاهد کسی است که بساط بزم و مجلس شادی و باده‌نوشی را به هم می‌زند و با اصرار بر توبه، دلِ کسی را که توبه‌اش را شکسته و دوباره به می روی آورده است، می‌شکند و می‌آزارد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وز توبه‌دل توبه شکن را شکنند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "آنمایه غیورست که گر از خاکش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: زاهد چنان در دشمنی با می سخت‌گیر و غیرتمند است که اگر پس از مرگ از خاکِ او خمِ شراب بسازند، آن خم از غیرتِ او خودش را می‌شکند تا شراب در آن نماند. این سخن طنزی است بر تعصب و خشکیِ زاهد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "سازی خم‌باده خویشتن راشکنند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

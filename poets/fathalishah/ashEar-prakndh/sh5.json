@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ashEar-prakndh/sh5",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت گلایهٔ عاشقی از معشوق است. معشوق در مجلس وصال، نزدیکان و رازداران را کنار می‌گذارد و بیگانه را به خود راه می‌دهد. همین بی‌وفایی، غیرت عاشق را برمی‌انگیزد و او را هر لحظه رنج می‌دهد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "می کشد هر لحظه ام غیرت که در بزم وصال\r\nمحرمان را از برای غیر بیرون می کنی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌کشد هر لحظه‌ام غیرت که در بزم وصال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمحرمان را از برای غیر بیرون می‌کنی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 8
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "می‌کشد هر لحظه‌ام غیرت که در بزم وصال",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر لحظه غیرتِ عاشقانه مرا از درد می‌کُشد، چون می‌بینم که در مجلس دیدار، یاران نزدیک و رازدار را بیرون می‌کنی تا برای بیگانه و رقیب جا باز کنی."
     },
     {
       "VOrder": 2,

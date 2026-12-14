@@ -1,0 +1,56 @@
+{
+  "Id": 154278,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۵۵",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۵۵",
+  "FullUrl": "/taleb/divan/robaee/sh655",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: رباعی‌ای طنزآمیز خطاب به کسی به نام طهماسقلی است که ریشش را می‌کند یا می‌تراشد. شاعر او را سرزنش می‌کند که ریش را مثل بز نگه دارد و مثل میش بی‌ریش نکند. در پایان با بازی با فعل «کندن» می‌گوید اکنون که از طمع به جامه دست نمی‌کشی، دست‌کم ریشت را مکن.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یشمکن",
+      "PlainText": "طهماسقلی ریش بتشویش مکن\r\nچون بز بگذار لحیه چون میش مکن\r\nگفتم بکن از جامه دندان طمع\r\nدندان طمع نمی کنی ریش مکن",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«طهماسقلی» ریش بتشویش مکن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون بز بگذار لحیه چون میش مکن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفتم بکن از جامه دندان طمع\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدندان طمع نمی‌کنی ریش مکن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "«طهماسقلی» ریش بتشویش مکن",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای طهماسقلی، ریشت را آشفته و پریشان مکن؛ آن را مانند ریش بز بلند بگذار و مثل میش که ریش ندارد، صورتت را بی‌ریش مکن. شاعر به طنز او را از کندن یا تراشیدن ریش بازمی‌دارد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "چون بز بگذار لحیه چون میش مکن",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گفتم بکن از جامه دندان طمع",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: به تو گفتم از طمع داشتن به جامه و خلعت دست بکش (دندان طمع را بکن)؛ حال که دندان طمع را نمی‌کنی، دست‌کم ریشت را مکن. بازی با فعل «کندن» است: کندن دندان طمع به معنای دل بریدن و کندن ریش به معنای برکندن موی صورت."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "دندان طمع نمی‌کنی ریش مکن",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

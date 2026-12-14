@@ -1,0 +1,56 @@
+{
+  "Id": 153837,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۱۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۱۴",
+  "FullUrl": "/taleb/divan/robaee/sh214",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی وصف کسانی است که دل از عیش و خوشی پاک کرده‌اند و با رنج و مصیبت خو گرفته و در آن آرام یافته‌اند. آنان در زندگی خندهٔ واقعی نداشتند و با چهره‌ای گرفته از دنیا رفتند. شکفتگیِ گاه‌به‌گاهشان هم مانند باز شدن غنچه به اصرار باد صبا، از سر ناچاری بود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "فتند",
+      "PlainText": "آنانکه دل از غبار عشرت رفتند\r\nآسوده در آغوش مصیبت خفتند\r\nبا چین جبین رخت کشیدند بخاک\r\nچون غنچه به تکلیف صبا بشکفتند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنانکه دل از غبار عشرت رفتند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآسوده در آغوش مصیبت خفتند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا چین جبین رخت کشیدند بخاک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون غنچه به تکلیف صبا بشکفتند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنانکه دل از غبار عشرت رفتند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: کسانی که غبار خوشی و عیش را از دل خود روبیدند و پاک کردند، با آرامش در آغوش رنج و مصیبت آرمیدند؛ یعنی دل‌کندن از لذت‌ها، تحمل سختی را برایشان آسان کرد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "آسوده در آغوش مصیبت خفتند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "با چین جبین رخت کشیدند بخاک",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آنان با پیشانی پرچین و گرفته از این جهان رفتند و به خاک سپرده شدند؛ و اگر گاهی شکفته و خندان شدند، مانند غنچه بود که تنها به اصرار و زور باد صبا باز می‌شود، نه به میل خود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چون غنچه به تکلیف صبا بشکفتند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

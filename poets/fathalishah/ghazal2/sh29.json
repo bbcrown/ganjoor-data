@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal2/sh29",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل ناتمام سخن عاشقی است که دل باخته و خود را غلام خال مشکین معشوق می‌داند و آرزو دارد روزی بر بام او بنشیند. در ادامه از معشوق می‌پرسد که آیا او نیز عاشق کسی شده است، و در پایان وعده می‌دهد که اگر کام دلش را بدهد، برای رسیدن معشوق به آرزویش دعا کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "دلم باختم و شدم غلامت\r\nمن بنده خال مشک فامت\r\nخرسند شوم ز طالع خویش\r\nروزی بنشینم ار به بامت\r\nعاشق شده ای مگر به جایی\r\nای جان و دلم فدای نامت\r\nگر کام دلم دهی بگویم\r\nیا رب که تو هم رسی به کامت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدلم باختم و شدم غلامت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن بنده خال مشک‌فامت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخرسند شوم ز طالع خویش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروزی بنشینم ار به بامت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشق شده‌ای مگر به جایی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای جان و دلم فدای نامت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر کام دلم دهی بگویم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا رب که تو هم رسی به کامت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "دلم باختم و شدم غلامت",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلم را به تو باختم و غلام تو شدم؛ من بندهٔ خال سیاه و مشکین تو هستم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "خرسند شوم ز طالع خویش",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر روزی بتوانم بر بام خانهٔ تو بنشینم، از بخت خود خشنود خواهم شد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "عاشق شده‌ای مگر به جایی",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر از معشوق می‌پرسد: مگر تو خود جایی عاشق شده‌ای (که چنین بی‌قرار یا بی‌اعتنا به منی)؟ جان و دلم فدای نام تو باد."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "گر کام دلم دهی بگویم",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر آرزوی دلم را برآوری، برایت دعا می‌کنم که خدایا تو نیز به آرزوی خود برسی."
     },
     {
       "VOrder": 8,

@@ -1,0 +1,56 @@
+{
+  "Id": 154195,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۷۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۷۲",
+  "FullUrl": "/taleb/divan/robaee/sh572",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از غم‌های پیاپی گله می‌کند. از هر سو اندوه به او هجوم می‌آورد و هرگاه چشم می‌گشاید، جز چین ابرو و ناخشنودی نمی‌بیند. با پرسش «تا کی» از ادامهٔ این حال خسته شده است: حالِ کسی که سر به زانوی اندوه نهاده و چهره‌اش را تنها در «آینهٔ زانو» می‌بیند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وبینم",
+      "PlainText": "تا چند هجوم غم ز هر سو بینم\r\nبگشایم چشم و چین ابرو بینم\r\nتاکی سر اندیشه نهم برکف پای\r\nرخساره در آیینه زانو بینم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا چند هجوم غم ز هر سو بینم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبگشایم چشم و چین ابرو بینم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتاکی سر اندیشه نهم برکف پای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرخساره در آئینه زانو بینم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "تا چند هجوم غم ز هر سو بینم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا کی باید از هر طرف هجوم غم را ببینم و هرگاه چشم باز کنم، با اخم و چین ابروی (یار یا روزگار) روبه‌رو شوم؟"
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بگشایم چشم و چین ابرو بینم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "تاکی سر اندیشه نهم برکف پای",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا کی در اندیشه و اندوه سر بر پا و زانو بگذارم و چهرهٔ خود را در آینهٔ زانو ببینم؟ یعنی تا کی غمگین و سر به زانو در فکر فرو روم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "رخساره در آئینه زانو بینم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

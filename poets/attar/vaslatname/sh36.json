@@ -6,7 +6,7 @@
   "FullUrl": "/attar/vaslatname/sh36",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: دوست عزیز، تلاش کن تا به هدف برسی و با یک دل و سمت واحد گام برداری. خداوند فرموده که کسانی که در راه حق جهاد می‌کنند، موفق خواهند شد. هر کسی که به این راه دست یابد، به یقین به خدا نزدیک می‌شود. اما کسی که در این مسیر قرار نگیرد، در روز قیامت در برابر خدا احساس شرم خواهد کرد.",
+  "PoemSummary": "هوش مصنوعی: عطار در این بخش کوتاه سالک را به کوشش در راه خدا فرامی‌خواند و به آیهٔ «والذین جاهدوا» استناد می‌کند که هدایت را نتیجهٔ مجاهدت می‌داند. او یکدلی و یکسویی را شرط رسیدن می‌شمارد و هشدار می‌دهد که هر که این راه را جدی نگیرد، در قیامت پیش خدا شرمنده خواهد بود.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "جهد کن ای دوست تا واصل شوی\r\nیک ره و یک قبله و یک دل شوی\r\nوالذین جاهدوا فرمود حق\r\nجهد کن در راه تا گیری سبق\r\nهر که را این راه حق حاصل شود\r\nبی شکی او با خدا واصل شود\r\nهر که را این راه ناید در شمار\r\nدر قیامت پیش حق شد شرمسار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجهد کن ای دوست تا واصل شوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک ره و یک قبله و یک دل شوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوالذین جاهدوا فرمود حق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجهد کن در راه تا گیری سبق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که را این راه حق حاصل شود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی‌شکی او با خدا واصل شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که را این راه ناید در شمار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر قیامت پیش حق شد شرمسار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "لشوی",
       "PlainText": "جهد کن ای دوست تا واصل شوی\r\nیک ره و یک قبله و یک دل شوی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجهد کن ای دوست تا واصل شوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک ره و یک قبله و یک دل شوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ق",
       "PlainText": "والذین جاهدوا فرمود حق\r\nجهد کن در راه تا گیری سبق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوالذین جاهدوا فرمود حق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجهد کن در راه تا گیری سبق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "اصلشود",
       "PlainText": "هر که را این راه حق حاصل شود\r\nبی شکی او با خدا واصل شود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که را این راه حق حاصل شود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی‌شکی او با خدا واصل شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ار",
       "PlainText": "هر که را این راه ناید در شمار\r\nدر قیامت پیش حق شد شرمسار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که را این راه ناید در شمار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر قیامت پیش حق شد شرمسار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: تلاش کن ای دوست تا به مقصد برسی و در مسیر واحدی قرار بگیری و قلبی یکرنگ داشته باشی."
+      "CoupletSummary": "هوش مصنوعی: ای دوست، تلاش کن تا به حق برسی و در راه، قبله و دلِ خود یکی و یکسو شوی و از پراکندگی رها گردی."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: کسانی که در راه حق تلاش و کوشش کنند، باید بدانند که با سعی و تلاش در این مسیر می‌توانند به پیروزی و رستگاری دست یابند."
+      "CoupletSummary": "هوش مصنوعی: خداوند فرموده است «کسانی که در راه ما بکوشند، آنان را به راه‌های خود هدایت می‌کنیم» (والذین جاهدوا). پس در این راه بکوش تا از دیگران پیش بیفتی."
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: هر کسی که به حقیقت و راه راست برسد، بدون شک به خداوند متصل خواهد شد."
+      "CoupletSummary": "هوش مصنوعی: هر کس این راه حق را به دست آورد و در آن گام نهد، بی‌گمان به خدا می‌رسد."
     },
     {
       "VOrder": 6,
@@ -123,7 +132,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: هر کس نتواند در این مسیر قدم بردارد، در روز قیامت در برابر خداوند شرمنده خواهد شد."
+      "CoupletSummary": "هوش مصنوعی: و هر کس این راه را به حساب نیاورد و از آن غافل بماند، در روز قیامت در برابر خداوند شرمسار خواهد بود."
     },
     {
       "VOrder": 8,

@@ -1,0 +1,56 @@
+{
+  "Id": 154177,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۵۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۵۴",
+  "FullUrl": "/taleb/divan/robaee/sh554",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: گوینده خود را از زیبایی گل و سنبل فارغ و آزاد می‌داند. در پایان روشن می‌کند که دیگران شیفتهٔ بوی گل‌اند، ولی آشفتگی او از نالهٔ بلبل است. یعنی او با درد عاشق همدل است، نه با جلوهٔ معشوق.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "بلدارم",
+      "PlainText": "آنم که فراغت از رخ گل دارم\r\nآزادگی از طره سنبل دارم\r\nیاران همه آشفته ز بوی گل و من\r\nآشفتگی از ناله بلبل دارم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که فراغت از رخ گل دارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآزادگی از طرهٔ سنبل دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیاران همه آشفته ز بوی گل و من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآشفتگی از نالهٔ بلبل دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنم که فراغت از رخ گل دارم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که از چهرهٔ گل بی‌نیاز و فارغم و به گیسوی پیچیدهٔ سنبل هم دل نبسته‌ام و از بند آن آزادم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "آزادگی از طرهٔ سنبل دارم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "یاران همه آشفته ز بوی گل و من",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: یاران همه از بوی گل شیفته و پریشان‌اند، اما پریشانی من از نالهٔ بلبل است؛ یعنی من با درد و سوز عاشق همدلم، نه با زیبایی معشوق."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "آشفتگی از نالهٔ بلبل دارم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

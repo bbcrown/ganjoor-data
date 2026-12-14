@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghazal/sh54",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این غزل شکوهٔ عاشقی است که از نخستین نگاه معشوق شوخ زخم خورده و همهٔ عمرش در فراق او به ناله و گریه گذشته است. شاعر با ردیف «گذشت ما را» گذر عمر را با داغ جگر، سیل اشک، خطر غرق شدن و سرگردانی در پی دل رمیده نشان می‌دهد. در پایان، واقف عمر خود را به ابر بهاری مانند می‌کند که سراسر با چشم تر سپری شده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "شوخی ز نظر گذشت ما را\r\nتیری ز جگر گذشت ما را\r\nچون لاله بهار زندگانی\r\nبا داغ جگر گذشت ما را\r\nبی ناله و گریه در فراقت\r\nکم شام و سحر گذشت ما را\r\nشب ها از سیل گریه اشک\r\nاکثر به خطر گذشت ما را\r\nاز گریه ما خبر چه پرسی\r\nاین آب ز سر گذشت ما را\r\nدنبال دل رمیده خویش\r\nعمری به سفر گذشت ما را\r\nچون ابر بهار عمر واقف\r\nبا دیده تر گذشت ما را",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشوخی ز نظر گذشت ما را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتیری ز جگر گذشت ما را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون لاله، بهار زندگانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا داغ جگر گذشت ما را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی‌ناله و گریه در فراقت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکم شام و سحر گذشت ما را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشب‌ها از سیل گریهٔ اشک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاکثر به خطر گذشت ما را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز گریهٔ ما خبر چه پرسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین آب ز سر گذشت ما را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدنبال دل رمیدهٔ خویش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعمری به سفر گذشت ما را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون ابر بهار عمر واقف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا دیدهٔ تر گذشت ما را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "شوخی ز نظر گذشت ما را",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: معشوقی شوخ و طناز از برابر چشم ما گذشت و نگاهش چون تیری از جگر ما گذشت و آن را زخمی کرد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "چون لاله، بهار زندگانی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بهار عمر ما مانند لاله که داغی سیاه در دل دارد، با داغ و درد درونی سپری شد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "بی‌ناله و گریه در فراقت",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در دوری تو کمتر شب و صبحی بود که بی‌ناله و گریه بر ما گذشته باشد؛ یعنی همیشه نالان و گریان بودیم."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "شب‌ها از سیل گریهٔ اشک",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بیشتر شب‌ها از سیلاب اشکی که می‌ریختیم، در خطر غرق شدن به سر بردیم."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "از گریهٔ ما خبر چه پرسی",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از اندازهٔ گریهٔ ما چه می‌پرسی؟ آب اشک از سر ما گذشته است؛ یعنی کار از حد گذشته و چاره‌ای نمانده است."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "دنبال دل رمیدهٔ خویش",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عمری را در جست‌وجوی دل گریزان و رمیدهٔ خود در سفر و سرگردانی گذراندیم."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "چون ابر بهار عمر واقف",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: واقف می‌گوید عمرش مانند ابر بهاری که پیوسته می‌بارد، با چشمی گریان و اشک‌آلود گذشت."
     },
     {
       "VOrder": 14,

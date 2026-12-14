@@ -1,0 +1,56 @@
+{
+  "Id": 153921,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۹۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۹۸",
+  "FullUrl": "/taleb/divan/robaee/sh298",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی تصویری از فراگیر شدنِ شادی و سرمستی در فصلِ گل است. هر سری از باده گلِ مستی می‌چیند و هر جزءِ هستی گویی بزمی برپا می‌کند. اوجِ رباعی در تصویرِ پایانی است: شور چنان بالا گرفته که خودِ گل نیز در باغ گل می‌چیند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "لمیچیند",
+      "PlainText": "هر مغز گل نشاه ز مل می چیند\r\nهر جزو بساط عقل کل می چیند\r\nانگیز نشاط بین که در صحن چمن\r\nگل نیز بدست خویش گل می چیند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر مغز گل نشاه ز مل می‌چیند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر جزو بساط عقل کل می‌چیند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eانگیز نشاط بین که در صحن چمن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگل نیز بدست خویش گل می‌چیند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "هر مغز گل نشاه ز مل می‌چیند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در این هنگامِ شادی، هر سر و مغزی از باده گلِ سرمستی می‌چیند و بهره می‌برد. حتی هر ذره و جزءِ جهان گویی بساطِ عقلِ کل را می‌چیند و برپا می‌کند، یعنی همه‌چیز در کارِ آراستنِ بزمی بزرگ است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "هر جزو بساط عقل کل می‌چیند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "انگیز نشاط بین که در صحن چمن",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ببین شور و شادی چنان برانگیخته شده که در صحنِ باغ، خودِ گل هم به دستِ خویش گل می‌چیند. یعنی شوقِ بهار و طرب حتی به گل (یا معشوقِ گل‌رو) سرایت کرده و او نیز به گل‌چینی مشغول است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "گل نیز بدست خویش گل می‌چیند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

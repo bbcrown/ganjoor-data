@@ -6,6 +6,7 @@
   "FullUrl": "/faralavi/parakande/sh2",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت پراکنده از فرالاوی پندی کوتاه دربارهٔ بنیاد کار است. شاعر با مثال دیوار («لاد») می‌گوید که پایداری هر بنا به پی و شالودهٔ آن («بن‌لاد») بستگی دارد. پس هر کاری را باید بر پایه‌ای استوار نهاد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "لاد را بر بنای محکم نه\r\nکه نگه دار لاد بن لاد است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلاد را بر بنای محکم نه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه نگه‌دار لاد بن‌لاد است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "لاد را بر بنای محکم نه",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دیوار و ساختمان را بر پایه و بنیادی استوار بنا کن، زیرا آنچه دیوار را سرپا نگه می‌دارد، پی و شالودهٔ آن است. یعنی هر کاری باید بر بنیادی محکم استوار باشد تا پایدار بماند."
     },
     {
       "VOrder": 2,

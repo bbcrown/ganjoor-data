@@ -6,6 +6,7 @@
   "FullUrl": "/bajeyee/mot/sh9",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت دربارهٔ عاشقی است که در شب‌های هجران چنان بلند و پیوسته می‌نالد که خواب را از مردم گرفته است. شاعر با این اغراق، شدت درد جدایی را نشان می‌دهد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "چنان در هجر او شب ها نویده\r\nکه خلق از ناله او نغنویده",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنان در هجر او شب‌ها نویده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه خلق از ناله او نغنویده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "چنان در هجر او شب‌ها نویده",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عاشق در دوری از معشوق شب‌ها چنان ناله و زاری کرده است که مردم از صدای ناله‌اش نتوانسته‌اند بخوابند. «نویدن» در اینجا به معنای نالیدن و زاری کردن است."
     },
     {
       "VOrder": 2,

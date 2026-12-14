@@ -1,0 +1,56 @@
+{
+  "Id": 155296,
+  "CatId": 3534,
+  "Title": "شماره ۱۶۷",
+  "FullTitle": "رضی‌الدین نیشابوری » رضی نامه (اشعار نویافته) » رباعیات » شماره ۱۶۷",
+  "FullUrl": "/rn/raziname/robaee/sh167",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی خطاب به معشوقی است که از عاشق جدا شده است. شاعر می‌پرسد آیا معشوق گمان کرده است که دل او سرد خواهد شد. سپس سوگند می‌خورد که دلش از هنگام جدایی صد بار دردمندتر شده است و اگر چنین نباشد، دلش از درد عشق او تهی باد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "داشتهای",
+      "PlainText": "با بنده اگر تخم وفا کاشته ای\r\nدل سرد کند از تو چه پنداشته ای\r\nبی درد تو بادا دل من گر نبود\r\nصد بار از آن بتر که بگذاشته ای",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا بنده اگر تخم وفا کاشته‌ای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل سرد کند از تو چه پنداشته‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی‌درد تو بادا دل من گر نبود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصد بار از آن بتر که بگذاشته‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "با بنده اگر تخم وفا کاشته‌ای",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر با من بذر وفاداری کاشته‌ای، چه گمان کرده‌ای؟ آیا فکر می‌کنی دل من از تو سرد و روی‌گردان می‌شود؟"
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "دل سرد کند از تو چه پنداشته‌ای",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بی‌درد تو بادا دل من گر نبود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر حال دلم صد بار بدتر و دردمندتر از آن هنگام که رهایش کردی نباشد، دلم از درد عشق تو خالی باد. عاشق برای او بی‌دردی از عشق معشوق بزرگ‌ترین نفرین است و با این سوگند نشان می‌دهد که عشقش پس از جدایی افزون‌تر شده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "صد بار از آن بتر که بگذاشته‌ای",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

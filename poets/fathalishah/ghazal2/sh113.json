@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal2/sh113",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق در این غزل کوتاه چهره و قامت معشوق را از خورشید و سرو برتر می‌داند، زیرا معشوق هم سخن می‌گوید و هم با ناز راه می‌رود. سپس از اینکه باید گریه و غم عشق را از مردم پنهان کند به ستوه می‌آید و اشک و ناله‌اش را حاصل چشم سیاه و لب خندان یار می‌داند. در بیت پایانی، شاعر با تخلص «خاقان» خود را از عشق زلف پرپیچ‌وتاب معشوق آشفته‌حال می‌خواند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "مانند رخت نه مهر تابان\r\nهمتای قدت نه سرو بستان\r\nمن مهر ندیده ام سخنگوی\r\nمن سرو ندیده ام خرامان\r\nتا چند نهان ز خلق گریم\r\nتا چند کنم غم تو پنهان\r\nاین اشک فشانی و فغانت\r\nزآن چشم سیاه و لعل خندان\r\nاز عشق شکنج و چین زلفت\r\nآشفته دماغ گشت خاقان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمانند رخت نه مهر تابان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمتای قدت نه سرو بستان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن مهر ندیده‌ام سخنگوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن سرو ندیده‌ام خرامان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا چند نهان ز خلق گریم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا چند کنم غم تو پنهان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین اشک‌فشانی و فغانت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآن چشم سیاه و لعل خندان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز عشق شکنج و چین زلفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآشفته دماغ گشت خاقان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "مانند رخت نه مهر تابان",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خورشید درخشان به زیبایی چهرهٔ تو نیست و سرو باغ هم به رعنایی و بلندی قامت تو نمی‌رسد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "من مهر ندیده‌ام سخنگوی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من هرگز خورشیدی ندیده‌ام که سخن بگوید و سروی ندیده‌ام که با ناز راه برود؛ یعنی تو که هم چهره‌ای چون خورشید داری و هم قامتی چون سرو، از هر دو برتری."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "تا چند نهان ز خلق گریم",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا کی باید دور از چشم مردم گریه کنم و غم عشق تو را پنهان نگه دارم؟"
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "این اشک‌فشانی و فغانت",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: این اشک ریختن و ناله کردنِ من به سبب چشم سیاه و لب سرخ خندان توست."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "از عشق شکنج و چین زلفت",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خاقان (شاعر) از عشق پیچ و تاب و شکن‌های زلف تو پریشان‌خاطر و آشفته‌حال شده است."
     },
     {
       "VOrder": 10,

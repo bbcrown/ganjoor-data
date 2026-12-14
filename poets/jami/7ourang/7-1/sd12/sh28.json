@@ -6,7 +6,7 @@
   "FullUrl": "/jami/7ourang/7-1/sd12/sh28",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این اشعار، به روز محشر و عزم خداوند بر حسابرسی از انسان‌ها اشاره شده است. در آن روز، مطیعان و نافرمانان در صفوف مختلفی قرار می‌گیرند و هر کس باید به سؤالاتی که درباره اعمالش مطرح می‌شود، پاسخ دهد. فردی که به درستی و سرعت پاسخ دهد، از شرایط سخت نجات می‌یابد، اما اگر نتواند پاسخ درست بدهد، با رنج و عذاب طولانی مواجه خواهد شد.",
+  "PoemSummary": "هوش مصنوعی: این بخش از اعتقادنامهٔ سلسلةالذهب دربارهٔ ایستگاه‌های صحرای قیامت است. جامی می‌گوید پنجاه موقف هست که همهٔ مردم، چه فرمان‌بر و چه گناهکار، در آن‌ها می‌ایستند و در هر یک از سوی خداوند پرسشی جداگانه می‌شنوند. کسی که درست پاسخ دهد به‌شتاب می‌گذرد و کسی که نتواند، در هر موقف هزار سال در رنج و سختی می‌ماند.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "پنجه آمد مواقف عرصات\r\nکه مطیعان بایستند و عصات\r\nکرده آماده خالق داور\r\nبهر هر موقفی سؤال دگر\r\nهر که گوید جواب خود به صواب\r\nطی هر موقفی کند به شتاب\r\nور نه در هر یکی ز سختی حال\r\nرنج بیند هزار سال و ملال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپنجه آمد مواقف عرصات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه مطیعان بایستند و عصات\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکرده آماده خالق داور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبهر هر موقفی سؤال دگر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که گوید جواب خود به صواب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطی هر موقفی کند به شتاب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eور نه در هر یکی ز سختی حال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرنج بیند هزار سال و ملال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "صات",
       "PlainText": "پنجه آمد مواقف عرصات\r\nکه مطیعان بایستند و عصات",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپنجه آمد مواقف عرصات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه مطیعان بایستند و عصات\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ر",
       "PlainText": "کرده آماده خالق داور\r\nبهر هر موقفی سؤال دگر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکرده آماده خالق داور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبهر هر موقفی سؤال دگر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "اب",
       "PlainText": "هر که گوید جواب خود به صواب\r\nطی هر موقفی کند به شتاب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که گوید جواب خود به صواب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطی هر موقفی کند به شتاب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ال",
       "PlainText": "ور نه در هر یکی ز سختی حال\r\nرنج بیند هزار سال و ملال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eور نه در هر یکی ز سختی حال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرنج بیند هزار سال و ملال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: زمانی فرا رسیده که کسانی که فرمان‌پذیرند باید درنگ کنند و سرکشان به چالش کشیده شوند."
+      "CoupletSummary": "هوش مصنوعی: در صحرای قیامت پنجاه ایستگاه (موقف) هست که فرمان‌بران و گناهکاران هر دو باید در آن‌ها بایستند."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: خالق و داور، برای هر موقعیتی سوال و آماده‌سازی خاص خودش را دارد."
+      "CoupletSummary": "هوش مصنوعی: آفریدگار داور برای هر یک از این ایستگاه‌ها پرسشی جداگانه آماده کرده است."
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: هر کس که جواب درست و منطقی خود را بدهد، در هر موقعیتی با سرعت عمل می‌کند."
+      "CoupletSummary": "هوش مصنوعی: هر کس پاسخ خود را درست بدهد، از هر ایستگاه به‌سرعت می‌گذرد."
     },
     {
       "VOrder": 6,
@@ -123,7 +132,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اگر در سختی‌ها و دشواری‌های زندگی قرار بگیری، هر یک از آن‌ها می‌تواند باعث شود که سال‌ها در رنج و محنت بگذرانی و احساس نارضایتی کنی."
+      "CoupletSummary": "هوش مصنوعی: وگرنه در هر یک از این ایستگاه‌ها، به سبب سختی حال، هزار سال رنج و اندوه می‌کشد."
     },
     {
       "VOrder": 8,

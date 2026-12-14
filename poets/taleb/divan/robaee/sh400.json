@@ -1,0 +1,56 @@
+{
+  "Id": 154023,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۰۰ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۰۰ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh400",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی پاک شدن از آلودگی هوس را شرط عروج معنوی می‌داند. شاعر می‌گوید وارستگان به سبب تجرد و پاکی به آسمان می‌رسند. سپس خطاب به مخاطب سفارش می‌کند که مانند هوا لطیف و سبک شود تا بتواند همچون اولیا بر آب راه برود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اکروند",
+      "PlainText": "مردان ز کثافت هوس پاک روند\r\nزین پای مجردان بافلاک روند\r\nمانند هوا لطافت آموز آنگاه\r\nبر آب رو آنچنانکه برخاک روند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمردان ز کثافت هوس پاک روند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزین پای مجردان بافلاک روند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمانند هوا لطافت آموز، آنگاه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر آب رو آنچنانکه برخاک روند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "مردان ز کثافت هوس پاک روند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مردان حق از آلودگی و پلیدی هوس پاک و پیراسته می‌گذرند و به همین سبب است که وارستگان (مجردان) با پای تجرد و بی‌تعلقی به آسمان‌ها بالا می‌روند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "زین پای مجردان بافلاک روند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "مانند هوا لطافت آموز، آنگاه",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو نیز مانند هوا لطافت و سبکی بیاموز و از کثافت تن و هوس رها شو؛ آنگاه می‌توانی چنان بر آب راه بروی که دیگران بر خاک راه می‌روند. اشاره به کرامت راه رفتن اولیا بر آب است که حاصل پاکی و سبکی روح دانسته شده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بر آب رو آنچنانکه برخاک روند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

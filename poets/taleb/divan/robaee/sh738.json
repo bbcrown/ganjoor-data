@@ -1,0 +1,56 @@
+{
+  "Id": 154361,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۷۳۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۷۳۸",
+  "FullUrl": "/taleb/divan/robaee/sh738",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر از اینکه معشوق برخلاف انتظار با او هم‌خانه و هم‌پیاله شده شگفت‌زده است. اما شادی‌اش با نگرانی همراه است، زیرا می‌اندیشد آشناییِ زودهنگام ممکن است به همان شتاب به جدایی و بیگانگی بینجامد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انهشوی",
+      "PlainText": "بامن که گمان داشت که همخانه شوی\r\nرندی چو مرا حریف پیمانه شوی\r\nزینگونه که زود آشنا گردیدی\r\nپر می ترسم که زود بیگانه شوی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبامن که گمان داشت که همخانه شوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرندی چو مرا حریف پیمانه شوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزینگونه که زود آشنا گردیدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپر می‌ترسم که زود بیگانه شوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "بامن که گمان داشت که همخانه شوی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چه کسی گمان می‌کرد که تو با من هم‌خانه شوی و با رندی مانند من هم‌پیاله و هم‌نشینِ باده‌نوشی گردی؟ شاعر از نزدیک شدنِ ناگهانیِ معشوق شگفت‌زده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "رندی چو مرا حریف پیمانه شوی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "زینگونه که زود آشنا گردیدی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چون این‌قدر زود با من آشنا و صمیمی شدی، بسیار می‌ترسم که به همان زودی هم از من بیگانه و دور شوی؛ یعنی دوستیِ زود به‌دست‌آمده پایدار نیست."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "پر می‌ترسم که زود بیگانه شوی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

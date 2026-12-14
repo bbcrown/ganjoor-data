@@ -1,0 +1,56 @@
+{
+  "Id": 154837,
+  "CatId": 3519,
+  "Title": "شمارهٔ  ۱۸",
+  "FullTitle": "عایشهٔ مقریه » رباعیات » شمارهٔ  ۱۸",
+  "FullUrl": "/ayeshe/robaee/sh18",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی عاشقانه در وصف معشوق است و هر مصراع آن تشبیهی تازه دارد. چشم معشوق به سرزمین جادوگران، چشمِ گریانِ عاشق در دوری او به بدخشانِ پر از لعل، رنگ رخسارش به ایمان ناب و گوشهٔ لبش به چشمهٔ آب حیات مانند شده است. شاعر در میان این تشبیه‌ها، رنج فراق عاشق را هم با اشک خونین او نشان می‌دهد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انماند",
+      "PlainText": "چشم تو بتا به جادوستان ماند\r\nبی چشم تو چشمم به بدخشان ماند\r\nرنگ رخ تو به نقد ایمان ماند\r\nکنج لب تو به چشمه جان ماند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچشم تو بتا به جادوستان ماند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی‌چشم تو چشمم به بدخشان ماند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرنگ رخ تو به نقد ایمان ماند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکنج لب تو به چشمه جان ماند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "چشم تو بتا به جادوستان ماند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای زیبارو، چشم تو در فریبندگی و افسونگری به سرزمین جادوگران می‌ماند. چشم من در دوری از چشم تو از بس اشک خونین می‌ریزد، به بدخشان، که کان لعل سرخ است، می‌ماند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بی‌چشم تو چشمم به بدخشان ماند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "رنگ رخ تو به نقد ایمان ماند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: رنگ چهرهٔ تو در پاکی و گران‌بهایی مانند ایمانِ خالص و سرمایهٔ نقد ایمان است. گوشهٔ لب تو هم به چشمهٔ جان، یعنی آب حیات، می‌ماند که زندگی‌بخش است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "کنج لب تو به چشمه جان ماند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

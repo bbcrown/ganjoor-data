@@ -6,7 +6,7 @@
   "FullUrl": "/attar/elahiname/ebkhsh15/sh1",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: این شعر از شاعر نامی ایرانی، به آرزوی پنجمین فرزند هشیار اشاره دارد که به پدرش می‌گوید که دوست دارد انگشتری را که خاص ملکت سلیمان است، داشته باشد. این انگشتر دارای قدرت‌های فوق‌العاده‌ای است که می‌تواند پری و دیو را به فرمان آورد و رمز و رازهای نهفته را نمایان کند. او بر این باور است که اگر این انگشتری در دستش باشد، به مقام و منزلت بلندی خواهد رسید.",
+  "PoemSummary": "هوش مصنوعی: در این بخش از الهی‌نامه، پسر پنجم آرزوی خود را به پدر می‌گوید: او انگشتری سلیمان را می‌خواهد. به گمان او، فرمانروایی سلیمان بر دیو و پری، تخت روانش و دانستن زبان مور و پرنده همه از نام نقش‌بسته بر نگین آن انگشتری بود. او می‌پندارد که اگر این انگشتری را به دست آورد، حتی آسمان زیر فرمانش خواهد بود. پاسخ پدر در بخش بعد می‌آید.",
   "Metre": {
     "Id": 12,
     "Rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)"
@@ -21,7 +21,8 @@
       "PlainText": "درآمد پنچمین فرزند هشیار\r\nپدر راگفت کای دریای اسرار\r\nمن آن انگشتری خواهم باخلاص\r\nکه در ملکت سلیمان گشت ازان خاص\r\nپری و دیو در فرمانش آمد\r\nبساط ملک شادروانش آمد\r\nزنام آن نگینش شد نه از غیر\r\nرموز مور کشف و منطق طیر\r\nگر آن انگشتری در دستم آید\r\nفلک با این بلندی پستم آید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرآمد پنچمین فرزندِ هشیار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپدر راگفت کای دریای اسرار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن آن انگشتری خواهم باخلاص\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در ملکت سلیمان گشت ازان خاص\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپری و دیو در فرمانش آمد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبساط ملک شادروانش آمد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزنام آن نگینش شد نه از غیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرموز مور کشف و منطق طیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر آن انگشتری در دستم آید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفلک با این بلندی پستم آید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ار",
       "PlainText": "درآمد پنچمین فرزند هشیار\r\nپدر راگفت کای دریای اسرار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرآمد پنچمین فرزندِ هشیار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپدر راگفت کای دریای اسرار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "اص",
       "PlainText": "من آن انگشتری خواهم باخلاص\r\nکه در ملکت سلیمان گشت ازان خاص",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن آن انگشتری خواهم باخلاص\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در ملکت سلیمان گشت ازان خاص\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "انشامد",
       "PlainText": "پری و دیو در فرمانش آمد\r\nبساط ملک شادروانش آمد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپری و دیو در فرمانش آمد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبساط ملک شادروانش آمد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "یر",
       "PlainText": "زنام آن نگینش شد نه از غیر\r\nرموز مور کشف و منطق طیر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزنام آن نگینش شد نه از غیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرموز مور کشف و منطق طیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ستماید",
       "PlainText": "گر آن انگشتری در دستم آید\r\nفلک با این بلندی پستم آید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر آن انگشتری در دستم آید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفلک با این بلندی پستم آید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: پنجمین فرزند پدر با بصیرت وارد شد و به او گفت: ای دریای رازها."
+      "CoupletSummary": "هوش مصنوعی: پسر پنجم که فرزندی هوشیار بود پیش آمد و به پدر گفت: ای پدری که چون دریا پر از رازهایی."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: من می‌خواهم انگشتری را داشته باشم که به خاطر وفاداری و صداقت، در سلطنت سلیمان نقل مکان کرده و خاص و ویژه باشد."
+      "CoupletSummary": "هوش مصنوعی: من با همهٔ وجود و از ته دل آن انگشتری را می‌خواهم که سلیمان به سبب آن در پادشاهی‌اش ممتاز و برگزیده شد."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: فرشتگان و موجودات ناپسند تحت فرمان او هستند و بنابراین، شادی و خوشبختی در سلطنت او برقرار شده است."
+      "CoupletSummary": "هوش مصنوعی: به برکت آن انگشتری، پریان و دیوان فرمانبر سلیمان شدند و فرش پادشاهی، یعنی تخت روان او، برایش گسترده شد."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: از نام آن نگین، رازهای نهانی فاش می‌شود و این نه از دانش مور یا منطق پرنده است."
+      "CoupletSummary": "هوش مصنوعی: سلیمان رازِ سخن مورچه و زبان پرندگان را از نام نقش‌شده بر نگین آن انگشتری دریافت، نه از چیز دیگر."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: اگر آن انگشتری به دستم بیفتد، آنگاه آسمان با این مقام بلند من به زمین خواهد آمد."
+      "CoupletSummary": "هوش مصنوعی: اگر آن انگشتری به دست من بیفتد، آسمان با همهٔ بلندی‌اش زیردست و فرمانبر من می‌شود."
     },
     {
       "VOrder": 10,

@@ -6,6 +6,7 @@
   "FullUrl": "/emadi/molhaghat/sh3",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشقی دورافتاده از معشوق از اشک خونین خود در فراق سخن می‌گوید و از او می‌خواهد بی‌هیچ بهایی با او یکدل شود، هرچند می‌داند معشوق عاشقان بسیار دارد. سپس دل‌زدگی معشوق را از خود بازمی‌گوید و آن را بهانه‌جویی کسی می‌داند که خواهان او نیست. در پایان خود را دلداری می‌دهد که تنها او از معشوق بی‌بهره نمانده و بسیاری دیگر نیز از او سودی نبرده‌اند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "خون همی گریم و فراق تو را\r\nاین چنین نقد در خزانه بس است\r\nرایگانی یگانه شو با من\r\nگر چه چون من تو را یگانه بس است\r\nسیری از من بپرسمت که چراست\r\nزآن که ناخواست را بهانه بس است\r\nاز تو محروم من نیم تنها\r\nسود ناکرده در زمانه بس است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخون همی گریم و فراق تو را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین چنین نقد در خزانه بس است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرایگانی یگانه شو با من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر چه چون من تو را یگانه بس است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسیری از من بپرسمت که چراست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآن که ناخواست را بهانه بس است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز تو محروم من نیم تنها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسود ناکرده در زمانه بس است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "خون همی گریم و فراق تو را",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در فراق تو خون می‌گریم و همین اشک خونین، سرمایه و گنجی است که برای پیشکش‌کردن به جدایی تو کافی است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "رایگانی یگانه شو با من",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بی‌هیچ بها و عوضی با من یکدل و یکی شو؛ هرچند می‌دانم عاشقان بی‌همتایی مانند من برای تو فراوان‌اند."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "سیری از من بپرسمت که چراست",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از من سیر و دل‌زده شده‌ای و از تو می‌پرسم چرا؛ اما می‌دانم برای چیزی که آدم نمی‌خواهدش، بهانه همیشه فراوان است."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "از تو محروم من نیم تنها",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تنها من نیستم که از تو بی‌بهره مانده‌ام؛ در جهان بسیارند کسانی که از عشق تو سودی نبردند."
     },
     {
       "VOrder": 8,

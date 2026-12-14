@@ -6,7 +6,7 @@
   "FullUrl": "/rhedayat/riazolarefin/rowze1/sh167",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: میر محمد هاشم شاه، مشهور به جهان شاه و ابوعبدالله، عالم و عارف بزرگ بوده که نسبش به شاه نورالدین نعمت الله ولی و شاه قاسم انوار می‌رسد. او در دهلی مشغول ترویج مذهب حق و نقد آرای باطل بوده و در علم و فضیلت از دیگر علمای زمان خود پیشی گرفته است. ولادت او در سال ۱۰۷۳ و وفاتش در ۱۱۵۰ هجری قمری ثبت شده است. آثار شعری او شامل منغزلیاته و مثنوی «مظهرالآثار» است که بیانگر عشق و عرفان است.\n\nشعرهای او به مضامین عشق، روحانیت و حقیقت پرداخته و عشق را به‌عنوان نیروی غالب در زندگی بشری معرفی می‌کند. او به تدریس و هدایت پیروانش اهتمام می‌ورزید و به عنوان یک مربی اخلاقی شناخته می‌شد و در محفل‌های عرفانی و علمی معتبر زمان خود جایگاه ویژه‌ای داشت.",
+  "PoemSummary": "هوش مصنوعی: شعر درباره هاشمی کرمانی، عارف بزرگ و معروف به میر محمد هاشم شاه است که نسبش به شخصیت‌های مذهبی برجسته‌ای چون شاه نورالدین نعمت الله ولی و شاه قاسم انوار می‌رسد. وی در دهلی به ترویج مذهب و باورهای صحیح مشغول بود و مورد احترام خاص و عام قرار داشته است. در اشعارش به عشق و عرفان اشاره دارد و به بی‌کسی و وابستگی به محبوب می‌پردازد. هاشمی تأکید دارد که همه چیز جز او فانی است و عشق به خدا و روحانی بودن را به عنوان حقیقت وجود توصیف می‌کند. همچنین به حکایت‌هایی از عارفان و نسبت‌های حلال و حرام در زندگی می‌پردازد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "به خود ره نیست یک دم این دل محوتماشارا\r\nتماشای جمالت برده است از دست مامارا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه خود ره نیست یک دم این دل محوتماشارا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتماشایِ جمالت برده است از دستِ مامارا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 2
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ارا",
       "PlainText": "به خود ره نیست یک دم این دل محوتماشارا\r\nتماشای جمالت برده است از دست مامارا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه خود ره نیست یک دم این دل محوتماشارا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتماشایِ جمالت برده است از دستِ مامارا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 2,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "رما",
       "PlainText": "بی تو نبود هوس ساغر می در سر ما\r\nهمه گر چشمه خورشید شود ساغر ما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی تو نبود هوس ساغر می در سرِ ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه گر چشمهٔ خورشید شود ساغر ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 7,
+      "MetreRefSectionIndex": 78
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "مرا",
       "PlainText": "به ناز سرمه مکش چشم بی ترحم را\r\nنشسته گیر به خاک سیاه مردم را",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه ناز سرمه مکش چشم بی ترحم را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنشسته گیر به خاکِ سیاه مردم را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3,
+      "MetreRefSectionIndex": 77
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "د",
       "PlainText": "وه که پیمانه ما پر شد و در پای خمی\r\nنکشیدیم ز دست صنمی جامی چند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوه که پیمانهٔ ما پر شد و در پای خمی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنکشیدیم ز دست صنمی جامی چند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 7,
+      "MetreRefSectionIndex": 76
     },
     {
       "Index": 6,
@@ -67,7 +76,9 @@
       "RhymeLetters": "د",
       "PlainText": "هاشمی قطع تمنا مکن از صبح وصال\r\nگر به نومیدی هجران گذرد شامی چند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهاشمی قطع تمنا مکن از صبحِ وصال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر به نومیدیِ هجران گذرد شامی چند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 7,
+      "MetreRefSectionIndex": 76
     },
     {
       "Index": 7,
@@ -77,7 +88,9 @@
       "RhymeLetters": "ستدهد",
       "PlainText": "کجاست آنکه مرا ساغری به دست دهد\r\nنه درد داند و نه صاف هرچه هست دهد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکجاست آنکه مرا ساغری به دست دهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه دُرد داند و نه صاف، هرچه هست دهد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3,
+      "MetreRefSectionIndex": 75
     },
     {
       "Index": 8,
@@ -87,7 +100,9 @@
       "RhymeLetters": "د",
       "PlainText": "چو هاشمی من و خون جگر که ساقی دهر\r\nمی مراد به دون همتان پست دهد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو هاشمی من و خونِ جگر که ساقیِ دهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمیِ مراد به دون همتانِ پست دهد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3,
+      "MetreRefSectionIndex": 75
     },
     {
       "Index": 9,
@@ -97,7 +112,9 @@
       "RhymeLetters": "سبیکسان",
       "PlainText": "ای کرمت هم نفس بی کسان\r\nجز تو کسی نیست کس بی کسان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای کرمت هم نفسِ بی کسان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز تو کسی نیست کسِ بی کسان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 10,
@@ -107,7 +124,9 @@
       "RhymeLetters": "سمنتویی",
       "PlainText": "بی کسم و هم نفس من تویی\r\nرو به که آرم که کس من تویی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی کسم و هم نفسِ من تویی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرو به که آرم که کسِ من تویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 11,
@@ -117,7 +136,9 @@
       "RhymeLetters": "ور",
       "PlainText": "ای زجمال تو جهان غرق نور\r\nنور بطون تو حجاب ظهور",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای زجمال تو جهان غرق نور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنور بطون تو حجابِ ظهور\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 12,
@@ -127,7 +148,9 @@
       "RhymeLetters": "ورتواند",
       "PlainText": "کون و مکان مظهر نور تواند\r\nجمله جهان محض ظهور تواند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکون و مکان مظهرِ نورِ تواند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجمله جهان محضِ ظهور تواند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 13,
@@ -137,7 +160,9 @@
       "RhymeLetters": "یرتو",
       "PlainText": "در دل هر ذره بود سیر تو\r\nنیست درین پرده کسی غیر تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر دل هر ذره بود سیرِ تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیست درین پرده کسی غیرِ تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 14,
@@ -147,7 +172,9 @@
       "RhymeLetters": "ست",
       "PlainText": "جز تو کسی نیست به بالا و پست\r\nما همه هیچیم تویی هرچه هست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجز تو کسی نیست به بالا و پست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eما همه هیچیم تویی هرچه هست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 15,
@@ -157,7 +184,9 @@
       "RhymeLetters": "اقیتویی",
       "PlainText": "بزم بقا را می و ساقی تویی\r\nجز تو همه فانی و باقی تویی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبزمِ بقا را می و ساقی تویی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز تو همه فانی و باقی تویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 16,
@@ -167,7 +196,9 @@
       "RhymeLetters": "ایتو",
       "PlainText": "ای دو جهان محو تماشای تو\r\nجز تو کسی نیست شناسای تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای دو جهان محو تماشای تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز تو کسی نیست شناسای تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 17,
@@ -177,7 +208,9 @@
       "RhymeLetters": "ایتونیست",
       "PlainText": "کیست که قایل به ثنای تونیست\r\nکیست که مایل به لقای تو نیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکیست که قایل به ثنای تونیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکیست که مایل به لقای تو نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 18,
@@ -187,7 +220,9 @@
       "RhymeLetters": "ایتوایم",
       "PlainText": "ما همه مشغول ثنای توایم\r\nواله و مشتاق لقای توایم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما همه مشغول ثنای توایم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eواله و مشتاقِ لقای توایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 19,
@@ -197,7 +232,9 @@
       "RhymeLetters": "ازکن",
       "PlainText": "روزن جان بر دل ما باز کن\r\nدیده ما را صدف راز کن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروزنِ جان بر دلِ ما باز کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدیدهٔ ما را صدفِ راز کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 20,
@@ -207,7 +244,9 @@
       "RhymeLetters": "ین",
       "PlainText": "شاه ولی سید اهل یقین\r\nقطب جهان نعمت حق نور دین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاه ولی سید اهل یقین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقطب جهان نعمت حق، نور دین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 21,
@@ -217,7 +256,9 @@
       "RhymeLetters": "ا",
       "PlainText": "خسرو معموره صدق و صفا\r\nتاجور کشور فقر و فنا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخسرو معمورهٔ صدق و صفا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتاجور کشور فقر و فنا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 22,
@@ -227,7 +268,9 @@
       "RhymeLetters": "لوک",
       "PlainText": "بود به اصحاب فنا در سلوک\r\nقطع نظر کرده ز میر و ملوک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود به اصحاب فنا در سلوک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقطع نظر کرده ز میر و ملوک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 23,
@@ -237,7 +280,9 @@
       "RhymeLetters": "یب",
       "PlainText": "روزی او هرچه رسیدی ز غیب\r\nشبهه نکردی که بود شبهه عیب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروزیِ او هرچه رسیدی ز غیب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشبهه نکردی که بود شبهه عیب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 24,
@@ -247,7 +292,9 @@
       "RhymeLetters": "اص",
       "PlainText": "چون صفت شاه به آثار خاص\r\nگشت عیان نزد عوام و خواص",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون صفت شاه به آثار خاص\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگشت عیان نزدِ عوام و خواص\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 25,
@@ -257,7 +304,9 @@
       "RhymeLetters": "ان",
       "PlainText": "میر تمر خسرو صاحب قران\r\nدر طلب شاه شد از امتحان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمیر تمر خسروِ صاحب قران\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر طلب شاه شد از امتحان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 26,
@@ -267,7 +316,9 @@
       "RhymeLetters": "ام",
       "PlainText": "گفت به خادم که ز وجه حرام\r\nمایده ای ساز ز نوع طعام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت به خادم که ز وجه حرام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمائده‌ای ساز ز نوعِ طعام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 27,
@@ -277,7 +328,9 @@
       "RhymeLetters": "ید",
       "PlainText": "خادم مطبخ به چراگه دوید\r\nبره مستی ز ضعیفی کشید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخادم مطبخ به چراگه دوید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبَرّهٔ مستی ز ضعیفی کشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 28,
@@ -287,7 +340,9 @@
       "RhymeLetters": "در",
       "PlainText": "در طلب شاه ز ایوان قدر\r\nرفت اشارت به امیران صدر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر طلب شاه ز ایوان قدر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرفت اشارت به امیران صدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 29,
@@ -297,7 +352,9 @@
       "RhymeLetters": "ونرسید",
       "PlainText": "شه به در قصر همایون رسید\r\nغلغله بر گنبد گردون رسید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشه به در قصرِ همایون رسید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغلغله بر گنبدِ گردون رسید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 30,
@@ -307,7 +364,9 @@
       "RhymeLetters": "ازگشت",
       "PlainText": "چون به ملاقات سرافراز گشت\r\nبر طرف مسند خود بازگشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون به ملاقات سرافراز گشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر طرف مسند خود بازگشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 31,
@@ -317,7 +376,9 @@
       "RhymeLetters": "ق",
       "PlainText": "میر تمر گشت بدان مرد حق\r\nاز سر اخلاص و صفا هم طبق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمیر تمر گشت بدان مرد حق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز سرِ اخلاص و صفا هم طبق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 32,
@@ -327,7 +388,9 @@
       "RhymeLetters": "هشدند",
       "PlainText": "هر دو به غیبت متوجه شدند\r\nآکل آن بره فربه شدند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر دو به غیبت متوجه شدند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآکل آن بَرّهٔ فربه شدند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 33,
@@ -337,7 +400,9 @@
       "RhymeLetters": "ام",
       "PlainText": "گفت امیرش بنما این طعام\r\nرزق حلال است به ما یا حرام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت امیرش بنما این طعام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرزق حلال است به ما یا حرام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 34,
@@ -347,7 +412,9 @@
       "RhymeLetters": "ال",
       "PlainText": "گفت از این قسم که کردی سؤال\r\nبر تو حرام آمد و بر ما حلال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت از این قسم که کردی سؤال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر تو حرام آمد و بر ما حلال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 35,
@@ -357,7 +424,9 @@
       "RhymeLetters": "اه",
       "PlainText": "بود درین قصه که از گرد راه\r\nشد ز ستم پیرزنی داد خواه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود درین قصه که از گَردِ راه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشد ز ستم پیرزنی داد خواه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 36,
@@ -367,7 +436,9 @@
       "RhymeLetters": "ره",
       "PlainText": "گفت مرا از بره های سره\r\nنیت سید شده بود این بره",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت مرا از بره‌هایِ سره\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیت سید شده بود این بره\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 37,
@@ -377,7 +448,9 @@
       "RhymeLetters": "ید",
       "PlainText": "بر در دروازه یکی در رسید\r\nبره ز دوشم به تطاول کشید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر درِ دروازه یکی در رسید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبَرّه ز دوشم به تطاول کشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 38,
@@ -387,7 +460,9 @@
       "RhymeLetters": "ام",
       "PlainText": "میر تمر چونکه شنید این کلام\r\nبر سر پا خاست به صدق تمام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمیر تمر چونکه شنید این کلام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر سر پا خاست به صدق تمام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 39,
@@ -397,7 +472,9 @@
       "RhymeLetters": "یشماند",
       "PlainText": "پای ز سر کرد و قدم پیش ماند\r\nدر قدم شاه سر خویش ماند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپای ز سر کرد و قدم پیش ماند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر قدمِ شاه سرِ خویش ماند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 40,
@@ -407,7 +484,9 @@
       "RhymeLetters": "رض",
       "PlainText": "گوش مکن در حق پاکان غرض\r\nجوهر خالص بشناس از عرض",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگوش مکن در حقِ پاکان غرض\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجوهرِ خالص بشناس از عرض\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 41,
@@ -417,7 +496,9 @@
       "RhymeLetters": "ال",
       "PlainText": "گر دو جهان غرقه شود در وبال\r\nروزی عارف نبود جز حلال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر دو جهان غرقه شود در وبال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروزی عارف نبود جز حلال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 42,
@@ -427,7 +508,9 @@
       "RhymeLetters": "ردهاند",
       "PlainText": "کارکنانی که درین پرده اند\r\nروزی ما در خور ما کرده اند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکارکنانی که درین پرده‌اند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروزی ما در خورِ ما کرده‌اند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 43,
@@ -437,7 +520,9 @@
       "RhymeLetters": "ان",
       "PlainText": "هاشمی از خلق بگردان عنان\r\nرخش قناعت ز فلک بگذران",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهاشمی از خلق بگردان عنان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرخش قناعت ز فلک بگذران\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 44,
@@ -447,7 +532,9 @@
       "RhymeLetters": "وشهگیر",
       "PlainText": "هاشمی از مزرع جان توشه گیر\r\nدرچله خم شو چو کمان گوشه گیر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهاشمی از مزرعِ جان توشه گیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدرچله خم شو چو کمان گوشه گیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 45,
@@ -457,7 +544,9 @@
       "RhymeLetters": "یشهکن",
       "PlainText": "مرد رهی از کجی اندیشه کن\r\nراستی وراست روی پیشه کن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمردِ رهی از کجی اندیشه کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eراستی وراست روی پیشه کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 46,
@@ -467,7 +556,9 @@
       "RhymeLetters": "یزکن",
       "PlainText": "در طی این ورطه قدم تیز کن\r\nوز خطربادیه پرهیز کن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر طیِ این ورطه قدم تیز کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز خطربادیه پرهیز کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 47,
@@ -477,7 +568,9 @@
       "RhymeLetters": "ات",
       "PlainText": "پای برون نه ز مضیق جهات\r\nروی بگردان ز همه کاینات",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپای برون نه ز مضیق جهات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروی بگردان ز همه کاینات\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 48,
@@ -487,7 +580,9 @@
       "RhymeLetters": "ویاو",
       "PlainText": "هر که کند روی طلب سوی او\r\nقبله ذرات شود روی او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که کند رویِ طلب سویِ او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقبلهٔ ذرات شود رویِ او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 49,
@@ -497,7 +592,9 @@
       "RhymeLetters": "ایاوست",
       "PlainText": "عشق که بازار بتان جای اوست\r\nسلسله بر سلسله سودای اوست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق که بازارِ بتان جای اوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسلسله بر سلسله سودایِ اوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 50,
@@ -507,7 +604,9 @@
       "RhymeLetters": "ستعشق",
       "PlainText": "گرمی عشاق خرابست عشق\r\nآتش دلهای کباب است عشق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرمی عشاق خرابست عشق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآتش دلهایِ کباب است عشق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 51,
@@ -517,7 +616,9 @@
       "RhymeLetters": "رض",
       "PlainText": "عشق نه وسواس بود نی مرض\r\nعشق نه جوهر بود و نی عرض",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق نه وسواس بود نی مرض\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعشق نه جوهر بود و نی عرض\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 52,
@@ -527,7 +628,9 @@
       "RhymeLetters": "شق",
       "PlainText": "گفت به مجنون صنمی در دمشق\r\nکای شده مستغرق دریای عشق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت به مجنون صنمی در دمشق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکای شده مستغرق دریای عشق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 53,
@@ -537,7 +640,9 @@
       "RhymeLetters": "یست",
       "PlainText": "عشق چه و مرتبه عشق چیست\r\nعاشق و معشوقه در این پرده کیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق چه و مرتبهٔ عشق چیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعاشق و معشوقه در این پرده کیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 54,
@@ -547,7 +652,9 @@
       "RhymeLetters": "اس",
       "PlainText": "عاشق یکرنگ حقیقت شناس\r\nگفت که ای محو امید و هراس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشق یکرنگ حقیقت شناس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفت که ای محو امید و هراس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 55,
@@ -557,7 +664,9 @@
       "RhymeLetters": "س",
       "PlainText": "نیست درین پرده بجز عشق کس\r\nاول و آخر همه عشق است و بس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیست درین پرده بجز عشق کس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاول و آخر همه عشق است و بس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 56,
@@ -567,7 +676,9 @@
       "RhymeLetters": "رند",
       "PlainText": "عاشق و معشوق ز یک مصدرند\r\nشاهد عینیت یکدیگرند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشق و معشوق ز یک مصدرند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشاهد عینیت یکدیگرند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 57,
@@ -577,7 +688,9 @@
       "RhymeLetters": "ویاست",
       "PlainText": "عشق مجازی به حقیقت قوی است\r\nجذبه صورت کشش معنوی است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق مجازی به حقیقت قوی است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجذبهٔ صورت کشش معنوی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 58,
@@ -587,7 +700,9 @@
       "RhymeLetters": "زادهای",
       "PlainText": "گوش کن این بیت که آزاده ای\r\nگفته به سودای عرب زاده ای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگوش کن این بیت که آزاده‌ای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفته به سودای عرب زاده‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 59,
@@ -597,7 +712,9 @@
       "RhymeLetters": "اته",
       "PlainText": "آه من الْعشْق و حالاته\r\nأحْرق قلْبی بحراراته",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآهٍ مِنَ الْعِشْقِ وَ حالاتِهِ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eأَحْرَقَ قَلْبِی بِحَرارَاتِهِ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 60,
@@ -607,7 +724,9 @@
       "RhymeLetters": "وانهپرس",
       "PlainText": "آتش عشق از من دیوانه پرس\r\nکوکبه شمع ز پروانه پرس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآتش عشق از منِ دیوانه پرس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکوکبهٔ شمع ز پروانه پرس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 61,
@@ -617,7 +736,9 @@
       "RhymeLetters": "ودگی",
       "PlainText": "عشق کجا راحت آسودگی\r\nعشق کجا دامن آلودگی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق کجا راحت آسودگی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعشق کجا دامن آلودگی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 62,
@@ -627,7 +748,9 @@
       "RhymeLetters": "اوشکند",
       "PlainText": "عشق به هر سینه که کاوش کند\r\nخون دل از دیده تراوش کند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق به هر سینه که کاوش کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخونِ دل از دیده تراوش کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 63,
@@ -637,7 +760,9 @@
       "RhymeLetters": "ودهای",
       "PlainText": "گر تو در این سلسله آسوده ای\r\nعاشق آسایش خود بوده ای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر تو در این سلسله آسوده‌ای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعاشق آسایش خود بوده‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 64,
@@ -647,7 +772,9 @@
       "RhymeLetters": "ازاستوبس",
       "PlainText": "عشق همه سوز و گداز است و بس\r\nنیستی و عجز و نیاز است و بس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق همه سوز و گداز است و بس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیستی و عجز و نیاز است و بس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 65,
@@ -657,7 +784,9 @@
       "RhymeLetters": "شخوشاست",
       "PlainText": "گرم رو عشق در آتش خوش است\r\nنقد روان صافی و بی غش خوش است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرم روِ عشق در آتش خوش است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنقد روان صافی و بی غش خوش است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 66,
@@ -667,7 +796,9 @@
       "RhymeLetters": "ازدترا",
       "PlainText": "آتش عشق از تو گدازد ترا\r\nصاف تر از آینه سازد ترا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآتش عشق از تو گدازد ترا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصاف‌تر از آینه سازد ترا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 67,
@@ -677,7 +808,9 @@
       "RhymeLetters": "ناست",
       "PlainText": "عشق کزو مزرع جان روشن است\r\nیک شررش آتش صد خرمن است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق کزو مزرع جان روشن است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک شررش آتش صد خرمن است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 68,
@@ -687,7 +820,9 @@
       "RhymeLetters": "وزندهایم",
       "PlainText": "ما که در این آتش سوزنده ایم\r\nکشته عشقیم و بدو زنده ایم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما که در این آتش سوزنده‌ایم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکشتهٔ عشقیم و بدو زنده‌ایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 69,
@@ -697,7 +832,9 @@
       "RhymeLetters": "انخوشتراست",
       "PlainText": "آب خضر گرچه ز جان خوشتر است\r\nچاشنی عشق از آن خوشتر است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآب خضر گرچه ز جان خوشتر است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچاشنی عشق از آن خوشتر است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 70,
@@ -707,7 +844,9 @@
       "RhymeLetters": "امتبشوی",
       "PlainText": "لوح دل از اشک ندامت بشوی\r\nدست ملامت ز سلامت بشوی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلوح دل از اشک ندامت بشوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدست ملامت ز سلامت بشوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 71,
@@ -717,7 +856,9 @@
       "RhymeLetters": "لامتروند",
       "PlainText": "اهل ملامت که سلامت روند\r\nراه سلامت به ملامت روند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاهل ملامت که سلامت روند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eراهِ سلامت به ملامت روند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 72,
@@ -727,7 +868,9 @@
       "RhymeLetters": "لامتکهچه",
       "PlainText": "عشق و شکایت ز ملامت که چه\r\nعاشقی و زهد و سلامت که چه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق و شکایت ز ملامت که چه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعاشقی و زهد و سلامت که چه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 73,
@@ -737,7 +880,9 @@
       "RhymeLetters": "پاک",
       "PlainText": "هرکه بود مرد ره عشق پاک\r\nعاشق ترسابچه باشد چه باک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرکه بود مردِ ره عشق پاک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعاشق ترسابچه باشد چه باک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 74
     },
     {
       "Index": 74,
@@ -748,7 +893,8 @@
       "PlainText": "ای کرمت هم نفس بی کسان\r\nجز تو کسی نیست کس بی کسان\r\nبی کسم و هم نفس من تویی\r\nرو به که آرم که کس من تویی\r\nای زجمال تو جهان غرق نور\r\nنور بطون تو حجاب ظهور\r\nکون و مکان مظهر نور تواند\r\nجمله جهان محض ظهور تواند\r\nدر دل هر ذره بود سیر تو\r\nنیست درین پرده کسی غیر تو\r\nجز تو کسی نیست به بالا و پست\r\nما همه هیچیم تویی هرچه هست\r\nبزم بقا را می و ساقی تویی\r\nجز تو همه فانی و باقی تویی\r\nای دو جهان محو تماشای تو\r\nجز تو کسی نیست شناسای تو\r\nکیست که قایل به ثنای تونیست\r\nکیست که مایل به لقای تو نیست\r\nما همه مشغول ثنای توایم\r\nواله و مشتاق لقای توایم\r\nروزن جان بر دل ما باز کن\r\nدیده ما را صدف راز کن\r\nشاه ولی سید اهل یقین\r\nقطب جهان نعمت حق نور دین\r\nخسرو معموره صدق و صفا\r\nتاجور کشور فقر و فنا\r\nبود به اصحاب فنا در سلوک\r\nقطع نظر کرده ز میر و ملوک\r\nروزی او هرچه رسیدی ز غیب\r\nشبهه نکردی که بود شبهه عیب\r\nچون صفت شاه به آثار خاص\r\nگشت عیان نزد عوام و خواص\r\nمیر تمر خسرو صاحب قران\r\nدر طلب شاه شد از امتحان\r\nگفت به خادم که ز وجه حرام\r\nمایده ای ساز ز نوع طعام\r\nخادم مطبخ به چراگه دوید\r\nبره مستی ز ضعیفی کشید\r\nدر طلب شاه ز ایوان قدر\r\nرفت اشارت به امیران صدر\r\nشه به در قصر همایون رسید\r\nغلغله بر گنبد گردون رسید\r\nچون به ملاقات سرافراز گشت\r\nبر طرف مسند خود بازگشت\r\nمیر تمر گشت بدان مرد حق\r\nاز سر اخلاص و صفا هم طبق\r\nهر دو به غیبت متوجه شدند\r\nآکل آن بره فربه شدند\r\nگفت امیرش بنما این طعام\r\nرزق حلال است به ما یا حرام\r\nگفت از این قسم که کردی سؤال\r\nبر تو حرام آمد و بر ما حلال\r\nبود درین قصه که از گرد راه\r\nشد ز ستم پیرزنی داد خواه\r\nگفت مرا از بره های سره\r\nنیت سید شده بود این بره\r\nبر در دروازه یکی در رسید\r\nبره ز دوشم به تطاول کشید\r\nمیر تمر چونکه شنید این کلام\r\nبر سر پا خاست به صدق تمام\r\nپای ز سر کرد و قدم پیش ماند\r\nدر قدم شاه سر خویش ماند\r\nگوش مکن در حق پاکان غرض\r\nجوهر خالص بشناس از عرض\r\nگر دو جهان غرقه شود در وبال\r\nروزی عارف نبود جز حلال\r\nکارکنانی که درین پرده اند\r\nروزی ما در خور ما کرده اند\r\nهاشمی از خلق بگردان عنان\r\nرخش قناعت ز فلک بگذران\r\nهاشمی از مزرع جان توشه گیر\r\nدرچله خم شو چو کمان گوشه گیر\r\nمرد رهی از کجی اندیشه کن\r\nراستی وراست روی پیشه کن\r\nدر طی این ورطه قدم تیز کن\r\nوز خطربادیه پرهیز کن\r\nپای برون نه ز مضیق جهات\r\nروی بگردان ز همه کاینات\r\nهر که کند روی طلب سوی او\r\nقبله ذرات شود روی او\r\nعشق که بازار بتان جای اوست\r\nسلسله بر سلسله سودای اوست\r\nگرمی عشاق خرابست عشق\r\nآتش دلهای کباب است عشق\r\nعشق نه وسواس بود نی مرض\r\nعشق نه جوهر بود و نی عرض\r\nگفت به مجنون صنمی در دمشق\r\nکای شده مستغرق دریای عشق\r\nعشق چه و مرتبه عشق چیست\r\nعاشق و معشوقه در این پرده کیست\r\nعاشق یکرنگ حقیقت شناس\r\nگفت که ای محو امید و هراس\r\nنیست درین پرده بجز عشق کس\r\nاول و آخر همه عشق است و بس\r\nعاشق و معشوق ز یک مصدرند\r\nشاهد عینیت یکدیگرند\r\nعشق مجازی به حقیقت قوی است\r\nجذبه صورت کشش معنوی است\r\nگوش کن این بیت که آزاده ای\r\nگفته به سودای عرب زاده ای\r\nآه من العشق و حالاته\r\nأحرق قلبی بحراراته\r\nآتش عشق از من دیوانه پرس\r\nکوکبه شمع ز پروانه پرس\r\nعشق کجا راحت آسودگی\r\nعشق کجا دامن آلودگی\r\nعشق به هر سینه که کاوش کند\r\nخون دل از دیده تراوش کند\r\nگر تو در این سلسله آسوده ای\r\nعاشق آسایش خود بوده ای\r\nعشق همه سوز و گداز است و بس\r\nنیستی و عجز و نیاز است و بس\r\nگرم رو عشق در آتش خوش است\r\nنقد روان صافی و بی غش خوش است\r\nآتش عشق از تو گدازد ترا\r\nصاف تر از آینه سازد ترا\r\nعشق کزو مزرع جان روشن است\r\nیک شررش آتش صد خرمن است\r\nما که در این آتش سوزنده ایم\r\nکشته عشقیم و بدو زنده ایم\r\nآب خضر گرچه ز جان خوشتر است\r\nچاشنی عشق از آن خوشتر است\r\nلوح دل از اشک ندامت بشوی\r\nدست ملامت ز سلامت بشوی\r\nاهل ملامت که سلامت روند\r\nراه سلامت به ملامت روند\r\nعشق و شکایت ز ملامت که چه\r\nعاشقی و زهد و سلامت که چه\r\nهرکه بود مرد ره عشق پاک\r\nعاشق ترسابچه باشد چه باک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای کرمت هم نفسِ بی کسان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز تو کسی نیست کسِ بی کسان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی کسم و هم نفسِ من تویی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرو به که آرم که کسِ من تویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای زجمال تو جهان غرق نور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنور بطون تو حجابِ ظهور\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکون و مکان مظهرِ نورِ تواند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجمله جهان محضِ ظهور تواند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر دل هر ذره بود سیرِ تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیست درین پرده کسی غیرِ تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجز تو کسی نیست به بالا و پست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eما همه هیچیم تویی هرچه هست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبزمِ بقا را می و ساقی تویی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز تو همه فانی و باقی تویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn8\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای دو جهان محو تماشای تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز تو کسی نیست شناسای تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn9\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکیست که قایل به ثنای تونیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکیست که مایل به لقای تو نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn10\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما همه مشغول ثنای توایم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eواله و مشتاقِ لقای توایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn11\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروزنِ جان بر دلِ ما باز کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدیدهٔ ما را صدفِ راز کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn12\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاه ولی سید اهل یقین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقطب جهان نعمت حق، نور دین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn13\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخسرو معمورهٔ صدق و صفا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتاجور کشور فقر و فنا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn14\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود به اصحاب فنا در سلوک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقطع نظر کرده ز میر و ملوک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn15\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروزیِ او هرچه رسیدی ز غیب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشبهه نکردی که بود شبهه عیب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn16\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون صفت شاه به آثار خاص\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگشت عیان نزدِ عوام و خواص\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn17\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمیر تمر خسروِ صاحب قران\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر طلب شاه شد از امتحان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn18\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت به خادم که ز وجه حرام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمائده‌ای ساز ز نوعِ طعام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn19\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخادم مطبخ به چراگه دوید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبَرّهٔ مستی ز ضعیفی کشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn20\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر طلب شاه ز ایوان قدر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرفت اشارت به امیران صدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn21\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشه به در قصرِ همایون رسید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغلغله بر گنبدِ گردون رسید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn22\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون به ملاقات سرافراز گشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر طرف مسند خود بازگشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn23\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمیر تمر گشت بدان مرد حق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز سرِ اخلاص و صفا هم طبق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn24\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر دو به غیبت متوجه شدند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآکل آن بَرّهٔ فربه شدند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn25\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت امیرش بنما این طعام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرزق حلال است به ما یا حرام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn26\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت از این قسم که کردی سؤال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر تو حرام آمد و بر ما حلال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn27\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود درین قصه که از گَردِ راه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشد ز ستم پیرزنی داد خواه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn28\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت مرا از بره‌هایِ سره\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیت سید شده بود این بره\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn29\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر درِ دروازه یکی در رسید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبَرّه ز دوشم به تطاول کشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn30\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمیر تمر چونکه شنید این کلام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر سر پا خاست به صدق تمام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn31\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپای ز سر کرد و قدم پیش ماند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر قدمِ شاه سرِ خویش ماند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn32\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگوش مکن در حقِ پاکان غرض\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجوهرِ خالص بشناس از عرض\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn33\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر دو جهان غرقه شود در وبال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروزی عارف نبود جز حلال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn34\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکارکنانی که درین پرده‌اند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروزی ما در خورِ ما کرده‌اند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn35\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهاشمی از خلق بگردان عنان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرخش قناعت ز فلک بگذران\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn36\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهاشمی از مزرعِ جان توشه گیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدرچله خم شو چو کمان گوشه گیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn37\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمردِ رهی از کجی اندیشه کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eراستی وراست روی پیشه کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn38\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر طیِ این ورطه قدم تیز کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز خطربادیه پرهیز کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn39\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپای برون نه ز مضیق جهات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروی بگردان ز همه کاینات\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn40\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که کند رویِ طلب سویِ او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقبلهٔ ذرات شود رویِ او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn41\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق که بازارِ بتان جای اوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسلسله بر سلسله سودایِ اوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn42\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرمی عشاق خرابست عشق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآتش دلهایِ کباب است عشق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn43\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق نه وسواس بود نی مرض\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعشق نه جوهر بود و نی عرض\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn44\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت به مجنون صنمی در دمشق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکای شده مستغرق دریای عشق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn45\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق چه و مرتبهٔ عشق چیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعاشق و معشوقه در این پرده کیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn46\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشق یکرنگ حقیقت شناس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفت که ای محو امید و هراس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn47\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیست درین پرده بجز عشق کس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاول و آخر همه عشق است و بس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn48\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشق و معشوق ز یک مصدرند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشاهد عینیت یکدیگرند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn49\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق مجازی به حقیقت قوی است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجذبهٔ صورت کشش معنوی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn50\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگوش کن این بیت که آزاده‌ای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفته به سودای عرب زاده‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn51\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآهٍ مِنَ الْعِشْقِ وَ حالاتِهِ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eأَحْرَقَ قَلْبِی بِحَرارَاتِهِ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn52\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآتش عشق از منِ دیوانه پرس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکوکبهٔ شمع ز پروانه پرس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn53\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق کجا راحت آسودگی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعشق کجا دامن آلودگی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn54\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق به هر سینه که کاوش کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخونِ دل از دیده تراوش کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn55\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر تو در این سلسله آسوده‌ای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعاشق آسایش خود بوده‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn56\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق همه سوز و گداز است و بس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیستی و عجز و نیاز است و بس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn57\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرم روِ عشق در آتش خوش است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنقد روان صافی و بی غش خوش است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn58\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآتش عشق از تو گدازد ترا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصاف‌تر از آینه سازد ترا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn59\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق کزو مزرع جان روشن است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک شررش آتش صد خرمن است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn60\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما که در این آتش سوزنده‌ایم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکشتهٔ عشقیم و بدو زنده‌ایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn61\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآب خضر گرچه ز جان خوشتر است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچاشنی عشق از آن خوشتر است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn62\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلوح دل از اشک ندامت بشوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدست ملامت ز سلامت بشوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn63\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاهل ملامت که سلامت روند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eراهِ سلامت به ملامت روند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn64\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق و شکایت ز ملامت که چه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعاشقی و زهد و سلامت که چه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn65\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرکه بود مردِ ره عشق پاک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعاشق ترسابچه باشد چه باک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 65
+      "CoupletsCount": 65,
+      "MetreId": 19
     },
     {
       "Index": 75,
@@ -759,7 +905,8 @@
       "PlainText": "کجاست آنکه مرا ساغری به دست دهد\r\nنه درد داند و نه صاف هرچه هست دهد\r\nچو هاشمی من و خون جگر که ساقی دهر\r\nمی مراد به دون همتان پست دهد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکجاست آنکه مرا ساغری به دست دهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه دُرد داند و نه صاف، هرچه هست دهد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو هاشمی من و خونِ جگر که ساقیِ دهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمیِ مراد به دون همتانِ پست دهد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 3
     },
     {
       "Index": 76,
@@ -770,7 +917,8 @@
       "PlainText": "وه که پیمانه ما پر شد و در پای خمی\r\nنکشیدیم ز دست صنمی جامی چند\r\nهاشمی قطع تمنا مکن از صبح وصال\r\nگر به نومیدی هجران گذرد شامی چند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوه که پیمانهٔ ما پر شد و در پای خمی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنکشیدیم ز دست صنمی جامی چند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهاشمی قطع تمنا مکن از صبحِ وصال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر به نومیدیِ هجران گذرد شامی چند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 7
     },
     {
       "Index": 77,
@@ -781,7 +929,8 @@
       "PlainText": "به ناز سرمه مکش چشم بی ترحم را\r\nنشسته گیر به خاک سیاه مردم را",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه ناز سرمه مکش چشم بی ترحم را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنشسته گیر به خاکِ سیاه مردم را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3
     },
     {
       "Index": 78,
@@ -792,7 +941,8 @@
       "PlainText": "بی تو نبود هوس ساغر می در سر ما\r\nهمه گر چشمه خورشید شود ساغر ما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی تو نبود هوس ساغر می در سرِ ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه گر چشمهٔ خورشید شود ساغر ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 7
     }
   ],
   "Verses": [
@@ -801,7 +951,7 @@
       "Position": "Paragraph",
       "Text": "و هو العارف باللّه میر محمد هاشم شاه، مشهور به جهان شاه و مکنّی به ابوعبداللّه. خلف الصدق میر محمد مؤمن عرشی. از یک طرف نسبش به شاه نورالدین نعمت اللّه ولی و از طرفی به شاه قاسم انوار می‌رسد. اباً عَنْجدّ مقبول خواص و عوام و مقتدای اهل ایام بوده‌اند. وی در دهلی به ترویج مذهب حقه و تنسیخ آرای باطله اشتغال داشت. به قوت کمال نفسانی و فضایل روحانی علمای زمان خود را مغلوب فرمود. درگهش مرجع فضلا و مجلسش مجمع عرفا ومثنوی مظهرالآثار از اوست. در آتشکده نوشته که او شیخ الاسلام بخاراست و یک بیتش ثبت است. دیگرباره در ضمن شعرای کرمان دو بیت از مظهر الآثار وی مندرج است. همانا دو کس پنداشته و از حالاتش چنانکه باید استحضاری نداشته. ولادتش در سنهٔ ۱۰۷۳. شهادتش در سنهٔ ۱۱۵۰ بوده. از اوست:",
       "CoupletIndex": 0,
-      "CoupletSummary": "هوش مصنوعی: میر محمد هاشم شاه، که به جهان شاه معروف است و به ابوعبدالله هم شناخته می‌شود، از عارفان بزرگ و مشهور است. او همچنین به میر محمد مؤمن عرشی معروف است. نسب او از یک سو به شاه نورالدین نعمت‌الله ولی و از سوی دیگر به شاه قاسم انوار می‌رسد. او فردی محبوب و مورد احترام هم در بین خواص و مردم عادی بوده و رهبری اهل زمان خود را بر عهده داشته است. در دهلی به ترویج مذهب حق و نقد افکار نادرست مشغول بوده و با کمالات نفسانی و فضایل معنوی‌اش، علمای زمانش را تحت تأثیر قرار داده است. محل حضور او مرجع فضلا و مجلسش مجمع عرفا بوده است و آثارش در مثنوی‌ها ثبت شده است. در آتشکده‌ای نوشته‌اند که او شیخ الاسلام بخارا بوده است و اشعاری از او در میان شاعران کرمان هم موجود است. به طور کلی، او دو نفر را به عنوان مرشد خود معرفی کرده و از احوالاتش اطلاعات کافی در دست نیست. او در سال ۱۰۷۳ به دنیا آمده و در سال ۱۱۵۰ درگذشته است."
+      "CoupletSummary": "هوش مصنوعی: نویسنده هاشمی کرمانی، میر محمد هاشم شاه معروف به جهان‌شاه و با کنیهٔ ابوعبدالله، را معرفی می‌کند. او پسر میر محمد مؤمن عرشی بود و نسبش از یک سو به شاه نعمت‌الله ولی و از سوی دیگر به شاه قاسم انوار می‌رسید. خاندانش نسل به نسل نزد خاص و عام محترم و پیشوای مردم بودند. او در دهلی به رواج مذهب حق و رد عقاید باطل مشغول بود، با کمال نفسانی و فضایل روحانی بر عالمان زمانش چیره شد و درگاهش مرجع فاضلان و مجلسش محل گرد آمدن عارفان بود. مثنوی «مظهرالآثار» از اوست. هدایت می‌گوید صاحب آتشکده یک بار او را شیخ‌الاسلام بخارا خوانده و یک بیتش را آورده و بار دیگر در شمار شاعران کرمان دو بیت از مظهرالآثار را نقل کرده است؛ گویا او را دو نفر پنداشته و از احوالش آگاهی کافی نداشته است. تولد او در ۱۰۷۳ و شهادتش در ۱۱۵۰ بوده است."
     },
     {
       "VOrder": 2,
@@ -815,7 +965,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: دل من به مدت یک لحظه هم نمی‌تواند به خود بیاید، زیرا جمال تو مرا آن‌چنان مسحور کرده که همه چیز را فراموش کرده‌ام."
+      "CoupletSummary": "هوش مصنوعی: این دلِ غرق در تماشای تو حتی لحظه‌ای به خود راه نمی‌یابد و به خود نمی‌آید. تماشای زیبایی تو ما را از خود بی‌خود کرده است."
     },
     {
       "VOrder": 4,
@@ -838,7 +988,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 78,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: بدون تو، هیچ آرزویی برای نوشیدن می در دل ما نیست؛ حتی اگر چشمهٔ خورشید نیز به سراغ ما بیاید."
+      "CoupletSummary": "هوش مصنوعی: بدون تو هیچ میلی به جام شراب نداریم، حتی اگر جام ما چشمهٔ خورشید شود."
     },
     {
       "VOrder": 7,
@@ -861,7 +1011,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 77,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: به آرامی و با احتیاط، چشم بی‌رحم را با سرمه نکش، زیرا که مردم بی‌پناه و در خاک سیاه نشسته‌اند."
+      "CoupletSummary": "هوش مصنوعی: با ناز به چشم بی‌رحمت سرمه نکش؛ چشمت همین حالا هم کافی است، پس فرض کن مردم را به خاک سیاه نشانده‌ای. «خاک سیاه» به سرمه و «مردم» به مردمک چشم نیز اشاره دارد."
     },
     {
       "VOrder": 10,
@@ -884,7 +1034,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 76,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: ما روی درد دل‌هایمان را از کسی پنهان نکردیم و در میخانه با دوستان، اینقدر نوشیدیم که پیمانه‌مان پر شد."
+      "CoupletSummary": "هوش مصنوعی: افسوس که پیمانهٔ عمر ما پر شد و به پایان رسید، اما کنار خم شراب از دست معشوقی زیبارو چند جامی ننوشیدیم."
     },
     {
       "VOrder": 13,
@@ -901,7 +1051,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 76,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: التماس نکن که به وصال و دیدار برسم، اگر از غم و دوری عاشقی ناامید شوم، چه روزهایی باید منتظر بمانم."
+      "CoupletSummary": "هوش مصنوعی: ای هاشمی، اگر چند شب در ناامیدی جدایی گذشت، امید به صبح وصال را از دست نده."
     },
     {
       "VOrder": 15,
@@ -924,7 +1074,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 75,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: به دنبال کسی هستم که به من یک جام بدهد، نه اینکه مشروبی را نشناسد یا تمیز بکند، فقط هرچه دارد را از من دریغ نکند."
+      "CoupletSummary": "هوش مصنوعی: کجاست کسی که جامی به دستم بدهد و میان دُرد و شراب صاف فرقی نگذارد و هرچه دارد ببخشد؟"
     },
     {
       "VOrder": 18,
@@ -941,7 +1091,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 75,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: من همانند هاشمی هستم و با دلِ پر از درد، انتظار دارم که ساقی زمان، شراب مورد نظر را به افرادی پست‌تر از خودم بدهد."
+      "CoupletSummary": "هوش مصنوعی: من، هاشمی، سهمم خون جگر است، چون ساقی روزگار شراب مراد و کامیابی را به فرومایگان کم‌همت می‌دهد."
     },
     {
       "VOrder": 20,
@@ -963,7 +1113,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 74,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: ای بخشش تو، یاری‌گر کسانی هستی که بی‌کس و تنها هستند و جز تو کسی را ندارند."
+      "CoupletSummary": "هوش مصنوعی: خطاب به خداوند: ای که بخشش تو همدم بی‌کسان است، جز تو کسی یاور بی‌کسان نیست."
     },
     {
       "VOrder": 23,
@@ -980,7 +1130,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 74,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: من تنها هستم و تو تنها همدمم هستی، با که سخن بگویم وقتی که تو تنها طلایه‌دار وجود من هستی."
+      "CoupletSummary": "هوش مصنوعی: من بی‌کسم و همدمم تو هستی؛ به چه کسی رو کنم وقتی که یاور من تویی؟"
     },
     {
       "VOrder": 25,
@@ -997,7 +1147,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 74,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: ای زیبایی تو، دنیا در نور غرق است و وجود تو پرده‌ای بر ظهور و نمای آن است."
+      "CoupletSummary": "هوش مصنوعی: ای که جهان از زیبایی تو غرق نور است، و نور باطن تو چنان شدید است که خود حجاب ظاهر شدنت شده است."
     },
     {
       "VOrder": 27,
@@ -1014,7 +1164,7 @@
       "CoupletIndex": 15,
       "SectionIndex1": 74,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: تمامی جهان و مکان، جلوه‌گاه نور تو هستند و به عبارتی، تمام این جهان صرفاً بیان‌گر ظهور توست."
+      "CoupletSummary": "هوش مصنوعی: هستی و مکان جلوه‌گاه نور تواند و همهٔ جهان سراسر ظهور توست."
     },
     {
       "VOrder": 29,
@@ -1031,7 +1181,7 @@
       "CoupletIndex": 16,
       "SectionIndex1": 74,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: در دل هر ذره‌ای وجود تو جاری است، اما در این پرده‌ی زندگی هیچ‌کس به غیر از تو وجود ندارد."
+      "CoupletSummary": "هوش مصنوعی: در دل هر ذره تو جریان داری و در پردهٔ هستی جز تو کسی نیست."
     },
     {
       "VOrder": 31,
@@ -1048,7 +1198,7 @@
       "CoupletIndex": 17,
       "SectionIndex1": 74,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: هیچ‌کس جز تو در زندگی ما اهمیت ندارد؛ ما همه در برابر تو هیچ و ناچیزیم و تو هستی که همه‌ی وجود ما به تو وابسته است."
+      "CoupletSummary": "هوش مصنوعی: در بالا و پایینِ عالم جز تو کسی وجود ندارد؛ ما همه هیچیم و هرچه هست تویی."
     },
     {
       "VOrder": 33,
@@ -1065,7 +1215,7 @@
       "CoupletIndex": 18,
       "SectionIndex1": 74,
       "SectionIndex2": 15,
-      "CoupletSummary": "هوش مصنوعی: در محفل همیشه‌گی و پایدار، تنها تو هویت واقعی و ابدی هستی، و دیگران همگی زودگذر و فانی هستند."
+      "CoupletSummary": "هوش مصنوعی: در بزم جاودانگی، هم شراب تویی و هم ساقی؛ جز تو همه فانی‌اند و تنها تو باقی هستی."
     },
     {
       "VOrder": 35,
@@ -1082,7 +1232,7 @@
       "CoupletIndex": 19,
       "SectionIndex1": 74,
       "SectionIndex2": 16,
-      "CoupletSummary": "هوش مصنوعی: ای تمام جهان در جستجوی تو، جز خودت کسی نمی‌تواند تو را بشناسد."
+      "CoupletSummary": "هوش مصنوعی: ای که هر دو جهان محو تماشای تواند، جز خودت کسی تو را چنان‌که هستی نمی‌شناسد."
     },
     {
       "VOrder": 37,
@@ -1099,7 +1249,7 @@
       "CoupletIndex": 20,
       "SectionIndex1": 74,
       "SectionIndex2": 17,
-      "CoupletSummary": "هوش مصنوعی: چه کسی است که به ستایش تو اعتقادی ندارد؟ و چه کسی است که خواهان دیدار تو نیست؟"
+      "CoupletSummary": "هوش مصنوعی: کیست که ستایش تو را نگوید و کیست که مشتاق دیدار تو نباشد؟"
     },
     {
       "VOrder": 39,
@@ -1116,7 +1266,7 @@
       "CoupletIndex": 21,
       "SectionIndex1": 74,
       "SectionIndex2": 18,
-      "CoupletSummary": "هوش مصنوعی: ما همه در ستایش تو هستیم و مشتاق ملاقات تو می‌باشیم."
+      "CoupletSummary": "هوش مصنوعی: ما همه به ستایش تو مشغولیم و شیفته و مشتاق دیدار تو هستیم."
     },
     {
       "VOrder": 41,
@@ -1133,7 +1283,7 @@
       "CoupletIndex": 22,
       "SectionIndex1": 74,
       "SectionIndex2": 19,
-      "CoupletSummary": "هوش مصنوعی: دریچه‌ای به روح ما بگشا و رازهای دل ما را به ما نمایان کن."
+      "CoupletSummary": "هوش مصنوعی: روزنه‌ای از عالم جان به دل ما بگشا و چشم ما را مانند صدف جایگاه گوهر اسرار کن."
     },
     {
       "VOrder": 43,
@@ -1155,7 +1305,7 @@
       "CoupletIndex": 23,
       "SectionIndex1": 74,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: پادشاهی که ولی و سید اهل ایمان است، مرکز و محور نعمت خداوند و روشنایی دین به شمار می‌رود."
+      "CoupletSummary": "هوش مصنوعی: در ستایش شاه نعمت‌الله ولی، سرور اهل یقین و قطب جهان، که «نعمت حق» و «نورالدین» است؛ در این تعبیرها به نام او، نورالدین نعمت‌الله، اشاره شده است."
     },
     {
       "VOrder": 46,
@@ -1172,7 +1322,7 @@
       "CoupletIndex": 24,
       "SectionIndex1": 74,
       "SectionIndex2": 21,
-      "CoupletSummary": "هوش مصنوعی: خسرو، پادشاهی که همیشه پر از صداقت و پاکی است، در سرزمین فقر و نابودی، تجربه و دانش خود را به نمایش می‌گذارد."
+      "CoupletSummary": "هوش مصنوعی: او پادشاه سرزمین آبادِ راستی و صفا و تاجدار کشور فقر و فنا بود."
     },
     {
       "VOrder": 48,
@@ -1189,7 +1339,7 @@
       "CoupletIndex": 25,
       "SectionIndex1": 74,
       "SectionIndex2": 22,
-      "CoupletSummary": "هوش مصنوعی: در راه سلوک و سیر و سلوک، کسانی که به فنا رسیده‌اند، از دنیا و دنیاپرستی بی‌اعتنا هستند و به مقام‌های دنیوی و سلطنت‌ها توجهی ندارند."
+      "CoupletSummary": "هوش مصنوعی: او در سلوک همراه اهل فنا بود و از امیران و پادشاهان چشم پوشیده بود."
     },
     {
       "VOrder": 50,
@@ -1206,7 +1356,7 @@
       "CoupletIndex": 26,
       "SectionIndex1": 74,
       "SectionIndex2": 23,
-      "CoupletSummary": "هوش مصنوعی: هر چیزی که روزی او به آن رسید، از آنجا که از آسمان و غیب به او رسیده، نباید شک و تردیدی به دل راه بدهد؛ چون داشتن شک و تردید، نقص و عیب محسوب می‌شود."
+      "CoupletSummary": "هوش مصنوعی: شاه نعمت‌الله ولی هر روزی‌ای را که از غیب به او می‌رسید می‌پذیرفت و در حلال یا حرام بودن آن تردید نمی‌کرد، زیرا شبهه‌کردن در روزیِ غیبی را عیب می‌دانست."
     },
     {
       "VOrder": 52,
@@ -1223,7 +1373,7 @@
       "CoupletIndex": 27,
       "SectionIndex1": 74,
       "SectionIndex2": 24,
-      "CoupletSummary": "هوش مصنوعی: وقتی ویژگی‌های پادشاه به طور مشخصی در ظاهر و عملش نمایان شد، برای همگان، چه مردم عادی و چه نخبگان، آشکار شد."
+      "CoupletSummary": "هوش مصنوعی: هنگامی که صفات و کرامات شاه با نشانه‌های خاص برای عامه و خاصهٔ مردم آشکار شد،"
     },
     {
       "VOrder": 54,
@@ -1240,7 +1390,7 @@
       "CoupletIndex": 28,
       "SectionIndex1": 74,
       "SectionIndex2": 25,
-      "CoupletSummary": "هوش مصنوعی: میر، سردار و فرمانده‌اش، برای یافتن شاه از میان آزمایشی که از دیگران می‌گذارند، به جستجو پرداخت."
+      "CoupletSummary": "هوش مصنوعی: امیر تیمور، پادشاه صاحب‌قران، برای آزمودن او شاه را نزد خود فراخواند."
     },
     {
       "VOrder": 56,
@@ -1257,7 +1407,7 @@
       "CoupletIndex": 29,
       "SectionIndex1": 74,
       "SectionIndex2": 26,
-      "CoupletSummary": "هوش مصنوعی: به خدمتکار گفت که با پول حرام غذایی درست نکن."
+      "CoupletSummary": "هوش مصنوعی: تیمور به خدمتکارش گفت از مال حرام سفره‌ای از خوراک آماده کند."
     },
     {
       "VOrder": 58,
@@ -1274,7 +1424,7 @@
       "CoupletIndex": 30,
       "SectionIndex1": 74,
       "SectionIndex2": 27,
-      "CoupletSummary": "هوش مصنوعی: خادم آشپزخانه به چراگاه رفت و بره‌ای را که به خاطر ناتوانی نمی‌توانست حرکت کند، کشید."
+      "CoupletSummary": "هوش مصنوعی: خدمتکار آشپزخانه به چراگاه رفت و برهٔ چاقی را به زور از دست آدمی ناتوان گرفت."
     },
     {
       "VOrder": 60,
@@ -1291,7 +1441,7 @@
       "CoupletIndex": 31,
       "SectionIndex1": 74,
       "SectionIndex2": 28,
-      "CoupletSummary": "هوش مصنوعی: به دنبال پادشاه، افرادی از جایگاه و مقام خود خارج شدند و به بزرگان و فرماندهان اشاره کردند."
+      "CoupletSummary": "هوش مصنوعی: از درگاه بلندمرتبهٔ تیمور به امیران بزرگ فرمان داده شد که به دنبال شاه بروند و او را بیاورند."
     },
     {
       "VOrder": 62,
@@ -1308,7 +1458,7 @@
       "CoupletIndex": 32,
       "SectionIndex1": 74,
       "SectionIndex2": 29,
-      "CoupletSummary": "هوش مصنوعی: پادشاه به قصر مجلل خود رسید و هیاهو و شگفتی در آسمان به وجود آمد."
+      "CoupletSummary": "هوش مصنوعی: شاه به درِ کاخ فرخندهٔ تیمور رسید و از آمدنش شور و هیاهو تا آسمان رسید."
     },
     {
       "VOrder": 64,
@@ -1325,7 +1475,7 @@
       "CoupletIndex": 33,
       "SectionIndex1": 74,
       "SectionIndex2": 30,
-      "CoupletSummary": "هوش مصنوعی: زمانی که او به ملاقات فردی بزرگ و با افتخار رفت، در کنار جایگاه خود دوباره به مکان قبلی‌اش بازگشت."
+      "CoupletSummary": "هوش مصنوعی: چون تیمور با دیدار شاه سرافراز شد، به سوی جایگاه خود بازگشت."
     },
     {
       "VOrder": 66,
@@ -1342,7 +1492,7 @@
       "CoupletIndex": 34,
       "SectionIndex1": 74,
       "SectionIndex2": 31,
-      "CoupletSummary": "هوش مصنوعی: آن مرد حق، با صداقت و پاکی نیت، به مقام و جایگاه بالایی دست یافت."
+      "CoupletSummary": "هوش مصنوعی: امیر تیمور از روی اخلاص و صفا با آن مرد حق هم‌سفره شد."
     },
     {
       "VOrder": 68,
@@ -1359,7 +1509,7 @@
       "CoupletIndex": 35,
       "SectionIndex1": 74,
       "SectionIndex2": 32,
-      "CoupletSummary": "هوش مصنوعی: آن‌ها متوجه شدند که در غیبت یکدیگر، به تناسب حالتی که دارند، به خوبی و لذت از چیزی که وجود دارد، پرداخته‌اند."
+      "CoupletSummary": "هوش مصنوعی: هر دو با حضور قلب به خوردن پرداختند و آن برهٔ فربه را خوردند."
     },
     {
       "VOrder": 70,
@@ -1376,7 +1526,7 @@
       "CoupletIndex": 36,
       "SectionIndex1": 74,
       "SectionIndex2": 33,
-      "CoupletSummary": "هوش مصنوعی: امیر گفت که آیا این غذا رزق حلال است برای ما یا حرام؟"
+      "CoupletSummary": "هوش مصنوعی: امیر به او گفت: آشکار کن که این غذا برای ما روزی حلال است یا حرام؟"
     },
     {
       "VOrder": 72,
@@ -1393,7 +1543,7 @@
       "CoupletIndex": 37,
       "SectionIndex1": 74,
       "SectionIndex2": 34,
-      "CoupletSummary": "هوش مصنوعی: از تو پرسیدن در این مورد جایز نیست، ولی برای ما مجاز است."
+      "CoupletSummary": "هوش مصنوعی: شاه پاسخ داد: این غذایی که درباره‌اش پرسیدی برای تو حرام است و برای ما حلال."
     },
     {
       "VOrder": 74,
@@ -1410,7 +1560,7 @@
       "CoupletIndex": 38,
       "SectionIndex1": 74,
       "SectionIndex2": 35,
-      "CoupletSummary": "هوش مصنوعی: در این داستان، در اثر مشکلات و نادانی که پیش آمده، زن سالخوری به دنبال حق و عدالتش برخواسته است."
+      "CoupletSummary": "هوش مصنوعی: در همین گفت‌وگو بودند که پیرزنی از گرد راه رسید و از ستمی که بر او رفته بود دادخواهی کرد."
     },
     {
       "VOrder": 76,
@@ -1427,7 +1577,7 @@
       "CoupletIndex": 39,
       "SectionIndex1": 74,
       "SectionIndex2": 36,
-      "CoupletSummary": "هوش مصنوعی: او به من گفت که من از بره‌های خوب و با ارزش بودم و به خاطر این به من اهمیت داده می‌شود."
+      "CoupletSummary": "هوش مصنوعی: پیرزن گفت: از میان بره‌های خوب و برگزیده‌ام، این بره را نذرِ سید کرده بودم."
     },
     {
       "VOrder": 78,
@@ -1444,7 +1594,7 @@
       "CoupletIndex": 40,
       "SectionIndex1": 74,
       "SectionIndex2": 37,
-      "CoupletSummary": "هوش مصنوعی: در ورودی دروازه، دمی از آنجا یک بره‌ای به دوش من افتاد و به سختی کشید."
+      "CoupletSummary": "هوش مصنوعی: کنار دروازه کسی رسید و بره را به زور از دوشم گرفت و برد."
     },
     {
       "VOrder": 80,
@@ -1461,7 +1611,7 @@
       "CoupletIndex": 41,
       "SectionIndex1": 74,
       "SectionIndex2": 38,
-      "CoupletSummary": "هوش مصنوعی: وقتی میرصالح این سخن را شنید، با تمام وجود برپا شد و به آن توجه کرد."
+      "CoupletSummary": "هوش مصنوعی: چون امیر تیمور این سخن را شنید، با صداقت کامل از جای خود برخاست."
     },
     {
       "VOrder": 82,
@@ -1478,7 +1628,7 @@
       "CoupletIndex": 42,
       "SectionIndex1": 74,
       "SectionIndex2": 39,
-      "CoupletSummary": "هوش مصنوعی: پا از سر برداشت و قدمی جلوتر نهاد، اما در برابر قدم شاه، سر خود را پایین نگه داشت."
+      "CoupletSummary": "هوش مصنوعی: با شتاب و فروتنی پیش رفت و سر خود را بر پای شاه نهاد."
     },
     {
       "VOrder": 84,
@@ -1495,7 +1645,7 @@
       "CoupletIndex": 43,
       "SectionIndex1": 74,
       "SectionIndex2": 40,
-      "CoupletSummary": "هوش مصنوعی: به حرف‌ها و قضاوت‌های دیگران در مورد انسان‌های پاکدامن توجه نکن. اصل و ذات افراد را از سطح و ظواهرشان بشناس."
+      "CoupletSummary": "هوش مصنوعی: دربارهٔ پاکان به سخنان غرض‌آلود گوش مده و گوهر ناب را از عارض و ظاهر بازشناس."
     },
     {
       "VOrder": 86,
@@ -1512,7 +1662,7 @@
       "CoupletIndex": 44,
       "SectionIndex1": 74,
       "SectionIndex2": 41,
-      "CoupletSummary": "هوش مصنوعی: اگر تمام جهان هم در گرفتاری و مشکلات روزگار غرق شود، عارف فقط به حلال و چیزهای پاک توجه دارد و جز آن چیزی را نمی‌پسندد."
+      "CoupletSummary": "هوش مصنوعی: اگر هر دو جهان در گناه و آلودگی غرق شود، روزیِ عارف جز حلال نخواهد بود."
     },
     {
       "VOrder": 88,
@@ -1529,7 +1679,7 @@
       "CoupletIndex": 45,
       "SectionIndex1": 74,
       "SectionIndex2": 42,
-      "CoupletSummary": "هوش مصنوعی: افرادی که در این پشت صحنه مشغول به کار هستند، روزی ما را تامین کرده‌اند."
+      "CoupletSummary": "هوش مصنوعی: گردانندگانِ پشت پردهٔ غیب، روزی ما را به اندازهٔ شایستگی خودمان مقرر کرده‌اند."
     },
     {
       "VOrder": 90,
@@ -1546,7 +1696,7 @@
       "CoupletIndex": 46,
       "SectionIndex1": 74,
       "SectionIndex2": 43,
-      "CoupletSummary": "هوش مصنوعی: هاشمی، به مردم پشت کن و افسار اسب قناعت را از آسمان بگذران."
+      "CoupletSummary": "هوش مصنوعی: ای هاشمی، روی از مردم برگردان و اسب قناعت را از آسمان هم فراتر بران."
     },
     {
       "VOrder": 92,
@@ -1563,7 +1713,7 @@
       "CoupletIndex": 47,
       "SectionIndex1": 74,
       "SectionIndex2": 44,
-      "CoupletSummary": "هوش مصنوعی: از دشت جان خود بهره‌برداری کن و در میانسالی همچون کمانی که در گوشه‌ای قرار دارد، آرام بگیر."
+      "CoupletSummary": "هوش مصنوعی: ای هاشمی، از کشتزار جان توشه برگیر و همچون کمانی که در چله خم می‌شود، در چله‌نشینی سر فرود آور و گوشه‌گیر باش."
     },
     {
       "VOrder": 94,
@@ -1580,7 +1730,7 @@
       "CoupletIndex": 48,
       "SectionIndex1": 74,
       "SectionIndex2": 45,
-      "CoupletSummary": "هوش مصنوعی: مردی که در مسیر خود است، به فکر اندیشه‌های نادرست نباش و راه درست و راست را در پیش بگیر."
+      "CoupletSummary": "هوش مصنوعی: اگر رهرو این راهی، از کژی بپرهیز و راستی و درست‌رفتاری را پیشهٔ خود کن."
     },
     {
       "VOrder": 96,
@@ -1597,7 +1747,7 @@
       "CoupletIndex": 49,
       "SectionIndex1": 74,
       "SectionIndex2": 46,
-      "CoupletSummary": "هوش مصنوعی: در این مسیر، با دقت و سرعت حرکت کن و از خطرات و مشکلات این راه دوری کن."
+      "CoupletSummary": "هوش مصنوعی: در گذشتن از این گرداب پرخطر شتاب کن و از خطرهای این بیابان پرهیز کن."
     },
     {
       "VOrder": 98,
@@ -1614,7 +1764,7 @@
       "CoupletIndex": 50,
       "SectionIndex1": 74,
       "SectionIndex2": 47,
-      "CoupletSummary": "هوش مصنوعی: قدم از تنگنای مکان‌ها فراتر بگذار و به همه چیزهای جهان پشت کن."
+      "CoupletSummary": "هوش مصنوعی: از تنگنای جهت‌ها و عالم مادی بیرون برو و از همهٔ موجودات روی برگردان."
     },
     {
       "VOrder": 100,
@@ -1631,7 +1781,7 @@
       "CoupletIndex": 51,
       "SectionIndex1": 74,
       "SectionIndex2": 48,
-      "CoupletSummary": "هوش مصنوعی: هر کسی که با نیت طلب و خواسته به سوی او توجه کند، تمام موجودات و ذرات زمین و آسمان به سوی او راه می‌یابند."
+      "CoupletSummary": "هوش مصنوعی: هر کس با طلب و خواست راستین رو به سوی حق کند، چهره‌اش قبله و مقصود همهٔ ذره‌های جهان می‌شود."
     },
     {
       "VOrder": 102,
@@ -1653,7 +1803,7 @@
       "CoupletIndex": 52,
       "SectionIndex1": 74,
       "SectionIndex2": 49,
-      "CoupletSummary": "هوش مصنوعی: عشق جایی است که حضور معشوقان و زیبایی‌ها در آن به وضوح حس می‌شود و در دل هر انسان، آن عشق به صورت زنجیره‌ای درونش می‌چرخد و او را به خود مشغول می‌کند."
+      "CoupletSummary": "هوش مصنوعی: عشق در بازار زیبارویان جای دارد و شوق و جنون آن پیاپی، چون زنجیری حلقه در حلقه، دامن‌گیر است."
     },
     {
       "VOrder": 105,
@@ -1670,7 +1820,7 @@
       "CoupletIndex": 53,
       "SectionIndex1": 74,
       "SectionIndex2": 50,
-      "CoupletSummary": "هوش مصنوعی: عشق در دل عاشقان به شدت وجود دارد و این عشق مانند آتشی است که دل‌ها را می‌سوزاند."
+      "CoupletSummary": "هوش مصنوعی: عشق مایهٔ گرمی و شور عاشقان شوریده و ویران‌حال است و آتشی است که در دل‌های سوخته افتاده است."
     },
     {
       "VOrder": 107,
@@ -1687,7 +1837,7 @@
       "CoupletIndex": 54,
       "SectionIndex1": 74,
       "SectionIndex2": 51,
-      "CoupletSummary": "هوش مصنوعی: عشق نه به وسواس شبیه است و نه به بیماری. این احساس نه ذاتاً وجود دارد و نه به صورت ظاهری."
+      "CoupletSummary": "هوش مصنوعی: عشق نه وسوسه و خیال است و نه بیماری؛ و از مقولهٔ جوهر و عرض فلسفی هم نیست و با این تعریف‌ها شناخته نمی‌شود."
     },
     {
       "VOrder": 109,
@@ -1704,7 +1854,7 @@
       "CoupletIndex": 55,
       "SectionIndex1": 74,
       "SectionIndex2": 52,
-      "CoupletSummary": "هوش مصنوعی: یک نفر به مجنون گفت: ای مجنون، در دمشق چه شده که غرق در دریای عشق هستی؟"
+      "CoupletSummary": "هوش مصنوعی: زیبارویی در دمشق به مجنون گفت: ای کسی که در دریای عشق غرق شده‌ای."
     },
     {
       "VOrder": 111,
@@ -1721,7 +1871,7 @@
       "CoupletIndex": 56,
       "SectionIndex1": 74,
       "SectionIndex2": 53,
-      "CoupletSummary": "هوش مصنوعی: عشق چیست و مقام عشق چه می‌باشد؟ عاشق و معشوق در این دنیا چه کسانی هستند؟"
+      "CoupletSummary": "هوش مصنوعی: بگو عشق چیست و مرتبه و جایگاهش کدام است، و در این پرده و راز، عاشق کیست و معشوق کیست؟"
     },
     {
       "VOrder": 113,
@@ -1738,7 +1888,7 @@
       "CoupletIndex": 57,
       "SectionIndex1": 74,
       "SectionIndex2": 54,
-      "CoupletSummary": "هوش مصنوعی: عاشق راستین و کسی که حقیقت را می‌شناسد، به تو گفت که در میان امید و نگرانی غرق شده‌ای."
+      "CoupletSummary": "هوش مصنوعی: آن عاشق یکدل و حقیقت‌شناس در پاسخ گفت: ای کسی که در بند امید و ترس گرفتار مانده‌ای."
     },
     {
       "VOrder": 115,
@@ -1755,7 +1905,7 @@
       "CoupletIndex": 58,
       "SectionIndex1": 74,
       "SectionIndex2": 55,
-      "CoupletSummary": "هوش مصنوعی: در این دنیا هیچ‌کس جز عشق وجود ندارد؛ همه چیز از ابتدا تا انتها تنها عشق است و بس."
+      "CoupletSummary": "هوش مصنوعی: در این پرده جز خود عشق کسی نیست؛ آغاز و پایان همه چیز عشق است و بس."
     },
     {
       "VOrder": 117,
@@ -1772,7 +1922,7 @@
       "CoupletIndex": 59,
       "SectionIndex1": 74,
       "SectionIndex2": 56,
-      "CoupletSummary": "هوش مصنوعی: عاشق و معشوق از یک منبع شکل گرفته‌اند و وجود واقعی یکدیگر را نشان می‌دهند."
+      "CoupletSummary": "هوش مصنوعی: عاشق و معشوق از یک سرچشمه برخاسته‌اند و هر یک گواه یکی بودن با دیگری‌اند."
     },
     {
       "VOrder": 119,
@@ -1789,7 +1939,7 @@
       "CoupletIndex": 60,
       "SectionIndex1": 74,
       "SectionIndex2": 57,
-      "CoupletSummary": "هوش مصنوعی: عشق ظاهری می‌تواند به شدت تأثیرگذار باشد و جذابیت ظواهر، انسان را به سمت معنای عمیق‌تری می‌کشاند."
+      "CoupletSummary": "هوش مصنوعی: عشق مجازی پلی است که با آن عشق حقیقی نیرو می‌گیرد؛ کشش ظاهری به صورت زیبا در باطن جذبه‌ای معنوی است."
     },
     {
       "VOrder": 121,
@@ -1806,7 +1956,7 @@
       "CoupletIndex": 61,
       "SectionIndex1": 74,
       "SectionIndex2": 58,
-      "CoupletSummary": "هوش مصنوعی: به دقت گوش کن؛ این جمله را فردی آزاده بیان کرده است که به خاطر عشق و آرزوهایش، از فرهنگ و نژاد عرب تأثیر گرفته."
+      "CoupletSummary": "هوش مصنوعی: این بیت را بشنو که آزاده‌ای در شیفتگی به عرب‌زاده‌ای سروده است."
     },
     {
       "VOrder": 123,
@@ -1823,7 +1973,7 @@
       "CoupletIndex": 62,
       "SectionIndex1": 74,
       "SectionIndex2": 59,
-      "CoupletSummary": "هوش مصنوعی: ای کاش عشق و حال و هوایش نبود که آتش عشق، قلبم را با حرارتش سوزانده است."
+      "CoupletSummary": "هوش مصنوعی: آه از عشق و حال‌های گوناگونش که با گرمای خود دلم را سوزاند."
     },
     {
       "VOrder": 125,
@@ -1840,7 +1990,7 @@
       "CoupletIndex": 63,
       "SectionIndex1": 74,
       "SectionIndex2": 60,
-      "CoupletSummary": "هوش مصنوعی: آتش عشق را از منِ بی‌خبر بپرس و برای دانستن حال شمع، از پروانه سؤال کن."
+      "CoupletSummary": "هوش مصنوعی: سوز آتش عشق را از من دیوانه بپرس، همان‌گونه که شکوه شمع را باید از پروانهٔ سوخته پرسید."
     },
     {
       "VOrder": 127,
@@ -1857,7 +2007,7 @@
       "CoupletIndex": 64,
       "SectionIndex1": 74,
       "SectionIndex2": 61,
-      "CoupletSummary": "هوش مصنوعی: عشق هیچگاه آرامش و راحتی ندارد، بلکه با خود دغدغه و مشکلاتی به همراه می‌آورد."
+      "CoupletSummary": "هوش مصنوعی: عشق کجا با آسایش و راحت جمع می‌شود و کجا با آلودگی و ناپاکی سازگار است؟"
     },
     {
       "VOrder": 129,
@@ -1874,7 +2024,7 @@
       "CoupletIndex": 65,
       "SectionIndex1": 74,
       "SectionIndex2": 62,
-      "CoupletSummary": "هوش مصنوعی: عشق هر قلبی را که بررسی کند، اشک‌های درد از چشمانش جاری می‌شود."
+      "CoupletSummary": "هوش مصنوعی: عشق در هر سینه‌ای که بکاود و راه یابد، خون دل از چشم بیرون می‌تراود و اشک خونین جاری می‌شود."
     },
     {
       "VOrder": 131,
@@ -1891,7 +2041,7 @@
       "CoupletIndex": 66,
       "SectionIndex1": 74,
       "SectionIndex2": 63,
-      "CoupletSummary": "هوش مصنوعی: اگر تو در این گروه احساس راحتی می‌کنی، باید بدانی که در واقع عاشق راحتی خودت بوده‌ای."
+      "CoupletSummary": "هوش مصنوعی: اگر در این راه و بند عشق آسوده‌ای، بدان که عاشق آسایش خودت بوده‌ای نه عاشق معشوق."
     },
     {
       "VOrder": 133,
@@ -1908,7 +2058,7 @@
       "CoupletIndex": 67,
       "SectionIndex1": 74,
       "SectionIndex2": 64,
-      "CoupletSummary": "هوش مصنوعی: عشق فقط درد و رنج نیست، بلکه همچنین بر ناتوانی و وابستگی اشاره دارد."
+      "CoupletSummary": "هوش مصنوعی: عشق یکسره سوختن و گداختن است و نیستی و ناتوانی و نیازمندی."
     },
     {
       "VOrder": 135,
@@ -1925,7 +2075,7 @@
       "CoupletIndex": 68,
       "SectionIndex1": 74,
       "SectionIndex2": 65,
-      "CoupletSummary": "هوش مصنوعی: در دل عشق، گرما و شور خاصی وجود دارد که مانند آتش، خوشایند است. همچنین، داشتن روحی شفاف و بدون نیرنگ نیز بسیار زیباست."
+      "CoupletSummary": "هوش مصنوعی: رهرو پرشور عشق در آتش خوش است، چنان‌که زرِ ناب و بی‌ناخالصی در آتش آزموده و خوش می‌شود."
     },
     {
       "VOrder": 137,
@@ -1942,7 +2092,7 @@
       "CoupletIndex": 69,
       "SectionIndex1": 74,
       "SectionIndex2": 66,
-      "CoupletSummary": "هوش مصنوعی: آتش عشق تو، تمام زواید و نواقص تو را می‌سوزاند و تو را خالص‌تر از آینه می‌کند."
+      "CoupletSummary": "هوش مصنوعی: آتش عشق تو را از خودی‌ات می‌گدازد و از آینه پاک‌تر و روشن‌تر می‌سازد."
     },
     {
       "VOrder": 139,
@@ -1959,7 +2109,7 @@
       "CoupletIndex": 70,
       "SectionIndex1": 74,
       "SectionIndex2": 67,
-      "CoupletSummary": "هوش مصنوعی: عشق، که سرچشمه روشنی جان انسان است، یک جرقه‌اش می‌تواند آتش یکصد کشتزار را شعله‌ور کند."
+      "CoupletSummary": "هوش مصنوعی: عشق که کشتزار جان از آن روشن است، یک جرقه‌اش آتش زدن صد خرمن را بس است."
     },
     {
       "VOrder": 141,
@@ -1976,7 +2126,7 @@
       "CoupletIndex": 71,
       "SectionIndex1": 74,
       "SectionIndex2": 68,
-      "CoupletSummary": "هوش مصنوعی: ما در آتش عشق مانده‌ایم و با وجود این که در این آتش می‌سوزیم، به همین عشق زنده هستیم."
+      "CoupletSummary": "هوش مصنوعی: ما که در این آتش سوزان می‌سوزیم، کشتهٔ عشقیم و هم به عشق زنده‌ایم."
     },
     {
       "VOrder": 143,
@@ -1993,7 +2143,7 @@
       "CoupletIndex": 72,
       "SectionIndex1": 74,
       "SectionIndex2": 69,
-      "CoupletSummary": "هوش مصنوعی: آب خضر، که نماد زندگی جاویدان و سعادت است، هرچند از جان انسان هم دلپذیرتر است، اما طعم عشق از آن هم لذت‌بخش‌تر و شیرین‌تر می‌باشد."
+      "CoupletSummary": "هوش مصنوعی: آب حیات خضر هرچند از جان شیرین‌تر است، مزهٔ عشق از آن هم خوش‌تر است."
     },
     {
       "VOrder": 145,
@@ -2010,7 +2160,7 @@
       "CoupletIndex": 73,
       "SectionIndex1": 74,
       "SectionIndex2": 70,
-      "CoupletSummary": "هوش مصنوعی: دل خود را از اشک های پشیمانی پاک کن و دست سرزنش را از سلامتی جدا کن."
+      "CoupletSummary": "هوش مصنوعی: صفحهٔ دل را با اشک پشیمانی بشوی و از سلامت و عافیت‌طلبی دست بکش و ملامت را بپذیر."
     },
     {
       "VOrder": 147,
@@ -2027,7 +2177,7 @@
       "CoupletIndex": 74,
       "SectionIndex1": 74,
       "SectionIndex2": 71,
-      "CoupletSummary": "هوش مصنوعی: افرادی که همیشه دیگران را سرزنش می‌کنند، نمی‌توانند با آرامش و سلامت زندگی کنند. کسانی که به دنبال راهی درست و مناسب هستند، ممکن است ناگزیر از انتقاد و ملامت شوند."
+      "CoupletSummary": "هوش مصنوعی: ملامتیان که به سلامت راه می‌سپرند، راه رستگاری را از راه ملامت و سرزنش خلق می‌پیمایند."
     },
     {
       "VOrder": 149,
@@ -2044,7 +2194,7 @@
       "CoupletIndex": 75,
       "SectionIndex1": 74,
       "SectionIndex2": 72,
-      "CoupletSummary": "هوش مصنوعی: عشق و محبت و همچنین شکایت از سرزنش‌های دیگران، چه معنی دارد وقتی که خود عاشق هستی؟ و زندگی پرهیزگارانه و سلامت جسم و روح نیز چه اهمیتی دارد وقتی که عشق وجود دارد؟"
+      "CoupletSummary": "هوش مصنوعی: عاشق را با شکایت از سرزنش چه کار؟ و عاشقی را با زهد و عافیت‌طلبی چه نسبت؟"
     },
     {
       "VOrder": 151,
@@ -2061,7 +2211,7 @@
       "CoupletIndex": 76,
       "SectionIndex1": 74,
       "SectionIndex2": 73,
-      "CoupletSummary": "هوش مصنوعی: هر کسی که در مسیر عشق واقعی قرار دارد، برایش مهم نیست که چه کسی یا چه چیزی در این راه وجود دارد. عشق او را به جلو می‌برد و موانع را کم‌رنگ می‌کند."
+      "CoupletSummary": "هوش مصنوعی: هر که در راه عشق پاک باشد، اگر عاشق ترسابچه‌ای هم شود باکی نیست؛ اشاره به آنکه عشق پاک از ظاهر و آیین فراتر است."
     },
     {
       "VOrder": 153,

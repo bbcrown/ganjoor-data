@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh6",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: گوینده از دیدار با یار گلایه می‌کند که یار قدرش را ندانست و با سخنی او را ننواخت. در بیت دوم گلایه برمی‌گردد و گوینده گناه را به گردن خود می‌اندازد: شاید یار سخن گفته و او از کریِ گوش نشنیده است. همین گوشِ سنگین مایهٔ خواری و سبکیِ او نزد یار شده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "رفتم بر یار و قدر نشناخت مرا\r\nوز لطف به یک دو حرف ننواخت مرا\r\nمن گفته او را ز کری نشنیدم\r\nاین گوش گران طرف سبک ساخت مرا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرفتم بر یار و قدر نشناخت مرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز لطف به یک دو حرف ننواخت مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن گفتهٔ او را ز کری نشنیدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین گوش گران طرف سبک ساخت مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "رفتم بر یار و قدر نشناخت مرا",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نزد یار رفتم، اما او قدر مرا ندانست و از روی مهربانی حتی با یکی دو کلمه هم دلجویی‌ام نکرد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "من گفتهٔ او را ز کری نشنیدم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاید او سخنی گفت و من از ناشنوایی آن را نشنیدم. این گوشِ سنگین مرا پیش او سبک و بی‌ارزش کرد. میان «گران» و «سبک» بازی لفظی هست."
     },
     {
       "VOrder": 4,

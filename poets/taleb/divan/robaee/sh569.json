@@ -1,0 +1,56 @@
+{
+  "Id": 154192,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۶۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۶۹",
+  "FullUrl": "/taleb/divan/robaee/sh569",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف آه سوزان عاشق است. شاعر نفس خود را عودی می‌داند که در آتشدان دل می‌سوزد و دودش همه‌جا را فرا گرفته است. در پایان، این دود را رشته‌ای از تاریکی می‌خواند که بر صبح تنیده شده و روشنی آن را پوشانده است، و با این تصویر شدت اندوه خود را نشان می‌دهد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ودنفسم",
+      "PlainText": "در مجمر دل سوخته عود نفسم\r\nآفاق مژه گرفته دود نفسم\r\nچون رشته ظلمتی که بر نور فتد\r\nبرصبح تنیده تار و پود نفسم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر مجمر دل سوخته عود نفسم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآفاق مژه گرفته دود نفسم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون رشته ظلمتی که بر نور فتد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرصبح تنیده تار و پود نفسم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "در مجمر دل سوخته عود نفسم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نفسم مانند عودی است که در آتشدان دلم سوخته است، و دود این نفس سوزان همهٔ آفاق را فرا گرفته است. «آفاق مژه» یعنی دود آهم گرداگرد مژه‌ها و چشم را پوشانده و پیش چشمم را تیره کرده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "آفاق مژه گرفته دود نفسم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چون رشته ظلمتی که بر نور فتد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تار و پود نفس تیره و دودآلود من، مانند رشته‌ای از تاریکی که روی روشنی بیفتد، بر صبح تنیده شده است؛ یعنی آه سوزانم روشنی صبح را هم تیره کرده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "برصبح تنیده تار و پود نفسم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

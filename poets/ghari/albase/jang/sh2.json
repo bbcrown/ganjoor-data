@@ -6,7 +6,7 @@
   "FullUrl": "/ghari/albase/jang/sh2",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: شاعر در این متن به ستایش پیامبر اکرم (ص) می‌پردازد و وصف او را بیان می‌کند. او اشاره می‌کند که پیامبر از دنیای مادی و تظاهر به دور بود و لباسش نشانه‌ای از مقام والای اوست. دست‌های مبارک او بر تن انسان‌ها زیبایی و نیکویی بخشیده و عظمت جهان همت او را ستایش می‌کند. در پایان، سلام‌های بسیاری از طرف محبان پیامبر به او و یارانش فرستاده می‌شود.",
+  "PoemSummary": "هوش مصنوعی: این بخش نعت پیامبر اسلام است که شاعر آن را با زبان و تصویرهای پوشاک، متناسب با «دیوان البسه»، سروده است. او پیامبر را زینت پیامبری می‌خواند که به لباس و تجمل بی‌اعتنا بود و جامهٔ خود را به دست خویش وصله می‌زد، و با اشاره به آیهٔ معراج، مقام قرب الهی را قبایی برازندهٔ قامت او می‌داند. در پایان با بازی با واژهٔ «عبا» بر آل عبا و یاران پیامبر درود می‌فرستد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "دگر بر طراز نبوت درود\r\nکه در بند لبس و تکلف نبود\r\nقبای او ادنی ببالای او\r\nلوای دنی قدر والای او\r\nبدست مبارک ز خلق حسن\r\nزدی وصله بر جامه خویشتن\r\nزجیبش فلک همچو گویی شمر\r\nجهان همتش را رکویی شمر\r\nهزاران سلام از محبان او\r\nبآل عبا بادو یاران او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگر بر طراز نبوت درود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در بند لبس و تکلف نبود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقبای او ادنی ببالای او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلوای دنی قدر والای او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبدست مبارک ز خلق حسن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزدی وصله بر جامه خویشتن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزجیبش فلک همچو گوئی شمر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجهان همتش را رکوئی شمر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهزاران سلام از محبان او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبآل عبا بادو یاران او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ود",
       "PlainText": "دگر بر طراز نبوت درود\r\nکه در بند لبس و تکلف نبود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگر بر طراز نبوت درود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در بند لبس و تکلف نبود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "الایاو",
       "PlainText": "قبای او ادنی ببالای او\r\nلوای دنی قدر والای او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقبای او ادنی ببالای او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلوای دنی قدر والای او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ن",
       "PlainText": "بدست مبارک ز خلق حسن\r\nزدی وصله بر جامه خویشتن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبدست مبارک ز خلق حسن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزدی وصله بر جامه خویشتن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "وییشمر",
       "PlainText": "زجیبش فلک همچو گویی شمر\r\nجهان همتش را رکویی شمر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزجیبش فلک همچو گوئی شمر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجهان همتش را رکوئی شمر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -67,7 +76,9 @@
       "RhymeLetters": "اناو",
       "PlainText": "هزاران سلام از محبان او\r\nبآل عبا بادو یاران او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهزاران سلام از محبان او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبآل عبا بادو یاران او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -78,7 +89,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: اکنون بر الگوی پیامبری درود فرستم، زیرا او از قیود ظاهری و تکلف رهایی یافته است."
+      "CoupletSummary": "هوش مصنوعی: پس از ستایش خدا، درود بر پیامبر که زینت و نقش‌ونگار جامهٔ پیامبری است؛ کسی که پایبند لباس و تجمل و خودآرایی نبود."
     },
     {
       "VOrder": 2,
@@ -95,7 +106,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: به ظاهر لباس او ساده و نزدیک به معمولی است، اما در واقع پرچم بزرگ و با ارزشی از دنیا و مقامش به حساب می‌آید."
+      "CoupletSummary": "هوش مصنوعی: با اشاره به آیهٔ «ثُمَّ دَنا... قابَ قَوسَینِ أو أدنی» در داستان معراج، می‌گوید قبای «او ادنی» (مقام نزدیکی به خدا) به اندازهٔ قامت او دوخته شده و پرچم «دنا» نشانهٔ مقام بلند اوست؛ یعنی مقام قرب الهی سزاوار اوست."
     },
     {
       "VOrder": 4,
@@ -112,7 +123,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: با دستان پر برکت خود، از زیبایی‌هایی که به وجود آوردی، نقطه‌ای به لباس خود زدی."
+      "CoupletSummary": "هوش مصنوعی: پیامبر از روی خوی نیک و فروتنی، با دست مبارک خود بر لباسش وصله می‌زد."
     },
     {
       "VOrder": 6,
@@ -129,7 +140,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: از لبه دامنش به نظر می‌رسد که آسمان مثل یک شمر است و جهان همت او را نیز باید همان‌گونه تصور کرد."
+      "CoupletSummary": "هوش مصنوعی: آسمان را در برابر گریبان او مانند دکمه‌ای کوچک بدان و تمام جهان را در برابر همت بلند او تکه‌پارچه‌ای ناچیز بشمار."
     },
     {
       "VOrder": 8,
@@ -146,7 +157,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: هزاران درود و سلام از طرف دوستداران او به سوی خانواده و همراهانش باد."
+      "CoupletSummary": "هوش مصنوعی: هزاران سلام از سوی دوستداران پیامبر بر خاندان او، یعنی اهل کسا (آل عبا)، و بر یارانش باد."
     },
     {
       "VOrder": 10,

@@ -1,0 +1,56 @@
+{
+  "Id": 155102,
+  "CatId": 3530,
+  "Title": "شماره ۱۱",
+  "FullTitle": "رضی‌الدین نیشابوری » دیوان اشعار » رباعیات در نسخه بدل‌ها » شماره ۱۱",
+  "FullUrl": "/rn/divan/badal/sh11",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی خطاب عاشقی است به معشوقی که با دشمن او همنشین شده است. شاعر به جای گلایه، تسلیم خود را نشان می‌دهد و می‌گوید هر کاری که دلت را خوش می‌کند انجام بده. در پایان، خوشی معشوق را از هر چیز مهم‌تر می‌داند و حال دل خود را بی‌اهمیت می‌شمارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "و",
+      "PlainText": "با دشمن اگر یار شدت صحبت نو\r\nبر هر چه تو را به دل خوش آید می رو\r\nدر جمله دل وقت تو خوش می باید\r\nحال دل بنده هر خواهی گو شو",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا دشمن اگر یار شدت صحبت نو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر هر چه تو را به دل خوش آید می‌رو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر جمله دل وقت تو خوش می‌باید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحال دل بنده هر خواهی گو شو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "با دشمن اگر یار شدت صحبت نو",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای یار، اگر با دشمن من همنشینی و دوستی تازه‌ای پیدا کرده‌ای، به هر راهی که دلت می‌خواهد برو و هر چه خوشایند توست انجام بده."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بر هر چه تو را به دل خوش آید می‌رو",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "در جمله دل وقت تو خوش می‌باید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خلاصه آنکه دل تو باید خوش و آسوده باشد؛ حال دل من، که بندهٔ توام، هر چه می‌خواهد بشود، اهمیتی ندارد. یعنی عاشق خوشی معشوق را بر رنج خود مقدم می‌دارد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "حال دل بنده هر خواهی گو شو",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "Id": 154051,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۲۸ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۲۸ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh428",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: گوینده از خماری سخت شکایت می‌کند؛ گلویش از نیاز به باده تنگ شده و چنان کج‌خلق است که با سایهٔ خود هم سر جنگ دارد. دو سه جامی که نوشیده او را مست نکرده و رویش فقط نیمه‌رنگ شده است. حاصل سخن این است که آن مقدار باده برای رفع خمارش کافی نبوده و هنوز شراب بیشتری می‌طلبد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "نگاستهنوز",
+      "PlainText": "حلقم ز خمار باده تنگ است هنوز\r\nبا سایه خویشم سر جنگ است هنوز\r\nجامی دو سه خوردم ولی مست نیم\r\nرویم ز پیاله نیم رنگ است هنوز",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحلقم ز خمار باده تنگ است هنوز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا سایهٔ خویشم سر جنگ است هنوز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجامی دو سه خوردم ولی مست نیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرویم ز پیاله نیم رنگ است هنوز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "حلقم ز خمار باده تنگ است هنوز",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هنوز از خماری و نیاز به باده گلویم تنگ و گرفته است و چنان بدحال و تندخویم که حتی با سایهٔ خودم سر ستیز دارم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "با سایهٔ خویشم سر جنگ است هنوز",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "جامی دو سه خوردم ولی مست نیم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دو سه جام نوشیده‌ام ولی هنوز مست نشده‌ام. چهره‌ام از شراب تنها نیمه‌رنگی گرفته و هنوز کاملاً سرخ و برافروخته نشده است. پس هنوز به بادهٔ بیشتری نیاز دارم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "رویم ز پیاله نیم رنگ است هنوز",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

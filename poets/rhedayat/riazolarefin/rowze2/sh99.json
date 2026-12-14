@@ -6,7 +6,7 @@
   "FullUrl": "/rhedayat/riazolarefin/rowze2/sh99",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: محمد حسین، اهل جوین و مشهور به نشابور، در زمان اکبرشاه به هندوستان رفت و در گجرات درگذشت. او شاعری با دیوان اشعارش است که در غزلیات و رباعیاتش موضوعاتی چون عشق و حقیقت را بررسی می‌کند. او بر این باور است که عشق و حقیقت در دین و دنیا نباید مخفی بمانند و نباید از آن‌ها بر حذر بود. در اشعارش به دوگانگی دنیا و عشق، اثرگذاری نگاه و ابهام‌هایی که بر چهره حقیقت وجود دارد، اشاره کرده و بر لزوم جستجوی حقایق پنهان تأکید می‌کند. همچنین به رابطه انسان‌ها با الهیت و نیاز به درک عمیق‌تری از آن پرداخته است.",
+  "PoemSummary": "هوش مصنوعی: هدایت در این بخش از تذکره، نظیری نیشابوری را معرفی می‌کند: اصلش از جوین بود، به هند رفت و در روزگار اکبرشاه در گجرات درگذشت. سپس ابیاتی برگزیده از دیوانش می‌آورد. این ابیات بیشتر عرفانی‌اند و از برتری دینِ عشق بر مذهب‌ها، حجاب بودنِ نگاه ظاهربین، حضور حق در دل‌ها و در غوغای شهر، و نفی خود در راه حق سخن می‌گویند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "بگو منصور از زندان اناالحق گو برون آید\r\nکه دین عشق ظاهرگشت و باطل کردمذهب ها\r\nبه اندک التفاتی زنده دارد آفرینش را\r\nاگرنازی کند در دم فرو ریزند قالب ها",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبگو منصور از زندان اناالحق گو برون آید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه دین عشق ظاهرگشت و باطل کردمذهب‌ها\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه اندک التفاتی زنده دارد آفرینش را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاگرنازی کند در دم فرو ریزند قالب‌ها\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 2
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ا",
       "PlainText": "بگو منصور از زندان اناالحق گو برون آید\r\nکه دین عشق ظاهرگشت و باطل کردمذهب ها",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبگو منصور از زندان اناالحق گو برون آید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه دین عشق ظاهرگشت و باطل کردمذهب‌ها\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 2,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ا",
       "PlainText": "به اندک التفاتی زنده دارد آفرینش را\r\nاگرنازی کند در دم فرو ریزند قالب ها",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه اندک التفاتی زنده دارد آفرینش را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاگرنازی کند در دم فرو ریزند قالب‌ها\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 2,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ا",
       "PlainText": "شهود بت ز پراکندگیم باز آورد\r\nدلیل راه حقیقت برهمنی است مرا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشهود بت ز پراکندگیم باز آورد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدلیل راه حقیقت برهمنی است مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3,
+      "MetreRefSectionIndex": 26
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "ت",
       "PlainText": "بر چهره حقیقت اگر مانده پرده ای\r\nجرم نگاه دیده صورت پرست ماست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر چهرهٔ حقیقت اگر مانده پرده‌ای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجرم نگاه دیدهٔ صورت پرست ماست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 1,
+      "MetreRefSectionIndex": 25
     },
     {
       "Index": 6,
@@ -67,7 +76,9 @@
       "RhymeLetters": "ت",
       "PlainText": "تا یک دلت قبول کند قرب حق مجو\r\nسرمایه قبول در انکار عالمی است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا یک دلت قبول کند قرب حق مجو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسرمایهٔ قبول در انکار عالمی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 1,
+      "MetreRefSectionIndex": 24
     },
     {
       "Index": 7,
@@ -77,7 +88,9 @@
       "RhymeLetters": "ت",
       "PlainText": "هیچ کس نامه سر بسته ما فهم نکرد\r\nنه همین خاتمه اش نیست که عنوانش نیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهیچ کس نامهٔ سر بستهٔ ما فهم نکرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه همین خاتمه‌اش نیست که عنوانش نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 7,
+      "MetreRefSectionIndex": 23
     },
     {
       "Index": 8,
@@ -87,7 +100,9 @@
       "RhymeLetters": "د",
       "PlainText": "سرو سامان سخن گفتن این جمعم نیست\r\nپهلوی من بنشانید پریشانی چند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرو سامان سخن گفتن این جمعم نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپهلوی من بنشانید پریشانی چند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 7,
+      "MetreRefSectionIndex": 22
     },
     {
       "Index": 9,
@@ -97,7 +112,9 @@
       "RhymeLetters": "د",
       "PlainText": "هر کسی از تو نشانی به گمان می گوید\r\nکس ندیدم که در بزم تو محرم باشد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر کسی از تو نشانی به گمان می‌گوید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکس ندیدم که در بزم تو محرم باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 15,
+      "MetreRefSectionIndex": 21
     },
     {
       "Index": 10,
@@ -107,7 +124,9 @@
       "RhymeLetters": "د",
       "PlainText": "نیازارم ز خود هرگز دلی را\r\nکه می ترسم در آن جای تو باشد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیازارم ز خود هرگز دلی را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه می‌ترسم در آن جای تو باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 20
     },
     {
       "Index": 11,
@@ -117,7 +136,9 @@
       "RhymeLetters": "ل",
       "PlainText": "ما را به صد افسانه در خواب چو می کردی\r\nاز بهرچه می کردی بیدار ز خواب اول",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما را به صد افسانه در خواب چو می‌کردی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز بهرچه می‌کردی بیدار ز خواب اول\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 11,
+      "MetreRefSectionIndex": 19
     },
     {
       "Index": 12,
@@ -127,7 +148,9 @@
       "RhymeLetters": "د",
       "PlainText": "نظر گردد حجاب آنجا که من دیدار می بینم\r\nنهان از چشم ظاهربین تماشای دگر دارد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنظر گردد حجاب آنجا که من دیدار می‌بینم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنهان از چشم ظاهربین تماشای دگر دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 2,
+      "MetreRefSectionIndex": 18
     },
     {
       "Index": 13,
@@ -137,7 +160,9 @@
       "RhymeLetters": "ی",
       "PlainText": "قومی ترا زخلوت و عزلت طلب کنند\r\nتو شور شهر و فتنه بازار بوده ای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقومی ترا زخلوت و عزلت طلب کنند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو شور شهر و فتنهٔ بازار بوده‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 1,
+      "MetreRefSectionIndex": 17
     },
     {
       "Index": 14,
@@ -147,7 +172,9 @@
       "RhymeLetters": "ا",
       "PlainText": "پرسش چه می کنی ز خطا و ثواب ما\r\nچون هرچه کرده ایم خبردار بوده ای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپرسش چه می‌کنی ز خطا و ثواب ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون هرچه کرده‌ایم خبردار بوده‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 1,
+      "MetreRefSectionIndex": 17
     },
     {
       "Index": 15,
@@ -157,7 +184,9 @@
       "RhymeLetters": "وبایدبود",
       "PlainText": "رو جانب حق از همه سو باید بود\r\nدر کوشش نفی مو به مو باید بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرو جانب حق از همه سو باید بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر کوشش نفی مو به مو باید بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 27
     },
     {
       "Index": 16,
@@ -167,7 +196,9 @@
       "RhymeLetters": "د",
       "PlainText": "از بهر ظهور تو نهان کرده ترا\r\nدر سر خود و ظهور او باید بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز بهر ظهور تو نهان کرده ترا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر سرّ خود و ظهور او باید بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 27
     },
     {
       "Index": 17,
@@ -178,7 +209,8 @@
       "PlainText": "قومی ترا زخلوت و عزلت طلب کنند\r\nتو شور شهر و فتنه بازار بوده ای\r\nپرسش چه می کنی ز خطا و ثواب ما\r\nچون هرچه کرده ایم خبردار بوده ای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقومی ترا زخلوت و عزلت طلب کنند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو شور شهر و فتنهٔ بازار بوده‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپرسش چه می‌کنی ز خطا و ثواب ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون هرچه کرده‌ایم خبردار بوده‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 1
     },
     {
       "Index": 18,
@@ -189,7 +221,8 @@
       "PlainText": "نظر گردد حجاب آنجا که من دیدار می بینم\r\nنهان از چشم ظاهربین تماشای دگر دارد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنظر گردد حجاب آنجا که من دیدار می‌بینم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنهان از چشم ظاهربین تماشای دگر دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 2
     },
     {
       "Index": 19,
@@ -200,7 +233,8 @@
       "PlainText": "ما را به صد افسانه در خواب چو می کردی\r\nاز بهرچه می کردی بیدار ز خواب اول",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما را به صد افسانه در خواب چو می‌کردی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز بهرچه می‌کردی بیدار ز خواب اول\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 11
     },
     {
       "Index": 20,
@@ -211,7 +245,8 @@
       "PlainText": "نیازارم ز خود هرگز دلی را\r\nکه می ترسم در آن جای تو باشد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیازارم ز خود هرگز دلی را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه می‌ترسم در آن جای تو باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12
     },
     {
       "Index": 21,
@@ -222,7 +257,8 @@
       "PlainText": "هر کسی از تو نشانی به گمان می گوید\r\nکس ندیدم که در بزم تو محرم باشد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر کسی از تو نشانی به گمان می‌گوید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکس ندیدم که در بزم تو محرم باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 15
     },
     {
       "Index": 22,
@@ -233,7 +269,8 @@
       "PlainText": "سرو سامان سخن گفتن این جمعم نیست\r\nپهلوی من بنشانید پریشانی چند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرو سامان سخن گفتن این جمعم نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپهلوی من بنشانید پریشانی چند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 7
     },
     {
       "Index": 23,
@@ -244,7 +281,8 @@
       "PlainText": "هیچ کس نامه سر بسته ما فهم نکرد\r\nنه همین خاتمه اش نیست که عنوانش نیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهیچ کس نامهٔ سر بستهٔ ما فهم نکرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه همین خاتمه‌اش نیست که عنوانش نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 7
     },
     {
       "Index": 24,
@@ -255,7 +293,8 @@
       "PlainText": "تا یک دلت قبول کند قرب حق مجو\r\nسرمایه قبول در انکار عالمی است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا یک دلت قبول کند قرب حق مجو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسرمایهٔ قبول در انکار عالمی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 1
     },
     {
       "Index": 25,
@@ -266,7 +305,8 @@
       "PlainText": "بر چهره حقیقت اگر مانده پرده ای\r\nجرم نگاه دیده صورت پرست ماست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر چهرهٔ حقیقت اگر مانده پرده‌ای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجرم نگاه دیدهٔ صورت پرست ماست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 1
     },
     {
       "Index": 26,
@@ -277,7 +317,8 @@
       "PlainText": "شهود بت ز پراکندگیم باز آورد\r\nدلیل راه حقیقت برهمنی است مرا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشهود بت ز پراکندگیم باز آورد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدلیل راه حقیقت برهمنی است مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3
     },
     {
       "Index": 27,
@@ -288,7 +329,8 @@
       "PlainText": "رو جانب حق از همه سو باید بود\r\nدر کوشش نفی مو به مو باید بود\r\nاز بهر ظهور تو نهان کرده ترا\r\nدر سر خود و ظهور او باید بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرو جانب حق از همه سو باید بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر کوشش نفی مو به مو باید بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز بهر ظهور تو نهان کرده ترا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر سرّ خود و ظهور او باید بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -297,7 +339,7 @@
       "Position": "Paragraph",
       "Text": "اسمش محمد حسین. اصلش از جوین. به سبب توطن در نشابور از اهل نشابور مشهور. به هندوستان رفته و بادرویشان انس گرفته. در زمان اکبرشاه در گجرات وفات یافت. دیوانش دیده شد و چند بیتی از آن جناب گزیده شد:",
       "CoupletIndex": 0,
-      "CoupletSummary": "هوش مصنوعی: محمد حسین نامش است و اهل جوین می‌باشد. به دلیل زندگی در نشابور، به عنوان یکی از اهالی این شهر شناخته می‌شود. او به هندوستان سفر کرده و با درویشان آنجا ارتباط برقرار کرده است. در زمان اکبرشاه در گجرات درگذشت. اشعار او مورد بررسی قرار گرفته و چند بیت از شعرهایش انتخاب شده است."
+      "CoupletSummary": "هوش مصنوعی: نام نظیری محمدحسین و اصلش از جوین بود، ولی چون در نیشابور ساکن شد به نیشابوری شهرت یافت. به هندوستان رفت، با درویشان همنشین شد و در روزگار اکبرشاه در گجرات درگذشت. نویسنده دیوانش را دیده و چند بیتی از آن برگزیده است."
     },
     {
       "VOrder": 2,
@@ -311,7 +353,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: بگو منصور، از زندان «من حقیقت هستم» آزاد می‌شود، زیرا دین عشق آشکار شده و تمام مذهب‌ها را باطل کرده است."
+      "CoupletSummary": "هوش مصنوعی: به منصور حلاج بگو که «اناالحق» گویان از زندان بیرون بیاید، چون دینِ عشق آشکار شده و همهٔ مذهب‌ها را بی‌اعتبار کرده است."
     },
     {
       "VOrder": 4,
@@ -328,7 +370,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: با کمترین توجهی، آفرینش جان تازه‌ای می‌گیرد. اگر عشق و ناز به آن شود، همه شکل‌ها و قالب‌ها به یکباره فرو می‌ریزد."
+      "CoupletSummary": "هوش مصنوعی: معشوق (حق) با اندکی توجه همهٔ آفرینش را زنده نگه می‌دارد. اگر ناز کند و توجهش را بازگیرد، در یک لحظه همهٔ کالبدها فرو می‌ریزند."
     },
     {
       "VOrder": 6,
@@ -345,7 +387,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 26,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: من با تماشای زیبایی‌ها و تجربه‌های مختلف به حقیقت و درک عمیق‌تری از واقعیت رسیده‌ام و این درک، مسیری به سوی حقیقت برای من گشوده است."
+      "CoupletSummary": "هوش مصنوعی: دیدار بتِ زیبا دلِ پراکندهٔ مرا جمع کرد. پس راهنمای من در راه حقیقت یک برهمن است؛ یعنی عشق مجازی مرا به حقیقت رساند."
     },
     {
       "VOrder": 8,
@@ -362,7 +404,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 25,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اگر حقیقت چهره‌ای دارد که هنوز پوشیدگی بر آن مانده، علت آن دیدگاه نادرست و گناهی است که از چشم‌های ما نشأت می‌گیرد."
+      "CoupletSummary": "هوش مصنوعی: اگر هنوز پرده‌ای بر چهرهٔ حقیقت مانده است، گناه نگاهِ ظاهرپرستِ چشم ماست، نه عیبِ حقیقت."
     },
     {
       "VOrder": 10,
@@ -379,7 +421,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 24,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: تا زمانی که دل تو به پذیرش حقیقت الهی آماده نشود، به دنبال سرمایه‌ای که راه قبول را هموار کند نگرد؛ زیرا انکار حقیقت می‌تواند به خسران و بی‌مقداری بینجامد."
+      "CoupletSummary": "هوش مصنوعی: نزدیکی به حق را در این مجوی که یک دل تو را بپسندد. سرمایهٔ پذیرفته شدن نزد حق آن است که همهٔ عالم تو را انکار کنند."
     },
     {
       "VOrder": 12,
@@ -396,7 +438,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 23,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: هیچ‌کس نتوانست مفهوم نامهٔ پنهانی ما را درک کند و این تنها به خاطر انتهای آن نیست، بلکه به این دلیل است که موضوع اصلی‌اش نیز مشخص نیست."
+      "CoupletSummary": "هوش مصنوعی: هیچ‌کس نامهٔ سربستهٔ ما را نفهمید. این نامه نه‌تنها پایان ندارد، بلکه عنوان هم ندارد؛ یعنی راز ما آغاز و انجامی پیدا ندارد."
     },
     {
       "VOrder": 14,
@@ -413,7 +455,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 22,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: این جمعی که در اینجا حضور دارند، قدرت و توانایی بحث و گفتگو را ندارند. اگر ممکن است، افرادی که شلوغ و ناآرام هستند را کنار من بنشانید تا بتوانیم بهتر صحبت کنیم."
+      "CoupletSummary": "هوش مصنوعی: من حال و حوصلهٔ سخن گفتن با این جمعِ آراسته را ندارم. چند تن پریشان‌حال و عاشق را کنار من بنشانید."
     },
     {
       "VOrder": 16,
@@ -430,7 +472,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 21,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: هر کسی که از تو نشانی می‌آورد، با خیال و تصور خود حرف می‌زند. اما من کسی را ندیده‌ام که بتواند در محفل تو به حقیقت نزدیک شود و در این بزم تو محرم باشد."
+      "CoupletSummary": "هوش مصنوعی: هر کسی از روی گمان نشانی از تو می‌دهد، اما کسی را ندیدم که در بزم تو محرم راز باشد."
     },
     {
       "VOrder": 18,
@@ -447,7 +489,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 20,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: هرگز دلی را آزار نده که نگرانم در آن عشق تو قرار دارد."
+      "CoupletSummary": "هوش مصنوعی: هرگز هیچ دلی را از خود نمی‌آزارم، چون می‌ترسم تو در آن دل جای داشته باشی."
     },
     {
       "VOrder": 20,
@@ -464,7 +506,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 19,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: تو با داستان‌های زیادی ما را در خواب فرو می‌بردی، حالا دلیل بیدار کردن ما از آن خواب اولیه چه بود؟"
+      "CoupletSummary": "هوش مصنوعی: اکنون که ما را با صد افسانه به خواب می‌بری، چرا از همان آغاز از خواب بیدارمان کردی؟ گویا گلایه از آن است که ما را از عدم به هستی آوردی و سپس به غفلت سپردی."
     },
     {
       "VOrder": 22,
@@ -481,7 +523,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 18,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: نگاه و توجه به آنچه می‌بینم، در حجاب و پوشش قرار می‌گیرد، به طوری که برای آنهایی که فقط به ظاهر نگاه می‌کنند، پنهان است و دنیای دیگری برای تماشا دارد."
+      "CoupletSummary": "هوش مصنوعی: آنجا که من جمال معشوق را می‌بینم، خودِ نگاه حجاب می‌شود. آن دیدار، تماشایی دیگر دارد که از چشم ظاهربین پنهان است."
     },
     {
       "VOrder": 24,
@@ -498,7 +540,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 17,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: برخی از مردم همیشه به دنبال تنهایی و دوری از هیاهو هستند، اما تو همیشه در میان شلوغی و جنجال‌های شهر حضور داشته‌ای و از این فضای پر جنب و جوش بهره‌برده‌ای."
+      "CoupletSummary": "هوش مصنوعی: گروهی تو را در خلوت و گوشه‌نشینی می‌جویند، در حالی که تو همیشه شور و غوغای شهر و آشوب بازار بوده‌ای."
     },
     {
       "VOrder": 26,
@@ -515,7 +557,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 17,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: چرا از ما در مورد نیکی و بدی‌ها سوال می‌کنی، در حالی که تو از تمام کارهایی که انجام داده‌ای، آگاه بوده‌ای؟"
+      "CoupletSummary": "هوش مصنوعی: چرا دربارهٔ گناه و ثواب ما بازخواست می‌کنی، وقتی از هرچه کرده‌ایم آگاه بوده‌ای؟"
     },
     {
       "VOrder": 28,
@@ -537,7 +579,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 27,
       "SectionIndex2": 15,
-      "CoupletSummary": "هوش مصنوعی: باید در هر جهتی به حق توجه کنیم و به طور مداوم تلاش کنیم تا هر گونه نادرستی را از میان برداریم."
+      "CoupletSummary": "هوش مصنوعی: باید از هر سو رو به حق داشت و ذره‌ذره در نفی خود و غیرِ حق کوشید."
     },
     {
       "VOrder": 31,
@@ -554,7 +596,7 @@
       "CoupletIndex": 15,
       "SectionIndex1": 27,
       "SectionIndex2": 16,
-      "CoupletSummary": "هوش مصنوعی: برای ظهور تو، او تو را در راز خود پنهان کرده است و برای نمایان شدن او، نیاز به این پنهان کردن است."
+      "CoupletSummary": "هوش مصنوعی: حق تو را برای آشکار شدنِ خودت پنهان کرده است. پس باید در راز درون خود و در ظهور او غرق بود."
     },
     {
       "VOrder": 33,

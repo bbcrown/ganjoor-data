@@ -6,7 +6,7 @@
   "FullUrl": "/hazin/manavi-hz/safir-e-del/sh18",
   "SourceName": "پروژهٔ بازبینی OCR",
   "SourceUrlSlug": "ocr",
-  "PoemSummary": "هوش مصنوعی: دو نفر در حال جنگ و ستیز بودند و با یکدیگر درگیر شدند. یکی از آن‌ها تصمیم گرفت که برای جنگ آماده شود و زره بر تن کند. اما پدرش به او گفت که بیهوده تلاش نکند؛ اگر عاقل است باید به جای جنگ، به صلح فکر کند. او به پسرش توصیه کرد که اگر فرصت صلح را دارد، باید جنگ را کنار بگذارد.",
+  "PoemSummary": "هوش مصنوعی: دو نفر با هم دشمنی داشتند و یکی از آن‌ها با قبا و دستار خود را برای جنگ آماده کرد. پدرش او را خام و بیهوده‌کوش خواند و گفت که آدمِ پخته آشتی را زره خود می‌کند. نتیجهٔ حکایت این است که جنگ واقعی باید با نفس خود باشد، نه با مردم.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "دو کس را سر جنگ بود و ستیز\r\nبه هم کرده دندان و چنگال تیز\r\nیکی زان دو سامان پیکار کرد\r\nقبا جوشن و خود دستار کرد\r\nپدر گفتش ای خام بیهوده کوش\r\nاگر پخته ای جوشن از صلح پوش\r\nگرت هست دامان فرصت به چنگ\r\nفروکوب با نفس خود طبل جنگ",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو کس را سر جنگ بود و ستیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه هم کرده دندان و چنگال تیز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی زان دو، سامان پیکار کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقبا جوشن و خود دستار کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپدر گفتش ای خام بیهوده کوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاگر پخته ای، جوشن از صلح پوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرت هست دامان فرصت به چنگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفروکوب با نفس خود، طبل جنگ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "تیز",
       "PlainText": "دو کس را سر جنگ بود و ستیز\r\nبه هم کرده دندان و چنگال تیز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو کس را سر جنگ بود و ستیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه هم کرده دندان و چنگال تیز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ارکرد",
       "PlainText": "یکی زان دو سامان پیکار کرد\r\nقبا جوشن و خود دستار کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی زان دو، سامان پیکار کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقبا جوشن و خود دستار کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "وش",
       "PlainText": "پدر گفتش ای خام بیهوده کوش\r\nاگر پخته ای جوشن از صلح پوش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپدر گفتش ای خام بیهوده کوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاگر پخته ای، جوشن از صلح پوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "نگ",
       "PlainText": "گرت هست دامان فرصت به چنگ\r\nفروکوب با نفس خود طبل جنگ",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرت هست دامان فرصت به چنگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفروکوب با نفس خود، طبل جنگ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: دو نفر برای جنگ و نزاع با یکدیگر روبرو شده‌اند و هر کدام برای مبارزه، دندان‌ها و چنگال‌های خود را تیز کرده‌اند."
+      "CoupletSummary": "هوش مصنوعی: دو نفر با هم سر دعوا و ستیزه داشتند و مانند درندگان دندان و چنگال خود را برای حمله به یکدیگر تیز کرده بودند."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: یک نفر از آن دو، نظم و ترتیب دعوا را برقرار کرد و خود را به لباس جنگ و کلاه‌خود آراست."
+      "CoupletSummary": "هوش مصنوعی: یکی از آن دو برای جنگیدن آماده شد؛ قبای خود را به جای زره و دستارش را به جای کلاه‌خود به کار گرفت."
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: پدر به او گفت: ای نادان، بیهوده تلاش نکن. اگر خود را آماده کرده‌ای، لباس جنگ را به خاطر صلح کنار بگذار."
+      "CoupletSummary": "هوش مصنوعی: پدرش به او گفت: ای نادانِ بی‌تجربه که بیهوده تلاش می‌کنی، اگر پخته و خردمندی، از آشتی برای خود زره بساز."
     },
     {
       "VOrder": 6,
@@ -123,7 +132,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اگر فرصت را در دست داری، با نفس خود به جنگ بپرداز و به آن حمله کن."
+      "CoupletSummary": "هوش مصنوعی: اگر فرصت و مجالی در دست داری، طبل جنگ را در برابر نفس خودت بکوب و با آن بجنگ، نه با دیگران."
     },
     {
       "VOrder": 8,

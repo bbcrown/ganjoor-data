@@ -6,6 +6,7 @@
   "FullUrl": "/khayyam/mirafzali/mohtamal/sh33",
   "SourceName": "حامد اشراقی",
   "SourceUrlSlug": "hamed",
+  "PoemSummary": "هوش مصنوعی: این رباعی می‌گوید روزگار کسی را که در غم آن دلتنگ بنشیند خوار می‌شمارد. پس باید تا فرصت هست با شراب و نوای چنگ شاد زیست. شکستن آبگینه بر سنگ نماد مرگ ناگهانی و ناپایداری عمر است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ایام زمانه از کسی دارد ننگ\r\nکو در غم ایام نشیند دلتنگ\r\nمی خور تو در آبگینه و نالۀ چنگ\r\nزآن پیش که آبگینه آید بر سنگ",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eایّامِ زمانه از کسی دارد ننگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکو در غم ایّام نشیند دلتنگ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمَی خور تو در آبگینه و نالۀ چنگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآن پیش که آبگینه آید بر سنگ!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ایّامِ زمانه از کسی دارد ننگ",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: روزگار از کسی که از اندوه روزگار دلگیر و غمگین می‌نشیند عار دارد؛ یعنی غم خوردن برای گردش زمانه کاری بیهوده و ننگ‌آور است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "مَی خور تو در آبگینه و نالۀ چنگ",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو با شنیدن نالهٔ چنگ، شراب را در جام شیشه‌ای بنوش، پیش از آنکه این جام بر سنگ بخورد و بشکند. شکستن جام اشاره به مرگ و پایان عمر است."
     },
     {
       "VOrder": 4,

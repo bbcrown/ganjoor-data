@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghazal/sh854",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: گوینده در این غزل از دلِ رسوا و شیدای خود سخن می‌گوید که سودای قامت یار را دارد و از آن قیامتی برپا کرده است. از معشوق می‌خواهد پیش از آنکه دلش تا فردا یکسره بسوزد، بر آتش او آبی بزند. وفاداری خود را یادآوری می‌کند که همه از پیش یار رفته‌اند و تنها دل او مانده است، و در پایان دلِ خود را سرچشمهٔ همهٔ غوغای کوی دلبران می‌شمارد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "اگر رسواست ور شیدا دل من\r\nمرا بگذار چندی با دل من\r\nسری دارد به سرو قامت او\r\nقیامت می کند برپا دل من\r\nبزن بر آتشم امروز آبی\r\nکه خواهد سوخت تا فردا دل من\r\nهمه کس دل گرفته از برت رفت\r\nنماند اکنون برت الا دل من\r\nبه کوی دلبران غوغاست واقف\r\nولیکن هست سر غوغا دل من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر رسواست ور شیدا دل من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرا بگذار چندی با دل من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسری دارد به سرو قامت او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقیامت می‌کند برپا دل من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبزن بر آتشم امروز آبی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه خواهد سوخت تا فردا دل من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمه کس دل گرفته از برت رفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنماند اکنون برت الا دل من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه کوی دلبران غوغاست واقف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eولیکن هست سر غوغا دل من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "اگر رسواست ور شیدا دل من",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر دلم رسوا و عاشقِ دیوانه شده است، کاری به آن نداشته باش و مرا مدتی با دل خودم تنها بگذار."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "سری دارد به سرو قامت او",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلم سودای قامتِ سروماننده و بلندِ یار را در سر دارد و از این شوق، قیامت و آشوبی برپا می‌کند. «قیامت» با «قامت» بازی لفظی دارد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "بزن بر آتشم امروز آبی",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همین امروز بر آتشِ عشقم آبی بریز و مرا آرام کن، وگرنه تا فردا دلم یکسره خواهد سوخت."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "همه کس دل گرفته از برت رفت",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همهٔ عاشقان دلشان را از تو پس گرفتند یا دل‌گرفته و آزرده از پیشت رفتند؛ اکنون جز دل من کسی نزد تو باقی نمانده است."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "به کوی دلبران غوغاست واقف",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای واقف، در کوی معشوقان غوغا و هیاهویی برپاست، اما سرچشمه و سردستهٔ این غوغا دل من است."
     },
     {
       "VOrder": 10,

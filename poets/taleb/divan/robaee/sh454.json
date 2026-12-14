@@ -1,0 +1,56 @@
+{
+  "Id": 154077,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۵۴ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۵۴ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh454",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر می‌گوید مرگ و زندگی برایش تفاوتی ندارند. این یکسانی از آن روست که هر دو برای او سراسر رنج است. پیراهن زندگی و کفن مرگ را جامه‌ای می‌داند که تار و پودش از سوزن و نیش بافته شده است. آسایشی که در مصراع دوم از آن یاد می‌کند در حقیقت طعنه‌ای به نبودن آسایش است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یش",
+      "PlainText": "یک جلوه کند موت و حیاتم در پیش\r\nزین هر دو صفت بینم آسایش خویش\r\nگر پیرهن است و گر کفن بر تن من\r\nتارش همه سوزن است و پودش همه نیش",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیک جلوه کند موت و حیاتم در پیش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزین هر دو صفت بینم آسایش خویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر پیرهن است و گر کفن بر تن من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتارش همه سوزن است و پودش همه نیش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "یک جلوه کند موت و حیاتم در پیش",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مرگ و زندگی در برابر چشم من یکسان جلوه می‌کنند و آسایش خود را در هر دو حال به یک اندازه می‌بینم. بیت بعد نشان می‌دهد که این «آسایش» به طعنه گفته شده است، یعنی در هیچ‌یک آرامشی نیست."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "زین هر دو صفت بینم آسایش خویش",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گر پیرهن است و گر کفن بر تن من",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چه پیراهن زندگی بر تن من باشد و چه کفن مرگ، تار آن سراسر سوزن است و پودش سراسر نیش. یعنی زندگی و مرگ هر دو برای من مایهٔ رنج و آزارند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تارش همه سوزن است و پودش همه نیش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

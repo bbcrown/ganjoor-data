@@ -6,6 +6,7 @@
   "FullUrl": "/ashtari/divan/robaee/sh12",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی محبوب را به بازگشتن فرامی‌خواند و می‌گوید از حسرت دوری‌اش جان می‌دهد و از ستم فراق به آسمان شکایت می‌برد. سپس به او وعده می‌دهد که اگر با او بنشیند و در جام باده، که چون آینه است، نیک بنگرد، صدها راز نهان را به او خواهد نمود.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "بازآ که ز حسرت تو جان خواهم داد\r\nداد دل خود بر آسمان خواهم داد\r\nدر آینه جام اگر خوش نگری\r\nصد راز نهان ترا نشان خواهم داد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبازآ که ز حسرت تو جان خواهم داد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eداد دل خود بر آسمان خواهم داد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر آینه جام اگر خوش نگری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصد راز نهان ترا نشان خواهم داد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "بازآ که ز حسرت تو جان خواهم داد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای محبوب، بازگرد، که از حسرت و دوری تو جان خواهم داد و از درد دل خود به آسمان فریاد و دادخواهی خواهم برد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "در آینه جام اگر خوش نگری",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر با دقت و دلِ خوش در جام شراب، که چون آینه است، بنگری، صدها راز پنهان را به تو نشان خواهم داد؛ اشاره به جام جهان‌نما و رازگشایی باده."
     },
     {
       "VOrder": 4,

@@ -6,7 +6,7 @@
   "FullUrl": "/vahid/shahrashoob2/sh5",
   "SourceName": "چکامه",
   "SourceUrlSlug": "chekameh",
-  "PoemSummary": "هوش مصنوعی: این اشعار به توصیف زیبایی و جذابیت افرادی می‌پردازد که دارای چهره‌های زیبا و دل‌فریب هستند. زیبایی آن‌ها همچون عسل شیرین و جذاب است و احساسات عاشقانه‌ی کسانی که به این افراد دل بسته‌اند را نشان می‌دهد. همچنین اشاره‌ای به زخم‌های عاطفی و غم ناشی از عشق دارد که باعث می‌شود دل عاشقان به شدت تحت تاثیر قرار گیرد. در نهایت، عشق را به عنوان پدیده‌ای که درد و رنج به همراه دارد، توصیف می‌کند.",
+  "PoemSummary": "هوش مصنوعی: این بخش از شهرآشوبِ کوچکِ وحید در وصفِ برنج‌فروشانِ زیباروی شهر است. شاعر ابزارِ کارِ آنان، یعنی غربال و ترازو و سنگِ ترازو و دنگِ برنج‌کوبی، را به زیبایی و بی‌رحمیِ معشوق پیوند می‌دهد. سنگ‌دلیِ آنان در کشتنِ عاشق با «سنگ کم نداشتن» در ترازو یکی گرفته شده است. پایان بخش این امید است که عاشقانِ پامال‌شده روزی چون دنگ سر بر آورند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "رزازانش ز عیب پاکند\r\nافروخته حسن و تابناکند\r\nاز شیرینی به دست اطفال\r\nچون شان عسل نموده غربال\r\nدر دست پری رخان ترازو\r\nدلکش ماننده ی چشم و ابرو\r\nاز قتل اسیر غم ندارند\r\nاینست که سنگ کم ندارند\r\nعشاق به زیر پای خوارند\r\nباشد که چو دنگ سر بر آرند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرزّازانش ز عیب پاکند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eافروخته حُسن و تابناکند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز شیرینی به دست اطفال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون شان عسل نموده غربال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر دست پری رخان ترازو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدلکش، ماننده ی چشم و ابرو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز قتل اسیر، غم ندارند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاینست که سنگ، کم ندارند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشّاق به زیر پای خوارند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباشد که چو دنگ سر بر آرند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 13
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "اکند",
       "PlainText": "رزازانش ز عیب پاکند\r\nافروخته حسن و تابناکند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرزّازانش ز عیب پاکند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eافروخته حُسن و تابناکند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ال",
       "PlainText": "از شیرینی به دست اطفال\r\nچون شان عسل نموده غربال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز شیرینی به دست اطفال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون شان عسل نموده غربال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "و",
       "PlainText": "در دست پری رخان ترازو\r\nدلکش ماننده ی چشم و ابرو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر دست پری رخان ترازو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدلکش، ماننده ی چشم و ابرو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "مندارند",
       "PlainText": "از قتل اسیر غم ندارند\r\nاینست که سنگ کم ندارند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز قتل اسیر، غم ندارند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاینست که سنگ، کم ندارند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -67,7 +76,9 @@
       "RhymeLetters": "ارند",
       "PlainText": "عشاق به زیر پای خوارند\r\nباشد که چو دنگ سر بر آرند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشّاق به زیر پای خوارند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباشد که چو دنگ سر بر آرند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -78,7 +89,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: زیبایی‌های او عاری از هر گونه نقص و عیب است و درخشان و تابناک جلوه می‌کند."
+      "CoupletSummary": "هوش مصنوعی: برنج‌فروشانِ این شهر از هر عیبی پاک‌اند و زیبایی‌شان درخشان و پرفروغ است."
     },
     {
       "VOrder": 2,
@@ -95,7 +106,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: شیرینی که بچه‌ها به دست می‌آورند، مانند عسلی است که در غربال صاف شده باشد."
+      "CoupletSummary": "هوش مصنوعی: غربال در دستِ این نوجوانانِ برنج‌فروش، از شیرینیِ وجودشان، مانند شانِ عسل به نظر می‌آید؛ سوراخ‌های غربال به خانه‌های شانِ عسل تشبیه شده است."
     },
     {
       "VOrder": 4,
@@ -112,7 +123,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: در دست پری با چهره‌های دلربا، ترازویی وجود دارد که زیبایی‌اش به چشمان و ابروهایش شباهت دارد."
+      "CoupletSummary": "هوش مصنوعی: ترازو در دستِ این پری‌رویان دل‌فریب است و به چشم و ابرو می‌ماند: شاهینِ ترازو چون ابرو و دو کفه‌اش چون دو چشم."
     },
     {
       "VOrder": 6,
@@ -129,7 +140,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: این جملات به این معنا هستند که این افراد (که درباره آنها صحبت می‌شود) از کشتن بیگناهان هیچ احساسی ندارند، زیرا آن‌ها به اندازه کافی برای انجام این کارها دلایل و توجیهات دارند و دلیلی برای نگرانی ندارند."
+      "CoupletSummary": "هوش مصنوعی: از کشتنِ عاشقانِ اسیرِ خود غمی ندارند، چون سنگ کم ندارند. ایهام دارد: هم سنگِ ترازویشان کامل است و کم‌فروشی نمی‌کنند، هم دلشان از سنگ است و بی‌رحم‌اند."
     },
     {
       "VOrder": 8,
@@ -146,7 +157,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: عاشقان در برابر محبوب در وضعیت ذلت و تسلیم قرار دارند، اما امید دارند که روزی محبوبشان به آنها توجه کند و سر بلند کنند."
+      "CoupletSummary": "هوش مصنوعی: عاشقان زیرِ پای ایشان خوار و پامال‌اند؛ امید است که مانند دَنگِ برنج‌کوبی که با فشار پا سرش بالا می‌آید، روزی سر بلند کنند."
     },
     {
       "VOrder": 10,

@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/natmam/sh39",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این بیتِ تنها از غزلی ناتمام، اندرزی است به ترک آرزوهای دور و دراز. شاعر آرزو را آفتی می‌داند که ذهن را آشفته می‌کند و می‌خواهد که دل از آن پاک و سر از این آشفتگی آسوده شود.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "مگذار به دل دگر امل را\r\nبیرون ز دماغ کن خلل را",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمگْذار به دل دگر امل را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیرون ز دماغ کن خلل را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "مگْذار به دل دگر امل را",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دیگر آرزوی دراز و امید دنیوی را در دلت راه مده و این آشفتگی و فساد فکر را از سر و ذهنت بیرون کن."
     },
     {
       "VOrder": 2,

@@ -6,6 +6,7 @@
   "FullUrl": "/ashtari/divan/robaee/sh16",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
+  "PoemSummary": "هوش مصنوعی: این رباعی آرزوی عاشق برای همنشینی با معشوق است. شاعر خوشی خود را در آن روزی می‌داند که یار، بی‌توجه به نیک و بد او، در کنارش بماند. در مصراع‌های پایانی این آرزو در صحنهٔ بزم شراب تصویر می‌شود که در آن معشوق هم می می‌نوشد و هم ساقی و همپیالهٔ عاشق است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "آنروز خوشم که در کنارم باشی\r\nگر نیکم و گر بدم تو یارم باشی\r\nمی نوشی و می دهی و می بستانی\r\nمن می خورم و تو میگسارم باشی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنروز خوشم که در کنارم باشی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر نیکم و گر بدم، تو یارم باشی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی نوشی و می دهی و می بستانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن می خورم و تو میگسارم باشی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "آنروز خوشم که در کنارم باشی",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن روز شاد و خوشحال خواهم بود که تو در کنارم باشی؛ چه نیک باشم و چه بد، تو همچنان یار و همراه من بمانی."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "می نوشی و می دهی و می بستانی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو شراب می‌نوشی، به من جام می‌دهی و جام را از من پس می‌گیری. من شراب می‌خورم و تو همپیاله و ساقی من باشی."
     },
     {
       "VOrder": 4,

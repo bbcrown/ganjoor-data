@@ -6,6 +6,7 @@
   "FullUrl": "/majzoob/divan/gh/sh129",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل ناتمام در وصف درخشش چهرهٔ معشوق است و همهٔ بیت‌ها بر ردیف «گشته شعاع» بنا شده‌اند. شاعر رخسار یار را به خورشید مانند می‌کند که نور شدیدش خود پرده و مانع دیدن او می‌شود، و بازتاب آن در جام را کیمیایی می‌داند که آب و شراب را به نور بدل می‌کند. دو بیت پایانی در نسخه افتاده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "عارضت را نقاب کرده شعاع\r\nبرقع آقتاب گشته شعاع\r\nپرتو عارضت فتاده به می\r\nیا ز عکس تو آب گشته شعاع\r\nتا جمالت فکنده عکس به جام\r\nکیمیای شراب گشته شعاع\r\nسیر نتوان تو را تماشا کرد\r\nمانع آفتاب گشته شعاع",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعارضت را نقاب کرده شعاع\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرقع آقتاب گشته شعاع\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپرتو عارضت فتاده به می\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا ز عکس تو آب گشته شعاع\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا جمالت فکنده عکس به جام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکیمیای شراب گشته شعاع\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسیر نتوان تو را تماشا کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمانع آفتاب گشته شعاع\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E..........\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E............\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E............\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E............\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -26,7 +28,9 @@
       "RhymeLetters": "هشعاع",
       "PlainText": "عارضت را نقاب کرده شعاع\r\nبرقع آقتاب گشته شعاع",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعارضت را نقاب کرده شعاع\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرقع آقتاب گشته شعاع\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -36,7 +40,9 @@
       "RhymeLetters": "یازعکستوابگشتهشعاع",
       "PlainText": "پرتو عارضت فتاده به می\r\nیا ز عکس تو آب گشته شعاع",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپرتو عارضت فتاده به می\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا ز عکس تو آب گشته شعاع\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -46,7 +52,9 @@
       "RhymeLetters": "کیمیایشرابگشتهشعاع",
       "PlainText": "تا جمالت فکنده عکس به جام\r\nکیمیای شراب گشته شعاع",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا جمالت فکنده عکس به جام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکیمیای شراب گشته شعاع\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -56,7 +64,9 @@
       "RhymeLetters": "مانعافتابگشتهشعاع",
       "PlainText": "سیر نتوان تو را تماشا کرد\r\nمانع آفتاب گشته شعاع",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسیر نتوان تو را تماشا کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمانع آفتاب گشته شعاع\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -66,7 +76,9 @@
       "RhymeLetters": "عاشقرویدلگشای",
       "PlainText": "",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E..........\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E............\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -76,7 +88,9 @@
       "RhymeLetters": "",
       "PlainText": "",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E............\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E............\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -86,7 +100,8 @@
       "Text": "عارضت را نقاب کرده شعاع",
       "CoupletIndex": 0,
       "SectionIndex1": 0,
-      "SectionIndex2": 2
+      "SectionIndex2": 2,
+      "CoupletSummary": "هوش مصنوعی: درخشش چهرهٔ تو چنان است که نورش خود نقابی بر رخسارت شده است؛ همان‌گونه که پرتو خورشید، پرده‌ای بر خود خورشید می‌شود و نمی‌گذارد آن را ببینند."
     },
     {
       "VOrder": 2,
@@ -102,7 +117,8 @@
       "Text": "پرتو عارضت فتاده به می",
       "CoupletIndex": 1,
       "SectionIndex1": 0,
-      "SectionIndex2": 3
+      "SectionIndex2": 3,
+      "CoupletSummary": "هوش مصنوعی: گویا پرتو رخسار تو بر شراب افتاده است، یا از بازتاب چهرهٔ تو، آب به نور و روشنی بدل شده است."
     },
     {
       "VOrder": 4,
@@ -118,7 +134,8 @@
       "Text": "تا جمالت فکنده عکس به جام",
       "CoupletIndex": 2,
       "SectionIndex1": 0,
-      "SectionIndex2": 4
+      "SectionIndex2": 4,
+      "CoupletSummary": "هوش مصنوعی: از وقتی زیبایی تو در جام بازتاب یافته، نور چهره‌ات مانند کیمیا شده و شراب را دگرگون و گران‌بها کرده است."
     },
     {
       "VOrder": 6,
@@ -134,7 +151,8 @@
       "Text": "سیر نتوان تو را تماشا کرد",
       "CoupletIndex": 3,
       "SectionIndex1": 0,
-      "SectionIndex2": 5
+      "SectionIndex2": 5,
+      "CoupletSummary": "هوش مصنوعی: نمی‌توان سیر و به‌تمامی به تو نگریست، چنان‌که شدت نور خورشید مانع نگاه‌کردن به خود خورشید می‌شود."
     },
     {
       "VOrder": 8,

@@ -1,0 +1,56 @@
+{
+  "Id": 154038,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۱۵ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۱۵ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh415",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی شرمساری شاعر را در برابر معشوق یا ممدوح وصف می‌کند. طالب خود را از چشم افتاده می‌بیند و زخمِ خجلت بر جگر دارد. سپس با تصویری اغراق‌آمیز می‌گوید خاکِ بدبختی که بر سر ریخته بود، از شرمِ او آب شده و چون عرقی سوزان از پیشانی‌اش روان است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ر",
+      "PlainText": "طالب که فتاده خویشتن راز نظر\r\nدارد ز تو زخم انفعالی بجگر\r\nبستر خوی آتشینش از طرف جبین\r\nکز شرم تو آب گشت خاکش بر سر",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«طالب» که فتاده خویشتن راز نظر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدارد ز تو زخم انفعالی بجگر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبستر خوی، آتشینش از طرف جبین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز شرم تو آب گشت خاکش بر سر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "«طالب» که فتاده خویشتن راز نظر",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: طالب که خودش را از چشم و اعتبار انداخته است، از تو زخمی از شرمساری و خجلت بر جگر دارد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "دارد ز تو زخم انفعالی بجگر",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بستر خوی، آتشینش از طرف جبین",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از سوی پیشانی‌اش عرقی سوزان چون بستری روان است، زیرا خاکی که از سرِ بدبختی بر سر ریخته بود از شرمِ تو آب شده و به صورت عرق جاری گشته است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "کز شرم تو آب گشت خاکش بر سر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

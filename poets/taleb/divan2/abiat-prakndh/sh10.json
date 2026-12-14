@@ -1,0 +1,41 @@
+{
+  "Id": 154574,
+  "CatId": 3502,
+  "Title": "شمارهٔ  ۱۰",
+  "FullTitle": "طالب آملی » افزوده‌ها از نسخ دیگر » ابیات پراکنده » شمارهٔ  ۱۰",
+  "FullUrl": "/taleb/divan2/abiat-prakndh/sh10",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت با اغراقی شیوهٔ هندی، ضعف و نزاری شاعر را وصف می‌کند. شاعر می‌گوید آن‌قدر ناتوان شده که اگر او را بسوزانند، دودش هم توان بالا رفتن تا روزن را ندارد؛ یعنی ناتوانی از تن او به دودش نیز سرایت کرده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "د",
+      "PlainText": "گشتم چنان ضعیف که گر آتشم زنند\r\nدودم بپای خویش به روزن نمی رسد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگشتم چنان ضعیف که گر آتشم زنند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدودم بپای خویش به روزن نمی‌رسد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Takbeyt",
+      "CoupletsCount": 1,
+      "MetreId": 1
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گشتم چنان ضعیف که گر آتشم زنند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چنان ناتوان و لاغر شده‌ام که اگر مرا آتش بزنند، دودِ برخاسته از من هم آن‌قدر نیرو ندارد که خودش تا روزنِ سقف بالا برود. این اغراقی است در بیان نهایت ضعف و فرسودگی عاشق، تا آنجا که حتی دودش هم ناتوان است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "دودم بپای خویش به روزن نمی‌رسد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh35",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی دل خود را خطاب می‌کند و می‌گوید در پیری جای خودبینی و توجه به آرایش و لباس نیست. موی سفید را به تار و پود کفن تشبیه می‌کند تا یادآوری کند که مرگ نزدیک است و باید از دلبستگی به ظواهر دست کشید.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "پیریست دلا چه موقع ما و من است\r\nکی هنگم تکلف پیرهن است\r\nدامن درکش کنون ز تقطیع لباس\r\nکاین موی سپید تار و پود کفن است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیریست دلا چه موقع ما و من است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکی هنگم تکلف پیرهن است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدامن درکش کنون ز تقطیع لباس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکاین موی سپید تار و پود کفن است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "پیریست دلا چه موقع ما و من است",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دل، اکنون دوران پیری است؛ دیگر چه جای خودبینی و «من و ما» گفتن است؟ این هنگام، وقت آراستن و تکلف کردن در پیراهن و پوشاک نیست."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "دامن درکش کنون ز تقطیع لباس",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اکنون از دوختن و برش‌زدن جامه‌های تازه دست بکش و از آن کناره بگیر، زیرا همین موی سپید پیری تار و پود کفن توست و مرگ نزدیک است."
     },
     {
       "VOrder": 4,

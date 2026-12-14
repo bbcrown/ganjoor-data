@@ -1,0 +1,56 @@
+{
+  "Id": 154067,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۴۴ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۴۴ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh444",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر می‌گوید دیشب در باغ نه بوی گل به مشامش رسید و نه آواز بلبل به گوشش. سپس تردید می‌کند که آیا باغ به‌راستی از او دریغ کرده بود، یا دل پریشانش حواس او را بسته بود و نگذاشت بو و صدا را دریابد. چرخش رباعی همین است که بی‌رونقی باغ را به اندوه درونی خود شاعر بازمی‌گرداند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وش",
+      "PlainText": "در گلشن از عشوه محرومی دوش\r\nگل بی نکهت نمود و بلبل خاموش\r\nیا من زپریشانی دل نگشودم\r\nبر صورت ره مشام و بر بوره گوش",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر گلشن از عشوهٔ محرومی دوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگل بی‌نکهت نمود و بلبل خاموش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا من زپریشانی دل نگشودم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر صورت ره مشام و بر بوره گوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "در گلشن از عشوهٔ محرومی دوش",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دیشب در گلستان، گویی از ناز و بی‌اعتنایی‌ای که مرا محروم می‌کرد، گل بی‌بو به نظر می‌آمد و بلبل خاموش بود."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "گل بی‌نکهت نمود و بلبل خاموش",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "یا من زپریشانی دل نگشودم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: یا شاید گل و بلبل تقصیری نداشتند و این من بودم که از پریشانی دل، راه بینی را به روی بوی گل و راه گوش را به روی آواز بلبل نگشودم. ظاهراً «صورت» و «بوره» در اصل «صوت» و «بو ره» بوده است، یعنی بینی را بر بو و گوش را بر صدا نگشودم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بر صورت ره مشام و بر بوره گوش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

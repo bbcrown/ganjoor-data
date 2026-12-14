@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal2/sh127",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق در این غزل معشوق نازپرورده و بی‌خبر را خطاب می‌کند و از درد و ناتوانی خود در برابر غم او شکایت دارد. از رفتن و بی‌اعتنایی معشوق، چهرهٔ زرد و خونین، و آهی که با گریه تیزتر می‌شود سخن می‌گوید. با تصویری از بازی نرد، برتری زیبایی معشوق و درماندگی خود را نشان می‌دهد. در پایان، شاعر با تخلص خاقان به گناه خود اعتراف می‌کند و از معشوق بخشش می‌خواهد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "نداری خبر از من و درد من\r\nبه مهد اندر ای ناز پرورد من\r\nسپهرم زبون کرد آخر ببین\r\nبه گیتی غمت شد هم آورد من\r\nتو پا از سرم تا کشیدی اجل\r\nبه باد فنا می دهد گرد من\r\nمنقش ز خون جگر کرده ام\r\nبیا تا ببینی رخ زرد من\r\nفزون گردد از گریه آهم بترس\r\nاز این آتش آب آورد من\r\nتو را داد حسنت بر هفت از آن\r\nبه ششدر بود مهره نرد من\r\nبه جرمی سزاوار کشتن شدم\r\nبه خاقان ببخش ای جوانمرد من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنداری خبر از من و درد من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه مهد اندر ای ناز پرورد من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسپهرم زبون کرد آخر ببین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه گیتی غمت شد هم‌آورد من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو پا از سرم تا کشیدی اجل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه باد فنا می‌دهد گرد من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمنقش ز خون جگر کرده‌ام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیا تا ببینی رخ زرد من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفزون گردد از گریه آهم بترس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز این آتش آب آورد من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو را داد حسنت بر هفت از آن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه ششدر بود مهره نرد من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه جرمی سزاوار کشتن شدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه خاقان ببخش ای جوانمرد من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 23
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "نداری خبر از من و درد من",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای نازپروردهٔ من که در گهواره و آسایش هستی، از حال من و دردی که می‌کشم هیچ خبر نداری."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "سپهرم زبون کرد آخر ببین",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سرانجام روزگار و فلک مرا ناتوان و درمانده کرد. ببین که در این دنیا غم تو حریف و هماورد من شده و با من می‌جنگد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "تو پا از سرم تا کشیدی اجل",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از وقتی که تو از بالای سر من رفتی و دیگر به من توجه نکردی، مرگ خاک وجودم را به باد نابودی می‌دهد."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "منقش ز خون جگر کرده‌ام",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چهرهٔ زردم را با اشک خونینی که از جگر می‌آید رنگین و نقش‌دار کرده‌ام. بیا و این چهرهٔ زرد را ببین."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "فزون گردد از گریه آهم بترس",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گریه کردن آه سوزان مرا بیشتر می‌کند، نه کمتر. از این آتش عجیب که آب آن را شعله‌ورتر می‌کند بترس، چون آه عاشق اثر دارد."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "تو را داد حسنت بر هفت از آن",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با اصطلاحات بازی نرد می‌گوید: زیبایی‌ات تو را در این بازی برنده کرده است، و به همین سبب مهرهٔ من در ششدر گیر افتاده و هیچ راه نجاتی ندارد."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "به جرمی سزاوار کشتن شدم",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: به خاطر گناهی سزاوار کشته شدن شده‌ام. ای جوانمرد من، خاقان را ببخش و از گناهش درگذر. (خاقان تخلص شاعر است.)"
     },
     {
       "VOrder": 14,

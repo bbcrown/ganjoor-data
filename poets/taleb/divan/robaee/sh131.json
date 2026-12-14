@@ -1,0 +1,56 @@
+{
+  "Id": 153754,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۳۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۳۱",
+  "FullUrl": "/taleb/divan/robaee/sh131",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر از گریه‌ای می‌گوید که مژگانش دوباره برپا کرده و هر اشکی را از خون جگرش گرفته است. در پایان می‌گوید چون جگرش کاسته شده، ابر چشمش نازک و کم‌باران است و امروز نمی‌تواند به دلخواه بگرید. چرخش رباعی در این است که فراوانی گریه خود سبب ناتوانی از گریستن شده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "استهاست",
+      "PlainText": "باز این مژه بزم گریه آراسته است\r\nبر اشک فزوده بر جگر کاسته است\r\nمشکل که بکام دل بگریم امروز\r\nابر تنکی ز دیده برخاسته است",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباز این مژه بزم گریه آراسته است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر اشک فزوده بر جگر کاسته است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمشکل که بکام دل بگریم امروز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eابر تنکی ز دیده برخاسته است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "باز این مژه بزم گریه آراسته است",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: باز مژگانم مجلس گریه برپا کرده است؛ هرچه بر اشک افزوده، از جگرم کاسته است. یعنی هر قطره اشک از خون جگر من گرفته می‌شود و جگرم را تحلیل می‌برد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بر اشک فزوده بر جگر کاسته است",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "مشکل که بکام دل بگریم امروز",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بعید است که امروز بتوانم چنان که دلم می‌خواهد گریه کنم، زیرا تنها ابری نازک و کم‌مایه از چشمم برخاسته است. یعنی سرمایهٔ اشک و جگرم چنان کاسته شده که دیگر گریه‌ای سیر و کامل ممکن نیست."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "ابر تنکی ز دیده برخاسته است",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

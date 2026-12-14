@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh41",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این متن به اهمیت حالاتی که در دل انسان به وجود می‌آید اشاره دارد. اگر این حالات به شکل خوب و مثبت (قبض و بسط) بیایند، روشن و خوشایند خواهند بود. در مقابل، اگر این حالات به شکل منفی و تیره و تار (بربستگی) ظاهر شوند، می‌توان آن‌ها را مانند دود در نظر گرفت که دید را محدود و تار می‌کند.",
+  "PoemSummary": "هوش مصنوعی: این بخش از بحرالحقایق در تعریف اصطلاح صوفیانهٔ «بوادر» است: واردهای ناگهانی غیبی که بر دل سالک فرود می‌آیند. شاعر آن‌ها را دو گونه می‌داند: وارد بسط که روشن و گشاینده است، و وارد قبض که تیره و دودمانند به نظر می‌آید.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "بوادر فجیه یی باشد که بر دل\r\nز غیب آید بقبض و بسط سایل\r\nاگر باشد بوادر برگشایش\r\nورودش روشن آید در نمایش\r\nوگر بربستگی باشد ورودش\r\nتو تیره در نظر بینی چو دودش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبوادر فجئه‌ئی باشد که بر دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز غیب آید بقبض و بسط سائل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر باشد بوادر برگشایش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eورودش روشن آید در نمایش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوگر بربستگی باشد ورودش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو تیره در نظر بینی چو دودش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ل",
       "PlainText": "بوادر فجیه یی باشد که بر دل\r\nز غیب آید بقبض و بسط سایل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبوادر فجئه‌ئی باشد که بر دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز غیب آید بقبض و بسط سائل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ایش",
       "PlainText": "اگر باشد بوادر برگشایش\r\nورودش روشن آید در نمایش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر باشد بوادر برگشایش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eورودش روشن آید در نمایش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ودش",
       "PlainText": "وگر بربستگی باشد ورودش\r\nتو تیره در نظر بینی چو دودش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوگر بربستگی باشد ورودش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو تیره در نظر بینی چو دودش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -58,7 +65,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ممکن است ناگهان موقعیتی پیش بیاید که قلب انسان از جانب غیب تحت تأثیر قرار گیرد و حالتی از گرفتاری یا گشایش برای او به وجود بیاید."
+      "CoupletSummary": "هوش مصنوعی: «بوادر» در اصطلاح صوفیان واردی ناگهانی است که از عالم غیب بر دل سالک می‌رسد و او را به حال قبض (گرفتگی) یا بسط (گشادگی) می‌کشاند."
     },
     {
       "VOrder": 2,
@@ -75,7 +82,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: اگر نشانه‌هایی از بازگشت او باشد، ورودش به وضوح در صحنه نمایان خواهد شد."
+      "CoupletSummary": "هوش مصنوعی: اگر این وارد ناگهانی از نوع گشایش و بسط باشد، رسیدنش در دل روشن و نورانی جلوه می‌کند."
     },
     {
       "VOrder": 4,
@@ -92,7 +99,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اگر از نظر تو ورودی او بسته باشد، مانند دودی می‌بینی که تیره و بی‌روشنایی است."
+      "CoupletSummary": "هوش مصنوعی: و اگر از نوع بستگی و قبض باشد، آن را در نظر خود تیره می‌بینی، مانند دود."
     },
     {
       "VOrder": 6,

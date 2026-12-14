@@ -1,0 +1,56 @@
+{
+  "Id": 154341,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۷۱۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۷۱۸",
+  "FullUrl": "/taleb/divan/robaee/sh718",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: عاشق در این رباعی از ناتوانی خود در بیان حال دلش نزد معشوق می‌نالد و می‌گوید اگر یارای سخن گفتن با او را داشت، بغض و گریهٔ تلخ گلویش را نمی‌فشرد. سپس با تصویری نقاشانه می‌گوید اگر از زلف پریشان معشوق قلم‌مویی داشت، پریشانی دلش را با ظرافت نقش می‌زد و میان پریشانی زلف و پریشانی دل پیوند می‌زند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وداشتمی",
+      "PlainText": "گر با تو زبان گفتگو داشتمی\r\nکی گریه تلخ در گلو داشتمی\r\nنازک زدمی طرح پریشانی دل\r\nاز زلف تو گر خامه مو داشتمی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر با تو زبان گفتگو داشتمی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکی گریهٔ تلخ در گلو داشتمی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنازک زدمی طرح پریشانی دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز زلف تو گر خامهٔ مو داشتمی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گر با تو زبان گفتگو داشتمی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر توان و زبانِ سخن گفتن با تو را داشتم، هرگز گریهٔ تلخ در گلویم گره نمی‌خورد و بغض نمی‌کردم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "کی گریهٔ تلخ در گلو داشتمی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "نازک زدمی طرح پریشانی دل",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر از زلف تو قلمی مویی (قلم‌موی نقاشی) می‌داشتم، پریشانیِ دلم را با ظرافت تمام نقش می‌کردم؛ یعنی تنها زلف پریشان تو می‌تواند پریشانی دل مرا به‌درستی تصویر کند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "از زلف تو گر خامهٔ مو داشتمی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

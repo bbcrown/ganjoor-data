@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/natmam/sh285",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این غزل ناتمام چهار بیت دارد و در هر بیت حال تازه‌ای از عاشق را می‌گوید. عاشق از شنیدن سخنی از لب یار مانند گل شکفته است، اما از حسرت چشم سرمه‌کشیدهٔ او در خاک خفته است. دلش از آه‌های بسیار غبارآلود شده است، و برای در امان ماندن از ستم روزگار آن را در زلف یار پنهان کرده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "زان لب سخنی شنفته ام من\r\nامروز چو گل شگفته ام من\r\nاز حسرت چشم سرمه ناکت\r\nدر خاک سیاه خفته ام من\r\nدانی دلم از چه غبار است\r\nبسیار به آه رفته ام من\r\nدل را ز تطاول زمانه\r\nدر زلف کسی نهفته ام من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزان لب سخنی شنفته‌ام من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eامروز چو گل شگفته‌ام من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز حسرت چشم سرمه ناکت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر خاک سیاه خفته‌ام من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدانی دلم از چه غبار است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبسیار به آه رفته‌ام من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل را ز تطاول زمانه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر زلف کسی نهفته‌ام من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "زان لب سخنی شنفته‌ام من",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از آن لب معشوق سخنی شنیده‌ام و به همین سبب امروز مانند گل شکفته و شادمانم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "از حسرت چشم سرمه ناکت",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از حسرت و آرزوی چشم سرمه‌کشیدهٔ تو مرده‌ام و در خاک سیاه خفته‌ام. سیاهی خاک با سیاهی سرمه تناسب دارد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "دانی دلم از چه غبار است",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آیا می‌دانی چرا دلم غبارآلود و گرفته است؟ چون بسیار آه کشیده‌ام. آه چون دود و غبار است و دل را تیره کرده است."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "دل را ز تطاول زمانه",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلم را برای در امان ماندن از ستم و تعدی روزگار، در زلف یار پنهان کرده‌ام. یعنی پناهگاه دل از جفای زمانه زلف معشوق است."
     },
     {
       "VOrder": 8,

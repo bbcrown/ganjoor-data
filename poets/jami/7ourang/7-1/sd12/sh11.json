@@ -6,7 +6,7 @@
   "FullUrl": "/jami/7ourang/7-1/sd12/sh11",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به بیان این نکته می‌پردازد که تمامی اتفاقات خوب و بد در جهان از طرف خداوند رقم خورده است و همه اعمال انسان، چه نیک و چه زشت، از آفریده‌های او هستند. هر چند که وقایع نیک و بد به قضا و قدر مربوط می‌شوند، اما این به معنای نارضایتی از آن‌ها نیست. در نهایت، همه چیز تحت اراده خداوند است و او در این زمینه عادل و پر فضل محسوب می‌شود. هر گونه ظلم نیز ناشی از فعل خداوند نیست و به او نسبت داده نمی‌شود.",
+  "PoemSummary": "هوش مصنوعی: این بخش از اعتقادنامهٔ سلسلةالذهب دربارهٔ افعال خداوند است و بر پایهٔ عقیدهٔ اهل سنت می‌گوید که همهٔ رویدادهای جهان و کارهای آدمیان، خوب یا بد، آفریدهٔ خدا و به تقدیر اوست. سپس میان قضا و رضا فرق می‌گذارد: بدی هم به قضای الهی است، اما خدا از آن خشنود نیست. در پایان می‌گوید کسی را حق چون و چرا در کار خدا نیست و کار او همه عدل و فضل است و ستمی در آن نیست.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "حادثات جهان چه شر و چه خیر\r\nهمه تقدیر او بود لاغیر\r\nفعل ما خواه زشت و خواه نکو\r\nیک به یک هست آفریده او\r\nنیک و بد گرچه مقتضای قضاست\r\nاین خلاف رضا و آن به رضاست\r\nهر چه خواهد کند ز منع و عطا\r\nنیست کس را مجال چون و چرا\r\nعدل و فضل است سوی او منسوب\r\nظلم باشد ز فعل او مسلوب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحادثات جهان چه شر و چه خیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه تقدیر او بود لاغیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفعل ما خواه زشت و خواه نکو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک به یک هست آفریده او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیک و بد گرچه مقتضای قضاست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین خلاف رضا و آن به رضاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر چه خواهد کند ز منع و عطا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیست کس را مجال چون و چرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعدل و فضل است سوی او منسوب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eظلم باشد ز فعل او مسلوب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "یر",
       "PlainText": "حادثات جهان چه شر و چه خیر\r\nهمه تقدیر او بود لاغیر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحادثات جهان چه شر و چه خیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه تقدیر او بود لاغیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "و",
       "PlainText": "فعل ما خواه زشت و خواه نکو\r\nیک به یک هست آفریده او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفعل ما خواه زشت و خواه نکو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک به یک هست آفریده او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ضاست",
       "PlainText": "نیک و بد گرچه مقتضای قضاست\r\nاین خلاف رضا و آن به رضاست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیک و بد گرچه مقتضای قضاست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین خلاف رضا و آن به رضاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ا",
       "PlainText": "هر چه خواهد کند ز منع و عطا\r\nنیست کس را مجال چون و چرا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر چه خواهد کند ز منع و عطا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیست کس را مجال چون و چرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "وب",
       "PlainText": "عدل و فضل است سوی او منسوب\r\nظلم باشد ز فعل او مسلوب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعدل و فضل است سوی او منسوب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eظلم باشد ز فعل او مسلوب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: رویدادهای دنیا، چه خوب و چه بد، همه به خواست و تقدیر او بستگی دارند و جز این نیست."
+      "CoupletSummary": "هوش مصنوعی: هر رویدادی که در جهان پیش می‌آید، چه بد باشد و چه خوب، تنها به تقدیر خداوند است و جز آن نیست."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: هر کاری که انجام می‌دهیم، چه خوب و چه بد، همه از طرف او خلق شده است."
+      "CoupletSummary": "هوش مصنوعی: کارهای ما آدمیان نیز، چه زشت باشد و چه نیک، یکایک آفریدهٔ خداوند است."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: خوب و بد هر دو جزیی از سرنوشت هستند؛ اما یکی با رضایت خداوند همراه است و دیگری مخالف رضایت اوست."
+      "CoupletSummary": "هوش مصنوعی: هرچند نیک و بد هر دو به حکم قضای الهی پدید می‌آیند، کار بد برخلاف خشنودی خداست و کار نیک مایهٔ خشنودی او."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: هرچه که بخواهد، انجام می‌دهد و هیچ‌کس حق ندارد در مورد آن صحبت کند یا اعتراضی داشته باشد."
+      "CoupletSummary": "هوش مصنوعی: خداوند هرچه بخواهد می‌کند، چه دریغ کند و چه ببخشد، و هیچ‌کس حق ندارد از کار او چون و چرا بپرسد."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: عدل و خوبی به او نسبت داده می‌شود، اما ظلم از اعمال او هرگز قابل انتساب نیست."
+      "CoupletSummary": "هوش مصنوعی: عدالت و بخشش به خداوند نسبت داده می‌شود و ستم از کار او به‌کلی دور است."
     },
     {
       "VOrder": 10,

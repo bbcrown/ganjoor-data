@@ -1,0 +1,56 @@
+{
+  "Id": 153860,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۳۷",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۳۷",
+  "FullUrl": "/taleb/divan/robaee/sh237",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: عاشق در این رباعی از معشوق می‌خواهد که با مژده و حتی پیش از رسیدنِ خبرش به دیدار او بیاید. نکتهٔ اصلی آن است که شوقِ عاشق چنان زیاد است که زودترین آمدنِ معشوق نیز برایش دیر به نظر می‌رسد، پس از او می‌خواهد از زود هم زودتر بیاید.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "راییچهشود",
+      "PlainText": "بامژده گراز درم در آیی چه شود\r\nسر باخته پیش از خبر آیی چه شود\r\nزود آمدنت نظر بشوقم دیرست\r\nاز زود اگر زودتر آیی چه شود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبامژده گراز درم در آئی چه شود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسر باخته پیش از خبر آئی چه شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزود آمدنت نظر بشوقم دیرست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز زود اگر زودتر آئی چه شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "بامژده گراز درم در آئی چه شود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر با خبری خوش (مژده‌ای از وصال) از در خانه‌ام درآیی چه می‌شود؟ و اگر پیش از آنکه خبرِ آمدنت برسد، شتابان و بی‌پروا بیایی چه زیانی دارد؟"
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "سر باخته پیش از خبر آئی چه شود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "زود آمدنت نظر بشوقم دیرست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرچند زود بیایی، در برابر اشتیاقِ من باز هم دیر است. پس اگر از آن زود هم زودتر بیایی چه می‌شود؟"
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "از زود اگر زودتر آئی چه شود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

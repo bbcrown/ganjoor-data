@@ -1,0 +1,56 @@
+{
+  "Id": 153631,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۸",
+  "FullUrl": "/taleb/divan/robaee/sh8",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر از شبی سخن می‌گوید که سراسر وجودش را درد گرفته و دلش هوای گریه کرده است. نکتهٔ رباعی در این تناقض است که درست در همین شبِ نیاز به گریه، نه گریهٔ بلند ممکن می‌شود و نه اشک خونین دل به چشم می‌رسد؛ گویی درد چنان سنگین است که حتی راه گریه را بسته است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ستمرا",
+      "PlainText": "امشب که سرا پا همه دردست مرا\r\nهایاهایی نمی دهد دست مرا\r\nخونابه دل کم التفات است بچشم\r\nامشب که دماغ گریه هست مرا",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eامشب که سرا پا همه دردست مرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهایاهایی نمی‌دهد دست مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخونابهٔ دل کم التفات است بچشم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eامشب که دماغ گریهٔ هست مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "امشب که سرا پا همه دردست مرا",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: امشب که سر تا پایم را درد فرا گرفته است، نمی‌توانم با صدای بلند و های‌های گریه کنم و چنین گریه‌ای برایم میسر نمی‌شود."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "هایاهایی نمی‌دهد دست مرا",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "خونابهٔ دل کم التفات است بچشم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اشک خونین دل به چشمم اعتنایی نمی‌کند و به آن نمی‌رسد، درست امشب که حال و میل گریستن دارم. یعنی با همهٔ اشتیاق به گریه، اشک نمی‌آید."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "امشب که دماغ گریهٔ هست مرا",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

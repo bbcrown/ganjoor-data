@@ -6,6 +6,7 @@
   "FullUrl": "/bolmasal/parakande/sh21",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت پراکنده در ستایش ممدوح یا معشوق است و می‌گوید مهر او در دل همهٔ مردم جای گرفته و هیچ‌کس نیست که دوستدار او نباشد. تصویر اصلی آن کاشتن تخم مهر در زمین دل است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ندانم یک تن از جمله خلایق\r\nکه در دل تخم مهر تو نکشته",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eندانم یک‌تن از جمله خلایق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در دل تخم مهر تو نکشته\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ندانم یک‌تن از جمله خلایق",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در میان همهٔ مردمان کسی را نمی‌شناسم که دانهٔ محبت تو را در دل خود نکاشته باشد؛ یعنی همه تو را دوست دارند."
     },
     {
       "VOrder": 2,

@@ -6,7 +6,7 @@
   "FullUrl": "/ouhadi/mantegholoshagh/sh38",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به این موضوع می‌پردازد که وقتی کسی بدی و خشم را به دیگران می‌رساند، جوابش هم همین بدی‌ها خواهد بود. آتش سمبل خشم و درد است و باید بدانیم که رفتارهای ناپسند ما عواقبی دارند. در نهایت، هر عمل زشت، با عواقب زشت خودش پاسخ داده می‌شود.",
+  "PoemSummary": "هوش مصنوعی: در این بخش، گلایه‌های تند و سوزان عاشق به معشوق می‌رسد. معشوقِ تندخو از شنیدن آن‌ها خشمگین می‌شود و دوباره بنای ناسازگاری می‌گذارد. شاعر از این ماجرا نتیجه می‌گیرد که پاسخ تندی، تندی است و هر که بدی و فتنه کند، به سزای آن گرفتار می‌شود.",
   "Metre": {
     "Id": 12,
     "Rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)"
@@ -21,7 +21,8 @@
       "PlainText": "بدان آتش رخ آوردند چون دود\r\nحقیقت نکتهای آتش اندود\r\nبه خشم از سر گرفت آن تندخویی\r\nچنین باشد جواب تندگویی\r\nچو بد کردی کنندت بد مکافات\r\nرسی از آفت انگیزی به آفات",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبدان آتش رخ آوردند چون دود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحقیقت نکتهای آتش اندود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه خشم از سر گرفت آن تندخویی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچنین باشد جواب تندگویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو بد کردی، کنندت بد مکافات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرسی از آفت انگیزی به آفات\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ندود",
       "PlainText": "بدان آتش رخ آوردند چون دود\r\nحقیقت نکتهای آتش اندود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبدان آتش رخ آوردند چون دود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحقیقت نکتهای آتش اندود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ویی",
       "PlainText": "به خشم از سر گرفت آن تندخویی\r\nچنین باشد جواب تندگویی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه خشم از سر گرفت آن تندخویی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچنین باشد جواب تندگویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "افات",
       "PlainText": "چو بد کردی کنندت بد مکافات\r\nرسی از آفت انگیزی به آفات",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو بد کردی، کنندت بد مکافات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرسی از آفت انگیزی به آفات\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -62,7 +69,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: بدان که آتش، بر چهره خود نمایان می‌شود و به مانند دودی، حقیقتی را به نمایش می‌گذارد که نشانه‌هایی از آن آتش در خود دارد."
+      "CoupletSummary": "هوش مصنوعی: سخنان تند و آتشین عاشق، مانند دودی که به سوی آتش برمی‌خیزد، به معشوقِ آتش‌خو رسید. یعنی گلایه‌های سوزانِ عاشق به گوش معشوق رسید."
     },
     {
       "VOrder": 2,
@@ -79,7 +86,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: به خاطر خشم و تندی، او نیز با تندخویی پاسخ داد و به همین دلیل، هر واکنشی این‌گونه است."
+      "CoupletSummary": "هوش مصنوعی: آن معشوقِ تندخو از خشم دوباره سرِ ناسازگاری و تندی گذاشت. پاسخِ سخنِ تند همین است که با تندی جواب بشنود."
     },
     {
       "VOrder": 4,
@@ -96,7 +103,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: هرگاه که کار بدی انجام دهی، عواقب بد آن را خواهی دید. اگر به دیگران آسیب برسانی، خودت نیز از آسیب‌های مختلف در امان نخواهی بود."
+      "CoupletSummary": "هوش مصنوعی: هرگاه بدی کنی، با تو بدی خواهند کرد و سزایت را می‌بینی. کسی که آسیب و فتنه برانگیزد، خود گرفتار آسیب‌ها می‌شود."
     },
     {
       "VOrder": 6,

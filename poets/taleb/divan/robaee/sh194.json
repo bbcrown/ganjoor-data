@@ -1,0 +1,56 @@
+{
+  "Id": 153817,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۹۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۹۴",
+  "FullUrl": "/taleb/divan/robaee/sh194",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی چشم خود را خطاب می‌کند و اشک‌های خونینش را به گل‌هایی از گلشن چشم تشبیه می‌کند که چنان سوزان‌اند که در ماه و خورشید آتش می‌زنند. در مصراع‌های پایانی ورق برمی‌گردد: با همهٔ این سوز و شکوه، این اشک‌ها چنان خوار و بی‌ارج‌اند که جز خاک کسی آن‌ها را بر سر نمی‌گذارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "رنزند",
+      "PlainText": "ای دیده ز گلشنت گلی سر نزند\r\nکآتش بگلستان مه و خور نزند\r\nبا اینهمه خواری آنچنان کز خواری\r\nجز خاک کسی گل تو بر سر نزند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای دیده ز گلشنت گلی سر نزند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکآتش بگلستان مه و خور نزند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا اینهمه خواری آنچنان کز خواری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز خاک، کسی گل تو بر سر نزند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای دیده ز گلشنت گلی سر نزند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای چشم، از گلزار تو هیچ گلی (اشک خونین) نمی‌روید مگر آنکه آتش در گلستان ماه و خورشید می‌زند؛ یعنی اشک‌های سوزان تو چنان پرحرارت است که ماه و خورشید را هم می‌سوزاند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "کآتش بگلستان مه و خور نزند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "با اینهمه خواری آنچنان کز خواری",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با این همه، چنان خوار و بی‌قدری که هیچ‌کس جز خاک گل تو را بر سر نمی‌زند؛ یعنی اشک‌هایت فقط بر خاک می‌ریزد و کسی قدرش را نمی‌داند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "جز خاک، کسی گل تو بر سر نزند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

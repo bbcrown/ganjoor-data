@@ -6,6 +6,7 @@
   "FullUrl": "/mahsati/dehghan/sh139",
   "SourceName": "مهدی دهقان",
   "SourceUrlSlug": "mdehghan",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف لاغری و گداختگی عاشق از رنج عشق است. گوینده با اغراق می‌گوید چنان ناتوان شده که از چشم خود نیز پنهان است. در پایان، این اغراق را به اوج می‌رساند و می‌گوید آن‌قدر سبک شده که با آهی که می‌کشد به آسمان می‌رود.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "از ضعف من آن چنان توانم رفتن\r\nکز دیده خود نهان توانم رفتن\r\nبگداخته ام چنان که گر آه کشم\r\nبا آه بر آسمان توانم رفتن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز ضعف، من آن چنان توانم رفتن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز دیدهٔ خود نهان توانم رفتن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبگداخته‌ام چنان که گر آه کشم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا آه بر آسمان توانم رفتن!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "از ضعف، من آن چنان توانم رفتن",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از شدت ناتوانی و لاغری چنان شده‌ام که می‌توانم حتی از چشم خودم پنهان شوم و راه بروم؛ یعنی آن‌قدر نزار و باریک شده‌ام که دیده نمی‌شوم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "بگداخته‌ام چنان که گر آه کشم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چنان از غم عشق آب شده و سبک گشته‌ام که اگر آهی بکشم، همراه همان آه به آسمان بالا می‌روم."
     },
     {
       "VOrder": 4,

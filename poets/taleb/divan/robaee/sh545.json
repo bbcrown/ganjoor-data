@@ -1,0 +1,56 @@
+{
+  "Id": 154168,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۴۵ - ۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۴۵ - ۳",
+  "FullUrl": "/taleb/divan/robaee/sh545",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر همدم خود را به گردش در باغ و نوشیدن شراب فرا می‌خواند تا جانشان تازه شود. اما در پایان، این تفریح به تازه شدن داغ دل می‌انجامد: دیدن گل در حال مستی، به جای شادی، غم و داغ عشق را دوباره زنده می‌کند. بازی با تکرار «تازه کنیم» همین چرخش از شادی به اندوه را می‌سازد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اغراتازهکنیم",
+      "PlainText": "برخیز که سیر باغ را تازه کنیم\r\nوز نکهت می دماغ را تازه کنیم\r\nمستانه بپای گلشن افتیم و سپس\r\nدر گل نگریم و داغ را تازه کنیم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرخیز که سیر باغ را تازه کنیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز نکهت می دماغ را تازه کنیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمستانه بپای گلشن افتیم و سپس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر گل نگریم و داغ را تازه کنیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "برخیز که سیر باغ را تازه کنیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: برخیز تا دوباره به گردش و تماشای باغ برویم و با بوی خوش شراب، ذهن و جان خود را تازه و سرحال کنیم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وز نکهت می دماغ را تازه کنیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "مستانه بپای گلشن افتیم و سپس",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سرمست در پای گلزار بیفتیم و آنگاه به گل نگاه کنیم و داغ دل خود را تازه کنیم. گل، به‌ویژه لاله که داغی سیاه در میان دارد، داغ عشق و اندوه کهنهٔ دل را به یاد می‌آورد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "در گل نگریم و داغ را تازه کنیم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

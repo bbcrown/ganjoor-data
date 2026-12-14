@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghete/sh55",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه شکوهٔ عاشقی است که از دست معشوقِ جان‌ستان و دلِ بی‌قرارِ خود به خدا می‌نالد. در بیت دوم روی سخن به ناصح است و شاعر با بازی میان «نرم‌نرمک» و «سخت سخت» می‌گوید که پندهای ملایم برای دشواری بزرگ او چاره‌ای ندارد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "یا رب از دست قاتلی که مراس\r\nچون برم جان به این دلی که مراست\r\nنرم نرمک چه می دهی پندم\r\nسخت سخت است مشکلی که مراست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا رب از دست قاتلی که مراس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون برم جان به این دلی که مراست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنرم‌نرمک چه می‌دهی پندم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسخت سخت است مشکلی که مراست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "یا رب از دست قاتلی که مراس",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خدایا، از دست معشوقی که مرا می‌کشد و با این دلِ عاشق و بی‌تابی که دارم، چگونه جان سالم به در ببرم؟"
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "نرم‌نرمک چه می‌دهی پندم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر به ناصح می‌گوید: چرا آهسته و با ملایمت به من پند می‌دهی؟ گرفتاری من بسیار سخت است و با این نصیحت‌های نرم حل نمی‌شود."
     },
     {
       "VOrder": 4,

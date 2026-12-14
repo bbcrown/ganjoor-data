@@ -7,7 +7,7 @@
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
   "Language": "ar",
-  "PoemSummary": "هوش مصنوعی: این متن به ستایش پیامبر اسلام و ویژگی‌های او می‌پردازد. شاعر در آن از نور و هدایت پیامبر صحبت می‌کند و می‌گوید که بدون وجود او، انسان‌ها در تاریکی و گمراهی باقی می‌ماندند. او به دانشمندان بزرگی همچون سقراط و افلاطون اشاره می‌کند و می‌گوید که نور پیامبر باعث روشنایی آنها شده است.\n\nشاعر با حسرت و شوق به دیدار پیامبر اشاره می‌کند و از درد دوری و انتظار رنج می‌برد. او در توصیف عشق و محبتی است که به پیامبر دارد، به معانی عمیق و غیر قابل تحمل فاصله و هجر اشاره می‌کند. در نهایت، بیانگر این است که عشق او به پیامبر چنان است که نمی‌تواند آن را تحمل کند و از دوستانش می‌خواهد تا او را در این درد و احوالش درک کنند.",
+  "PoemSummary": "هوش مصنوعی: این شعر عربی با ستایش پیامبر اسلام آغاز می‌شود. او را سرور پیامبران و چراغ هدایت می‌نامد و حتی روشنی حکمت سقراط و افلاطون را از نور او می‌داند. سپس شاعر از زائر می‌خواهد سلامش را به آستان پیامبر برساند و از شوق دیدار مدینه می‌گوید. از بیت ششم به بعد، شعر به شکوه‌ای عاشقانه از هجران محبوب تبدیل می‌شود: سوختن بی‌خاکستر، درازی جدایی، و ناتوانی دوستان از شنیدن اندوه شاعر.",
   "Sections": [
     {
       "Index": 0,
@@ -30,7 +30,8 @@
       "PlainText": "یا عارج المعارج یا سید الرسل\r\nیا هادی الخلایق یا موضح السبل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا عارج المعارج یا سید الرسل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا هادی الخلایق یا موضح السبل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +42,8 @@
       "PlainText": "لولا سراج دینک فی عیهب الظلم\r\nظلت عقول قاطبه الخلق فی الضلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلولا سراج دینک فی عیهب الظلم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eظلت عقول قاطبه الخلق فی الضلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -52,7 +54,8 @@
       "PlainText": "من ضویک استضاء سقراط فی الغیوب\r\nمن نورک استنار فلاطون فی المثل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن ضوئک استضاء سقراط فی الغیوب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن نورک استنار فلاطون فی المثل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -63,7 +66,8 @@
       "PlainText": "یا زایر الجنان علی سده الرسول\r\nاذانت من شفاهک قبلتها فقل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا زائر الجنان علی سده الرسول\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاذانت من شفاهک قبلتها فقل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -74,7 +78,8 @@
       "PlainText": "رمنا نری المدینه مشیا علی العیون\r\nشوقا الی جنابک من ابعد السبل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرمنا نری المدینه مشیا علی العیون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشوقا الی جنابک من ابعد السبل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -85,7 +90,8 @@
       "PlainText": "یا حبیبا عنه قلبی فی الشتغال\r\nلاتسل قد ضاق للصبر المجال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا حبیبا عنه قلبی فی الشتغال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلاتسل قد ضاق للصبر المجال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -96,7 +102,8 @@
       "PlainText": "کیف تدری انت رقدان الدلال\r\nان اشفاری بعینی کالنصال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکیف تدری انت رقدان الدلال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eان اشفاری بعینی کالنصال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -107,7 +114,8 @@
       "PlainText": "یا ریاض الوصل یا حی الحبیب\r\nیا رعیدالعیش منکن القریب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا ریاض الوصل یا حی الحبیب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا رعیدالعیش منکن القریب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 10,
@@ -118,7 +126,8 @@
       "PlainText": "من بسجن الهجر مع قلب کییب\r\nماله والرکض فی قدس الوصال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن بسجن الهجر مع قلب کئیب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eماله والرکض فی قدس الوصال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 11,
@@ -129,7 +138,8 @@
       "PlainText": "هجر کم هامنه لی قلب مریض\r\nوصلکم من این لی هذاالرمیض",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهجر کم هامنه لی قلب مریض\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوصلکم من این لی هذاالرمیض\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 12,
@@ -140,7 +150,8 @@
       "PlainText": "ان عندالخلق حالی مستفیض\r\nلا تلومونی فانی فی نکال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eان عندالخلق حالی مستفیض\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلا تلومونی فانی فی نکال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 13,
@@ -151,7 +162,8 @@
       "PlainText": "ان نارالهجر خلان الوداد\r\nاخرقتنی حیث لم یبق الرماد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eان نارالهجر خلان الوداد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاخرقتنی حیث لم یبق الرماد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 14,
@@ -162,7 +174,8 @@
       "PlainText": "هجر کم یا ماله من امتداد\r\nمهجتی یا مالهامن احتمال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهجر کم یا ماله من امتداد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمهجتی یا مالهامن احتمال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 15,
@@ -173,7 +186,8 @@
       "PlainText": "للهوی عین بقلبی طافیه\r\nنار عشق کالریاح السافیه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eللهوی عین بقلبی طافیه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنار عشق کالریاح السافیه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 16,
@@ -184,7 +198,8 @@
       "PlainText": "یا رقودا فوق مهد العافیه\r\nهل یری دو محنه منکم ینال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا رقودا فوق مهد العافیه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهل یری دو محنه منکم ینال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 17,
@@ -195,7 +210,8 @@
       "PlainText": "تنبت النیران بعد تربتی\r\nفی الهوی هذا حبیبی دربتی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتنبت النیران بعد تربتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفی الهوی هذا حبیبی دربتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 18,
@@ -206,7 +222,8 @@
       "PlainText": "ما یطیق السمع منکم کربتی\r\nاصدقایی اترکوا اعنی المقال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما یطیق السمع منکم کربتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاصدقائی اترکوا اعنی المقال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -217,7 +234,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ای کسی که به آسمان‌ها عروج کردی، ای سرور فرستادگان، ای راهنمای موجودات، ای روشنگر راه‌ها."
+      "CoupletSummary": "هوش مصنوعی: ای کسی که از پله‌های معراج بالا رفتی و سرور پیامبرانی، ای راهنمای آفریدگان و روشن‌کنندهٔ راه‌ها."
     },
     {
       "VOrder": 2,
@@ -234,7 +251,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: اگر چراغ هدایت دین تو در تیرگی ظلمت نبود، تمام افکار بشریت در گمراهی و سرگردانی باقی می‌ماند."
+      "CoupletSummary": "هوش مصنوعی: اگر چراغ دین تو در تاریک‌ترین تاریکی‌ها نبود، خرد همهٔ آفریدگان در گمراهی می‌ماند."
     },
     {
       "VOrder": 4,
@@ -251,7 +268,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: من از نور تو بهره‌مند شده‌ام، چنانکه سقراط از روشنایی تو در زمینه‌های پنهان بهره‌ جسته است و افلاطون نیز از نور تو در عالم مثَل استفاده کرده است."
+      "CoupletSummary": "هوش مصنوعی: سقراط در شناخت امور نهان از پرتو تو روشنی گرفت و افلاطون در نظریهٔ صورت‌های مثالی از نور تو روشن شد؛ یعنی حکمت فیلسوفان نیز از نور پیامبر سرچشمه دارد."
     },
     {
       "VOrder": 6,
@@ -268,7 +285,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: ای زائر بهشت که بر در رسول خدا هستی، اگر از لب‌هایت اذان شنیدی، پس بگویید."
+      "CoupletSummary": "هوش مصنوعی: ای زائری که در باغ‌های بهشت‌گونه بر آستان پیامبر رسیده‌ای، اگر با لب‌هایت آن آستان را بوسیدی، از سوی من نیز سخن بگو و سلام برسان."
     },
     {
       "VOrder": 8,
@@ -285,7 +302,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: دلم به شدت به سوی تو پر می‌کشد و با شوق و ذوق فراوان، در خیابان‌های شهر قدم می‌زنم. هرچند که مسیرها طولانی و دشوار باشند، اما عشق به تو مرا حریص‌تر می‌کند."
+      "CoupletSummary": "هوش مصنوعی: آرزو داشتیم از دورترین راه‌ها، از شوق درگاه تو، با چشم‌هایمان راه برویم و مدینه را ببینیم."
     },
     {
       "VOrder": 10,
@@ -302,7 +319,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: ای محبوب من، قلبم از شدت عشق به تو در زحمت و مشغله است. نپرس که دیگر تاب و توان صبر کردن را ندارم."
+      "CoupletSummary": "هوش مصنوعی: ای محبوبی که دلم سرگرم و گرفتار توست، از حالم مپرس که میدان شکیبایی بر من تنگ شده است."
     },
     {
       "VOrder": 12,
@@ -319,7 +336,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: چطور می‌توانی ندانسته باشی که چشمانم مانند تیرکمان، زخم‌های عشق را به دل می‌زنند؟"
+      "CoupletSummary": "هوش مصنوعی: تو که در ناز خفته‌ای چه می‌دانی که مژگانم در چشمانم مانند پیکان‌های تیز است؛ یعنی از بی‌خوابی چشمم را آزار می‌دهد."
     },
     {
       "VOrder": 14,
@@ -336,7 +353,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: ای باغ های وصل و ای جان محبوب، ای آرامش زندگی، از نزدیک به من نزدیک شو."
+      "CoupletSummary": "هوش مصنوعی: ای باغ‌های وصال و ای کوی محبوب، ای زندگی خوش و آسوده‌ای که نزد شما نزدیک و در دسترس است."
     },
     {
       "VOrder": 16,
@@ -353,7 +370,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: من در زندان دوری از معشوق و با قلبی اندوهگین به سر می‌برم، در حالی که در جستجوی وصل و نزدیکی به او هستم."
+      "CoupletSummary": "هوش مصنوعی: کسی که با دلی اندوهگین در زندان هجران گرفتار است، او را چه به دویدن در حریم پاک وصال؟"
     },
     {
       "VOrder": 18,
@@ -370,7 +387,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: فراق و دوری تو دل مرا دردمند کرده است و اکنون به خاطر وصالت به این حال دچارم."
+      "CoupletSummary": "هوش مصنوعی: از هجران شما دلم بیمار و سرگشته شده است؛ وصال شما کجا و من کجا؟ این سوز و گداز از کجا بر من آمد؟"
     },
     {
       "VOrder": 20,
@@ -387,7 +404,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 0,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: در میان مردم، حالتی دارم که به فراوانی در من جاری است. پس مرا سرزنش نکنید، زیرا من در درد و رنج غوطه‌ور هستم."
+      "CoupletSummary": "هوش مصنوعی: حال من نزد مردم آشکار و زبانزد است؛ مرا سرزنش نکنید که در رنج و عذابم."
     },
     {
       "VOrder": 22,
@@ -404,7 +421,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 0,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: آتش جدایی دوستان، قلبم را سوزانده است در جایی که دیگر از خاکستر خبری نیست."
+      "CoupletSummary": "هوش مصنوعی: ای دوستان یکدل، آتش هجران چنان مرا سوزاند که حتی خاکستری از من باقی نماند."
     },
     {
       "VOrder": 24,
@@ -421,7 +438,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 0,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: فراق و جدایی که من تجربه کرده‌ام، بسیار کم است یا شاید اصلاً وجود ندارد. این احساس جدایی برای من مانند یک فاصله بی‌انتهاست که هرگز به پایان نمی‌رسد."
+      "CoupletSummary": "هوش مصنوعی: آه که هجران شما چه دراز است و آه که جانم را تاب تحمل آن نیست."
     },
     {
       "VOrder": 26,
@@ -438,7 +455,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 0,
       "SectionIndex2": 15,
-      "CoupletSummary": "هوش مصنوعی: عشق در دل من مانند آتش زنده‌ای است که هر لحظه شعله‌ور می‌شود، درست مثل باد ملایمی که در حال وزیدن است."
+      "CoupletSummary": "هوش مصنوعی: عشق در دلم چشمه‌ای جوشان و لبریز دارد و آتش عشق مانند بادهای تند و پراکنده‌کننده شعله می‌کشد."
     },
     {
       "VOrder": 28,
@@ -455,7 +472,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 0,
       "SectionIndex2": 16,
-      "CoupletSummary": "هوش مصنوعی: یا خواب خوشی در آغوش آرامش، آیا می‌توانی دو مصیبت از شما را ببینم که به من می‌رسد؟"
+      "CoupletSummary": "هوش مصنوعی: ای کسی که در گهوارهٔ آسایش خفته‌ای، آیا گرفتار رنج هرگز از شما بهره‌ای می‌بیند؟"
     },
     {
       "VOrder": 30,
@@ -472,7 +489,7 @@
       "CoupletIndex": 15,
       "SectionIndex1": 0,
       "SectionIndex2": 17,
-      "CoupletSummary": "هوش مصنوعی: عاشق شده‌ام و حالم به قدری بد است که طاقت دوری معشوق را ندارم. او در قلب من جایی ویژه دارد و هر درد و ناراحتی‌ای را تحمل می‌کنم، اما دوری او برایم سخت و زجرآور است."
+      "CoupletSummary": "هوش مصنوعی: پس از مرگم از خاک گورم آتش می‌روید؛ در عشق، این محبوب عادت و پیشهٔ من شده است."
     },
     {
       "VOrder": 32,
@@ -489,7 +506,7 @@
       "CoupletIndex": 16,
       "SectionIndex1": 0,
       "SectionIndex2": 18,
-      "CoupletSummary": "هوش مصنوعی: دوستان من، تحمل شنیدن درد و رنج من برای شما سخت است، پس لطفاً از صحبت کردن درباره‌ام دست بردارید."
+      "CoupletSummary": "هوش مصنوعی: گوش شما تاب شنیدن اندوه مرا ندارد؛ پس ای دوستان، این سخن را رها کنید و دیگر از حالم نپرسید."
     },
     {
       "VOrder": 34,

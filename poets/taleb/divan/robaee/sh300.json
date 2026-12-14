@@ -1,0 +1,56 @@
+{
+  "Id": 153923,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۰۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۰۰",
+  "FullUrl": "/taleb/divan/robaee/sh300",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف نوروز و بهار است. نوروز گل را چون چراغی به باغ می‌آورد و غنچه‌ها بر خارها شبیخون می‌زنند. سپس هر گل و گیاه پژمرده‌ای که در باغ بود دوباره با ناز و طراوت جان می‌گیرد و به جلوه‌گری بازمی‌گردد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اراورد",
+      "PlainText": "نوروز چراغ گل بگلزار آورد\r\nوز غنچه شبیخون بسر خار آورد\r\nهر شاهد افسرده که در گلشن دید\r\nبازش بکرشمه بر سر کار آورد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنوروز چراغ گل بگلزار آورد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز غنچه شبیخون بسر خار آورد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر شاهد افسرده که در گلشن دید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبازش بکرشمه بر سر کار آورد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "نوروز چراغ گل بگلزار آورد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نوروز گل را مانند چراغی روشن به گلزار آورد و با غنچه‌ها، که چون نیزه و سپاهی نوخاسته‌اند، بر سر خارها شبیخون زد؛ یعنی غنچه‌ها از میان خارها سر برآوردند و بر آن‌ها چیره شدند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وز غنچه شبیخون بسر خار آورد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "هر شاهد افسرده که در گلشن دید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نوروز هر زیباروی پژمرده‌ای را که در باغ دید، یعنی هر گل و گیاهی را که در زمستان پژمرده بود، دوباره با ناز و عشوه سرزنده کرد و به جلوه‌گری بازگرداند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بازش بکرشمه بر سر کار آورد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

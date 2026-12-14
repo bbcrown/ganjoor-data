@@ -1,0 +1,56 @@
+{
+  "Id": 153678,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۵",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۵",
+  "FullUrl": "/taleb/divan/robaee/sh55",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی با خطاب به خود، شدتِ سوز و درد درونش را وصف می‌کند. گلِ گلشنش شبنم را می‌سوزاند و شیونش ماتم را؛ دردش درمان را می‌کاهد و زخمش مرهم را می‌سوزاند. حاصل سخن آن است که اندوه و زخم او از هر چاره‌ای فراتر است و هیچ دارویی بر آن کارگر نیست.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "مسوزست",
+      "PlainText": "طالب گل گلشن تو شبنم سوزست\r\nآوازه شیون تو ماتم سوزست\r\nهمخانگی درد تو درمان کاهست\r\nهمسایگی زخم تو مرهم سوزست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E(طالب) گل گلشن تو شبنم سوزست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآوازهٔ شیون تو ماتم سوزست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمخانگی درد تو درمان کاهست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمسایگی زخم تو مرهم سوزست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "(طالب) گل گلشن تو شبنم سوزست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای طالب (شاعر خود را خطاب می‌کند)، گلِ گلشنِ تو چنان آتشین است که شبنم را می‌سوزاند، و بانگِ شیون و زاری تو چنان سوزناک است که خودِ ماتم را هم می‌سوزاند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "آوازهٔ شیون تو ماتم سوزست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "همخانگی درد تو درمان کاهست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دردِ تو چنان است که هر درمانی که با آن هم‌خانه شود کاسته و ناتوان می‌شود، و زخمِ تو چنان سوزان است که مرهمی که در کنارش باشد می‌سوزد؛ یعنی درد و زخم تو درمان‌پذیر نیست."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "همسایگی زخم تو مرهم سوزست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

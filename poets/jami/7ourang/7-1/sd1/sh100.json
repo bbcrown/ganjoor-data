@@ -6,7 +6,7 @@
   "FullUrl": "/jami/7ourang/7-1/sd1/sh100",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این شعر، سگکی استخوانی را در دهان دارد و در کنار آب روان می‌بیند. آب صاف و روشن باعث می‌شود که سگ فکر کند در آب استخوان دیگری وجود دارد. با شتاب دهانش را باز می‌کند تا به آن استخوان به‌ظاهر موجود در آب برسد، اما استخوانی که در دهان داشت نیز به آب می‌افتد. در نهایت، سگ به خاطر توهمی که از وجود استخوان در آب داشت، هم استخوان واقعی خود را از دست می‌دهد. این شعر به مفهوم توهم و فریبندگی دنیای ظاهری اشاره دارد.",
+  "PoemSummary": "هوش مصنوعی: این تمثیل داستان سگی است که استخوانی به دهان دارد و در کنار آبی زلال، عکس استخوان را استخوانی دیگر می‌پندارد. چون برای گرفتن آن دهان باز می‌کند، استخوانِ واقعی‌اش در آب می‌افتد. نتیجهٔ داستان این است که هر که در پی خیالِ نابود برود، داشتهٔ حقیقی‌اش را از دست می‌دهد. با توجه به بخش پیشین، این مثال به خواننده‌ای از قرآن اشاره دارد که با رها کردن حضور و مشاهده و پرداختن به جزئیات معانی، دولتِ حاضرِ خود را از دست می‌دهد.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "سگکی می شد استخوان به دهان\r\nکرده ره بر کنار آب روان\r\nبس که آن آب صاف و روشن بود\r\nعکس آن استخوان در آب نمود\r\nبرد بیچاره سگ گمان که مگر\r\nهست در آب استخوان دگر\r\nلب چو بگشاد سوی آن به شتاب\r\nاستخوانش از دهان فتاد در آب\r\nنیست را هستی توهم کرد\r\nبهر آن نیست هست را گم کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسگکی می شد استخوان به دهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرده ره بر کنار آب روان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبس که آن آب صاف و روشن بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعکس آن استخوان در آب نمود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرد بیچاره سگ گمان که مگر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهست در آب استخوان دگر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلب چو بگشاد سوی آن به شتاب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاستخوانش از دهان فتاد در آب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیست را هستی توهم کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبهر آن نیست هست را گم کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ان",
       "PlainText": "سگکی می شد استخوان به دهان\r\nکرده ره بر کنار آب روان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسگکی می شد استخوان به دهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرده ره بر کنار آب روان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ود",
       "PlainText": "بس که آن آب صاف و روشن بود\r\nعکس آن استخوان در آب نمود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبس که آن آب صاف و روشن بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعکس آن استخوان در آب نمود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "گر",
       "PlainText": "برد بیچاره سگ گمان که مگر\r\nهست در آب استخوان دگر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرد بیچاره سگ گمان که مگر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهست در آب استخوان دگر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "اب",
       "PlainText": "لب چو بگشاد سوی آن به شتاب\r\nاستخوانش از دهان فتاد در آب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلب چو بگشاد سوی آن به شتاب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاستخوانش از دهان فتاد در آب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "مکرد",
       "PlainText": "نیست را هستی توهم کرد\r\nبهر آن نیست هست را گم کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیست را هستی توهم کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبهر آن نیست هست را گم کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: سگی استخوانی را به دهان گرفته بود و در کنار آب جاری به راه خود ادامه می‌داد."
+      "CoupletSummary": "هوش مصنوعی: سگی کوچک استخوانی به دهان گرفته بود و از کنار جوی آب روانی می‌گذشت."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: به خاطر شفافیت و روشنی آب، تصویر استخوان در آن به وضوح دیده می‌شد."
+      "CoupletSummary": "هوش مصنوعی: آن آب چنان زلال و روشن بود که تصویر آن استخوان در آن پیدا شد."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: سگ بیچاره فکر می‌کند که در آب استخوان دیگری وجود دارد، اما در حقیقت چنین نیست."
+      "CoupletSummary": "هوش مصنوعی: سگ بیچاره گمان کرد که شاید در آب استخوان دیگری هم هست."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: وقتی لب به سخن گشود و به سوی آن شخص رفت، استخوانش از دهانش به سرعت به آب افتاد."
+      "CoupletSummary": "هوش مصنوعی: همین که با شتاب دهانش را به سوی آن استخوانِ درون آب باز کرد، استخوانی که در دهان داشت به آب افتاد."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: موجودی که وجود ندارد را به اشتباه وجودی در نظر می‌گیری و به همین دلیل وجود واقعی را از دست می‌دهی."
+      "CoupletSummary": "هوش مصنوعی: چیزی را که وجود نداشت موجود پنداشت و به خاطر آن خیالِ بی‌اصل، آنچه را واقعاً داشت از دست داد."
     },
     {
       "VOrder": 10,

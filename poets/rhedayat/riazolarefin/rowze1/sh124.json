@@ -6,7 +6,7 @@
   "FullUrl": "/rhedayat/riazolarefin/rowze1/sh124",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: پهلوان محمود، معروف به پوریای ولی، شخصیتی برجسته و شناخته شده در عرصه‌های ادبی و معنوی است. او به عنوان یک عارف کامل شناخته شده و آثار مهمی از جمله مثنوی \u0022کنز الحقایق\u0022 را به جا گذاشته است. برخی او را پسر بوریای ولی می‌دانند و تأثیرات عمیقش در اشعار و عرفان قابل مشاهده است. وی در سنه ۷۰۳ هجری قمری این اثر را به اتمام رسانده و در سنه ۷۲۲ فوت کرده است. در شب وفاتش، او شعری سروده و در آن به مساله عشق و معنویت پرداخته است. رباعیات او نیز به مفاهیمی چون ایمان، خودشناسی و دوری از کبر و کینه اشاره دارند و همگی بیانگر عمق اندیشه‌های او هستند.",
+  "PoemSummary": "هوش مصنوعی: شعر دربارهٔ شخصیت عارف و شاعر ایرانی، قتالی خوارزمی است که به عنوان یک عالمی کامل و صاحب فضایل روحانی و معنوی شناخته می‌شود. وی در تاریخ و ادبیات با آثارش، به ویژه مثنوی \u0022کنز الحقایق\u0022، به خوبی معرفی شده است. در این اشعار، تأکید بر اهمیت اخلاق و زبان به عنوان کلید بهشت و دوزخ وجود دارد و فراخوانی به درک عمیق‌تری از مسلمانی و انسانیت به چشم می‌خورد. همچنین، او از مغلطه‌های دنیا و تبعات آن سخن می‌گوید و بر ضرورت خودشناسی و دوری از کبر و کینه تأکید دارد. در لحظهٔ وفاتش، شعری به یادگار گذاشته که نشان از حال و هوای روحانی و تفکری عمیق او دارد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "امشب ز سر صدق و صفای دل من\r\nدر میکده آن هوش ربای دل من\r\nجامی به کفم داد که بستان و بنوش\r\nگفتم نخورم گفت برای دل من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eامشب ز سر صدق و صفایِ دل من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر میکده آن هوش ربایِ دل من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجامی به کفم داد که بستان و بنوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفتم نخورم گفت برای دلِ من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ایدلمن",
       "PlainText": "امشب ز سر صدق و صفای دل من\r\nدر میکده آن هوش ربای دل من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eامشب ز سر صدق و صفایِ دل من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر میکده آن هوش ربایِ دل من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ن",
       "PlainText": "جامی به کفم داد که بستان و بنوش\r\nگفتم نخورم گفت برای دل من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجامی به کفم داد که بستان و بنوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفتم نخورم گفت برای دلِ من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "وست",
       "PlainText": "بهشت و دوزخت با تست در پوست\r\nچرا بیرون زخود می جویی ای دوست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبهشت و دوزخت با تست در پوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچرا بیرون زخود می‌جویی ای دوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 47
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "ار",
       "PlainText": "اگر تو خوی خوش داری به هر کار\r\nاز آن خویت بهشت آید پدیدار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر تو خوی خوش داری به هر کار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز آن خویت بهشت آید پدیدار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 47
     },
     {
       "Index": 6,
@@ -67,7 +76,9 @@
       "RhymeLetters": "اید",
       "PlainText": "وگر خوی بدت اندر رباید\r\nاز آن جز دوزخت چیزی نیاید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوگر خویِ بدت اندر رباید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز آن جز دوزخت چیزی نیاید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 47
     },
     {
       "Index": 7,
@@ -77,7 +88,9 @@
       "RhymeLetters": "ار",
       "PlainText": "دهان تو کلیدانی است هموار\r\nزبان تو کلید آن نگه دار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدهان تو کلیدانی است هموار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزبان تو کلید آن نگه دار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 47
     },
     {
       "Index": 8,
@@ -87,7 +100,9 @@
       "RhymeLetters": "یدست",
       "PlainText": "بهشت و دوزخت را یک کلیدست\r\nکلید این چنین هرگز که دیدست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبهشت و دوزخت را یک کلیدست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکلید این چنین هرگز که دیدست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 47
     },
     {
       "Index": 9,
@@ -97,7 +112,9 @@
       "RhymeLetters": "ار",
       "PlainText": "کزو گه گل دهد در باغ و گه خار\r\nگهی جنت گشاید زو گهی نار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکزو گه گل دهد در باغ و گه خار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگهی جنت گشاید زو گهی نار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 47
     },
     {
       "Index": 10,
@@ -107,7 +124,9 @@
       "RhymeLetters": "دان",
       "PlainText": "زبانت را کلیدی همچنان دان\r\nبدان کت آرزو باشد بگردان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزبانت را کلیدی همچنان دان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدان کت آرزو باشد بگردان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 47
     },
     {
       "Index": 11,
@@ -117,7 +136,9 @@
       "RhymeLetters": "یماست",
       "PlainText": "به خیری گر بگردانی نعیم است\r\nبه شری گر بجنبانی جحیم است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه خیری گر بگردانی نعیم است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه شری گر بجنبانی جحیم است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 47
     },
     {
       "Index": 12,
@@ -127,7 +148,9 @@
       "RhymeLetters": "دم",
       "PlainText": "در این عالم مزن از نیک و بد دم\r\nکه هم ابلیس می باید هم آدم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر این عالم مزن از نیک و بد دم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه هم ابلیس می‌باید هم آدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 47
     },
     {
       "Index": 13,
@@ -137,7 +160,9 @@
       "RhymeLetters": "ان",
       "PlainText": "چه نیکو گفت آن مرد سخن دان\r\nبدان صوفی سرگردان حیران",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه نیکو گفت آن مرد سخن دان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدان صوفیِ سرگردانِ حیران\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 47
     },
     {
       "Index": 14,
@@ -147,7 +172,9 @@
       "RhymeLetters": "د",
       "PlainText": "که صوفی و امام و شیخ و زاهد\r\nسه ماهه دار و خلوت شین عابد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه صوفی و امام و شیخ و زاهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسه ماهه دار و خلوت شین عابد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 47
     },
     {
       "Index": 15,
@@ -157,7 +184,9 @@
       "RhymeLetters": "مان",
       "PlainText": "همه گشتی و کارت شد به سامان\r\nکنون وقت است اگر گردی مسلمان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمه گشتی و کارت شد به سامان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکنون وقت است اگر گردی مسلمان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 47
     },
     {
       "Index": 16,
@@ -167,7 +196,9 @@
       "RhymeLetters": "ست",
       "PlainText": "مسلمانی ورای این و آن است\r\nکه آن از علم خاص الخاص جانست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمسلمانی ورای این و آن است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه آن از علم خاص الخاصِ جانست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 47
     },
     {
       "Index": 17,
@@ -177,7 +208,9 @@
       "RhymeLetters": "ر",
       "PlainText": "به کس مپسند آنچت نیست درخور\r\nمسلمانی همین است ای برادر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه کس مپسند آنچت نیست درخور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمسلمانی همین است ای برادر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 47
     },
     {
       "Index": 18,
@@ -187,7 +220,9 @@
       "RhymeLetters": "تما",
       "PlainText": "آنیم که پیل برنتابد لت ما\r\nبر چرخ زنند نوبت شوکت ما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنیم که پیل برنتابد لت ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر چرخ زنند نوبتِ شوکتِ ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 46
     },
     {
       "Index": 19,
@@ -197,7 +232,9 @@
       "RhymeLetters": "ی",
       "PlainText": "گر در صف ما مورچه ای گیرد جای\r\nآن مورچه شیر گردد از دولت ما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر در صف ما مورچه‌ای گیرد جای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن مورچه شیر گردد از دولتِ ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 46
     },
     {
       "Index": 20,
@@ -207,7 +244,9 @@
       "RhymeLetters": "هبایدداشت",
       "PlainText": "گر مرد رهی نظر به ره باید داشت\r\nخود را نگه از هزار چه باید داشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر مردِ رهی نظر به ره باید داشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخود را نگه از هزار چَه باید داشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 45
     },
     {
       "Index": 21,
@@ -217,7 +256,9 @@
       "RhymeLetters": "ت",
       "PlainText": "در خانه دوستان چو محرم گشتی\r\nدست و دل و دیده را نگه باید داشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر خانهٔ دوستان چو محرم گشتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدست و دل و دیده را نگه باید داشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 45
     },
     {
       "Index": 22,
@@ -227,7 +268,9 @@
       "RhymeLetters": "ورمیبایدبود",
       "PlainText": "با قوت پیل مور می باید بود\r\nبا ملک دو کون عور می باید بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا قوّت پیل مور می‌باید بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا ملک دو کون عور می‌باید بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 44
     },
     {
       "Index": 23,
@@ -237,7 +280,9 @@
       "RhymeLetters": "د",
       "PlainText": "این طرفه نگر که عیب هر آدمیی\r\nمی باید دید و کور می باید بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین طرفه نگر که عیب هر آدمئی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌باید دید و کور می‌باید بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 44
     },
     {
       "Index": 24,
@@ -247,7 +292,9 @@
       "RhymeLetters": "ید",
       "PlainText": "جز دست تو زلف تو نیارست کشید\r\nجز پای تو سوی تو نیارست دوید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجز دست تو زلف تو نیارست کشید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز پای تو سوی تو نیارست دوید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 43
     },
     {
       "Index": 25,
@@ -257,7 +304,9 @@
       "RhymeLetters": "ید",
       "PlainText": "از روی تو چشم من نظر زان ببرید\r\nکان روی بجز چشم تو نتواند دید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز رویِ تو چشم من نظر زان ببرید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکان روی بجز چشم تو نتواند دید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 43
     },
     {
       "Index": 26,
@@ -267,7 +316,9 @@
       "RhymeLetters": "جود",
       "PlainText": "سه نقطه یکی شدند در اصل وجود\r\nتا آدم بیچاره در آمد به سجود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسه نقطه یکی شدند در اصلِ وجود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا آدم بیچاره در آمد به سجود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 42
     },
     {
       "Index": 27,
@@ -277,7 +328,9 @@
       "RhymeLetters": "د",
       "PlainText": "عشق و می و جام هر سه یاری کردند\r\nتا طاعت ابلیس نگردد مردود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق و می و جام هر سه یاری کردند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا طاعت ابلیس نگردد مردود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 42
     },
     {
       "Index": 28,
@@ -287,7 +340,9 @@
       "RhymeLetters": "رد",
       "PlainText": "گر کار جهان به زور بودی و نبرد\r\nمرد از سرنامرد برآوردی گرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر کارِ جهان به زور بودی و نبرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرد از سرِنامرد برآوردی گرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 41
     },
     {
       "Index": 29,
@@ -297,7 +352,9 @@
       "RhymeLetters": "رد",
       "PlainText": "این کار جهان چو کعبتین است و چونرد\r\nنامرد ز مردمی برو چتوان کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین کار جهان چو کعبتین است و چونرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنامرد ز مردمی برو چتوان کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 41
     },
     {
       "Index": 30,
@@ -307,7 +364,9 @@
       "RhymeLetters": "ندم",
       "PlainText": "آنم که دل از کون و مکان برکندم\r\nوز خوان جهان به لقمه ای خرسندم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که دل از کون و مکان برکندم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز خوان جهان به لقمه‌ای خرسندم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 40
     },
     {
       "Index": 31,
@@ -317,7 +376,9 @@
       "RhymeLetters": "م",
       "PlainText": "کندم ز سر کوه قناعت سنگی\r\nآوردم و بر رخنه آز افکندم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکندم ز سر کوه قناعت سنگی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآوردم و بر رخنهٔ آز افکندم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 40
     },
     {
       "Index": 32,
@@ -327,7 +388,9 @@
       "RhymeLetters": "یریمردی",
       "PlainText": "گر بر سر نفس خود امیری مردی\r\nور بر دگری نکته نگیری مردی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر بر سرِ نفسِ خود امیری مردی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eور بر دگری نکته نگیری مردی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 39
     },
     {
       "Index": 33,
@@ -337,7 +400,9 @@
       "RhymeLetters": "ی",
       "PlainText": "مردی نبود فتاده را پای زدن\r\nگر دست فتاده ای بگیری مردی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمردی نبود فتاده را پای زدن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر دست فتاده‌ای بگیری مردی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 39
     },
     {
       "Index": 34,
@@ -347,7 +412,9 @@
       "RhymeLetters": "انومگوی",
       "PlainText": "از دفتر عشق راز می خوان و مگوی\r\nمرکب پی این طایفه می ران و مگوی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز دفتر عشق راز می‌خوان و مگوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرکب پیِ این طایفه می‌ران و مگوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 38
     },
     {
       "Index": 35,
@@ -357,7 +424,9 @@
       "RhymeLetters": "ی",
       "PlainText": "خواهی که دل و دین به سلامت ببری\r\nمی بین و مکن ظاهر و می دان و مگوی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخواهی که دل و دین به سلامت ببری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌بین و مکن ظاهر و می‌دان و مگوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 38
     },
     {
       "Index": 36,
@@ -367,7 +436,9 @@
       "RhymeLetters": "ستی",
       "PlainText": "تا بر سر کبر و کینه هستی پستی\r\nتا پیرو نفس بت پرستی مستی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا بر سر کبر و کینه هستی پستی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا پیرو نفسِ بت پرستی مستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 14,
+      "MetreRefSectionIndex": 48
     },
     {
       "Index": 37,
@@ -377,7 +448,9 @@
       "RhymeLetters": "ی",
       "PlainText": "از فکر جهان و قید و اندیشه او\r\nچون شیشه آرزو شکستی رستی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز فکر جهان و قید و اندیشهٔ او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون شیشهٔ آرزو شکستی رستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 14,
+      "MetreRefSectionIndex": 48
     },
     {
       "Index": 38,
@@ -388,7 +461,8 @@
       "PlainText": "از دفتر عشق راز می خوان و مگوی\r\nمرکب پی این طایفه می ران و مگوی\r\nخواهی که دل و دین به سلامت ببری\r\nمی بین و مکن ظاهر و می دان و مگوی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز دفتر عشق راز می‌خوان و مگوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرکب پیِ این طایفه می‌ران و مگوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخواهی که دل و دین به سلامت ببری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌بین و مکن ظاهر و می‌دان و مگوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 39,
@@ -399,7 +473,8 @@
       "PlainText": "گر بر سر نفس خود امیری مردی\r\nور بر دگری نکته نگیری مردی\r\nمردی نبود فتاده را پای زدن\r\nگر دست فتاده ای بگیری مردی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر بر سرِ نفسِ خود امیری مردی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eور بر دگری نکته نگیری مردی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمردی نبود فتاده را پای زدن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر دست فتاده‌ای بگیری مردی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 40,
@@ -410,7 +485,8 @@
       "PlainText": "آنم که دل از کون و مکان برکندم\r\nوز خوان جهان به لقمه ای خرسندم\r\nکندم ز سر کوه قناعت سنگی\r\nآوردم و بر رخنه آز افکندم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که دل از کون و مکان برکندم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز خوان جهان به لقمه‌ای خرسندم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکندم ز سر کوه قناعت سنگی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآوردم و بر رخنهٔ آز افکندم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 41,
@@ -421,7 +497,8 @@
       "PlainText": "گر کار جهان به زور بودی و نبرد\r\nمرد از سرنامرد برآوردی گرد\r\nاین کار جهان چو کعبتین است و چونرد\r\nنامرد ز مردمی برو چتوان کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر کارِ جهان به زور بودی و نبرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرد از سرِنامرد برآوردی گرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین کار جهان چو کعبتین است و چونرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنامرد ز مردمی برو چتوان کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 42,
@@ -432,7 +509,8 @@
       "PlainText": "سه نقطه یکی شدند در اصل وجود\r\nتا آدم بیچاره در آمد به سجود\r\nعشق و می و جام هر سه یاری کردند\r\nتا طاعت ابلیس نگردد مردود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسه نقطه یکی شدند در اصلِ وجود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا آدم بیچاره در آمد به سجود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق و می و جام هر سه یاری کردند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا طاعت ابلیس نگردد مردود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 43,
@@ -443,7 +521,8 @@
       "PlainText": "جز دست تو زلف تو نیارست کشید\r\nجز پای تو سوی تو نیارست دوید\r\nاز روی تو چشم من نظر زان ببرید\r\nکان روی بجز چشم تو نتواند دید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجز دست تو زلف تو نیارست کشید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز پای تو سوی تو نیارست دوید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز رویِ تو چشم من نظر زان ببرید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکان روی بجز چشم تو نتواند دید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 44,
@@ -454,7 +533,8 @@
       "PlainText": "با قوت پیل مور می باید بود\r\nبا ملک دو کون عور می باید بود\r\nاین طرفه نگر که عیب هر آدمیی\r\nمی باید دید و کور می باید بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا قوّت پیل مور می‌باید بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا ملک دو کون عور می‌باید بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین طرفه نگر که عیب هر آدمئی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌باید دید و کور می‌باید بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 45,
@@ -465,7 +545,8 @@
       "PlainText": "گر مرد رهی نظر به ره باید داشت\r\nخود را نگه از هزار چه باید داشت\r\nدر خانه دوستان چو محرم گشتی\r\nدست و دل و دیده را نگه باید داشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر مردِ رهی نظر به ره باید داشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخود را نگه از هزار چَه باید داشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر خانهٔ دوستان چو محرم گشتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدست و دل و دیده را نگه باید داشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 46,
@@ -476,7 +557,8 @@
       "PlainText": "آنیم که پیل برنتابد لت ما\r\nبر چرخ زنند نوبت شوکت ما\r\nگر در صف ما مورچه ای گیرد جای\r\nآن مورچه شیر گردد از دولت ما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنیم که پیل برنتابد لت ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر چرخ زنند نوبتِ شوکتِ ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر در صف ما مورچه‌ای گیرد جای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن مورچه شیر گردد از دولتِ ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 47,
@@ -487,7 +569,8 @@
       "PlainText": "بهشت و دوزخت با تست در پوست\r\nچرا بیرون زخود می جویی ای دوست\r\nاگر تو خوی خوش داری به هر کار\r\nاز آن خویت بهشت آید پدیدار\r\nوگر خوی بدت اندر رباید\r\nاز آن جز دوزخت چیزی نیاید\r\nدهان تو کلیدانی است هموار\r\nزبان تو کلید آن نگه دار\r\nبهشت و دوزخت را یک کلیدست\r\nکلید این چنین هرگز که دیدست\r\nکزو گه گل دهد در باغ و گه خار\r\nگهی جنت گشاید زو گهی نار\r\nزبانت را کلیدی همچنان دان\r\nبدان کت آرزو باشد بگردان\r\nبه خیری گر بگردانی نعیم است\r\nبه شری گر بجنبانی جحیم است\r\nدر این عالم مزن از نیک و بد دم\r\nکه هم ابلیس می باید هم آدم\r\nچه نیکو گفت آن مرد سخن دان\r\nبدان صوفی سرگردان حیران\r\nکه صوفی و امام و شیخ و زاهد\r\nسه ماهه دار و خلوت شین عابد\r\nهمه گشتی و کارت شد به سامان\r\nکنون وقت است اگر گردی مسلمان\r\nمسلمانی ورای این و آن است\r\nکه آن از علم خاص الخاص جانست\r\nبه کس مپسند آنچت نیست درخور\r\nمسلمانی همین است ای برادر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبهشت و دوزخت با تست در پوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچرا بیرون زخود می‌جویی ای دوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر تو خوی خوش داری به هر کار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز آن خویت بهشت آید پدیدار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوگر خویِ بدت اندر رباید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز آن جز دوزخت چیزی نیاید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدهان تو کلیدانی است هموار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزبان تو کلید آن نگه دار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبهشت و دوزخت را یک کلیدست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکلید این چنین هرگز که دیدست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکزو گه گل دهد در باغ و گه خار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگهی جنت گشاید زو گهی نار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزبانت را کلیدی همچنان دان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدان کت آرزو باشد بگردان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn8\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه خیری گر بگردانی نعیم است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه شری گر بجنبانی جحیم است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn9\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر این عالم مزن از نیک و بد دم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه هم ابلیس می‌باید هم آدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn10\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه نیکو گفت آن مرد سخن دان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدان صوفیِ سرگردانِ حیران\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn11\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه صوفی و امام و شیخ و زاهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسه ماهه دار و خلوت شین عابد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn12\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمه گشتی و کارت شد به سامان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکنون وقت است اگر گردی مسلمان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn13\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمسلمانی ورای این و آن است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه آن از علم خاص الخاصِ جانست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn14\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه کس مپسند آنچت نیست درخور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمسلمانی همین است ای برادر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 14
+      "CoupletsCount": 14,
+      "MetreId": 12
     },
     {
       "Index": 48,
@@ -498,7 +581,8 @@
       "PlainText": "تا بر سر کبر و کینه هستی پستی\r\nتا پیرو نفس بت پرستی مستی\r\nاز فکر جهان و قید و اندیشه او\r\nچون شیشه آرزو شکستی رستی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا بر سر کبر و کینه هستی پستی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا پیرو نفسِ بت پرستی مستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز فکر جهان و قید و اندیشهٔ او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون شیشهٔ آرزو شکستی رستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 14
     }
   ],
   "Verses": [
@@ -507,7 +591,7 @@
       "Position": "Paragraph",
       "Text": "اسم شریفش پهلوان محمود مشهور به پوریای ولی. بین الخواص و العوام مشهور و معروف و به فضایل صوری و معنوی موصوف. احوال فرخنده مالش در کتب تواریخ و تذکرهٔ شعرا و عرفا مذکور. گویند کسی در قوت و قدرت با وی برابری نکرده. بعضی او را پسر بوریای ولی دانسته و برخی این لقب را بر خود آن جناب بسته. هذا اصح بایّ تقدیر عارفی کامل و کاملی واصل بوده. حقایق و معارفی بسیار از وی بروز و ظهور نموده. مثنوی کنز الحقایق از منظومات آن جناب است. بعضی از اشعار آن کتاب و گلشن به هم آمیخته، غالباً از کنز الحقایق بوده باشد. زیرا که کتاب کنزالحقایق در سنهٔ ۷۰۳ صورت اتمام یافته و شیخ شبستری هفده سال بعد از آن گلشن راز را منظوم نموده. وفاتش در سنهٔ ۷۲۲، مزارش در خیوق خوارزم است. گویند در شبی که وفات یافت این رباعی را گفت و علی الصباح بر سجاده‌اش یافتند:",
       "CoupletIndex": 0,
-      "CoupletSummary": "هوش مصنوعی: پهلوان محمود، که به پوریای ولی مشهور است، در میان خاص و عام شناخته شده و به فضایل ظاهری و باطنی خود معروف است. زندگی پربار او در کتاب‌های تاریخ و تذکره‌های شعرا و عرفا ذکر شده است. گفته می‌شود که هیچ‌کس در قدرت و توانایی با او قابل مقایسه نبوده است. بعضی او را پسر بوریای ولی می‌دانند و برخی دیگر این لقب را به خود او نسبت می‌دهند. به هر حال، او عارفی کامل و صاحب معرفت بوده که حقایق و معارف زیادی از او نمایان شده است. کتاب مثنوی کنز الحقایق یکی از آثار اوست و بسیاری از اشعار آن و همچنین در گلشن راز به هم پیوسته‌اند. چون کتاب کنز الحقایق در سال ۷۰۳ به پایان رسیده و شیخ شبستری ۱۷ سال بعد از آن گلشن راز را سروده است. او در سال ۷۲۲ درگذشته و آرامگاهش در خیوق خوارزم واقع شده است. گفته می‌شود در شبی که وفات کرد، این رباعی را سرود و صبح روز بعد بر سجاده‌اش یافتند."
+      "CoupletSummary": "هوش مصنوعی: نویسنده دربارهٔ پهلوان محمود، معروف به پوریای ولی، می‌گوید که نزد خاص و عام مشهور بوده و در زور و توانایی همتایی نداشته است. او را عارفی کامل می‌داند و مثنوی «کنزالحقایق» را از او می‌شمارد. چون این کتاب در سال ۷۰۳ تمام شده و گلشن راز هفده سال بعد سروده شده، به گمان او بیت‌های مشترک دو کتاب از کنزالحقایق است. وفاتش را سال ۷۲۲ و آرامگاهش را در خیوق خوارزم می‌داند و می‌گوید رباعی زیر را در شب مرگ سروده و بامداد آن را روی سجاده‌اش یافته‌اند."
     },
     {
       "VOrder": 2,
@@ -521,7 +605,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: امشب با تمام صداقت و نیت پاک دل من، به میکده می‌روم و به آن جاذبه‌ای که دل من را به خود جذب می‌کند، فکر می‌کنم."
+      "CoupletSummary": "هوش مصنوعی: امشب آن معشوقِ دل‌ربای من، از سر صدق و صفای دل من، در میکده..."
     },
     {
       "VOrder": 4,
@@ -538,7 +622,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: برای من جامی آورد و گفت بگیر و بنوش. من گفتم نمی‌خورم، او گفت برای خاطر من این کار را بکن."
+      "CoupletSummary": "هوش مصنوعی: ...جامی به دستم داد و گفت بگیر و بنوش. گفتم نمی‌نوشم، گفت به خاطر دل من بنوش. اشاره‌ای عارفانه است به پذیرفتن جام مرگ و وصال از دست محبوب."
     },
     {
       "VOrder": 6,
@@ -561,7 +645,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 47,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: بهشت و جهنم در درون خود انسان‌ها قرار دارد، پس چرا به دنبال آن خارج از خود می‌گردی، ای دوست؟"
+      "CoupletSummary": "هوش مصنوعی: ای دوست، بهشت و دوزخ تو در وجود خود توست؛ چرا آن‌ها را بیرون از خودت جست‌وجو می‌کنی؟"
     },
     {
       "VOrder": 9,
@@ -589,7 +673,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 47,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اگر تو خوب و خوش‌خلق باشی، در هر کاری که انجام دهی، نتیجه‌اش بهشت و خوشی را به نمایش خواهد گذاشت."
+      "CoupletSummary": "هوش مصنوعی: اگر در هر کاری خوی نیک داشته باشی، بهشت تو از همان خوی نیک پدید می‌آید."
     },
     {
       "VOrder": 13,
@@ -606,7 +690,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 47,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: اگر خصلت‌های بد تو را تسخیر کند، از آن‌جا جز جهنم چیزی برنخواهد آمد."
+      "CoupletSummary": "هوش مصنوعی: و اگر خوی بد تو را در چنگ خود بگیرد، از آن چیزی جز دوزخ نصیبت نمی‌شود."
     },
     {
       "VOrder": 15,
@@ -623,7 +707,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 47,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: لبان تو مانند دروازه‌ای هستند که به راحتی می‌توانند احساسات و سخنان را باز کنند، و زبان تو همان کلید است که می‌تواند آن را باز کند و نگه دارد."
+      "CoupletSummary": "هوش مصنوعی: دهانت مانند قفلی است و زبانت کلید آن؛ پس آن کلید را نگه دار و مراقبش باش."
     },
     {
       "VOrder": 17,
@@ -640,7 +724,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 47,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: بهشت و جهنم به دست یک نفر کنترل می‌شوند و هرگز کسی را ندیده‌ایم که چنین قدرتی داشته باشد."
+      "CoupletSummary": "هوش مصنوعی: بهشت و دوزخ تو هر دو یک کلید دارند؛ چه کسی هرگز چنین کلید شگفتی دیده است؟"
     },
     {
       "VOrder": 19,
@@ -657,7 +741,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 47,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: این بیت به طبیعت متغیر و ناپایداری زندگی اشاره دارد. از یک سو، در زندگی ممکن است لحظات زیبا و گویا مانند گل و باغ را تجربه کنیم، و از سوی دیگر، با چالش‌ها و سختی‌ها مانند خار و آتش نیز روبه‌رو شویم. این تغییرات نشان‌دهنده‌ی تأثیرات مثبت و منفی در زندگی انسان هستند و به ما یادآوری می‌کنند که زندگی همواره در حال تغییر است."
+      "CoupletSummary": "هوش مصنوعی: کلیدی که گاهی در باغ گل می‌رویاند و گاهی خار، و گاهی در بهشت را با آن می‌گشایند و گاهی در آتش دوزخ را."
     },
     {
       "VOrder": 21,
@@ -674,7 +758,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 47,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: زبانت را همانند کلیدی بدان که می‌تواند درهای آرزوهایت را باز کند."
+      "CoupletSummary": "هوش مصنوعی: زبانت را چنین کلیدی بدان و آن را به هر سو که می‌خواهی بچرخان."
     },
     {
       "VOrder": 23,
@@ -691,7 +775,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 47,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: اگر به خیر و نیکی روی بیاوری، رهی به بهشت خواهی یافت و اگر به سمت بدی حرکت کنی، به عذاب و جهنم دچار خواهی شد."
+      "CoupletSummary": "هوش مصنوعی: اگر زبانت را به نیکی بچرخانی، نتیجه‌اش نعمت بهشت است؛ و اگر به بدی بجنبانی، نتیجه‌اش دوزخ است."
     },
     {
       "VOrder": 25,
@@ -708,7 +792,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 47,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: در این دنیا نباید به خوبی و بدی فکر کنی، زیرا هر دو جنبه وجود دارند و هم شیطان و هم انسان باید باشند."
+      "CoupletSummary": "هوش مصنوعی: در این جهان دربارهٔ نیک و بد مردم داوری مکن و سخن مگو؛ زیرا در نظام آفرینش هم وجود ابلیس لازم است و هم وجود آدم."
     },
     {
       "VOrder": 27,
@@ -731,7 +815,7 @@
       "CoupletIndex": 15,
       "SectionIndex1": 47,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: آن مرد دانا به خوبی بیان کرد که آن صوفی گمراه و سرگردان در حیرت است."
+      "CoupletSummary": "هوش مصنوعی: آن مرد سخن‌شناس به آن صوفیِ سرگردان و حیران چه نیکو گفت..."
     },
     {
       "VOrder": 30,
@@ -748,7 +832,7 @@
       "CoupletIndex": 16,
       "SectionIndex1": 47,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: صوفی، امام، شیخ و زاهد، همه در یک جا جمع شده‌اند و در حال عبادت و تمرکز بر علم و معرفت هستند. آنها به دور از دنیای اقتصادی و مسائل دنیوی به زندگی معنوی و خدایی خود مشغولند."
+      "CoupletSummary": "هوش مصنوعی: ...که تو صوفی و امام و شیخ و زاهد شدی، و عابدی گوشه‌نشین که چلّه‌های سه‌ماهه می‌گیرد."
     },
     {
       "VOrder": 32,
@@ -765,7 +849,7 @@
       "CoupletIndex": 17,
       "SectionIndex1": 47,
       "SectionIndex2": 15,
-      "CoupletSummary": "هوش مصنوعی: همه جا را سفر کردی و کارهایت به راه افتاده است، حالا وقت آن رسیده که اگر می‌خواهی ایمان بیاوری، به سمت مسلمان شدن برو."
+      "CoupletSummary": "هوش مصنوعی: همهٔ این مرتبه‌ها را پیمودی و کارت سامان گرفت؛ اکنون وقت آن است که مسلمانِ واقعی شوی."
     },
     {
       "VOrder": 34,
@@ -782,7 +866,7 @@
       "CoupletIndex": 18,
       "SectionIndex1": 47,
       "SectionIndex2": 16,
-      "CoupletSummary": "هوش مصنوعی: مسلمان واقعی کسی است که فراتر از ظاهر و ظواهر دین می‌باشد و عمق ایمان او ناشی از دانشی خاص و درونی است که از روح او نشأت می‌گیرد."
+      "CoupletSummary": "هوش مصنوعی: مسلمانی حقیقی فراتر از این عنوان‌ها و مقام‌هاست، زیرا از دانش ویژهٔ برگزیده‌ترینِ جان‌ها سرچشمه می‌گیرد."
     },
     {
       "VOrder": 36,
@@ -799,7 +883,7 @@
       "CoupletIndex": 19,
       "SectionIndex1": 47,
       "SectionIndex2": 17,
-      "CoupletSummary": "هوش مصنوعی: هر چیزی را که خودت شایسته می‌دانی، برای دیگران هم مناسب ندان و سعی کن با دیگران با فهم و درک بیشتری برخورد کنی. این موضوعی است که باید در زندگی‌ات مد نظر داشته باشی، ای برادر."
+      "CoupletSummary": "هوش مصنوعی: ای برادر، آنچه برای خودت شایسته نمی‌دانی برای دیگری نیز مپسند؛ مسلمانی همین است."
     },
     {
       "VOrder": 38,
@@ -821,7 +905,7 @@
       "CoupletIndex": 20,
       "SectionIndex1": 46,
       "SectionIndex2": 18,
-      "CoupletSummary": "هوش مصنوعی: ما کسانی هستیم که فیل بزرگ بر ما تحمیل نمی‌شود، بلکه بر گردونه زمان، نوبت شکوه و عظمت ما می‌چرخد."
+      "CoupletSummary": "هوش مصنوعی: ما کسانی هستیم که حتی فیل تاب ضربهٔ ما را ندارد و آوازهٔ شکوه ما را در آسمان با نوبت و کوس می‌نوازند."
     },
     {
       "VOrder": 41,
@@ -838,7 +922,7 @@
       "CoupletIndex": 21,
       "SectionIndex1": 46,
       "SectionIndex2": 19,
-      "CoupletSummary": "هوش مصنوعی: اگر در جمع ما یک مورچه هم جای بگیرد، آن مورچه به برکت ما شیر می‌شود."
+      "CoupletSummary": "هوش مصنوعی: اگر مورچه‌ای در صف ما جای گیرد، به برکت اقبال ما شیر می‌شود؛ یعنی همراهی با اهل این راه، ناتوان را نیرومند می‌کند."
     },
     {
       "VOrder": 43,
@@ -862,7 +946,7 @@
       "CoupletIndex": 23,
       "SectionIndex1": 45,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: اگر کسی در مسیر زندگی قدم برمی‌دارد، باید به راه توجه کند و خود را از خطرات حفظ کند."
+      "CoupletSummary": "هوش مصنوعی: اگر رهرو این راه هستی، باید چشمت به راه باشد و خود را از هزار چاه و دام بر سر راه نگه داری."
     },
     {
       "VOrder": 46,
@@ -879,7 +963,7 @@
       "CoupletIndex": 24,
       "SectionIndex1": 45,
       "SectionIndex2": 21,
-      "CoupletSummary": "هوش مصنوعی: وقتی به خانهٔ دوستان می‌روی و با آنها آشنا هستی، باید مراقب احساسات و نگاه‌هایت باشی."
+      "CoupletSummary": "هوش مصنوعی: اگر در خانهٔ دوستان محرم و خودی شدی، باید دست و دل و چشمت را نگه داری و به آنچه از آن تو نیست دست‌درازی و چشم‌درازی نکنی."
     },
     {
       "VOrder": 48,
@@ -902,7 +986,7 @@
       "CoupletIndex": 26,
       "SectionIndex1": 44,
       "SectionIndex2": 22,
-      "CoupletSummary": "هوش مصنوعی: برای موفقیت در مواجهه با چالش‌های بزرگ، باید قدرت و اراده‌ای چون فیل داشت؛ و در برابر بزرگ‌ترین اختلاس‌ها و مشکلات دو جهان، باید با چشم‌پوشی و تدبیر برخورد کرد."
+      "CoupletSummary": "هوش مصنوعی: اگر نیروی فیل داری، باید مانند مور فروتن باشی، و اگر صاحب هر دو جهان شوی، باید از آن برهنه و بی‌دلبستگی بمانی."
     },
     {
       "VOrder": 51,
@@ -919,7 +1003,7 @@
       "CoupletIndex": 27,
       "SectionIndex1": 44,
       "SectionIndex2": 23,
-      "CoupletSummary": "هوش مصنوعی: بهترازین است که به عیب‌های دیگران نگاه نکنیم و خود را نادیده بگیریم."
+      "CoupletSummary": "هوش مصنوعی: شگفت آن است که باید عیب هر آدمی را ببینی و در همان حال خود را کور بزنی و آن را به رویش نیاوری و پرده‌پوشی کنی."
     },
     {
       "VOrder": 53,
@@ -942,7 +1026,7 @@
       "CoupletIndex": 29,
       "SectionIndex1": 43,
       "SectionIndex2": 24,
-      "CoupletSummary": "هوش مصنوعی: غیر از دستان تو، کسی نتواند زلف تو را بگیرد و جز به پای تو، کسی نتواند به سوی تو حرکت کند."
+      "CoupletSummary": "هوش مصنوعی: خطاب به معشوق (حق): جز دست خودت کسی نتوانست زلف تو را بکشد و جز پای خودت پایی نتوانست به سوی تو بدود؛ یعنی رسیدن به تو تنها به خواست و نیروی خودت ممکن است."
     },
     {
       "VOrder": 56,
@@ -959,7 +1043,7 @@
       "CoupletIndex": 30,
       "SectionIndex1": 43,
       "SectionIndex2": 25,
-      "CoupletSummary": "هوش مصنوعی: چشم من فقط به خاطر تو نگاه می‌کند و نمی‌تواند زیبایی کسی دیگری را ببیند، زیرا جز تو هیچ چیز دیگری برایش جذاب نیست."
+      "CoupletSummary": "هوش مصنوعی: چشم من از دیدن روی تو چشم پوشید، زیرا آن روی را جز چشم خودت نمی‌تواند ببیند؛ یعنی حق را جز حق نمی‌بیند."
     },
     {
       "VOrder": 58,
@@ -982,7 +1066,7 @@
       "CoupletIndex": 32,
       "SectionIndex1": 42,
       "SectionIndex2": 26,
-      "CoupletSummary": "هوش مصنوعی: سه نقطه در اصل هستی به هم وصل شدند و به این ترتیب انسان بیچاره به عبادت و بندگی خدا روی آورد."
+      "CoupletSummary": "هوش مصنوعی: در آغاز آفرینش سه نقطه یکی شدند تا کار به سجده بر آدم بیچاره کشید؛ اشاره‌ای رمزآمیز به یگانگی اصل هستی و داستان سجدهٔ فرشتگان بر آدم."
     },
     {
       "VOrder": 61,
@@ -999,7 +1083,7 @@
       "CoupletIndex": 33,
       "SectionIndex1": 42,
       "SectionIndex2": 27,
-      "CoupletSummary": "هوش مصنوعی: عشق، شراب و جام به من کمک کردند تا اطاعت از شیطان رد نشود."
+      "CoupletSummary": "هوش مصنوعی: عشق و شراب و جام هر سه همدست شدند تا بندگی ابلیس مردود نشود؛ یعنی سرپیچی ابلیس از سجده را از سر عشق و یگانه‌پرستی دانسته و آن را پذیرفتنی شمرده است."
     },
     {
       "VOrder": 63,
@@ -1022,7 +1106,7 @@
       "CoupletIndex": 35,
       "SectionIndex1": 41,
       "SectionIndex2": 28,
-      "CoupletSummary": "هوش مصنوعی: اگر کارهای دنیا با زور و جنگ و ستیز پیش می‌رفت، هیچ‌گاه نیک‌مردان از چهره نامردان و فریبکاران پیروز نمی‌شدند."
+      "CoupletSummary": "هوش مصنوعی: اگر کار جهان با زور و جنگ پیش می‌رفت، مرد دلاور از سر نامرد گرد برمی‌آورد و او را نابود می‌کرد."
     },
     {
       "VOrder": 66,
@@ -1039,7 +1123,7 @@
       "CoupletIndex": 36,
       "SectionIndex1": 41,
       "SectionIndex2": 29,
-      "CoupletSummary": "هوش مصنوعی: این دنیا مانند دو کعبه است و همانند میدان نبردی است که در آن، شجاعت و مردانگی برای رویارویی با چالش‌ها لازم است. در این شرایط، نمی‌توان انتظار داشت که همه به یکسان عمل کنند و باید با واقعیت‌های موجود کنار آمد."
+      "CoupletSummary": "هوش مصنوعی: اما کار جهان مانند تاس و بازی نرد بر بخت است؛ اگر نامرد به بخت بر مرد چیره شود و ببرد، چه می‌توان کرد؟"
     },
     {
       "VOrder": 68,
@@ -1062,7 +1146,7 @@
       "CoupletIndex": 38,
       "SectionIndex1": 40,
       "SectionIndex2": 30,
-      "CoupletSummary": "هوش مصنوعی: من کسی هستم که از تعلقات دنیوی و مکان آزاد شدم و با یک لقمه ساده از خوان زندگی راضی‌ام."
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که دل از همهٔ هستی و جهان کنده‌ام و از سفرهٔ دنیا به لقمه‌ای خرسندم."
     },
     {
       "VOrder": 71,
@@ -1079,7 +1163,7 @@
       "CoupletIndex": 39,
       "SectionIndex1": 40,
       "SectionIndex2": 31,
-      "CoupletSummary": "هوش مصنوعی: از بالای کوه قناعت، یک سنگی برداشتم و آن را بر شکاف آرزوها گذاشتم."
+      "CoupletSummary": "هوش مصنوعی: از سر کوه قناعت سنگی کندم و آوردم و شکاف آز و طمع را با آن بستم."
     },
     {
       "VOrder": 73,
@@ -1103,7 +1187,7 @@
       "CoupletIndex": 41,
       "SectionIndex1": 39,
       "SectionIndex2": 32,
-      "CoupletSummary": "هوش مصنوعی: اگر بتوانی بر نفس خود تسلط پیدا کنی و آن را مدیریت کنی، تو واقعاً انسان بزرگی هستی؛ اما اگر بر دیگران نکته‌ای را گوشزد نکنی و در واقع به آنها راهنمایی نکنی، نمی‌توانی خود را مردی به حساب آوری."
+      "CoupletSummary": "هوش مصنوعی: اگر بر نفس خود فرمانروا باشی جوانمردی، و اگر از دیگران عیب‌جویی نکنی جوانمردی."
     },
     {
       "VOrder": 76,
@@ -1120,7 +1204,7 @@
       "CoupletIndex": 42,
       "SectionIndex1": 39,
       "SectionIndex2": 33,
-      "CoupletSummary": "هوش مصنوعی: به این معناست که هیچ‌کس نیست که به فردی که به زمین افتاده، پا بزند و او را بدبخت کند، اما اگر کسی دست کسی را که افتاده این‌طور به حال خود رها شده، بگیرد و کمکش کند، واقعاً انسان بزرگی است."
+      "CoupletSummary": "هوش مصنوعی: لگد زدن به افتاده جوانمردی نیست؛ اگر دست افتاده‌ای را بگیری، جوانمردی."
     },
     {
       "VOrder": 78,
@@ -1144,7 +1228,7 @@
       "CoupletIndex": 44,
       "SectionIndex1": 38,
       "SectionIndex2": 34,
-      "CoupletSummary": "هوش مصنوعی: از دفتر عشق، اسرار را بگیر و نگو. همچنین، اسب این گروه را بران و باز هم نگو."
+      "CoupletSummary": "هوش مصنوعی: راز را از دفتر عشق بخوان و بازگو مکن، و مرکب خود را در پی این گروه عاشقان بران و دم مزن."
     },
     {
       "VOrder": 81,
@@ -1161,7 +1245,7 @@
       "CoupletIndex": 45,
       "SectionIndex1": 38,
       "SectionIndex2": 35,
-      "CoupletSummary": "هوش مصنوعی: اگر می‌خواهی دل و ایمان خود را در امان نگه‌داری، بهتر است که توجه کنی و از ظواهر دوری کنی، و چیزهایی را که می‌دانی، بیان نکن."
+      "CoupletSummary": "هوش مصنوعی: اگر می‌خواهی دل و دینت به سلامت بماند، ببین و آشکار مکن، بدان و نگو."
     },
     {
       "VOrder": 83,
@@ -1184,7 +1268,7 @@
       "CoupletIndex": 47,
       "SectionIndex1": 48,
       "SectionIndex2": 36,
-      "CoupletSummary": "هوش مصنوعی: تا وقتی که در دل خود تکبر و دشمنی داری، در رنج و پستی به سر می‌بری و به دنبال شهوت‌ها و انزواهای دلخواه خود هستی."
+      "CoupletSummary": "هوش مصنوعی: تا وقتی بر سر غرور و کینه هستی، پست و فرومایه‌ای، و تا پیرو نفس بت‌پرست هستی، مست و بی‌خبری."
     },
     {
       "VOrder": 86,
@@ -1201,7 +1285,7 @@
       "CoupletIndex": 48,
       "SectionIndex1": 48,
       "SectionIndex2": 37,
-      "CoupletSummary": "هوش مصنوعی: وقتی که از فکر و محدودیت‌های دنیای پدیده‌ها رها شوی، به آزادی و تحقق آرزوهایت خواهی رسید."
+      "CoupletSummary": "هوش مصنوعی: هرگاه شیشهٔ آرزو را بشکنی، از فکر دنیا و بند و اندیشهٔ آن رها می‌شوی."
     },
     {
       "VOrder": 88,

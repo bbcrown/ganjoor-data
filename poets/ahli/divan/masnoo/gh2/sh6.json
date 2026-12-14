@@ -6,7 +6,7 @@
   "FullUrl": "/ahli/divan/masnoo/gh2/sh6",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: شاعر می‌گوید که هیچ‌کس در دنیا به عظمت و کرم تو نیست و تو با بخشندگی خود به دیگران کمک کرده‌ای. هیچ‌کس را نمی‌توان با کرم و بزرگواری تو مقایسه کرد.",
+  "PoemSummary": "هوش مصنوعی: این بخش از قصیدهٔ مصنوعی است که اهلی در مدح سلطان یعقوب سروده و در هر بخش آن هنرنمایی عروضی کرده است. در اینجا ممدوح را بی‌همتا می‌خواند، زیرا با بخشش خود پشت و پناه دیگران شده است. سطر دوم همان مضمون را با آرایشی تازه از واژه‌ها می‌آورد تا خوانش بیت را در وزنی از «دایرهٔ مشتبهه» نشان دهد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "از آن نبود کسی چون تو در جهان هرگز\r\nکه با کرم دگران را تو گشتی استظهار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز آن نبود کسی چون تو در جهان هرگز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه با کرم دگران را تو گشتی استظهار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghaside",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3
     },
     {
       "Index": 1,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ر",
       "PlainText": "از آن نبود کسی چون تو در جهان هرگز\r\nکه با کرم دگران را تو گشتی استظهار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز آن نبود کسی چون تو در جهان هرگز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه با کرم دگران را تو گشتی استظهار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 0
+      "CoupletsCount": 0,
+      "MetreId": 3,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "",
       "PlainText": "نبود کسی چو تو در جهان بکرم دگر",
       "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eنبود کسی چو تو در جهان بکرم دگر\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3,
+      "MetreRefSectionIndex": 4
     },
     {
       "Index": 4,
@@ -48,7 +53,8 @@
       "PlainText": "نبود کسی چو تو در جهان بکرم دگر",
       "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eنبود کسی چو تو در جهان بکرم دگر\u003C/p\u003E\u003C/div\u003E",
       "PoemFormat": "MultiBand",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3
     },
     {
       "Index": 5,
@@ -58,7 +64,9 @@
       "RhymeLetters": "کهباکرمدگرانراتوگشتیاستظهار",
       "PlainText": "از آن نبود کسی چون تو در جهان هرگز\r\nکه با کرم دگران را تو گشتی استظهار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز آن نبود کسی چون تو در جهان هرگز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه با کرم دگران را تو گشتی استظهار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -69,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: در جهان هیچ‌کس مانند تو وجود ندارد که با بزرگواری خود به دیگران کمک کند و پشتیبانی‌شان کند."
+      "CoupletSummary": "هوش مصنوعی: هرگز در جهان کسی مانند تو نبوده است، زیرا تو با بخشندگی‌ات پشتیبان و تکیه‌گاه دیگران شده‌ای."
     },
     {
       "VOrder": 2,
@@ -86,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 4,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: در جهان دیگری مانند تو وجود ندارد."
+      "CoupletSummary": "هوش مصنوعی: در جهان کس دیگری در بخشندگی مانند تو نبوده است. این مصراع همان معنای بیت پیشین را با جابه‌جایی واژه‌ها در وزنی دیگر از «دایرهٔ مشتبهه» عروضی نشان می‌دهد."
     }
   ]
 }

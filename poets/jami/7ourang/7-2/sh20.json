@@ -6,7 +6,7 @@
   "FullUrl": "/jami/7ourang/7-2/sh20",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این اشعار، صحبت از داوود پیامبر و نشانه‌های نیکی اوست. گفته می‌شود که پادشاهان عجم اگرچه آتش‌پرست بودند، اما از عدالت و راستی پیروی می‌کردند. قرن‌ها حکومت آن‌ها باعث آبادانی جهان و دوری از ظلم و ستم شده بود. مردم در سایه عدالت آن‌ها زندگی آرام و بدون غمی داشتند.",
+  "PoemSummary": "هوش مصنوعی: جامی در این بخش روایت می‌کند که خداوند به داوود پیامبر فرمان داد به امتش بگوید از پادشاهان ایران جز به نیکی یاد نکنند. دلیل این فرمان آن است که آنان با وجود آتش‌پرستی، دادگر و راست‌کردار بودند. به همین سبب قرن‌ها جهان آباد ماند و مردم از ستم در امان و آسوده بودند. این حکایت مقدمه‌ای برای ستایش عدل پادشاهان در داستان سلامان و ابسال است.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "گفت با داوود پیغمبر خدای\r\nکامت خود را بگوی ای نیک رای\r\nکز عجم چون پادشاهان آورند\r\nنام ایشان جز به نیکی کم برند\r\nگرچه بود آتشپرستی دینشان\r\nبود عدل و راستی آیینشان\r\nقرن ها زیشان جهان معمور بود\r\nظلمت ظلم از رعایا دور بود\r\nبندگان فارغ ز غم فرسودگی\r\nداشتند از عدلشان آسودگی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت با داوود پیغمبر خدای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکامت خود را بگوی ای نیک رای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکز عجم چون پادشاهان آورند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنام ایشان جز به نیکی کم برند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرچه بود آتشپرستی دینشان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود عدل و راستی آیینشان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقرن ها زیشان جهان معمور بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eظلمت ظلم از رعایا دور بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبندگان فارغ ز غم فرسودگی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eداشتند از عدلشان آسودگی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ای",
       "PlainText": "گفت با داوود پیغمبر خدای\r\nکامت خود را بگوی ای نیک رای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت با داوود پیغمبر خدای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکامت خود را بگوی ای نیک رای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "رند",
       "PlainText": "کز عجم چون پادشاهان آورند\r\nنام ایشان جز به نیکی کم برند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکز عجم چون پادشاهان آورند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنام ایشان جز به نیکی کم برند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ینشان",
       "PlainText": "گرچه بود آتشپرستی دینشان\r\nبود عدل و راستی آیینشان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرچه بود آتشپرستی دینشان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود عدل و راستی آیینشان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "وربود",
       "PlainText": "قرن ها زیشان جهان معمور بود\r\nظلمت ظلم از رعایا دور بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقرن ها زیشان جهان معمور بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eظلمت ظلم از رعایا دور بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "سودگی",
       "PlainText": "بندگان فارغ ز غم فرسودگی\r\nداشتند از عدلشان آسودگی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبندگان فارغ ز غم فرسودگی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eداشتند از عدلشان آسودگی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: حضرت داوود، پیامبر خدا، را به خاطر نیک‌اندیشی‌اش ستایش می‌کنند و از او می‌خواهند که خواسته‌ها و نیازهای خود را بیان کند."
+      "CoupletSummary": "هوش مصنوعی: خداوند به داوود پیامبر فرمود: ای نیک‌اندیش، به امت خود بگو (کامت = که امت)."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: چون از سرزمین عجم نام پادشاهان را برمی‌شمارند، جز به خوبی از آن‌ها یاد نمی‌شود و کم‌تر به بدی اشاره می‌شود."
+      "CoupletSummary": "هوش مصنوعی: که هرگاه از پادشاهان ایران یاد می‌کنند، نامشان را جز به نیکی نبرند."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اگرچه آتش‌پرستی جزء باورهایشان بود، اما عدل و راستی اساس آیین آن‌ها به شمار می‌رفت."
+      "CoupletSummary": "هوش مصنوعی: هرچند دین آنان آتش‌پرستی بود، رسم و آیینشان دادگری و راستی بود."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: قرن‌ها در این دنیا، مردم زندگی خوب و آباد داشتند و ظلم و ستم از دست رعیت‌ها دور بود."
+      "CoupletSummary": "هوش مصنوعی: قرن‌ها جهان به دست آنان آباد بود و تاریکی ستم از مردم زیردست دور بود."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: بندگان از غم و دل‌نگرانی بی‌نیاز بودند و به خاطر عدالتشان احساس آرامش می‌کردند."
+      "CoupletSummary": "هوش مصنوعی: مردم از رنج و فرسودگی آزاد بودند و در سایهٔ دادگری آنان آسوده زندگی می‌کردند."
     },
     {
       "VOrder": 10,

@@ -1,0 +1,56 @@
+{
+  "Id": 154078,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۵۵ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۵۵ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh455",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش ممدوح یا معشوقی است. شاعر می‌گوید صبح غلام لبخند اوست و سخنش چون گوهر می‌درخشد. در پایان با پرسشی بلاغی می‌گوید خورشید از اینکه دوشادوش او راه می‌رود، چنان سربلند است که سرش به آسمان می‌ساید.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وش",
+      "PlainText": "ای صبح تبسم ترا حلقه بگوش\r\nگوهر بلباس سخنت جلوه فروش\r\nخود گو که چگونه سر نساید بسپهر\r\nخورشید که با تو می رود دوش بدوش",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای صبح تبسم ترا حلقه بگوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگوهر بلباس سخنت جلوه فروش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخود گو که چگونه سر نساید بسپهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخورشید که با تو می‌رود دوش بدوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای صبح تبسم ترا حلقه بگوش",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که صبح، بندهٔ لبخند توست (یعنی لبخندت از روشنی صبح برتر است)، و گوهر در جامهٔ سخن تو زیبایی خود را به نمایش می‌گذارد؛ یعنی سخنت چون گوهر درخشان و گران‌بهاست."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "گوهر بلباس سخنت جلوه فروش",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "خود گو که چگونه سر نساید بسپهر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خودت بگو، خورشیدی که شانه‌به‌شانهٔ تو راه می‌رود چگونه سرش به آسمان نساید و به خود نبالد؟ یعنی همراهی با تو آن‌قدر افتخار دارد که خورشید از آن سربلند می‌شود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "خورشید که با تو می‌رود دوش بدوش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

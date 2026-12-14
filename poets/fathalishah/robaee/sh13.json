@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/robaee/sh13",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی حال عاشقی را وصف می‌کند که دلبرش غبغبی سیمین و لبی سرخ چون لعل دارد. چنین عاشقی از غصه همیشه در تب است و چون به بوسهٔ آن لب نمی‌رسد، شب‌ها را با ناله و «یا رب» گفتن به صبح می‌رساند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "آن را که نگار سیم غبغب باشد\r\nاز غصه تنش همیشه در تب باشد\r\nاز حسرت بوسیدن لعل لب او\r\nکارش همه شب ناله یا رب باشد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن را که نگار سیم غبغب باشد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز غصه تنش همیشه در تب باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز حسرت بوسیدن لعل لب او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکارش همه شب ناله یا رب باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "آن را که نگار سیم غبغب باشد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: کسی که معشوقی با غبغب سپید و سیمگون دارد، از غم و رنج عشق او همیشه تنش در تب می‌سوزد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "از حسرت بوسیدن لعل لب او",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چنین عاشقی از آرزوی بوسیدن لب سرخ و یاقوت‌گون معشوق، همهٔ شب کارش ناله کردن و «یا رب» گفتن است."
     },
     {
       "VOrder": 4,

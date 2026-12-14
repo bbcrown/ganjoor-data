@@ -6,7 +6,7 @@
   "FullUrl": "/attar/pandname/sh47",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: این شعر درباره رفتار و اخلاق انسانی است. شاعر می‌گوید هر کسی اگر به سه کار خوب عادت کند، در زندگی خود خوشبخت و سعادتمند خواهد بود. این کارها شامل انجام خیر بدون توقع پاداش، خودداری از عیب‌جویی دیگران و کمک به دیگران در راه صحیح است. همچنین بر اهمیت دوری از بار کردن مشکلات بر دوش دیگران تاکید می‌کند. در مجموع، پیام شعر دعوت به نرم‌خویی و نیکوکاری است.",
+  "PoemSummary": "هوش مصنوعی: عطار در این بخش از پندنامه نشانه‌های اهل سعادت را برمی‌شمارد و می‌گوید هر که سه کار را عادت کند نیک‌بخت می‌شود: نیکی بی‌منّت، پوشاندن عیب دیگران و سرزنش نکردن آنان، و بازگرداندن گمراهان به راه درست. در پایان این پند را می‌افزاید که آدمی نباید مایهٔ آزار دیگران شود و بار خود را بر دوش کسی بگذارد.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "هر کرا سه کار عادت باشدش\r\nدر جهان بخت و سعادت باشدش\r\nتا تواند خیر  بی منت کند\r\nخویش را مستوجب رحمت کند\r\nدایما گر بیند او عیب کسان\r\nدر ملامت هیچ نگشاید زبان\r\nهر که را بینی به راه ناصواب\r\nسر به راهش آر تا یابی ثواب\r\nزحمت خود را ز مردم دور دار\r\nبار خود بر کس میفکن زینهار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر کرا سه کار عادت باشدش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر جهان بخت و سعادت باشدش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا تواند خیر‌ِ بی‌منّت کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخویش را مستوجب رحمت کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدائما گر بیند او عیب کسان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر ملامت هیچ نگشاید زبان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که‌را بینی به‌راه ناصواب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسر به‌راهش آر تا یابی ثواب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزحمت خود را ز مردم دور دار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبار خود بر کس میفکن زینهار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "عادتباشدش",
       "PlainText": "هر کرا سه کار عادت باشدش\r\nدر جهان بخت و سعادت باشدش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر کرا سه کار عادت باشدش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر جهان بخت و سعادت باشدش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "تکند",
       "PlainText": "تا تواند خیر  بی منت کند\r\nخویش را مستوجب رحمت کند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا تواند خیر‌ِ بی‌منّت کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخویش را مستوجب رحمت کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ان",
       "PlainText": "دایما گر بیند او عیب کسان\r\nدر ملامت هیچ نگشاید زبان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدائما گر بیند او عیب کسان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر ملامت هیچ نگشاید زبان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "واب",
       "PlainText": "هر که را بینی به راه ناصواب\r\nسر به راهش آر تا یابی ثواب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که‌را بینی به‌راه ناصواب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسر به‌راهش آر تا یابی ثواب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ار",
       "PlainText": "زحمت خود را ز مردم دور دار\r\nبار خود بر کس میفکن زینهار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزحمت خود را ز مردم دور دار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبار خود بر کس میفکن زینهار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: هر کسی که به سه کار عادت کند، در زندگی خود خوشبخت و سعادتمند خواهد بود."
+      "CoupletSummary": "هوش مصنوعی: هر کس سه کار را عادت خود کند، در این جهان بخت خوب و نیک‌بختی خواهد داشت."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: انسان باید تلاش کند تا کارهای نیک انجام دهد و از دیگران هیچ توقعی نداشته باشد. این گونه می‌تواند سبب جلب رحمت و لطف الهی برای خود شود."
+      "CoupletSummary": "هوش مصنوعی: کار نخست این است که تا جایی که می‌تواند بی‌آنکه منّت بگذارد نیکی کند؛ چنین کسی خود را سزاوار رحمت خدا می‌کند."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اگر کسی دائما عیب‌های دیگران را ببیند، هرگز در انتقاد از آنها زبان به اعتراض نخواهد گشود."
+      "CoupletSummary": "هوش مصنوعی: کار دوم این است که اگر همیشه هم عیب دیگران را ببیند، زبان به سرزنش و نکوهش آنان باز نکند."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: هر کسی را که در مسیری نادرست می‌بینی، سعی کن او را به راه درست هدایت کنی تا خودت نیز پاداش خوبی را به دست آوری."
+      "CoupletSummary": "هوش مصنوعی: کار سوم این است که هر کس را در راه نادرست دیدی، او را به راه درست بازگردان تا پاداش نیک بیابی."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: از دیگران کمک نخواه و بار مسئولیتت را بر دوش دیگران نگذار. خودت را مستقل و خودکفا نگه‌دار."
+      "CoupletSummary": "هوش مصنوعی: رنج و آزار خود را از مردم دور نگه دار و زنهار که بار و زحمت خود را بر دوش کسی نیندازی."
     },
     {
       "VOrder": 10,

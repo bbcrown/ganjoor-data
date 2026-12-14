@@ -6,7 +6,7 @@
   "FullUrl": "/sanaee/hadighe/hdgh06/sh31",
   "SourceName": "محمودرضا رجایی",
   "SourceUrlSlug": "mrr",
-  "PoemSummary": "هوش مصنوعی: این شعر به مفهوم روح و ارتباط آن با حق اشاره دارد. شاعر بیان می‌کند که جسم انسان از طبیعت و چرخش زندگی تأثیر می‌گیرد، اما روح به‌وجود آمده از حق است و جاودانه می‌ماند. آنچه حق به انسان داده، همیشه در دست او خواهد ماند و هرگز از او گرفته نخواهد شد. همچنین، معرفت و علم در دل انسان قرار داده شده و حق هیچ‌گاه چیزی را که بخشیده، باز نمی‌ستاند. در نهایت، حکمت بر اساس قاعده‌ای است که هرگز ناکارآمد نیست و هیچ چیزی را بیهوده نمی‌کند.",
+  "PoemSummary": "هوش مصنوعی: سنایی در این بخش میان تن و جان فرق می‌گذارد: تن از افلاک و عناصر ساخته شده و به همان‌ها بازمی‌گردد، اما جان و معرفت بخشش مستقیم خداوند است و باقی می‌ماند. دلیل او این است که خدا بخشیده‌اش را پس نمی‌گیرد و حکمت او کار بیهوده و ویرانگر نمی‌کند.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "تنت از چرخ و طبع دارد ساز\r\nاین و آن ساز خویش خواهد باز\r\nجان حق داد جاودان ماند\r\nزانکه حق داده باز نستاند\r\nمعرفت در دلت نهاده اوست\r\nباز کی گیرد آنچه داده اوست\r\nکانکه او خود سرشت خاک نکرد\r\nوانکه او خود نگاشت پاک نکرد\r\nزانکه حکمت بد اقتضا نکند\r\nهرچه حکمت کند هبا نکند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتنت از چرخ و طبع دارد ساز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین و آن ساز خویش خواهد باز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجان حق داد جاودان ماند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزانکه حق داده باز نستاند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمعرفت در دلت نهادهٔ اوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباز کی گیرد آنچه دادهٔ اوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکانکه او خود سرشت خاک نکرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوانکه او خود نگاشت پاک نکرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزانکه حکمت بد اقتضا نکند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهرچه حکمت کند هبا نکند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "از",
       "PlainText": "تنت از چرخ و طبع دارد ساز\r\nاین و آن ساز خویش خواهد باز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتنت از چرخ و طبع دارد ساز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین و آن ساز خویش خواهد باز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "اند",
       "PlainText": "جان حق داد جاودان ماند\r\nزانکه حق داده باز نستاند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجان حق داد جاودان ماند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزانکه حق داده باز نستاند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ادهاوست",
       "PlainText": "معرفت در دلت نهاده اوست\r\nباز کی گیرد آنچه داده اوست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمعرفت در دلت نهادهٔ اوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباز کی گیرد آنچه دادهٔ اوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "اکنکرد",
       "PlainText": "کانکه او خود سرشت خاک نکرد\r\nوانکه او خود نگاشت پاک نکرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکانکه او خود سرشت خاک نکرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوانکه او خود نگاشت پاک نکرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "انکند",
       "PlainText": "زانکه حکمت بد اقتضا نکند\r\nهرچه حکمت کند هبا نکند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزانکه حکمت بد اقتضا نکند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهرچه حکمت کند هبا نکند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: بدن تو تحت تأثیر تاثیرات زندگی و طبیعت است و بر اساس این تأثیرات، هر کس نغمه و آهنگ خاص خود را خواهد داشت."
+      "CoupletSummary": "هوش مصنوعی: جسم تو ساز و سامان خود را از افلاک و طبیعت (عناصر) گرفته است، و این دو سرانجام آنچه از خود به تو داده‌اند پس می‌گیرند؛ یعنی تن به خاک و عناصر بازمی‌گردد."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: جان از جانب خداوند به ابدیت و زندگی دائمی بخشیده شده است، زیرا آنچه خداوند داده، هیچ‌گاه از کسی گرفته نمی‌شود."
+      "CoupletSummary": "هوش مصنوعی: اما جان را خداوند داده است و جاودان می‌ماند، زیرا خدا آنچه را خود بخشیده باز پس نمی‌گیرد."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: معرفت و شناختی که در دل تو وجود دارد، هدیه‌ای است از سوی خداوند. حال چرا باید آنچه را که او به تو عطا کرده است، از دست بدهی؟"
+      "CoupletSummary": "هوش مصنوعی: شناخت و معرفتی که در دل توست نهادهٔ خداست، و او کی آنچه را خود داده باز می‌ستاند؟"
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: کسی که خود از خاک خلق نشده است و کسی که خود نمی‌نویسد، نمی‌تواند به پاکی و خوبی دست یابد."
+      "CoupletSummary": "هوش مصنوعی: زیرا آنچه را خدا خود سرشته است به خاک تبدیل نمی‌کند، و نقشی را که خود نگاشته پاک و نابود نمی‌سازد."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: چون حکمت نمی‌پسندد، هر چیزی را به هدر نمی‌دهد و هر کاری که با حکمت انجام می‌شود، بی‌دلیل نیست."
+      "CoupletSummary": "هوش مصنوعی: چون حکمت الهی هرگز به کار بد و نابجا حکم نمی‌کند و آنچه را حکمت پدید آورده بیهوده و بر باد نمی‌دهد."
     },
     {
       "VOrder": 10,

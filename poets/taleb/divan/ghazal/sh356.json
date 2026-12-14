@@ -1,0 +1,71 @@
+{
+  "Id": 152285,
+  "CatId": 3496,
+  "Title": "شمارهٔ  ۳۵۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » غزلیات » شمارهٔ  ۳۵۶",
+  "FullUrl": "/taleb/divan/ghazal/sh356",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این غزل کوتاه عارفانه همه‌چیز، از دل و جان تا سر و آستان، را از آنِ معشوق یا حق می‌داند و انسان را هیچ‌کاره می‌شمارد. شاعر سجده بر آستان را مایهٔ شرمساری نمی‌داند، چون سر و آستان هر دو از اوست. در پایان می‌گوید غم عشق او سرچشمهٔ همهٔ خوشی‌های جهان است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انازوست",
+      "PlainText": "گر بسته دل است و گر نقد جان ازوست\r\nما هیچکاره ایم هم این وهم آن ازوست\r\nگر سر بحکم شوق بر آن آستان زدم\r\nشرمنده نیستم سر از او آستان ازوست\r\nاز گل نمی گریزم و از می بچنگ و نی\r\nوز جمله در غم تو که عیش جهان ازوست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر بستهٔ دل است و گر نقد جان ازوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eما هیچکاره‌ایم هم این وهم آن ازوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر سر بحکم شوق بر آن آستان زدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشرمنده نیستم سر از او آستان ازوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز گل نمی‌گریزم و از می بچنگ و نی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز جمله در غم تو که عیش جهان ازوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghazal",
+      "CoupletsCount": 3,
+      "MetreId": 1
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گر بستهٔ دل است و گر نقد جان ازوست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چه آنچه در دل نهفته و بسته است و چه سرمایهٔ جان، همه از اوست. ما هیچ‌کاره‌ایم و این و آن همه از اوست."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "ما هیچکاره‌ایم هم این وهم آن ازوست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گر سر بحکم شوق بر آن آستان زدم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر به فرمان شوق سرم را بر آستان او کوبیدم و سجده کردم، شرمنده نیستم؛ زیرا هم سر از اوست و هم آستان از او."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "شرمنده نیستم سر از او آستان ازوست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 5,
+      "Position": "Right",
+      "Text": "از گل نمی‌گریزم و از می بچنگ و نی",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از گل و از شراب و از چنگ و نی نمی‌گریزم، ولی بیش از همه به غم تو پناه می‌برم و آن را برمی‌گزینم، زیرا همهٔ شادی جهان از همین غم است."
+    },
+    {
+      "VOrder": 6,
+      "Position": "Left",
+      "Text": "وز جمله در غم تو که عیش جهان ازوست",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0
+    }
+  ]
+}

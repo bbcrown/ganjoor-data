@@ -6,7 +6,7 @@
   "FullUrl": "/moulavi/masnavi/daftar3/sh123",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این شعر، قوم به تردید و شکوه می‌پردازند و می‌پرسند چگونه خداوند می‌تواند از افرادی مثل زید و بکر نماینده انتخاب کند. آن‌ها بر این باورند که هر پیامبری باید با جنس خود و با قدرتی الهی باشد. در ادامه، آن‌ها به مقایسه خود با موجودات کوچک مانند پشه و ذرات می‌پردازند و از این می‌پرسند که نسبت آن‌ها با خدا و عالم چیست و بر این باورند که ارتباطی میان آنها وجود ندارد.",
+  "PoemSummary": "هوش مصنوعی: در این بخش منکران سخن خود را در برابر پیامبران بیان می‌کنند و ادعای رسالت را فریب می‌خوانند. استدلال آنان این است که فرستادهٔ هر شاه باید هم‌جنس او باشد، پس انسانی خاکی نمی‌تواند نمایندهٔ آفرینندهٔ افلاک باشد. با تمثیل پشه و هما و ذره و خورشید، پیوند میان بشر و خدا را ناممکن و نامعقول می‌شمارند.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "قوم گفتند این همه زرقست و مکر\r\nکی خدا نایب کند از زید و بکر\r\nهر رسول شاه باید جنس او\r\nآب و گل کو خالق افلاک کو\r\nمغز خر خوردیم تا ما چون شما\r\nپشه را داریم همراز هما\r\nکو هما کو پشه کو گل کو خدا\r\nز آفتاب چرخ چه بود ذره را\r\nاین چه نسبت این چه پیوندی بود\r\nتاکه در عقل و دماغی در رود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقوم گفتند این همه زرقست و مکر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکی خدا نایب کند از زید و بکر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر رسول شاه باید جنس او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآب و گل کو خالق افلاک کو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمغز خر خوردیم تا ما چون شما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپشه را داریم همراز هما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکو هما کو پشه کو گل کو خدا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز آفتاب چرخ چه بود ذره را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین چه نسبت این چه پیوندی بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتاکه در عقل و دماغی در رود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "کر",
       "PlainText": "قوم گفتند این همه زرقست و مکر\r\nکی خدا نایب کند از زید و بکر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقوم گفتند این همه زرقست و مکر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکی خدا نایب کند از زید و بکر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "و",
       "PlainText": "هر رسول شاه باید جنس او\r\nآب و گل کو خالق افلاک کو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر رسول شاه باید جنس او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآب و گل کو خالق افلاک کو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ما",
       "PlainText": "مغز خر خوردیم تا ما چون شما\r\nپشه را داریم همراز هما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمغز خر خوردیم تا ما چون شما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپشه را داریم همراز هما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ا",
       "PlainText": "کو هما کو پشه کو گل کو خدا\r\nز آفتاب چرخ چه بود ذره را",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکو هما کو پشه کو گل کو خدا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز آفتاب چرخ چه بود ذره را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ود",
       "PlainText": "این چه نسبت این چه پیوندی بود\r\nتاکه در عقل و دماغی در رود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین چه نسبت این چه پیوندی بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتاکه در عقل و دماغی در رود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: مردم می‌گویند این همه فریب و نیرنگ است، آیا خداوند از اشخاصی همچون زید و بکر نماینده می‌گیرد؟"
+      "CoupletSummary": "هوش مصنوعی: قوم به پیامبران گفتند: این‌ها همه فریب و نیرنگ است؛ چگونه ممکن است خدا آدم‌های معمولی چون زید و عمرو را جانشین و نمایندهٔ خود کند؟"
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: هر پیامبری که به رسالت می‌رسد، باید از نوعی باشد که خالق جهان است و از آب و گل ساخته شده باشد."
+      "CoupletSummary": "هوش مصنوعی: فرستادهٔ هر پادشاهی باید از جنس و هم‌شأن خود او باشد؛ شما از آب و گلید و خدا آفرینندهٔ آسمان‌هاست، این دو را چه نسبتی است؟"
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: ما به خاطر اینکه مانند شما هستیم، مغز را نادیده می‌گیریم و بی‌دلیل در کارها وارد می‌شویم."
+      "CoupletSummary": "هوش مصنوعی: مگر مغز خر خورده‌ایم و نادان شده‌ایم که مانند شما پشه‌ای حقیر را هم‌راز و هم‌سخن پرندهٔ بلندمرتبه‌ای چون هما بدانیم؟"
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: کیست که مانند هما، پشه یا گل باشد؟ خداوند از نور آفتاب چه به ذره داده است؟"
+      "CoupletSummary": "هوش مصنوعی: هما کجا و پشه کجا، گل کجا و خدا کجا؛ ذرهٔ ناچیز را با خورشید آسمان چه کار و چه نسبتی است؟"
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: این چه رابطه و چه ارتباطی است که در ذهن و فکر انسان وجود دارد؟"
+      "CoupletSummary": "هوش مصنوعی: این چه نسبت و پیوندی است که بتوان آن را باور کرد و در عقل و ذهن کسی بگنجد؟"
     },
     {
       "VOrder": 10,

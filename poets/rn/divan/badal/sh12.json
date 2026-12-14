@@ -1,0 +1,56 @@
+{
+  "Id": 155103,
+  "CatId": 3530,
+  "Title": "شماره ۱۲",
+  "FullTitle": "رضی‌الدین نیشابوری » دیوان اشعار » رباعیات در نسخه بدل‌ها » شماره ۱۲",
+  "FullUrl": "/rn/divan/badal/sh12",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: گوینده در غم جدایی از یار، دل و چشم و جان خود را یکایک خطاب می‌کند. از دل می‌خواهد خون شود و از چشم می‌خواهد چون رود جیحون اشک ببارد. در پایان به جان می‌گوید که از یار عزیزتر نیست و چون بی یار آن را نمی‌خواهد، باید از تن بیرون رود؛ یعنی زندگی بی یار برای او ارزشی ندارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ونشو",
+      "PlainText": "ای دل چو فراق یار دیدی خون شو\r\nوای دیده موافقت کن و جیحون شو\r\nای جان تو عزیزتر نه ای از یارم\r\nبی اوت نخواهم ز تنم بیرون شو",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای دل چو فراق یار دیدی خون شو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوای دیده موافقت کن و جیحون شو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای جان تو عزیزتر نه‌ای از یارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی‌اوت نخواهم ز تنم بیرون شو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای دل چو فراق یار دیدی خون شو",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دل، اکنون که جدایی از یار را دیدی، از غم خون شو؛ و ای چشم، تو هم با دل همراهی کن و چنان اشک بریز که مانند رود جیحون شوی."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وای دیده موافقت کن و جیحون شو",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "ای جان تو عزیزتر نه‌ای از یارم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای جان، تو از یارم عزیزتر نیستی؛ بی او تو را نمی‌خواهم، پس از تنم بیرون برو. یعنی بی یار، زندگی را نمی‌خواهم و آرزوی مرگ دارم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بی‌اوت نخواهم ز تنم بیرون شو",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

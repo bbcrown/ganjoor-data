@@ -6,6 +6,7 @@
   "FullUrl": "/khayyam/mirafzali/mohtamal/sh1",
   "SourceName": "حامد اشراقی",
   "SourceUrlSlug": "hamed",
+  "PoemSummary": "هوش مصنوعی: این رباعی با بازی میان «کاسهٔ سر» و «کاسهٔ شراب»، خواننده را به غنیمت شمردن زندگیِ امروز و باده‌نوشی با یاری دانا فرامی‌خواند. پایانِ آن یادآوری می‌کند که پس از مرگ، جمجمهٔ شاه و گدا یکسان بی‌ارزش است و حتی به بهای کوزه‌ای فقاع نمی‌ارزد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "امروز چو کاسۀ سرت هست به جا\r\nمی نوش به کاسه با حریفی دانا\r\nصد کاسه و کله سر شاه و گدا\r\nنخرند به کوزۀ فقاعی فردا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eامروز چو کاسۀ سرت هست به‌جا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمَی نوش به کاسه، با حریفی دانا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصد کاسه و کلّهٔ سرِ شاه و گدا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنَخرَند به کوزۀ فُقاعی فردا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "امروز چو کاسۀ سرت هست به‌جا",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اکنون که هنوز زنده‌ای و کاسهٔ سرت سالم بر جای است، با همنشینی دانا و هم‌دل در کاسه شراب بنوش."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "صد کاسه و کلّهٔ سرِ شاه و گدا",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: فردا، پس از مرگ، صد کاسهٔ سر و جمجمهٔ شاه و گدا را به اندازهٔ یک کوزهٔ فقاع (نوشیدنی ارزان جو) هم نمی‌خرند؛ یعنی پس از مرگ سر آدمی هیچ ارزشی ندارد."
     },
     {
       "VOrder": 4,

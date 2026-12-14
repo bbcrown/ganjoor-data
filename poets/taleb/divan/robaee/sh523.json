@@ -1,0 +1,56 @@
+{
+  "Id": 154146,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۲۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۲۳",
+  "FullUrl": "/taleb/divan/robaee/sh523",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از غمی شکایت می‌کند که همهٔ داشته‌هایش را برده و حتی نم جگرش را هم باقی نگذاشته است. سپس با بازی با تعبیر «خشک و تر» می‌گوید از همهٔ دارایی دنیا تنها گلویی خشک و مژگانی تر برایش مانده است؛ یعنی اکنون جز تشنگی و گریه چیزی ندارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "رم",
+      "PlainText": "غم برد هر آنچه بود بر بوم و برم\r\nنگذاشت بیادگار نم در جگرم\r\nاز خشک و تر زمانه در دست نماند\r\nغیر از گلوی خشکم و مژگان ترم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغم برد هر آنچه بود بر بوم و برم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنگذاشت بیادگار نم در جگرم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز خشک و تر زمانه در دست نماند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغیر از گلوی خشکم و مژگان ترم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "غم برد هر آنچه بود بر بوم و برم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: غم هر چه در سرزمین و خانه و دارایی‌ام بود همه را با خود برد و حتی نمی در جگرم به یادگار باقی نگذاشت؛ یعنی از درون نیز سوخته و خشکیده شده‌ام."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "نگذاشت بیادگار نم در جگرم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "از خشک و تر زمانه در دست نماند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از همهٔ خشک و تر روزگار، یعنی از همهٔ دارایی و نعمت دنیا، چیزی در دستم نمانده است جز گلویی که از تشنگی و رنج خشک شده و مژگانی که از اشک خیس است. شاعر با بازی با «خشک و تر» تهیدستی کامل و اندوه خود را نشان می‌دهد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "غیر از گلوی خشکم و مژگان ترم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

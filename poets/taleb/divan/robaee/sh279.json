@@ -1,0 +1,56 @@
+{
+  "Id": 153902,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۷۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۷۹",
+  "FullUrl": "/taleb/divan/robaee/sh279",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی مدحی است در خوش‌آمد به وزیری که شاعر او را آصف زمان می‌خواند. شاعر آمدن او را در رکاب پادشاهی چون خورشید به دل خود مژده می‌دهد. در بیت دوم با تصویری اغراق‌آمیز می‌گوید سرهای ستارگان بر فتراک او بسته است، چنان‌که گویی از شکار در آسمان بازمی‌گردد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انمیاید",
+      "PlainText": "دل مژده که آصف زمان می آید\r\nباخسرو مهر همعنان می آید\r\nسرهای ستاره بسته بر فتراکش\r\nکویی ز شکار آسمان می آید",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل مژده که آصف زمان می‌آید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباخسرو مهر همعنان می‌آید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرهای ستاره بسته. بر فتراکش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکوئی ز شکار آسمان می‌آید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دل مژده که آصف زمان می‌آید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دل، مژده باد که آصفِ روزگار (وزیر دانا و تدبیرگر زمانه) دارد می‌آید و همراه و هم‌رکابِ پادشاهی چون خورشید پیش می‌آید."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "باخسرو مهر همعنان می‌آید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "سرهای ستاره بسته. بر فتراکش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سرهای ستارگان را بر ترکِ زین خود بسته است؛ گویی از شکار کردن در آسمان بازمی‌گردد. یعنی شکوه و بلندی مقامش چنان است که ستارگان شکار اویند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "کوئی ز شکار آسمان می‌آید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

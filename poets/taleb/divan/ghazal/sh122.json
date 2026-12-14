@@ -1,0 +1,41 @@
+{
+  "Id": 152051,
+  "CatId": 3496,
+  "Title": "شمارهٔ  ۱۲۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » غزلیات » شمارهٔ  ۱۲۲",
+  "FullUrl": "/taleb/divan/ghazal/sh122",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیتِ مطلعِ غزل، حالِ شاعر را در بزم باده نشان می‌دهد. او تلخیِ می را نتیجهٔ مشربِ ناسازگارِ خود می‌داند و پریشانیِ زلفِ ساقی را حاصلِ دست‌درازیِ خود به آن. بدین‌سان تلخی و آشفتگیِ بزم را به گردنِ خود می‌اندازد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ازماست",
+      "PlainText": "ساغر می تلخکام از مشرب ناساز ماست\r\nزلف ساقی بی سر و سامان زدست انداز ماست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eساغر می تلخکام از مشرب ناساز ماست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزلف ساقی بی سر و سامان زدست انداز ماست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghazal",
+      "CoupletsCount": 1,
+      "MetreId": 8
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ساغر می تلخکام از مشرب ناساز ماست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تلخیِ جام شراب از سرشت و مشرب ناسازگار ماست، نه از خودِ می. و پریشانیِ زلف ساقی هم از دست‌درازی و چنگ‌انداختنِ ما به آن است؛ یعنی هر تلخی و آشفتگی در بزم از ماست."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "زلف ساقی بی سر و سامان زدست انداز ماست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "Id": 154150,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۲۷",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۲۷",
+  "FullUrl": "/taleb/divan/robaee/sh527",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از فرسودگی و بی‌سامانی خود سخن می‌گوید. می‌گوید تناسب از اندامش رفته و سراپا بی‌سروپا شده است. در پایان خود را چنان ناپیدا و غریب می‌داند که به سیمرغ یا سایهٔ سیمرغ مانند می‌کند؛ موجودی که نامش هست و خودش دیده نمی‌شود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ایم",
+      "PlainText": "آنم که تناسب شده از اعضایم\r\nبر بیسر و پایی زده سر تا پایم\r\nبیگانه بچشم خلقت آیم گویی\r\nعنقایم یا که سایه عنقایم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که تناسب شده از اعضایم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر بیسر و پائی زده سر تا پایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبیگانه بچشم خلقت آیم گوئی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعنقایم یا که سایهٔ عنقایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنم که تناسب شده از اعضایم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که تناسب و هماهنگی از اندام‌هایم رفته است؛ سراپای وجودم به بی‌سروپایی و بی‌سامانی و نیستی گراییده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بر بیسر و پائی زده سر تا پایم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بیگانه بچشم خلقت آیم گوئی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در چشم مردم چنان ناآشنا و ناپیدا به نظر می‌آیم که گویی سیمرغم یا سایهٔ سیمرغ؛ یعنی مانند سیمرغ تنها نامی از من هست و خودم دیده نمی‌شوم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "عنقایم یا که سایهٔ عنقایم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

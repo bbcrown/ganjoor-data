@@ -6,6 +6,7 @@
   "FullUrl": "/hanzale/parakandel/sh1",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این بیت پراکنده از حنظلهٔ بادغیسی گلایه‌ای عاشقانه است. شاعر می‌گوید آزار و بدزبانی رقیب را تنها به این سبب تحمل می‌کند که یار با او مهربان نیست، و اگر یار مهر می‌ورزید، رقیب جایی برای آزار او نداشت.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "کی سپزگی کشیدمی ز رقیب\r\nگر بدی یار مهربان با من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکی سپزگی کشیدمی ز رقیب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر بُدی یار، مهربان با من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "کی سپزگی کشیدمی ز رقیب",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر یار با من مهربان بود، هرگز ناسزا و سخنان زشت و آزار رقیب را تحمل نمی‌کردم. «سپزگی» به معنای بدگویی و ناسزاست؛ یعنی رنجی که از رقیب می‌کشم از بی‌مهری خود یار است."
     },
     {
       "VOrder": 2,

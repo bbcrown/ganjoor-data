@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal2/sh143",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق در این غزل از بی‌وفایی معشوق گله می‌کند که پیمان دوستی را زود شکست، به وعده‌هایش عمل نکرد و به خاطر رقیبان دل او را آزرد. اوج درد او حسادت به رقیبی است که معشوق با او به گلگشت رفته است. در بیت پایانی، خاقان که از غم بیمار شده، تنها یک احوال‌پرسی از معشوق می‌خواهد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "دل زار مرا افگار کردی\r\nبرای خاطر اغیار کردی\r\nبه من بستی نگارا عهد یاری\r\nولیکن سخت زود انکار کردی\r\nوفا بر وعده ای هرگز نکردی\r\nخلاف وعده ها بسیار کردی\r\nمرا از رشک کشتی زآن که با غیر\r\nتماشای گل و گلزار کردی\r\nبه یک پرسیدنش خشنود گردان\r\nچو خاقان را ز غم بیمار کردی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل زار مرا افگار کردی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرای خاطر اغیار کردی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه من بستی نگارا عهد یاری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eولیکن سخت زود انکار کردی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوفا بر وعده‌ای هرگز نکردی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخلاف وعده‌ها بسیار کردی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرا از رشک کشتی زآن که با غیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتماشای گل و گلزار کردی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه یک پرسیدنش خشنود گردان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو خاقان را ز غم بیمار کردی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "دل زار مرا افگار کردی",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دل نالان و دردمند مرا زخمی و آزرده کردی، آن هم به خاطر دل بیگانگان و رقیبان."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "به من بستی نگارا عهد یاری",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق زیبا، با من پیمان دوستی بستی، اما خیلی زود آن پیمان را انکار کردی و زیرش زدی."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "وفا بر وعده‌ای هرگز نکردی",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرگز به هیچ وعده‌ای وفا نکردی و بارها خلاف وعده‌هایت رفتار کردی."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "مرا از رشک کشتی زآن که با غیر",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مرا از حسادت کشتی، چون با رقیب به تماشای گل و گلستان رفتی."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "به یک پرسیدنش خشنود گردان",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: حال که خاقان، یعنی خود شاعر، را از غم بیمار کرده‌ای، دست‌کم با یک بار احوال‌پرسی و عیادت او را خشنود کن."
     },
     {
       "VOrder": 10,

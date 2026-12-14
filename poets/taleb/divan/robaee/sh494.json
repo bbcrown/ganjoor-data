@@ -1,0 +1,56 @@
+{
+  "Id": 154117,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۹۴ - ۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۹۴ - ۳",
+  "FullUrl": "/taleb/divan/robaee/sh494",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: عاشق در این رباعی می‌گوید نگاهش همیشه به چهرهٔ یار است و نفسش با یادِ بوی او برمی‌آید. نکتهٔ پایانی این است که تارِ مویی از زلفِ یار را از دست داده و اکنون تنِ خودش، که از غم مثلِ مو لاغر شده، جایگزینِ آن یادگار است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ودارم",
+      "PlainText": "در دیده نگه بسوی آن رو دارم\r\nدر سینه نفس بیاد آن بو دارم\r\nمویی زآن زلف از کفم رفت و کنون\r\nتن را با خود بجای آن مو دارم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر دیده نگه بسوی آن رو دارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر سینه نفس بیاد آن بو دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eموئی زآن زلف از کفم رفت و کنون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتن را با خود بجای آن مو دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "در دیده نگه بسوی آن رو دارم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نگاهِ چشمم همیشه به سوی چهرهٔ یار است و هر نفسی که در سینه دارم به یادِ بوی خوشِ او برمی‌آید. یعنی همهٔ وجودم، از دیدن تا نفس کشیدن، وقفِ یادِ اوست."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در سینه نفس بیاد آن بو دارم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "موئی زآن زلف از کفم رفت و کنون",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تارِ مویی از زلفِ یار در دستم بود و از دستم رفت. اکنون تنِ خود را که از غمِ هجران مثلِ مو باریک و نزار شده، به جای آن مو نگه می‌دارم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تن را با خود بجای آن مو دارم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "Id": 153743,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۲۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۲۰",
+  "FullUrl": "/taleb/divan/robaee/sh120",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی وصف معشوقی ناز‌فروش و سنگدل است که با کرشمه، جهانی را به آتش می‌کشد. در نظر عاشق، قهر او لطف است و لطفش قهر. معشوق چنان از خندیدن پرهیز می‌کند که گویی لبخند برایش زهر است، و بدین‌سان ترش‌رویی و بی‌اعتنایی او با مبالغه‌ای ظریف تصویر می‌شود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "هرست",
+      "PlainText": "شوخی که بعشوه خانه سوز دهرست\r\nقهرش همه لطف و التفاتش قهرست\r\nز آمیزش خنده پاس لب میدارد\r\nگویا بمذاق او تبسم زهرست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشوخی که بعشوه خانه سوز دهرست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقهرش همه لطف و التفاتش قهرست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز آمیزش خنده پاس لب میدارد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگویا بمذاق او تبسم زهرست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "شوخی که بعشوه خانه سوز دهرست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: معشوقِ شوخ و بی‌پروایی که با ناز و کرشمه‌اش خانهٔ مردم روزگار را می‌سوزاند، چنان است که خشمش سراسر لطف به نظر می‌آید و توجه و مهربانی‌اش مانند قهر و آزار است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "قهرش همه لطف و التفاتش قهرست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "ز آمیزش خنده پاس لب میدارد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: او لب خود را از آلوده شدن به خنده نگاه می‌دارد و هرگز نمی‌خندد؛ گویی لبخند به ذائقهٔ او مانند زهر تلخ است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "گویا بمذاق او تبسم زهرست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

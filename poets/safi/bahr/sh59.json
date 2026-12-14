@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh59",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این ابیات، شاعر به بیان این نکته می‌پردازد که ذات خداوند به قدری بزرگ و باعزت است که ما نمی‌توانیم به طور کامل او را بشناسیم. خداوند در پرده‌ای از جلال و عظمت قرار دارد و هیچ‌یک از ما قادر نیستیم او را به طور واقعی درک کنیم. شناخت حقیقی خود خداوند تنها از طریق خود او ممکن است، اما چنین شناختی برای ما محال است زیرا او در حجاب عزت و جلال قرار دارد.",
+  "PoemSummary": "هوش مصنوعی: این بخش از بحرالحقایق اصطلاح عرفانی «جلال» را تعریف می‌کند: جلال یعنی پوشیدگی ذات حق در پردهٔ قدس و عزت. شاعر توضیح می‌دهد که ذات و حقیقت خدا را تنها خود او می‌شناسد و به ذات خود اثبات می‌کند. نتیجه می‌گیرد که شناخت ذات حق برای انسان محال است، چون در پردهٔ جلال نهان است.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "جلال است احتجاب ذات حضرت\r\nز ما اندر حجاب قدس و عزت\r\nکه او را هیچ از حیث هویت\r\nبنشناسیم و ز وجه حقیقت\r\nبدان سان کاو شناسد ذات خود را\r\nبه ذات خود کند اثبات خود را\r\nپس این نوع از شناسایی محال است\r\nکه او در پرده عز و جلال است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجلال است احتجاب ذات حضرت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز ما اندر حجاب قدس و عزّت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه او را هیچ از حیث هویت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبنشناسیم و ز وجه حقیقت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبدان‌سان کاو شناسد ذات خود را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه ذات خود کند اثبات خود را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپس این نوع از شناسایی محال است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه او در پرده عزّ و جلال است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ت",
       "PlainText": "جلال است احتجاب ذات حضرت\r\nز ما اندر حجاب قدس و عزت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجلال است احتجاب ذات حضرت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز ما اندر حجاب قدس و عزّت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ت",
       "PlainText": "که او را هیچ از حیث هویت\r\nبنشناسیم و ز وجه حقیقت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه او را هیچ از حیث هویت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبنشناسیم و ز وجه حقیقت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "اتخودرا",
       "PlainText": "بدان سان کاو شناسد ذات خود را\r\nبه ذات خود کند اثبات خود را",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبدان‌سان کاو شناسد ذات خود را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه ذات خود کند اثبات خود را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "الاست",
       "PlainText": "پس این نوع از شناسایی محال است\r\nکه او در پرده عز و جلال است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپس این نوع از شناسایی محال است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه او در پرده عزّ و جلال است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: عظمت و جلال خداوند به حدی است که ما قادر به درک واقعی وجود او نیستیم و او در مقام قدسی و عزت خود از ما پنهان است."
+      "CoupletSummary": "هوش مصنوعی: «جلال» در اصطلاح عارفان یعنی پوشیده ماندن ذات حق از ما در پردهٔ پاکی و عزت و بزرگی او."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: ما نمی‌توانیم او را از نظر هویت بشناسیم و از جنبه حقیقت نیز نمی‌توانیم به او پی ببریم."
+      "CoupletSummary": "هوش مصنوعی: به این معنا که ما او را از جهت هویت و حقیقت ذاتش به هیچ روی نمی‌شناسیم."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: کسی که ذات خود را بشناسد، وجودش را از طریق شناخت خویش اثبات می‌کند."
+      "CoupletSummary": "هوش مصنوعی: آن‌گونه که خود او ذاتش را می‌شناسد و به خودِ ذاتش، وجود خویش را ثابت می‌کند، ما نمی‌توانیم او را بشناسیم."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: این نوع فهمیدن ممکن نیست، زیرا او در مقام عظمت و شکوه قرار دارد."
+      "CoupletSummary": "هوش مصنوعی: پس چنین شناختی از ذات حق برای ما ناممکن است، زیرا او در پردهٔ عزت و جلال پنهان است."
     },
     {
       "VOrder": 8,

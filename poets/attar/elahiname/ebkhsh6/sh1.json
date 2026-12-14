@@ -6,7 +6,7 @@
   "FullUrl": "/attar/elahiname/ebkhsh6/sh1",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: پسر در این شعر می‌گوید که همه انسان‌ها به خواسته‌های خود توجه دارند و از مسیر صحیح دور می‌شوند. او به این نکته اشاره می‌کند که در دنیای امروز، کسی بر نفس خود پیروز نیست. اگر بخواهد هم برای خواسته‌های خود تلاش کند و در نهایت توبه کند، آن را زیان نمی‌داند.",
+  "PoemSummary": "هوش مصنوعی: در این بخش، پسر برای دفاع از آرزوی خود در آموختن جادو به پدر استدلال می‌کند. او می‌گوید همهٔ مردم اسیر هوای نفس‌اند و در این روزگار کسی بر نفس خود پیروز نیست، پس اگر او هم اندکی جادو بیاموزد و در پایان توبه کند، زیانی نخواهد دید. پاسخ پدر به این استدلالِ تکیه بر توبهٔ آینده در بخش بعدی می‌آید.",
   "Metre": {
     "Id": 12,
     "Rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)"
@@ -21,7 +21,8 @@
       "PlainText": "پسر گفتش که هر خلقی که هستند\r\nهمه دل در هوای خویش بستند\r\nقدم خود از هوابر می نگیرند\r\nکه گامی بی ریا برمی نگیرند\r\nچو هست این دور دور نفس امروز\r\nنمی بینم دلی بر نفس پیروز\r\nگر از بهر هوای خویش من نیز\r\nکنم از سحر حاصل اندکی چیز\r\nچو در آخر بود توبه ازانم\r\nندارد ای پدر چندین زیانم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپسر گفتش که هر خلقی که هستند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه دل در هوای خویش بستند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقدم خود از هوابر می‌نگیرند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه گامی بی ریا برمی‌نگیرند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو هست این دَور دَور نفس امروز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنمی‌بینم دلی بر نفس پیروز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر از بهر هوای خویش من نیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکنم از سحر حاصل اندکی چیز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو در آخر بود توبه ازانم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eندارد ای پدر چندین زیانم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ستند",
       "PlainText": "پسر گفتش که هر خلقی که هستند\r\nهمه دل در هوای خویش بستند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپسر گفتش که هر خلقی که هستند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه دل در هوای خویش بستند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ابرمینگیرند",
       "PlainText": "قدم خود از هوابر می نگیرند\r\nکه گامی بی ریا برمی نگیرند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقدم خود از هوابر می‌نگیرند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه گامی بی ریا برمی‌نگیرند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "روز",
       "PlainText": "چو هست این دور دور نفس امروز\r\nنمی بینم دلی بر نفس پیروز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو هست این دَور دَور نفس امروز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنمی‌بینم دلی بر نفس پیروز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "یز",
       "PlainText": "گر از بهر هوای خویش من نیز\r\nکنم از سحر حاصل اندکی چیز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر از بهر هوای خویش من نیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکنم از سحر حاصل اندکی چیز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "انم",
       "PlainText": "چو در آخر بود توبه ازانم\r\nندارد ای پدر چندین زیانم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو در آخر بود توبه ازانم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eندارد ای پدر چندین زیانم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: پسر به او گفت که همه مردم، دلشان به چیزی که دوست دارند وابسته است و به آن فکر می‌کنند."
+      "CoupletSummary": "هوش مصنوعی: پسر به پدر گفت: همهٔ مردمانی که در جهان هستند، دل به خواهش‌های نفس خود بسته‌اند."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: آدم‌ها در زندگی خود قدم‌هایی واقعی و صادقانه برمی‌دارند و هیچ‌گاه به دنبال جلب توجه یا فریب دیگران نیستند. آنها با خلوص نیت حرکت می‌کنند و اعمالشان از دل و نیت پاک سرچشمه می‌گیرد."
+      "CoupletSummary": "هوش مصنوعی: هیچ‌کس از راه هوا و هوس قدم بیرون نمی‌گذارد و حتی یک گام هم بی‌ریا و خالصانه برنمی‌دارد."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: در این دنیا که همه چیز به نفس وابسته است، امروز دلی را نمی‌بینم که بر خواسته‌های نفس غلبه کرده باشد."
+      "CoupletSummary": "هوش مصنوعی: چون امروز روزگار، روزگار فرمانروایی نفس است، هیچ دلی را نمی‌بینم که بر نفس خود چیره شده باشد."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اگر برای رسیدن به خواسته‌هایم، من هم از اوایل صبح دست به کار شوم و تلاش نمایم، به دست آوردن حتی اندکی از آرزوهایم آسان‌تر خواهد بود."
+      "CoupletSummary": "هوش مصنوعی: پس اگر من هم برای برآوردن خواهش دل خود اندکی از دانش جادو بیاموزم و به دست آورم، چه باک."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: اگر در پایان کار، توبه‌ای از من پذیرفته نشود، ای پدر، این همه زیان برای چیست؟"
+      "CoupletSummary": "هوش مصنوعی: چون سرانجام از آن کار توبه خواهم کرد، ای پدر، این کار چندان زیانی به من نمی‌رساند."
     },
     {
       "VOrder": 10,

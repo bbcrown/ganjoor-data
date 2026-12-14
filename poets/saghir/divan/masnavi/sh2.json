@@ -6,7 +6,7 @@
   "FullUrl": "/saghir/divan/masnavi/sh2",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به توصیف وجود و ماهیت خداوند می‌پردازد. شاعر می‌گوید که همه هستی در حقیقت خداوند است و هیچ دوگانگی یا غیر او وجود ندارد. او به ارتباط بین ذات و صفات خدا اشاره می‌کند و تأکید می‌کند که ذات و صفات الهی یکی هستند. در نهایت، شاعر به فلسفه «من» و «ما» اشاره دارد و می‌گوید که حقیقتاً همه چیز در خداوند متجلی است و فراتر از گفتار و تعابیر انسانی است.",
+  "PoemSummary": "هوش مصنوعی: این مثنوی کوتاه، آغاز و ستایشی در توحید است که به خداوند خطاب می‌شود. شاعر هستی حقیقی را تنها از آنِ خدا می‌داند و هرگونه دوگانگی را نفی می‌کند؛ ذات و صفات خدا را یکی می‌شمارد. سپس می‌گوید جویندگان با گذشتن از خود به او می‌رسند و همهٔ «ما» و «من»ها در او پایان می‌یابد. سخن با این نکته به پایان می‌رسد که در مقام یگانگی، زبان از گفتن بازمی‌ماند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "ای همه هستی همه هستی تویی\r\nغیر تو کو تا که درآید دویی\r\nصورت و معنی صفت و ذات تست\r\nنفی که سازم همه اثبات تست\r\nذات تو را نیست دویی باصفات\r\nذات صفاتست و صفاتست ذات\r\nدر پیت آن فرقه که بشتافتند\r\nخویش چو گم کرده ترا یافتند\r\nدر تو شود منتهی این ما و من\r\nجمله تویی نیست مقام سخن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای همه هستی همه هستی توئی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغیر تو کو تا که درآید دوئی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصورت و معنی صفت و ذات تست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنفی که سازم همه اثبات تست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eذات تو را نیست دوئی باصفات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eذات صفاتست و صفاتست ذات\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر پیت آن فرقه که بشتافتند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخویش چو گم کرده ترا یافتند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر تو شود منتهی این ما و من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجمله توئی نیست مقام سخن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 19
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ویی",
       "PlainText": "ای همه هستی همه هستی تویی\r\nغیر تو کو تا که درآید دویی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای همه هستی همه هستی توئی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغیر تو کو تا که درآید دوئی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "اتتست",
       "PlainText": "صورت و معنی صفت و ذات تست\r\nنفی که سازم همه اثبات تست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصورت و معنی صفت و ذات تست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنفی که سازم همه اثبات تست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ات",
       "PlainText": "ذات تو را نیست دویی باصفات\r\nذات صفاتست و صفاتست ذات",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eذات تو را نیست دوئی باصفات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eذات صفاتست و صفاتست ذات\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "افتند",
       "PlainText": "در پیت آن فرقه که بشتافتند\r\nخویش چو گم کرده ترا یافتند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر پیت آن فرقه که بشتافتند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخویش چو گم کرده ترا یافتند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -67,7 +76,9 @@
       "RhymeLetters": "ن",
       "PlainText": "در تو شود منتهی این ما و من\r\nجمله تویی نیست مقام سخن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر تو شود منتهی این ما و من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجمله توئی نیست مقام سخن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -78,7 +89,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: تو همه وجودی و غیر از تو هیچ چیز دیگری وجود ندارد. آنچه که دوگانگی را به وجود می‌آورد، به جز تو کیست که بیاید؟"
+      "CoupletSummary": "هوش مصنوعی: ای خدایی که سراسر هستی تویی و هستیِ حقیقی تنها از آنِ توست؛ جز تو چه کسی هست که دوگانگی پدید آید؟ یعنی در برابر تو وجود دیگری نیست که با تو دو تا شود."
     },
     {
       "VOrder": 2,
@@ -95,7 +106,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: هر آنچه که تو هستی، هم در ظاهر و هم در باطن، نشان‌دهنده توست؛ حتی اگر من بخواهم تو را انکار کنم، در حقیقت وجود تو را تأیید می‌کنم."
+      "CoupletSummary": "هوش مصنوعی: ظاهر و باطن، صفت و ذات همه از آنِ توست. هر نفی‌ای هم که بگویم (مانند «لا اله») سرانجام اثبات تو را در خود دارد."
     },
     {
       "VOrder": 4,
@@ -112,7 +123,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: این جمله به این معناست که وجود اصلی و خالص تو، دوگانگی ندارد و تنها یک حقیقت است. صفات و ویژگی‌های تو به هیچ وجه جدا از ذات تو نیستند و همراه با هم هستند. در واقع، وجود تو و ویژگی‌هایت تلفیق شده و یکجا هستند."
+      "CoupletSummary": "هوش مصنوعی: میان ذات تو و صفاتت جدایی و دوگانگی نیست؛ ذات تو عین صفات توست و صفات تو عین ذات تو."
     },
     {
       "VOrder": 6,
@@ -129,7 +140,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: در میان گروهی که به طرفت rushed آمدند، مانند کسی که خود را گم کرده باشد، تو را پیدا کردند."
+      "CoupletSummary": "هوش مصنوعی: گروهی که در جست‌وجوی تو شتافتند، وقتی خود را گم کردند و از خویش گذشتند، تو را یافتند."
     },
     {
       "VOrder": 8,
@@ -146,7 +157,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: در تو جایی برای من و تو نیست، همه چیز به خود تو مربوط است و اینجا صحبت از جدایی و فردیت نیست."
+      "CoupletSummary": "هوش مصنوعی: این «ما» و «من» گفتن‌ها همه به تو می‌رسد و در تو پایان می‌یابد. همه تویی و اینجا دیگر جای سخن گفتن نیست."
     },
     {
       "VOrder": 10,

@@ -6,6 +6,7 @@
   "FullUrl": "/mahsati/dehghan/sh143",
   "SourceName": "مهدی دهقان",
   "SourceUrlSlug": "mdehghan",
+  "PoemSummary": "هوش مصنوعی: این رباعی بر بازی جناس «یک سو زن» و «یک سوزن» بنا شده است. شاعر از معشوق می‌خواهد زلف را از چهره کنار بزند و به یک طرف ببرد. سپس می‌گوید عشق او چنان سوزان است که حتی ذره‌ای از آتشش مرد و زن را یکسره می‌سوزاند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "بر هر دو طرف مزن تو بر یک سو زن\r\nوان زلف شکسته را ز رخ یک سو زن\r\nگر آتش عشق تو وزد یک سوزن\r\nیک سو همه مرد سوزد و یک سو زن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر هر دو طرف مزن تو بر یک سو زن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوان زلف شکسته را ز رخ یک سو زن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر آتش عشق تو وزد یک سوزن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک سو همه مرد سوزد و یک سو زن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "بر هر دو طرف مزن تو بر یک سو زن",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر به معشوق می‌گوید زلفت را بر هر دو طرف چهره مریز، آن را به یک سو بزن؛ و آن زلف پرپیچ‌وتاب و شکسته را از روی چهره کنار بزن تا رخسارت پیدا شود."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "گر آتش عشق تو وزد یک سوزن",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر از آتش عشق تو به اندازهٔ سر سوزنی شعله و گرما بوزد، از یک سو همهٔ مردان و از سوی دیگر همهٔ زنان در آن می‌سوزند؛ یعنی اندکی از عشق تو همه را می‌سوزاند."
     },
     {
       "VOrder": 4,

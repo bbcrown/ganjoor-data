@@ -6,7 +6,7 @@
   "FullUrl": "/onsori/omas/okhaf/sh24",
   "SourceName": "سیاوش جعفری",
   "SourceUrlSlug": "sj",
-  "PoemSummary": "هوش مصنوعی: این اشعار به مفهوم اخلاقی اشاره دارند و می‌گویند که منش و رفتار هر فرد به طبیعت او بستگی دارد. اگر فردی از ابتدا با ویژگی‌های ناپسند رشد کرده باشد، نمی‌تواند در طول زندگی خوبی را از خود نشان دهد. بنابراین، هر کسی باید به منش و ریشه‌های خود توجه کند، چرا که همانند گوهر، نیکو یا بد بودن او به نوع رفتار و افکارش بستگی دارد.",
+  "PoemSummary": "هوش مصنوعی: این چند بیت پراکنده از مثنوی‌ای از عنصری دربارهٔ پیوند گوهر و کردار است. شاعر با تمثیل خمِ سرکه که جز سرکه از آن بیرون نمی‌آید می‌گوید از بدسرشت نیکی چشم نباید داشت و هر کس به اقتضای ذات خود رفتار می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "فعل آلوده گوهر آلاید\r\nاز خم سر که سر که پالاید\r\nهر کجا گوهری بدست بدیست\r\nبدگهر نیک چون تواند زیست\r\nبد ز بد گوهران پدید آید\r\nهر کسی آن کند کزو زاید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E فعل آلوده گوهر آلاید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز خم سر که سر که پالاید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر کجا گوهری بدست بدیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدگهر نیک چون تواند زیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبد ز بد گوهران پدید آید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر کسی آن کند کزو زاید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "الاید",
       "PlainText": "فعل آلوده گوهر آلاید\r\nاز خم سر که سر که پالاید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E فعل آلوده گوهر آلاید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز خم سر که سر که پالاید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "یست",
       "PlainText": "هر کجا گوهری بدست بدیست\r\nبدگهر نیک چون تواند زیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر کجا گوهری بدست بدیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدگهر نیک چون تواند زیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "اید",
       "PlainText": "بد ز بد گوهران پدید آید\r\nهر کسی آن کند کزو زاید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبد ز بد گوهران پدید آید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر کسی آن کند کزو زاید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -58,7 +65,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: اگر کار ناپسندی انجام دهی، به روح و جان تو آسیب می‌زند. پس به خودت بیای و خودت را پاک نگه‌دار."
+      "CoupletSummary": "هوش مصنوعی: کردار ناپاک گوهر و ذات آدمی را آلوده می‌کند (یا: از گوهر آلوده کار آلوده برمی‌آید)؛ همان‌گونه که از خمِ سرکه جز سرکه تراوش نمی‌کند."
     },
     {
       "VOrder": 2,
@@ -75,7 +82,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: هر جا که گوهری به دست آمده، نشان‌دهنده‌ی خوبی و ارزش آن مکان است. اما اگر شخصی از نسل نیکویی باشد، چگونه می‌تواند در مکانی که بدگهر است، زندگی کند؟"
+      "CoupletSummary": "هوش مصنوعی: هر جا که گوهر و سرشت کسی بد باشد، آن بدگوهر چگونه می‌تواند نیک زندگی کند و نیک رفتار کند؟"
     },
     {
       "VOrder": 4,
@@ -92,7 +99,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: هر کسی بر اساس خصلت‌ها و ویژگی‌های درونی خود عمل می‌کند و نتایج کارش متناسب با صفاتش رقم می‌خورد. کسانی که از ویژگی‌های ناپسند برخوردارند، از آنها بدی‌هایی را بروز می‌دهند."
+      "CoupletSummary": "هوش مصنوعی: بدی از بدسرشتان پدید می‌آید، و هر کس همان کاری را می‌کند که از ذات و اصل او برمی‌خیزد."
     },
     {
       "VOrder": 6,

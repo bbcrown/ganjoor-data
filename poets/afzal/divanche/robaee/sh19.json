@@ -1,0 +1,56 @@
+{
+  "Id": 154685,
+  "CatId": 3507,
+  "Title": "شمارهٔ  ۱۹",
+  "FullTitle": "افضل‌الدین کرمانی » دیوانچهٔ اشعار » رباعیات » شمارهٔ  ۱۹",
+  "FullUrl": "/afzal/divanche/robaee/sh19",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی مدحی است در ستایش پادشاهی که شاعر او را وارث ملک جمشید و در شکوه همچون خورشید می‌خواند. شاعر می‌گوید خُلق و خِلقت ممدوح هر دو نیکوست. در پایان با جناس میان «مَلِک» و «مَلَک» می‌پرسد که او پادشاه است یا فرشته.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "لکی",
+      "PlainText": "ای وارث ملک جم تو زیبا ملکی\r\nاز فر و جمال آفتاب فلکی\r\nخلق و خلقت هر دو به هم خوب شوند\r\nای شاه نگویی ملکی یا ملکی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای وارث ملک جم تو زیبا ملکی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز فر و جمال آفتاب فلکی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخلق و خلقت هر دو به هم خوب شوند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای شاه نگویی ملکی یا ملکی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای وارث ملک جم تو زیبا ملکی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که پادشاهی جمشید را به میراث برده‌ای، تو پادشاهی زیبا هستی و در شکوه و زیبایی همچون خورشید آسمانی."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "از فر و جمال آفتاب فلکی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "خلق و خلقت هر دو به هم خوب شوند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اخلاق و صورت تو هر دو با هم نیکو و زیبا شده‌اند. ای شاه، بگو که تو پادشاهی (مَلِک) یا فرشته (مَلَک)؟ شاعر با بازی میان «مَلِک» و «مَلَک» ممدوح را در زیبایی و نیکخویی به فرشته مانند می‌کند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "ای شاه نگویی ملکی یا ملکی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

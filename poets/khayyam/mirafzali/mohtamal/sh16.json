@@ -6,6 +6,7 @@
   "FullUrl": "/khayyam/mirafzali/mohtamal/sh16",
   "SourceName": "حامد اشراقی",
   "SourceUrlSlug": "hamed",
+  "PoemSummary": "هوش مصنوعی: این رباعی گلایه از فلک است که با چرخش خود همهٔ مردم را به غم و درد گرفتار کرده است. سپس شاعر به نمونه‌ای خاص می‌رسد: فلک مردی بی‌همتا را نابود و خاک کرده که دیگر هرگز مانندش را پدید نمی‌آورد. از این رو رباعی رنگ سوگ‌نامه و افسوس بر مرگ انسانی یگانه دارد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "از گردش تو ای فلک گردا گرد\r\nآن کیست که نیست در جهان بی غم و درد\r\nاز شخص یکی مرد برآوردی گرد\r\nکه ش مثل به روزگار نتوانی کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز گردش تو ای فلکِ گَردا گَرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن کیست که نیست در جهان بی غم و درد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز شخصِ یکی مرد برآوردی گرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه‌ش مِثلْ به روزگارْ نتوانی کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "از گردش تو ای فلکِ گَردا گَرد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای آسمانِ همیشه‌چرخان، از گردش تو کسی در جهان نمانده که از غم و درد آزاد باشد؛ همه به سبب چرخش تو گرفتار رنج‌اند."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "از شخصِ یکی مرد برآوردی گرد",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو تنِ مردی را خاک کردی و از میان بردی که هرگز نمی‌توانی در همهٔ روزگار کسی مانند او بیافرینی."
     },
     {
       "VOrder": 4,

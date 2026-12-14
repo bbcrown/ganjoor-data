@@ -6,7 +6,7 @@
   "FullUrl": "/attar/ma/sh36",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: نبی (پیامبر) فرمود که منبری ساختند و آن را از اجزای شتر بلند کردند. پیامبر با قلبی پر از شوق بر آن منبر رفت و امیرالمؤمنین علی نیز همراه او بود. پیامبر به اصحاب خود گفت که این سخن زیبا را با نظم و ترتیب به شما می‌گوید و به مردمان وفادار اعلام کرد که نسبت به شما از خودتان اولی‌تر نیست.",
+  "PoemSummary": "هوش مصنوعی: این پاره روایت آغاز خطبهٔ غدیر است: پیامبر فرمان می‌دهد از جهاز شتران منبری بسازند و همراه علی بر آن بالا می‌رود. سپس رو به یاران از آنان می‌پرسد که آیا او بر ایشان از خودشان سزاوارتر نیست. این پرسش مقدمهٔ اعلام ولایت علی در بخش بعدی است.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "پس نبی فرمود منبر ساختند\r\nاز جهاز اشترش افراختند\r\nرفت بر منبر رسول از پر دلی\r\nبود همراهش در آن منبر علی\r\nگفت با اصحاب پیغمبر تمام\r\nاین کلام خوش اداو با نظام\r\nبا شما ای مردمان با وفا\r\nنیستم اولی تر از نفس شما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپس نبی فرمود منبر ساختند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز جهاز اشترش افراختند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرفت بر منبر رسول از پر دلی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود همراهش در آن منبر علی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت با اصحاب پیغمبر تمام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین کلام خوش اداو با نظام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا شما ای مردمان با وفا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیستم اولی تر از نفس شما؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "اختند",
       "PlainText": "پس نبی فرمود منبر ساختند\r\nاز جهاز اشترش افراختند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپس نبی فرمود منبر ساختند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز جهاز اشترش افراختند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "لی",
       "PlainText": "رفت بر منبر رسول از پر دلی\r\nبود همراهش در آن منبر علی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرفت بر منبر رسول از پر دلی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود همراهش در آن منبر علی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ام",
       "PlainText": "گفت با اصحاب پیغمبر تمام\r\nاین کلام خوش اداو با نظام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت با اصحاب پیغمبر تمام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین کلام خوش اداو با نظام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ا",
       "PlainText": "با شما ای مردمان با وفا\r\nنیستم اولی تر از نفس شما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا شما ای مردمان با وفا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیستم اولی تر از نفس شما؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: پیامبر فرمود که منبری ساختند و آن را بر پشت شترش نصب کردند."
+      "CoupletSummary": "هوش مصنوعی: آنگاه پیامبر فرمان داد منبری بسازند و آن را از جهاز و بارهای شتران برافراشتند."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: رسول خدا بر منبر رفت و به خاطر دل پرش، علی نیز در کنار او بود."
+      "CoupletSummary": "هوش مصنوعی: پیامبر با دلیری و دلی استوار بر آن منبر بالا رفت و علی نیز در آن منبر همراه او بود."
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: او با دوستان پیامبر صحبت کرد و تمام این سخنان را با لحن خوش و به شیوه‌ای منظم بیان نمود."
+      "CoupletSummary": "هوش مصنوعی: پیامبر رو به همهٔ یاران خود این سخن خوش و سنجیده و منظم را بیان کرد."
     },
     {
       "VOrder": 6,
@@ -123,7 +132,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: آیا من نسبت به شما که انسان‌های وفاداری هستید، از خود شما مهم‌تر نیستم؟"
+      "CoupletSummary": "هوش مصنوعی: گفت: ای مردم وفادار، آیا من بر شما از خودتان سزاوارتر و صاحب‌اختیارتر نیستم؟ این همان پرسش مشهور «الست اولی بکم من انفسکم» در غدیر است."
     },
     {
       "VOrder": 8,

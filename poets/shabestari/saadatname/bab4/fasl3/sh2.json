@@ -6,7 +6,7 @@
   "FullUrl": "/shabestari/saadatname/bab4/fasl3/sh2",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: این متن به بررسی مفهوم حرکت و سکون در جهان می‌پردازد. شاعر اشاره می‌کند که عالم می‌تواند محدث (پیدایش‌یافته) باشد و این موضوع با وصفی که از او آمده، شکی ندارد. می‌گوید که در ازل جهان ساکن بوده و در حال حاضر نیز همان‌طور ساکن است. سپس به سؤال می‌پردازد که اگر خلق (موجودات) متحرک‌اند، چطور این حرکت از سکون نشأت می‌گیرد. او مطرح می‌کند که حرکت پس از سکون وجود دارد، اما اگر همه چیز متحرک باشد، آیا سکون ممکن است؟ در نهایت نتیجه می‌گیرد که حرکت و سکون به یکدیگر وابسته‌اند و وجود یکی نمی‌تواند بدون دیگری باشد.",
+  "PoemSummary": "هوش مصنوعی: شبستری در این بخش با برهانِ متکلمان دربارهٔ حرکت و سکون، حادث‌بودن جهان را ثابت می‌کند. استدلال او این است که جهانِ ازلی باید از ازل یا ساکن باشد یا متحرک. سکونِ ازلی با حرکتِ کنونی جهان سازگار نیست و حرکتِ ازلی هم ممکن نیست، چون حرکت همیشه پس از سکون می‌آید. از این‌رو نتیجه می‌گیرد که جهان قدیم نیست و آغاز دارد.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "محدث است عالم ار نه از دو یکی\r\nوصف او آمدی و نیست شکی\r\nبودی اندر ازل جهان ساکن\r\nوین زمان باشدی چنان ساکن\r\nمتحرک چراست هذا خلق\r\nان صدقتم بذاک ماذا خلق\r\nحرکت خود پس از سکون باشد\r\nمتحرک همیشه چون باشد\r\nمتحرک نبود و ساکن نیست\r\nقدمش زین دلیل ممکن نیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمحدث است عالم ار نه از دو یکی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوصف او آمدی و نیست شکی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبودی اندر ازل جهان ساکن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین زمان باشدی چنان ساکن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمتحرک چراست هذا خلق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eان صدقتم بذاک ماذا خلق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحرکت خود پس از سکون باشد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمتحرک همیشه چون باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمتحرک نبود و ساکن نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقِدَمش زین دلیل ممکن نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "کی",
       "PlainText": "محدث است عالم ار نه از دو یکی\r\nوصف او آمدی و نیست شکی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمحدث است عالم ار نه از دو یکی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوصف او آمدی و نیست شکی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "انساکن",
       "PlainText": "بودی اندر ازل جهان ساکن\r\nوین زمان باشدی چنان ساکن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبودی اندر ازل جهان ساکن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین زمان باشدی چنان ساکن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ذاخلق",
       "PlainText": "متحرک چراست هذا خلق\r\nان صدقتم بذاک ماذا خلق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمتحرک چراست هذا خلق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eان صدقتم بذاک ماذا خلق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ونباشد",
       "PlainText": "حرکت خود پس از سکون باشد\r\nمتحرک همیشه چون باشد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحرکت خود پس از سکون باشد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمتحرک همیشه چون باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "کننیست",
       "PlainText": "متحرک نبود و ساکن نیست\r\nقدمش زین دلیل ممکن نیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمتحرک نبود و ساکن نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقِدَمش زین دلیل ممکن نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: هرگاه عالم را توصیف کنی، بی‌تردید یا او را محدث و تازه‌آمده می‌دانی یا از سرشت او چیزی عیان می‌شود؛ و هیچ شبهه‌ای در این نیست."
+      "CoupletSummary": "هوش مصنوعی: جهان حادث است، یعنی آغاز دارد؛ اگر چنین نبود و جهان ازلی بود، بی‌گمان یکی از دو حالت حرکت یا سکون از ازل صفت آن می‌بود."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: در آغاز، جهان آرام و بی‌حرکت بود و اکنون هم، این زمان به همان شکل آرام و ساکن باقی مانده است."
+      "CoupletSummary": "هوش مصنوعی: اگر جهان در ازل ساکن بود، اکنون نیز باید همان‌گونه ساکن می‌ماند، زیرا سکونِ ازلی از میان نمی‌رود."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: چرا این مخلوق در حرکت است؟ اگر به این حرف‌ها ایمان دارید، پس چه چیزی را خلق کرده‌اید؟"
+      "CoupletSummary": "هوش مصنوعی: پس چرا این آفریده اکنون در حرکت است؟ اگر در ادعای سکونِ ازلی راست می‌گویید، بگویید این حرکت را چه چیزی پدید آورده است."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: حرکت پس از ایست به چه صورت خواهد بود؟ آیا همیشه حرکتی پیوسته و مداوم خواهد داشت؟"
+      "CoupletSummary": "هوش مصنوعی: حرکت همیشه پس از سکون پدید می‌آید و دگرگونی از حالتی پیشین است؛ پس چگونه ممکن است چیزی از ازل همواره در حرکت بوده باشد؟"
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: به این معناست که چون قدم او از حالت ساکن خارج نیست و همیشه در حال حرکت است، بنابراین نمی‌تواند به چگونگی ثابتی برگردد."
+      "CoupletSummary": "هوش مصنوعی: پس جهان در ازل نه متحرک بوده است و نه ساکن، و به حکم همین دلیل، ازلی‌بودن آن ممکن نیست."
     },
     {
       "VOrder": 10,

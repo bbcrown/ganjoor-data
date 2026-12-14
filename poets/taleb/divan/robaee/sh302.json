@@ -1,0 +1,56 @@
+{
+  "Id": 153925,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۰۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۰۲",
+  "FullUrl": "/taleb/divan/robaee/sh302",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از روزگار گله می‌کند که دلِ سوخته‌اش را پیوسته و به هر شکل می‌سوزاند. سپس سخن را به‌سوی معشوق برمی‌گرداند و می‌گوید چون دیوانهٔ زلف اوست، شایسته است داغ درمانش با فتیلهٔ عنبر باشد؛ یعنی سوختن از عشقِ زلف خوشبوی یار را روا و پذیرفتنی می‌داند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "رسوزد",
+      "PlainText": "تاکی فلکم در آب و آذر سوزد\r\nوین سوخته را چند مکرر سوزد\r\nسودا زده زلف تو أم شاید اگر\r\nداغم ز فتیله های عنبر سوزد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتاکی فلکم در آب و آذر سوزد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین سوخته را چند مکرر سوزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسودا زدهٔ زلف تو أم شاید اگر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eداغم ز فتیله‌های عنبر سوزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "تاکی فلکم در آب و آذر سوزد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر می‌پرسد تا کی آسمان (روزگار) او را هم در آب و هم در آتش بسوزاند و این دلِ سوخته را چند بار پیاپی دوباره بسوزاند. «سوختن در آب و آتش» یعنی رنج از هر سو و به هر شکل."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وین سوخته را چند مکرر سوزد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "سودا زدهٔ زلف تو أم شاید اگر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من دیوانه و شیفتهٔ زلف تو هستم؛ پس سزاوار است که داغ مرا با فتیله‌های عنبر بسوزانند. داغ نهادن با فتیله درمان سودا و دیوانگی بود و فتیلهٔ عنبرین هم به زلف سیاه و خوشبوی معشوق اشاره دارد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "داغم ز فتیله‌های عنبر سوزد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

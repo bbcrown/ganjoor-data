@@ -6,6 +6,7 @@
   "FullUrl": "/majzoob/divan/robaee/sh79",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی خطابی به دل است که از دل‌بستن به دنیا و امیدهای آن پرهیز کند و مرگ را نزدیک بداند. شاعر در بیت دوم شب و روز را به مار سیاه و دیو سفید تشبیه می‌کند که نوبت‌به‌نوبت به قصد عمر آدمی می‌آیند و آن را می‌فرسایند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ای دل به جهان چه بسته ای دل به امید\r\nغافل مشو از اجل که این است رسید\r\nبنگر که به قصد عمر چون از شب و روز\r\nگه مار سیاه آید و گه دیو سفید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای دل به جهان چه بسته‌ای دل به امید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغافل مشو از اجل که این است رسید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبنگر که به قصد عمر چون از شب و روز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگه مار سیاه آید و گه دیو سفید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ای دل به جهان چه بسته‌ای دل به امید",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دل، چرا با امید و آرزو به این جهان دل بسته‌ای؟ از مرگ غافل نشو، زیرا مرگ همین حالا در رسیدن است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "بنگر که به قصد عمر چون از شب و روز",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ببین که شب و روز چگونه برای نابود کردن عمر می‌آیند: شب مانند ماری سیاه و روز مانند دیوی سفید، پیاپی به جان عمر می‌افتند و آن را می‌کاهند."
     },
     {
       "VOrder": 4,

@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghazal/sh189",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: عاشق از دردهای بی‌شمار دوری یار می‌نالد و او را به بازگشت می‌خواند. داغ اشتیاق در دل و رنج انتظار در چشم دارد و تنها یادگارش از یار بی‌اعتنا درد است. در پاسخ به پرسش یار ستمگر هم می‌گوید آنچه از او در دل دارد درد است. در بیت پایانی، واقف به خود سفارش می‌کند که از درد جدا نشود، چون در این دیار تنها همدمش همین درد است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "در دل نه همین سه چار درد است\r\nاز دست تو بی شمار درد است\r\nباز آ که ز دوری تو ما را\r\nیک سینه و صدهزار درد است\r\nدر دل که ز اشتیاق داغ است\r\nدر دیده ز انتظار درد است\r\nای پیش تو یادگار ما هیچ\r\nما را ز تو یادگار درد است\r\nگفتی به دل تو چیست از من\r\nای یار ستم  شعار درد است\r\nواقف مگسل ز درد زنهار\r\nیار تو درین دیار درد است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر دل نه همین سه چار درد است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز دست تو بی‌شمار درد است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباز آ که ز دوری تو ما را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک سینه و صدهزار درد است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر دل که ز اشتیاق داغ است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر دیده ز انتظار درد است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای پیش تو یادگار ما هیچ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eما را ز تو یادگار درد است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفتی به دل تو چیست از من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای یار ستم‌ شعار درد است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eواقف مگسل ز درد زنهار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیار تو درین دیار درد است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "در دل نه همین سه چار درد است",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در دل من تنها سه چهار درد نیست؛ از دست تو دردهایم بی‌شمار است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "باز آ که ز دوری تو ما را",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بازگرد، چون از دوری تو ما فقط یک سینه داریم و صدهزار درد در آن جای گرفته است."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "در دل که ز اشتیاق داغ است",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در دل از شدت اشتیاق به تو داغ نشسته است و در چشم از انتظار کشیدن برای تو درد هست."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "ای پیش تو یادگار ما هیچ",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که از ما هیچ یادگاری نزد تو نمانده، تنها یادگاری که ما از تو داریم درد است."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "گفتی به دل تو چیست از من",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از من پرسیدی که از من چه چیزی در دل توست؛ ای یار ستمگر، پاسخ این است که درد است."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "واقف مگسل ز درد زنهار",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر به خود می‌گوید: ای واقف، زنهار از درد جدا مشو، زیرا در این دیار تنها یار و همدم تو درد است."
     },
     {
       "VOrder": 12,

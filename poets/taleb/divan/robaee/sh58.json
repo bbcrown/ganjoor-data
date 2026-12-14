@@ -1,0 +1,56 @@
+{
+  "Id": 153681,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۸",
+  "FullUrl": "/taleb/divan/robaee/sh58",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از دل خود گله می‌کند که هرگز لذت غم و درد را نچشیده است. دلش زخم‌ها را زود با مرهم درمان کرده و نه با درد شاد بوده و نه برای پایان عیش سوگوار شده است. این حسرت نشان می‌دهد که در نگاه شاعر، غم‌پذیری و دردمندی نشانهٔ دل عاشق است و نداشتن آن مایهٔ داغ و افسوس است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "گرفت",
+      "PlainText": "داغم که دلم چاشنی غم نگرفت\r\nزخمی بهزار ذوق مرهم گرفت\r\nیک صبح بجلوه الم شاد نزیست\r\nیک شام بمرگ عیش ماتم نگرفت",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eداغم که دلم چاشنی غم نگرفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزخمی بهزار ذوق مرهم گرفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیک صبح بجلوهٔ الم شاد نزیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک شام بمرگ عیش ماتم نگرفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "داغم که دلم چاشنی غم نگرفت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از این حسرت می‌سوزم که دلم هرگز طعم غم عشق را نچشید؛ هر زخمی که خورد، با هزار شوق و رغبت مرهم پذیرفت و زود درمان شد، در حالی که عاشق باید درد را نگه دارد و از آن لذت ببرد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "زخمی بهزار ذوق مرهم گرفت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "یک صبح بجلوهٔ الم شاد نزیست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلم حتی یک صبح هم با جلوه و نمایش درد شادمان نزیست و حتی یک شب هم برای مرگ خوشی و عیش سوگواری نکرد؛ یعنی هرگز با رنج انس نگرفت و از دست رفتن شادی‌های دنیا را هم عزا نگرفت."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "یک شام بمرگ عیش ماتم نگرفت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh140",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: گوینده در این رباعی خطاب به یاران از گوشه‌گیری و رمیدگی دیرینهٔ خود از مردم می‌گوید. او توضیح می‌دهد که نمی‌تواند با کسی بیامیزد و این را نه از سر خواست خود، که از ناچاری و اقتضای سرشتش می‌داند. در واقع این رباعی گونه‌ای پوزش‌خواهی از یاران است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "یاران از وضع آشنایی دورم\r\nعمریست که از وحشت دل محشورم\r\nنبود آمیختن به کس مقدورم\r\nمجبور طبیعت خودم مجبورم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیاران از وضع آشنایی دورم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعمریست که از وحشت دل محشورم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنبود آمیختن به کس مقدورم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمجبور طبیعت خودم مجبورم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "یاران از وضع آشنایی دورم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای یاران، من از رسم و شیوهٔ آشنایی و دوستی با مردم دورم. عمری است که دلم با وحشت و رمیدگی از مردم همدم است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "نبود آمیختن به کس مقدورم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: توان آمیختن و همنشینی با کسی را ندارم. این گوشه‌گیری اختیاری نیست، بلکه سرشت و طبیعتم مرا بدان واداشته و ناچارم."
     },
     {
       "VOrder": 4,

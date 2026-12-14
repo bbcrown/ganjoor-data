@@ -1,0 +1,56 @@
+{
+  "Id": 154207,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۸۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۸۴",
+  "FullUrl": "/taleb/divan/robaee/sh584",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش معشوق و زلف اوست. شاعر نخست معشوق را مایهٔ باروری امید می‌داند و می‌گوید دل همیشه به زلف او سوگند می‌خورد. سپس با اغراق می‌گوید که اگر یک تار موی معشوق به دست خورشید برسد، خورشید آن را چون جقه‌ای شاهانه همیشه بر سر می‌گذارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ندمدام",
+      "PlainText": "ای نخل امید از تو برومند مدام\r\nدل را بسر زلف تو سوگند مدام\r\nمویی زتو گر بدست خورشید افتد\r\nبر سر زندش اتاقه مانند مدام",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای نخل امید از تو برومند مدام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل را بسر زلف تو سوگند مدام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eموئی زتو گر بدست خورشید افتد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر سر زندش اتاقه مانند مدام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای نخل امید از تو برومند مدام",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که درخت امید همیشه به لطف تو بارور و پرثمر است، دل همواره به سرِ زلف تو سوگند می‌خورد؛ یعنی زلف تو برای دل عزیزترین و مقدس‌ترین چیز است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "دل را بسر زلف تو سوگند مدام",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "موئی زتو گر بدست خورشید افتد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر تنها یک تار موی تو به دست خورشید بیفتد، خورشید آن را همچون جِقه (پَرِ زینتیِ کلاه پادشاهان) همیشه بر سر خود می‌نهد. یعنی حتی یک موی معشوق مایهٔ افتخار و زینتِ خورشید است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بر سر زندش اتاقه مانند مدام",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

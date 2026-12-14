@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh36",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این اشعار به مفهوم برزخ و فاصله بین دنیا و آخرت اشاره دارد. برزخ حالتی است که اگر دل با خداوند پیوند داشته باشد، وجود دارد و این حالت میان اجسام مادی و ارواح لطیف قرار می‌گیرد. اهل تحقیق و کمال به تعبیر این مفهوم و دو عالم دنیا و آخرت پرداخته‌اند، به گونه‌ای که جزئیات این دو عالم را از یکدیگر تفکیک و تفسیر کرده‌اند.",
+  "PoemSummary": "هوش مصنوعی: این بخش از بحرالحقایق در تعریف اصطلاح عرفانی «برزخ» است. شاعر برزخ را حایل و فاصلهٔ میان دو چیز می‌داند و می‌گوید اهل تحقیق عالم مثال را برزخ نامیده‌اند، زیرا میان عالم اجسام کثیف و عالم ارواح لطیف قرار دارد. در پایان این دو عالم را با دنیا و آخرت برابر می‌نهد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "بود برزخ گرت با من بود دل\r\nخود آنکو بین شییین است حایل\r\nاز آن تعبیر برکون مثالت\r\nنمایند اهل تحقیق و کمالت\r\nبود مابین اجسام کثیفه\r\nدگر ارواح ممتاز لطیفه\r\nدو عالم را چنین تفسیر کردند\r\nز دنیا و آخرت تعبیر کردند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود برزخ گرت با من بود دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخود آنکو بین شیئین است حایل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز آن تعبیر برکون مثالت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنمایند اهل تحقیق و کمالت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود مابین اجسام کثیفه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدگر ارواح ممتاز لطیفه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو عالم را چنین تفسیر کردند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز دنیا و آخرت تعبیر کردند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ل",
       "PlainText": "بود برزخ گرت با من بود دل\r\nخود آنکو بین شییین است حایل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود برزخ گرت با من بود دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخود آنکو بین شیئین است حایل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "الت",
       "PlainText": "از آن تعبیر برکون مثالت\r\nنمایند اهل تحقیق و کمالت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز آن تعبیر برکون مثالت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنمایند اهل تحقیق و کمالت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "یفه",
       "PlainText": "بود مابین اجسام کثیفه\r\nدگر ارواح ممتاز لطیفه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود مابین اجسام کثیفه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدگر ارواح ممتاز لطیفه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "یرکردند",
       "PlainText": "دو عالم را چنین تفسیر کردند\r\nز دنیا و آخرت تعبیر کردند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو عالم را چنین تفسیر کردند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز دنیا و آخرت تعبیر کردند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: اگر قلب تو با من باشد، برزخی به وجود می‌آید که مانع دیدن حقیقت می‌شود."
+      "CoupletSummary": "هوش مصنوعی: اگر دلت با من همراه است، بدان که «برزخ» آن چیزی است که میان دو چیز فاصله و حایل می‌شود."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: اهل دانش و کمال تو را به مثالی برتر و شایسته تعبیر خواهند کرد."
+      "CoupletSummary": "هوش مصنوعی: از همین روست که اهل تحقیق و کمال، عالم مثال را «برزخ» می‌نامند."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: در میان اجسام ناپاک و سنگین، روح‌های برتر و لطیف وجود دارند."
+      "CoupletSummary": "هوش مصنوعی: زیرا عالم مثال میان اجسام مادی و کثیف از یک سو و ارواح لطیف و برتر از سوی دیگر قرار دارد."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: در اینجا به این موضوع اشاره شده که دو جهان به شکل خاصی توصیف شده‌اند، یکی دنیا و دیگری آخرت، و هر کدام به نوعی تعبیر و تفسیر شده‌اند."
+      "CoupletSummary": "هوش مصنوعی: اهل معرفت این دو عالم (عالم اجسام و عالم ارواح) را چنین شرح داده‌اند و از آن‌ها به دنیا و آخرت تعبیر کرده‌اند."
     },
     {
       "VOrder": 8,

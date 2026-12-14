@@ -6,7 +6,7 @@
   "FullUrl": "/ouhadi/mantegholoshagh/sh13",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: اگر به عقل و خرد آشنا هستی، از دوستان جدایی بگیر. وقتی به آن ماه فکر می‌کرد، صبر و دوری را انتخاب می‌کرد. نامش را به قاصدی سپرد و پیامش را فرستاد.",
+  "PoemSummary": "هوش مصنوعی: این بخش پایان داستان پیشین را با پندی به پایان می‌برد: خردمند باید از یاران ناشایست کناره بگیرد. سپس روایت اصلی ادامه می‌یابد: معشوق از ترس مردم صبر و دوری پیش گرفته است و عاشق آشفته به وسیلهٔ قاصدی پیامی برای او می‌فرستد؛ این زمینه‌سازی برای نامهٔ دوم عاشق به معشوق است.",
   "Metre": {
     "Id": 12,
     "Rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)"
@@ -21,7 +21,8 @@
       "PlainText": "اگر با عقل داری آشنایی\r\nجدایی جوی ازین یاران جدایی\r\nز خلق آن ماه چون اندیشه میکرد\r\nشکیبایی و دوری پیشه میکرد\r\nبرآشفت و پریشان کرد نامش\r\nبه دست قاصدی گفتا پیامش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر با عقل داری آشنایی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجدایی جوی ازین یاران، جدایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز خلق آن ماه چون اندیشه میکرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشکیبایی و دوری پیشه میکرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرآشفت و پریشان کرد نامش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه دست قاصدی گفتا پیامش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ایی",
       "PlainText": "اگر با عقل داری آشنایی\r\nجدایی جوی ازین یاران جدایی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر با عقل داری آشنایی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجدایی جوی ازین یاران، جدایی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "یشهمیکرد",
       "PlainText": "ز خلق آن ماه چون اندیشه میکرد\r\nشکیبایی و دوری پیشه میکرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز خلق آن ماه چون اندیشه میکرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشکیبایی و دوری پیشه میکرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "امش",
       "PlainText": "برآشفت و پریشان کرد نامش\r\nبه دست قاصدی گفتا پیامش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرآشفت و پریشان کرد نامش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه دست قاصدی گفتا پیامش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -62,7 +69,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: اگر به خرد و درایت خود آشنا هستی، باید از این دوستان دوری کنی و از آن‌ها جدا شوی."
+      "CoupletSummary": "هوش مصنوعی: اگر با خرد آشنا هستی و عاقلی، از این یاران (دوستان ناپاک و بدخواه) دوری و جدایی بجوی."
     },
     {
       "VOrder": 2,
@@ -79,7 +86,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: وقتی به چهره آن ماه فکر می‌کرد، صبر و تحمل را به خود می‌گرفت و دوری را می‌پذیرفت."
+      "CoupletSummary": "هوش مصنوعی: آن معشوق ماه‌روی چون از مردم و بدگویی‌شان پروا داشت، صبر و دوری از عاشق را پیشهٔ خود کرده بود."
     },
     {
       "VOrder": 4,
@@ -96,7 +103,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: با نام او به سرعت و شتاب شرایط را به هم ریخت و به دست فرستاده‌ای پیامی از او صادر کرد."
+      "CoupletSummary": "هوش مصنوعی: عاشق از این دوری برآشفت و آشفته‌حال شد و به دست پیک و قاصدی برای معشوق پیامی فرستاد."
     },
     {
       "VOrder": 6,

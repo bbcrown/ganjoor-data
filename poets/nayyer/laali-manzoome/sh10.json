@@ -7,7 +7,7 @@
   "SourceName": "سید محمدرضا شهیم",
   "SourceUrlSlug": "smrs",
   "Language": "azb",
-  "PoemSummary": "هوش مصنوعی: شعر «لبیک لبیک» با مضامین عشق و تسلیم به خداوند سروده شده است. شاعر از احساسات عمیق خود نسبت به محبوب الهی صحبت می‌کند و از جدایی‌ها و سختی‌ها می‌گوید. او تأکید می‌کند که حتی در برابر مشکلات و دشمنی‌ها، عشق به خداوند و تسلیم در برابر اراده‌اش، اولویت دارد. همچنین از وفاداری و پیمان خود با خدا سخن می‌گوید و به وعده‌های الهی و امید به آمرزش اشاره می‌کند. در نهایت، شاعر بر بی‌نیازی و قدرت حق تأکید می‌کند و آمادگی خود را برای هر نوع امتحان ابراز می‌دارد.",
+  "PoemSummary": "هوش مصنوعی: این مناجات ترکی از زبان امام حسین در کربلا سروده شده و هر بند آن با ترجیع «محبوبم الله لبیک لبیک» پایان می‌یابد. امام تن خود را تسلیم قضای الهی می‌داند و می‌گوید هفتاد و دو یار را در وفای به عهد الست قربانی کرده و گلوی علی‌اصغر و پیکر علی‌اکبر را نیز تقدیم کرده است. در میان این قربانی‌ها اشک زینب و محاصرهٔ دشمن را به خدا نشان می‌دهد و برای امت طلب آمرزش می‌کند. در پایان اعلام می‌کند که چون مقصودش تنها خداست، سر خود را بی‌آنکه حاجت به خنجر باشد آماده می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -29,7 +29,8 @@
       "RhymeLetters": "وبماللاهلبیکلبیک",
       "PlainText": "محبوبم الله لبیک لبیک\r\nمطلوبم الله لبیک لبیک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمحبوبم الله لبیک لبیک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمطلوبم الله لبیک لبیک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -39,7 +40,8 @@
       "RhymeLetters": "ایه",
       "PlainText": "کرگچه مین بول باشم جدایه\r\nبو تن بو تسلیم حکم قضایه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکرگچه مین بول باشم جدایه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبو تن بو تسلیم حکم قضایه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -49,7 +51,8 @@
       "RhymeLetters": "ک",
       "PlainText": "وقف ایتمشم جای کوی بلایه\r\nمحبوبم الله لبیک لبیک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوقف ایتمشم جای کوی بلایه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمحبوبم الله لبیک لبیک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -59,7 +62,8 @@
       "RhymeLetters": "اسی",
       "PlainText": "تا وار بود باشد عشقون هواسی\r\nتیغ جفادن پور خدور هراسی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا وار بود باشد عشقون هواسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتیغ جفادن پور خدور هراسی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -69,7 +73,8 @@
       "RhymeLetters": "ک",
       "PlainText": "نوک سنابدور کره منلسی\r\nمحبوبم الله لبیک لبیک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنوک سنابدور کره منلسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمحبوبم الله لبیک لبیک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -79,7 +84,8 @@
       "RhymeLetters": "توردوم",
       "PlainText": "عهد الستی باشد پتوردوم\r\nیتمش ایکی باش الده کوتوردوم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعهد الستی باشد پتوردوم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیتمش ایکی باش الده کوتوردوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -89,7 +95,8 @@
       "RhymeLetters": "ک",
       "PlainText": "کوی وفایه قربان گتوردوم\r\nمحبوبم الله لبیک لبیک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکوی وفایه قربان گتوردوم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمحبوبم الله لبیک لبیک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -99,7 +106,8 @@
       "RhymeLetters": "ر",
       "PlainText": "یاغدورسا عشقون تا روز محشر\r\nابر بلادن تیریله خنجر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیاغدورسا عشقون تا روز محشر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eابر بلادن تیریله خنجر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 10,
@@ -109,7 +117,8 @@
       "RhymeLetters": "ک",
       "PlainText": "بو حلق اصغر بو جسم اکبر\r\nمحبوبم الله لبیک لبیک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبو حلق اصغر بو جسم اکبر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمحبوبم الله لبیک لبیک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 11,
@@ -119,7 +128,8 @@
       "RhymeLetters": "اهین",
       "PlainText": "گور زینبیمون اشگیله آهین\r\nپیرامننده دشمن سپاهین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگور زینبیمون اشگیله آهین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیرامننده دشمن سپاهین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 12,
@@ -129,7 +139,8 @@
       "RhymeLetters": "ک",
       "PlainText": "عفو ایت الهی امت گناهین\r\nمحبوبم الله لبیک لبیک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعفو ایت الهی امت گناهین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمحبوبم الله لبیک لبیک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 13,
@@ -139,7 +150,8 @@
       "RhymeLetters": "ازم",
       "PlainText": "سن سن چو مقصود ای بی نیازم\r\nگر اولسا اعدا قتلیمه عازم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسن سن چو مقصود ای بی نیازم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر اولسا اعدا قتلیمه عازم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 14,
@@ -149,7 +161,8 @@
       "RhymeLetters": "ک",
       "PlainText": "بو باش بو میدان خنجر نه لازم\r\nمحبوبم الله لبیک لبیک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبو باش بو میدان خنجر نه لازم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمحبوبم الله لبیک لبیک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -160,7 +173,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: محبوب من خداست، من به ندا و خواسته‌ام پاسخ می‌دهم که خدا را می‌پسندم."
+      "CoupletSummary": "هوش مصنوعی: ای خدایی که محبوب من هستی، لبیک لبیک؛ ای خدایی که مطلوب و خواستهٔ من هستی، لبیک لبیک. این مصراع ترجیع در پایان هر بند تکرار می‌شود."
     },
     {
       "VOrder": 2,
@@ -177,7 +190,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: اگرچه به دور از تن خود و زندگی‌ام هستم، اما در برابر سرنوشت و تقدیر تسلیم شده‌ام."
+      "CoupletSummary": "هوش مصنوعی: اگر لازم باشد هزار بار سرم از تن جدا شود، این تن تسلیم حکم قضای الهی است."
     },
     {
       "VOrder": 4,
@@ -194,7 +207,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: من به خاطر عشق و زیبایی معشوقم، تمام وجودم را در راه او وقف کرده‌ام و با صدای قلبم به او لبیک می‌گویم."
+      "CoupletSummary": "هوش مصنوعی: خود و جایگاهم را وقف کوی بلا کرده‌ام. ای خدای محبوبم، لبیک لبیک."
     },
     {
       "VOrder": 6,
@@ -211,7 +224,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: عشق و محبت همیشه در دل آدم‌ها وجود دارد، اما در برابر مشکلات و دشمنی‌ها، باید از خود محافظت کنیم و نترسیم."
+      "CoupletSummary": "هوش مصنوعی: تا وقتی شور و هوای عشق تو در سر هست، از شمشیر جفا چه ترسی دارم؟"
     },
     {
       "VOrder": 8,
@@ -228,7 +241,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: در دل من صدایی است که محبوبم را صدا می‌زند و می‌گوید: \u0022آری، آری\u0022."
+      "CoupletSummary": "هوش مصنوعی: منزل و جایگاه این سر نوک نیزه است، یعنی سرم بر سر نیزه خواهد رفت. ای خدای محبوبم، لبیک لبیک."
     },
     {
       "VOrder": 10,
@@ -245,7 +258,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: عهدی که بسته شده مانند ماهی در آب جاری است، هر دو را با هم در یک مکان مشاهده می‌کنم."
+      "CoupletSummary": "هوش مصنوعی: عهد الست را با دادن سر به پایان رساندم و هفتاد و دو سر را بر دست گرفتم."
     },
     {
       "VOrder": 12,
@@ -262,7 +275,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: محل عشق و وفا، جایی است که من برای محبوبم قربانی می‌شوم. ای خدا، من به ندای تو پاسخ می‌دهم."
+      "CoupletSummary": "هوش مصنوعی: آن‌ها را به کوی وفا قربانی آوردم. ای خدای محبوبم، لبیک لبیک."
     },
     {
       "VOrder": 14,
@@ -279,7 +292,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: عشق مثل ابرهای سنگین و طوفانی تا روز قیامت برمیگردد و به مانند خنجری سرسخت و تیز است."
+      "CoupletSummary": "هوش مصنوعی: اگر عشق تو تا روز قیامت از ابر بلا تیر و خنجر ببارد،"
     },
     {
       "VOrder": 16,
@@ -296,7 +309,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: بوی گردن کوچک من بوی جسم بزرگ محبوبم است. خداوند، من آماده‌ام، من آماده‌ام."
+      "CoupletSummary": "هوش مصنوعی: این گلوی علی‌اصغر و این پیکر علی‌اکبر آماده است؛ همه را تقدیم می‌کنم. ای خدای محبوبم، لبیک لبیک."
     },
     {
       "VOrder": 18,
@@ -313,7 +326,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: این بیت به احساسات عمیق و غمناک اشاره دارد. در آن به یاد زینب و فراق او اشاره شده و بیانگر محاصره و سختی‌های ناشی از جنگ و دشمنی است. غم و اندوهی که در دل احساس می‌شود، به نوعی حس فریب و دلتنگی برای کسی است که از دست رفته و همچنین دلایل دردآور جبهه نبرد را توصیف می‌کند."
+      "CoupletSummary": "هوش مصنوعی: اشک و آه زینبم را ببین و سپاه دشمن را که گرداگرد او را گرفته است."
     },
     {
       "VOrder": 20,
@@ -330,7 +343,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 0,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: خدای مهربان، بخشش و آمرزش خود را بر گناهکاران نازل کن. من همواره صدای لبیک به تو را پاسخ می‌دهم."
+      "CoupletSummary": "هوش مصنوعی: خدایا، گناه امت را ببخش. ای خدای محبوبم، لبیک لبیک."
     },
     {
       "VOrder": 22,
@@ -347,7 +360,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 0,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: به سن و سال من توجه نکن، ای کسی که به هیچ چیز نیاز نداری. اگر دشمنانم به قصد کشتن من بیایند، من آماده‌ام."
+      "CoupletSummary": "هوش مصنوعی: ای خدای بی‌نیاز، چون مقصود من تنها تو هستی، اگر دشمنان قصد کشتن مرا داشته باشند،"
     },
     {
       "VOrder": 24,
@@ -364,7 +377,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 0,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: در میدان عشق، بوی شمشیر را احساس کن، زیرا عشق به معشوق، نیازی به هیچ چیز جز فریاد لبیک به خداوند ندارد."
+      "CoupletSummary": "هوش مصنوعی: این سر و این میدان حاضر است، به خنجر چه نیازی است؟ یعنی سر را با رضا و آمادگی تقدیم می‌کنم. ای خدای محبوبم، لبیک لبیک."
     },
     {
       "VOrder": 26,

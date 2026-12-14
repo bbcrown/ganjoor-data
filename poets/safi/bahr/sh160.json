@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh160",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این بیت به توصیف شیخی می‌پردازد که مرشد و راهنماست و از حال مردم و عیوب نفس آگاه است. او علم شرع و آداب طریقت را می‌داند و به حقیقت مسئله نیز آگاه است. این شیخ، مراحل کمال را طی کرده و در بین روش‌های مختلف به جمع‌گرایی رسیده است. او از بیماری‌ها و آسیب‌ها نیز آگاه است و توانایی دفع بلاها را دارد. همچنین می‌داند هر چیزی چه خواصی دارد و بر چه دردی خاصی تأثیر می‌گذارد. در نهایت، چنین شیخی دارای روحی پویا است و فقط به حق ارشاد می‌کند.",
+  "PoemSummary": "هوش مصنوعی: این بخش از بحرالحقایق اصطلاح صوفیانهٔ «شیخ» را تعریف می‌کند: شیخ راهنمای سالک است که شریعت و طریقت و حقیقت را می‌شناسد و خود راه کمال را تا مقام فرق بعد از جمع پیموده است. او را به طبیبی مانند می‌کند که بیماری‌های نفس و داروی هر یک را می‌داند و توان درمان دارد. در پایان تأکید می‌کند که شیخ راستین از ریا پاک است و در ارشاد، جز حق خواسته‌ای ندارد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "مراد از شیخ باشد مرشد راه\r\nز حال خلق و عیب نفس آگاه\r\nز علم شرع و آداب طریقت\r\nبود آگه هم از سر حقیقت\r\nره تکمیل را پیموده باشد\r\nبفرق بعد جمع آسوده باشد\r\nبود آگاه از امراض و آفات\r\nو را مقدور هم دفع بلیات\r\nبداند هر دویی را خواصش\r\nکه باشد بر چه دردی اختصاصش\r\nچنین شیخی در او روی وریانیست\r\nز ارشادش بجز حق مدعانیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمراد از شیخ باشد مرشد راه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز حال خلق و عیب نفس آگاه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز علم شرع و آداب طریقت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود آگه هم از سر حقیقت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eره تکمیل را پیموده باشد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبفرق بعد جمع آسوده باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود آگاه از امراض و آفات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو را مقدور هم دفع بلیات\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبداند هر دوئی را خواصش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه باشد بر چه دردی اختصاصش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنین شیخی در او روی وریانیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز ارشادش بجز حق مدعانیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "اه",
       "PlainText": "مراد از شیخ باشد مرشد راه\r\nز حال خلق و عیب نفس آگاه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمراد از شیخ باشد مرشد راه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز حال خلق و عیب نفس آگاه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "یقت",
       "PlainText": "ز علم شرع و آداب طریقت\r\nبود آگه هم از سر حقیقت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز علم شرع و آداب طریقت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود آگه هم از سر حقیقت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ودهباشد",
       "PlainText": "ره تکمیل را پیموده باشد\r\nبفرق بعد جمع آسوده باشد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eره تکمیل را پیموده باشد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبفرق بعد جمع آسوده باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "ات",
       "PlainText": "بود آگاه از امراض و آفات\r\nو را مقدور هم دفع بلیات",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود آگاه از امراض و آفات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو را مقدور هم دفع بلیات\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -67,7 +76,9 @@
       "RhymeLetters": "اصش",
       "PlainText": "بداند هر دویی را خواصش\r\nکه باشد بر چه دردی اختصاصش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبداند هر دوئی را خواصش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه باشد بر چه دردی اختصاصش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -77,7 +88,9 @@
       "RhymeLetters": "انیست",
       "PlainText": "چنین شیخی در او روی وریانیست\r\nز ارشادش بجز حق مدعانیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنین شیخی در او روی وریانیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز ارشادش بجز حق مدعانیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -88,7 +101,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: شیخ در اینجا به معنی مربی یا راهنما است که با شناخت حالات مردم و عیوب نفس آنها، به راهنمایی آنها می‌پردازد."
+      "CoupletSummary": "هوش مصنوعی: منظور از «شیخ» در اصطلاح صوفیان، راهنمای سالکان در راه حق است؛ کسی که از حال مردم و عیب‌های نفس آگاه است."
     },
     {
       "VOrder": 2,
@@ -105,7 +118,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: این جمله به این معناست که کسی که از علم دین و روش‌های معنوی آگاه است، همچنین به عمق و حقیقت این مسائل نیز پی برده است."
+      "CoupletSummary": "هوش مصنوعی: او علم شریعت و آداب طریقت را می‌داند و از راز حقیقت نیز باخبر است."
     },
     {
       "VOrder": 4,
@@ -122,7 +135,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: کسی که راه کمال را طی کرده باشد، از جدایی و تنهایی رهایی یافته و در آرامش خواهد بود."
+      "CoupletSummary": "هوش مصنوعی: خودش راه کمال را تا پایان پیموده و پس از رسیدن به مقام جمع (یگانگی با حق)، در مقام فرق بعد از جمع (بازگشت به خلق همراه با حضور حق) آرام گرفته است."
     },
     {
       "VOrder": 6,
@@ -139,7 +152,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: او از بیماری‌ها و بلاها آگاه بود و می‌توانست مشکلات را برطرف کند."
+      "CoupletSummary": "هوش مصنوعی: شیخ بیماری‌ها و آفت‌های روح سالک را می‌شناسد و توان برطرف کردن این گرفتاری‌ها را نیز دارد."
     },
     {
       "VOrder": 8,
@@ -156,7 +169,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: هر چیزی ویژگی‌ها و خاصیت‌های خاص خودش را دارد که مشخص می‌کند برای چه هدف یا نیازی مناسب است."
+      "CoupletSummary": "هوش مصنوعی: مانند طبیبی خاصیت هر دارو را می‌داند و می‌داند هر دارو ویژهٔ درمان کدام درد است."
     },
     {
       "VOrder": 10,
@@ -173,7 +186,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: این فرد اهل معرفت و دانایی است و در وجود او نشانه‌های خاصی از روحانی بودن و هدایت یافتگی به چشم می‌خورد. هیچ مدعایی جز حقیقت نمی‌تواند از آموزه‌های او بهره‌مند شود."
+      "CoupletSummary": "هوش مصنوعی: در چنین شیخی هیچ ریا و خودنمایی نیست و از راهنمایی دیگران جز رسیدن آنان به حق هدفی ندارد."
     },
     {
       "VOrder": 12,

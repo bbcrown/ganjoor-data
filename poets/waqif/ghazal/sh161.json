@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghazal/sh161",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این غزل از بی‌تعلقی عاشق آغاز می‌شود. عاشق به وطن و جایی بسته نیست و آسایش خود را در سایهٔ شمشیر یار می‌یابد. سپس شاعر از بی‌مهری معشوق گله می‌کند که حال دل تنگ او را نمی‌پرسد، و اشک خونین خود را از عقیق یمنی گران‌بهاتر می‌شمارد. در پایان، تازگی اندیشه و شعر خود را از شراب کهنه سرمست‌کننده‌تر می‌داند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "عاشق دل بسته وطن نیست\r\nپابند چو شمع در لگن نیست\r\nدر سایه تیغ یار خفتم\r\nآرام طلب کسی چو من نیست\r\nما صبح صداقتیم ما را\r\nپیش تو مجال دم زدن نیست\r\nهیچ از دل تنگ من نپرسی\r\nای شوخ تو را مگر دهن نیست\r\nدامن ز لباس هر که افشاند\r\nکمتر ز نسیم پیرهن نیست\r\nمشکن قدر عتیق اشکم\r\nلخت جگر است از یمن نیست\r\nواقف در فکر تازه ماست\r\nآن نشیه که در می کهن نیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشق دل‌بستهٔ وطن نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپابند چو شمع در لگن نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر سایهٔ تیغ یار خفتم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآرام‌طلب کسی چو من نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما صبح صداقتیم ما را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیش تو مجال دم‌زدن نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهیچ از دل تنگ من نپرسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای شوخ تو را مگر دهن نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدامن ز لباس هر که افشاند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکمتر ز نسیم پیرهن نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمشکن قدر عتیق اشکم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلخت جگر است از یمن نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eواقف در فکر تازهٔ ماست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن نشئه که در می کهن نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "عاشق دل‌بستهٔ وطن نیست",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عاشق به وطن و جایی دل نمی‌بندد و مانند شمعی که در شمعدان ثابت و گرفتار است، پای‌بند یک‌جا نیست."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "در سایهٔ تیغ یار خفتم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من در سایهٔ شمشیر یار خوابیدم. هیچ‌کس مانند من آسایش‌خواه نیست. این سخن به طنز است: آسایش عاشق در سایهٔ شمشیر معشوق و در آمادگی برای کشته‌شدن است."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "ما صبح صداقتیم ما را",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ما مانند صبح صادق راست و بی‌ریاییم، اما در برابر تو که چون خورشیدی، مجال دم‌زدن و سخن‌گفتن نداریم؛ همان‌گونه که صبح با برآمدن خورشید از میان می‌رود."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "هیچ از دل تنگ من نپرسی",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق شوخ، هرگز حال دل تنگ مرا نمی‌پرسی؛ مگر دهان نداری؟ این کنایه‌ای است به دهان بسیار کوچک معشوق که گویی اصلاً نیست."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "دامن ز لباس هر که افشاند",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر کس از جامه و تعلقات دامن بیفشاند و آن‌ها را رها کند، مانند نسیم سبک‌بار و آزاد می‌شود. گویی نسیم برای او پیراهن است و چیزی از پیراهن کم ندارد."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "مشکن قدر عتیق اشکم",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ارزش اشک سرخ مرا که مانند عقیق است کم مگیر. این اشک پاره‌ای از جگر خونین من است و از یمن نیامده؛ پس از عقیق یمنی گران‌بهاتر است."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "واقف در فکر تازهٔ ماست",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای واقف، آن سرمستی که در شراب کهنه یافت نمی‌شود، در اندیشه و شعر تازهٔ ما هست."
     },
     {
       "VOrder": 14,

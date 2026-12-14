@@ -1,0 +1,56 @@
+{
+  "Id": 155060,
+  "CatId": 3528,
+  "Title": "شماره ۳۵",
+  "FullTitle": "رضی‌الدین نیشابوری » دیوان اشعار » رباعیات » شماره ۳۵",
+  "FullUrl": "/rn/divan/robaee/sh35",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق از یکسویگی رابطه گله می‌کند: در دل او جز غم عشق معشوق چیزی نیست و در دل معشوق جز کینه نسبت به او. در پایان از معشوق می‌پرسد که آیا او سزاوار رحم نیست، و می‌گوید حتی اگر دوستی دیرینه‌شان را هم کنار بگذارد، حال خستهٔ عاشق برای دلسوزی کافی است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ینهمگیر",
+      "PlainText": "من جز غم سودای تو در سینه مگیر\r\nتو در دل خود ز من به جز کینه مگیر\r\nآخر من خسته از در رحم نیم\r\nخود صحبت دوستی دیرینه مگیر",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن جز غم سودای تو در سینه مگیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو در دل خود ز من به جز کینه مگیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآخر من خسته از در رحم نیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخود صحبت دوستی دیرینه مگیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "من جز غم سودای تو در سینه مگیر",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گویا عاشق با تلخی می‌گوید: بگذار من در سینه‌ام جز غم عشق و شیدایی تو چیزی نگه ندارم، و تو هم در دلت از من جز کینه چیزی نگه مدار. یعنی سهم من از این رابطه غم است و سهم تو کینه."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "تو در دل خود ز من به جز کینه مگیر",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "آخر من خسته از در رحم نیم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آخر مگر من، این عاشق رنجور و خسته، سزاوار رحم و دلسوزی نیستم؟ دوستی و همنشینی دیرینهٔ ما را هم به حساب نیاور؛ حتی بی آن هم، حال زار من شایستهٔ ترحم است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "خود صحبت دوستی دیرینه مگیر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

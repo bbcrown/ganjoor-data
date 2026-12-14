@@ -1,0 +1,56 @@
+{
+  "Id": 153760,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۳۷",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۳۷",
+  "FullUrl": "/taleb/divan/robaee/sh137",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش بخشندگی ممدوحی است. شاعر دست او را کشتزار امید مردم می‌داند و بخشش او را مانند لطف خدا جاودانه می‌شمارد. در پایان، زری را که پیوسته از دست ممدوح می‌بارد به خورشید تشبیه می‌کند و دست او را مشرقِ خورشید می‌خواند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یدست",
+      "PlainText": "ای انکه کفت مزرعه امیدست\r\nجود تو چو لطف ایزدی جاویدست\r\nهر لحظه برآید از کفت خورشیدی\r\nگویی دست تو مشرق خورشیدست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای انکه کفت مزرعهٔ امیدست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجود تو چو لطف ایزدی جاویدست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر لحظه برآید از کفت خورشیدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگوئی دست تو مشرق خورشیدست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای انکه کفت مزرعهٔ امیدست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که دستت کشتزار امید مردم است و امیدها از آن می‌روید، بخشش تو مانند لطف خداوند همیشگی و پایان‌ناپذیر است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "جود تو چو لطف ایزدی جاویدست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "هر لحظه برآید از کفت خورشیدی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر لحظه از دست تو خورشیدی برمی‌آید (یعنی سکهٔ زر و بخششی درخشان پدیدار می‌شود)؛ گویی دست تو جای طلوع خورشید است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "گوئی دست تو مشرق خورشیدست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

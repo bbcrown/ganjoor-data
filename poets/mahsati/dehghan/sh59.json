@@ -6,6 +6,7 @@
   "FullUrl": "/mahsati/dehghan/sh59",
   "SourceName": "مهدی دهقان",
   "SourceUrlSlug": "mdehghan",
+  "PoemSummary": "هوش مصنوعی: این رباعی سرنوشت عاشق را بیان می‌کند. عاشق باید در راه غم معشوق جان را به خطر بیندازد و آسودگی دل را از دست بدهد. چرخش رباعی در مصراع‌های پایانی است: با این همه فداکاری، نشانی از رضایت یار نمی‌بیند و با دلی پر درد از جهان می‌رود.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "جان در ره غمهاش خطر باید کرد\r\nآسوده دلی زیر و زبر باید کرد\r\nوانگه ز رضای یار نادیده اثر\r\nبا درد دل از جهان گذر باید کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجان، در ره غمهاش خطر باید کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآسوده دلی، زیر و زبر باید کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوانگه ز رضای یار نادیده اثر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا درد دل از جهان گذر باید کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "جان، در ره غمهاش خطر باید کرد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در راه غم‌های معشوق باید جان را به خطر انداخت و دلِ آسوده و آرام را باید زیر و رو کرد و آسودگی را رها کرد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "وانگه ز رضای یار نادیده اثر",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: و پس از این همه فداکاری، بی‌آنکه نشانی از خشنودی یار دیده شود، باید با دلی دردمند از دنیا رفت. یعنی عاشق همه چیز می‌دهد و پاداشی هم نمی‌بیند."
     },
     {
       "VOrder": 4,

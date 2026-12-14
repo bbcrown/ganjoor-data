@@ -1,0 +1,56 @@
+{
+  "Id": 154266,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۴۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۴۳",
+  "FullUrl": "/taleb/divan/robaee/sh643",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از معشوق یا عشق می‌خواهد که در سینه و چشم او درآید و مانند تجلی بر کوه طور در آن آتش بیفکند. سپس از او می‌خواهد پاره‌های دلش را یکایک بیازماید و هر پاره‌ای را که داغ عشق ندارد دور بیندازد، زیرا در نظر او دل تنها با داغ عشق ارزش دارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ورافکن",
+      "PlainText": "در سینه درآ وشعله در طور افکن\r\nدر دیده خرام و نار در نور افکن\r\nاجزای دلم در آر یک یک بنظر\r\nهرلخت که بی داغ بود دور افکن",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر سینه درآ وشعله در طور افکن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر دیده خرام و نار در نور افکن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاجزای دلم در آر یک یک بنظر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهرلخت که بی داغ بود دور افکن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "در سینه درآ وشعله در طور افکن",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق (یا ای عشق)، به سینهٔ من درآی و مانند تجلی بر کوه طور در آن آتش بیفکن؛ در چشمم بخرام و آتش را در نور دیده‌ام بینداز. اشاره به داستان موسی و تجلی آتش و نور بر کوه طور است و سینه به طور مانند شده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در دیده خرام و نار در نور افکن",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "اجزای دلم در آر یک یک بنظر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: پاره‌های دلم را یکی‌یکی وارسی کن و هر تکه‌ای را که نشان داغ عشق ندارد دور بینداز. یعنی دلی که داغ عشق ندارد ارزشی ندارد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "هرلخت که بی داغ بود دور افکن",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

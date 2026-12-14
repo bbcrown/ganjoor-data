@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/robaee/sh21",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی فروتنی در برابر شاه یا خداوند را می‌ستاید و شرمندگی و پوزش‌خواهی را از ادعای بی‌گناهی برتر می‌شمارد. در پایان، از زبان رندی بی‌چیز در میخانه، درویشی بر پادشاهی برتری می‌یابد. این سخن از زبان شاعری که خود پادشاه است، طنینی خاص دارد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "در حضرت شاه عذرخواهی خوش تر\r\nشرمندگیم ز بی گناهی خوش تر\r\nبی پا و سری به پای خم خوش می گفت\r\nمسکینی ما ز پادشاهی خوش تر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر حضرت شاه عذرخواهی خوش‌تر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشرمندگیم ز بی‌گناهی خوش‌تر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی‌پا و سری به پای خم خوش می‌گفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمسکینی ما ز پادشاهی خوش‌تر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "در حضرت شاه عذرخواهی خوش‌تر",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در پیشگاه شاه (یا شاهِ حقیقی، خداوند) پوزش خواستن بهتر و پسندیده‌تر است، و شرمساری من از گناه از ادعای بی‌گناهی خوش‌تر است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "بی‌پا و سری به پای خم خوش می‌گفت",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: رندی بی‌سر و پا و بی‌چیز کنار خمِ شراب چه خوش می‌گفت که درویشی و بی‌نوایی ما از پادشاهی خوش‌تر است."
     },
     {
       "VOrder": 4,

@@ -1,0 +1,56 @@
+{
+  "Id": 154255,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۳۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۳۲",
+  "FullUrl": "/taleb/divan/robaee/sh632",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر دل سوزان خود را به مجمری با سرپوش مشبک تشبیه می‌کند که دود جگرش چون تاجی بر سرش برمی‌خیزد. سپس می‌گوید با آنکه همهٔ اسرار جهان برایش یقینی است، تنها در زنده بودن خود تردید دارد؛ نکتهٔ پایانی این است که سوز درون او را تا مرز مرگ رسانده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "کدارم",
+      "PlainText": "مجمر نیم و دل مشبک دارم\r\nوز دود جگر تاج تبارک دارم\r\nاسرار جهان جمله یقین است مرا\r\nوز زندگی خویش همین شک دارم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمجمر نیم و دل مشبک دارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز دود جگر تاج تبارک دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاسرار جهان جمله یقین است مرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز زندگی خویش همین شک دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "مجمر نیم و دل مشبک دارم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من مجمر (عودسوز) نیستم، اما دلی سوراخ‌سوراخ مانند سرپوش مشبک مجمر دارم؛ و دودی که از جگر سوخته‌ام برمی‌خیزد، مانند تاجی مبارک و باشکوه بر سرم نشسته است. یعنی از شدت سوز درون، دل و جگرم چون مجمری می‌سوزد و دودش بر سرم حلقه زده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وز دود جگر تاج تبارک دارم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "اسرار جهان جمله یقین است مرا",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همهٔ رازهای جهان برای من روشن و یقینی است؛ تنها در یک چیز شک دارم و آن زنده بودن خودم است. یعنی از بس سوخته و رنج‌دیده‌ام، دیگر مطمئن نیستم که هنوز زنده‌ام."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "وز زندگی خویش همین شک دارم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

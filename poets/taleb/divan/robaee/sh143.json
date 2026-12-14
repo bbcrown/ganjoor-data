@@ -1,0 +1,56 @@
+{
+  "Id": 153766,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۴۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۴۳",
+  "FullUrl": "/taleb/divan/robaee/sh143",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی مدحی است خطاب به پادشاه. شاعر شادی مردم را از دادگری او می‌داند و عدل شاه را به دامادی تشبیه می‌کند که عروسِ مُلک را به خود پیوسته است. سپس جهانِ پرآشوبِ پیش از او را با جهانِ امن و آبادِ روزگار او مقایسه می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ادست",
+      "PlainText": "شاها دل خلق در زمانت شادست\r\nعدل تو عروس ملک را دامادست\r\nزین پیش اگر فتنه سرا بود جهان\r\nامروز بدولت تو امن آبادست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاها دل خلق در زمانت شادست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعدل تو عروس ملک را دامادست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزین پیش اگر فتنه سرا بود جهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eامروز بدولت تو امن آبادست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "شاها دل خلق در زمانت شادست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای پادشاه، در روزگار فرمانروایی تو دل مردم شاد است. عدل تو مانند دامادی است که با عروسِ مُلک و سلطنت پیوند خورده است؛ یعنی کشور با دادگری تو سامان و زینت یافته است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "عدل تو عروس ملک را دامادست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "زین پیش اگر فتنه سرا بود جهان",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر پیش از این جهان خانهٔ آشوب و فتنه بود، امروز به برکت دولت و اقبال تو سرزمینی آباد و در امان شده است. «فتنه‌سرا» و «امن‌آباد» را شاعر در برابر هم آورده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "امروز بدولت تو امن آبادست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

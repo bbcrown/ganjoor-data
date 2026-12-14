@@ -6,7 +6,7 @@
   "FullUrl": "/aghakhan/bastan/sh13",
   "SourceName": "چکامه",
   "SourceUrlSlug": "chekameh",
-  "PoemSummary": "هوش مصنوعی: در ایران آشوب و جنگی دوباره شکل گرفت. در آتوریا، پادشاهی به نام بخت‌النصر، که از نسل بلزیس خدای بابل بود، بر سر کار آمد. او نوذر، پادشاه ماژ، را کشت و ملک دغوباژ را به تصاحب خود درآورد. همچنین، تلیمان کورا، که در شهر سوزا عزیز بود، نیز کشته شد.",
+  "PoemSummary": "هوش مصنوعی: این بخش کوتاه از «نامهٔ باستان» دورهٔ فترت در فرمانروایی مادها را روایت می‌کند. آشوریان دوباره به ایران تاختند و پادشاهی از نسل بلزیس، فرمانروای بابل، که بخت‌النصر نام داشت، بر آنان فرمان می‌راند. آنان نوذر، پادشاه ماژ، و تلیمان کورا، بزرگِ شهر شوش، را کشتند و بخشی از آن سرزمین را گرفتند.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "دگرباره برخاست آشوب و جنگ\r\nدر ایران زآتوریان بی درنگ\r\nدر آتوریا پادشاهی بد به جای\r\nزاولاد بلزیس بابل خدای\r\nکه خوانند بخت النصر نامشان\r\nزگیتی برآورده بد کامشان\r\nبکشتند نوذر شه ماژ را\r\nگرفتند زملک دغوباژ را\r\nتلیمان کورا بکشتند نیز\r\nکه او بود در شهر سوزا عزیز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگرباره برخاست آشوب و جنگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر ایران زآتوریان بی درنگ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر آتوریا پادشاهی بد به جای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزاولاد بلزیس بابل خدای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه خوانند بخت النصر نامشان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزگیتی برآورده بد کامشان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبکشتند نوذر شه ماژ را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرفتند زملک دغوباژ را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتلیمان کورا بکشتند نیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه او بود در شهر سوزا عزیز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "نگ",
       "PlainText": "دگرباره برخاست آشوب و جنگ\r\nدر ایران زآتوریان بی درنگ",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگرباره برخاست آشوب و جنگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر ایران زآتوریان بی درنگ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ای",
       "PlainText": "در آتوریا پادشاهی بد به جای\r\nزاولاد بلزیس بابل خدای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر آتوریا پادشاهی بد به جای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزاولاد بلزیس بابل خدای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "امشان",
       "PlainText": "که خوانند بخت النصر نامشان\r\nزگیتی برآورده بد کامشان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه خوانند بخت النصر نامشان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزگیتی برآورده بد کامشان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "اژرا",
       "PlainText": "بکشتند نوذر شه ماژ را\r\nگرفتند زملک دغوباژ را",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبکشتند نوذر شه ماژ را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرفتند زملک دغوباژ را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "یز",
       "PlainText": "تلیمان کورا بکشتند نیز\r\nکه او بود در شهر سوزا عزیز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتلیمان کورا بکشتند نیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه او بود در شهر سوزا عزیز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: همانطور که قبلاً نیز شاهد بودیم، دوباره در ایران درگیری و جنگ از سوی زرتشتیان به سرعت آغاز شد."
+      "CoupletSummary": "هوش مصنوعی: بار دیگر از سوی آشوریان بی‌درنگ آشوب و جنگ در ایران برپا شد."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: در سرزمین آتوریا، پادشاهی بدی وجود داشت که به جای زاولاد، بلزیس، خداوند بابل، حکمرانی می‌کرد."
+      "CoupletSummary": "هوش مصنوعی: در آشور پادشاهی بر تخت بود که از نسل بلزیس، فرمانروای بابل، به شمار می‌آمد."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: کسانی که با نام بخت النصر شناخته می‌شوند، از آسمان نعمت و موفقیت به زمین آمده‌اند و به آرزوهای خود دست یافته‌اند."
+      "CoupletSummary": "هوش مصنوعی: نام این پادشاهان را بخت‌النصر می‌خوانند و آنان در جهان به کام و آرزوی خود رسیده بودند و کامروا بودند."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: نوذر، شاه ماژ را کشتند و سرزمین دغوباژ را تصرف کردند."
+      "CoupletSummary": "هوش مصنوعی: آنان نوذر، پادشاه ماژ، را کشتند و دغوباژ را نیز از آن سرزمین گرفتند و به چنگ آوردند."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: تلیمان کورا را نیز از بین بردند، در حالی که او در شهر سوزا مقام و عزت ویژه‌ای داشت."
+      "CoupletSummary": "هوش مصنوعی: تلیمان کورا را نیز کشتند که در شهر شوش بزرگ و گرامی بود."
     },
     {
       "VOrder": 10,

@@ -6,7 +6,7 @@
   "FullUrl": "/aghakhan/bastan/sh8",
   "SourceName": "چکامه",
   "SourceUrlSlug": "chekameh",
-  "PoemSummary": "هوش مصنوعی: در این شعر، سخن از آبادانی و خنکی سرزمین‌هایی است که به دست قوم یافث ساخته شده‌اند. یافث، نسل سعادتمند و نیکوکار، به یاد کلدانی‌ها، سرزمینی آباد پدید آورد. شاعر اشاره می‌کند که جز آباز و چرکس از آن قوم باقی نمانده است. همچنین به سیامک، که از تبار یافث و در کوه‌ها زندگی می‌کرد، اشاره می‌شود و او را با نام شیوا در هند می‌شناسند. در نهایت، بیان می‌کند که سیامک با پیروی از اصول و رسم‌های بندگی، از دیوان فرار کرده و زندگی‌اش را شروع کرده است.",
+  "PoemSummary": "هوش مصنوعی: این بخش از «نامهٔ باستان» دربارهٔ آبادیان است، قومی که به گفتهٔ شاعر زمین را آباد کردند. شاعر نیای آنان، آباد، را با یافث و «آبت» کلدانیان یکی می‌داند و آبخازها و چرکس‌ها را بازماندگان امروزی آنان می‌شمارد. سپس سیامکِ کوه‌نشین را از این تبار می‌داند و نام هندی او را «شیوا» می‌گوید. بخش با یاد کشته شدن سیامکِ پرستنده به دست دیوان پایان می‌یابد.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "خنک گاه آبادیان گزین\r\nکه آباد گردید از ایشان زمین\r\nبود یافث آباد فرخ نهاد\r\nکه کلدانی آبت نمودش یاد\r\nهم اکنون از آن قوم فرخنده رای\r\nجز آباز و چرکس نبینم به جای\r\nسیامک مگر خود بدی زان تبار\r\nکه همواره می زیست در کوهسار\r\nبه هندی ورا نام شیوا بدی\r\nکه در پیش دادار برپا بدی\r\nچو بگرفت رسم و ره بندگی\r\nز دیوان سرآمد بر او زندگی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخنک گاه آبادیان گزین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه آباد گردید از ایشان زمین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود یافث آباد فرخ نهاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه کلدانی آبت نمودش یاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهم اکنون از آن قوم فرخنده رای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز آباز و چرکس نبینم به جای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسیامک مگر خود بدی زان تبار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه همواره می زیست در کوهسار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه هندی ورا نام شیوا بدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در پیش دادار برپا بدی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو بگرفت رسم و ره بندگی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز دیوان سرآمد بر او زندگی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ین",
       "PlainText": "خنک گاه آبادیان گزین\r\nکه آباد گردید از ایشان زمین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخنک گاه آبادیان گزین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه آباد گردید از ایشان زمین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "اد",
       "PlainText": "بود یافث آباد فرخ نهاد\r\nکه کلدانی آبت نمودش یاد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود یافث آباد فرخ نهاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه کلدانی آبت نمودش یاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ای",
       "PlainText": "هم اکنون از آن قوم فرخنده رای\r\nجز آباز و چرکس نبینم به جای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهم اکنون از آن قوم فرخنده رای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز آباز و چرکس نبینم به جای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ار",
       "PlainText": "سیامک مگر خود بدی زان تبار\r\nکه همواره می زیست در کوهسار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسیامک مگر خود بدی زان تبار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه همواره می زیست در کوهسار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ابدی",
       "PlainText": "به هندی ورا نام شیوا بدی\r\nکه در پیش دادار برپا بدی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه هندی ورا نام شیوا بدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در پیش دادار برپا بدی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -81,7 +92,9 @@
       "RhymeLetters": "ندگی",
       "PlainText": "چو بگرفت رسم و ره بندگی\r\nز دیوان سرآمد بر او زندگی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو بگرفت رسم و ره بندگی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز دیوان سرآمد بر او زندگی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -92,7 +105,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: خوشا به حال کسانی که در سرزمین‌های آباد زندگی می‌کنند، زیرا زمین به خاطر آن‌ها رشد و شکوفایی پیدا کرده است."
+      "CoupletSummary": "هوش مصنوعی: خوشا روزگار آبادیانِ برگزیده، که زمین به دست ایشان آباد شد."
     },
     {
       "VOrder": 2,
@@ -109,7 +122,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: یافث، شخصیتی آباد و خوش‌سابقه است که یاد او در دل کلدانی‌ها جاودانه مانده است."
+      "CoupletSummary": "هوش مصنوعی: شاعر می‌گوید «آباد» نیک‌سرشت همان یافث است که کلدانیان او را با نام «آبت» یاد کرده‌اند."
     },
     {
       "VOrder": 4,
@@ -126,7 +139,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: در حال حاضر، از آن گروه خوشفکر تنها صدای آواز و رقص چرخشی را می‌شنوم."
+      "CoupletSummary": "هوش مصنوعی: امروز از آن قومِ نیک‌اندیش جز آبازها (آبخازها) و چرکس‌ها کسی بر جای نمانده است."
     },
     {
       "VOrder": 6,
@@ -143,7 +156,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: سیامک به چه دلیلی بدی کرد؟ او از نسلی است که همیشه در کوه‌ها زندگی کرده‌اند."
+      "CoupletSummary": "هوش مصنوعی: گویا سیامک نیز از همان نژاد بوده است، که همیشه در کوهستان زندگی می‌کرد."
     },
     {
       "VOrder": 8,
@@ -160,7 +173,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: به او نام شیوا بدهی که در برابر خداوند به ایستادگی پرداخته است."
+      "CoupletSummary": "هوش مصنوعی: نام او در زبان هندی «شیوا» بوده است و او در پیشگاه آفریدگار به پرستش می‌ایستاد."
     },
     {
       "VOrder": 10,
@@ -177,7 +190,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: وقتی که رسم و روش بندگی بر او حاکم شد، دیگر زندگی بر او تمام شد."
+      "CoupletSummary": "هوش مصنوعی: هنگامی که او راه و رسم بندگی و پرستش خدا را در پیش گرفت، زندگی‌اش به دست دیوان به پایان رسید."
     },
     {
       "VOrder": 12,

@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghazal/sh686",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: عاشق در این غزل با ردیف «منت شناخته‌ام» معشوق را خطاب می‌کند و صفت‌های او را برمی‌شمارد: دشمن جان، بدگمان، دل‌ستان و جان‌ستان. در میانه، ادعای عشق بلبل را قصه‌خوانی می‌خواند و آن را رد می‌کند. در پایان گلایه می‌کند که معشوق درد واقف را نمی‌شناسد، در حالی که او معشوق را به‌خوبی شناخته است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "خصم جانی منت شناخته ام\r\nای فلانی منت شناخته ام\r\nگرچه نامهربان به ما هستی\r\nمهربانی منت شناخته ام\r\nمردم و باورت نمی آید\r\nبدگمانی منت شناخته ام\r\nمکن ای عندلیب دعوای عشق\r\nقصه خوانی منت شناخته ام\r\nدلستانی و مانده جان آن نیز\r\nمی ستانی منت شناخته ام\r\nدرد واقف نمی شناسی حیف\r\nای فلانی منت شناخته ام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخصم جانی منت شناخته‌ام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای فلانی منت شناخته‌ام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرچه نامهربان به ما هستی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمهربانی منت شناخته‌ام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمردم و باورت نمی‌آید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدگمانی منت شناخته‌ام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمکن ای عندلیب دعوای عشق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقصه‌خوانی منت شناخته‌ام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدلستانی و مانده جان آن نیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌ستانی منت شناخته‌ام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرد واقف نمی‌شناسی حیف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای فلانی منت شناخته‌ام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "خصم جانی منت شناخته‌ام",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای فلانی، تو را شناخته‌ام؛ تو دشمن جان منی. شاعر با لحنی گلایه‌آمیز معشوق را دشمن جان خود می‌خواند."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "گرچه نامهربان به ما هستی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرچند با ما نامهربانی می‌کنی، من تو را در اصل مهربان می‌دانم و ذات مهربانت را شناخته‌ام."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "مردم و باورت نمی‌آید",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من از عشق تو مردم و تو هنوز باور نمی‌کنی؛ پیداست که بدگمانی و تو را خوب شناخته‌ام."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "مکن ای عندلیب دعوای عشق",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای بلبل، ادعای عشق مکن؛ تو را شناخته‌ام، تنها قصه‌خوان و نغمه‌پردازی و عاشق راستین نیستی."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "دلستانی و مانده جان آن نیز",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو دلربایی و دلم را برده‌ای؛ اکنون فقط جانم مانده و می‌دانم آن را هم خواهی گرفت، زیرا تو را شناخته‌ام."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "درد واقف نمی‌شناسی حیف",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: افسوس که تو درد واقف را نمی‌شناسی و به آن پی نمی‌بری، اما ای فلانی، من تو را خوب شناخته‌ام."
     },
     {
       "VOrder": 12,

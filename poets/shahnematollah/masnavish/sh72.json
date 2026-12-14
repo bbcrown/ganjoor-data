@@ -6,7 +6,7 @@
   "FullUrl": "/shahnematollah/masnavish/sh72",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: در این شعر، عاشق سرمست و معشوقش در یک خانه هستند. معشوق با ناز و زیبایی‌اش به در خلوت‌سرا می‌زند و از عاشق می‌پرسد که کیست. عاشق با افتخار خود را معرفی می‌کند، اما معشوق با اشاره به این‌که به عشق و جانش نیازی نیست، نشان می‌دهد که عشق حقیقی فراتر از لفظ و نام است و هیچ‌کس نمی‌تواند آن را به‌طور کامل درک کند. در نهایت، معشوق تأکید می‌کند که عشق واقعی در یک کلام نمی‌گنجد و ما و تو نیز در این معنا جایی نداریم.",
+  "PoemSummary": "هوش مصنوعی: این مثنوی کوتاه داستان عاشق و معشوقی است که در خلوتی با هم‌اند و شخصی باریک‌اندام به نام «باریکک» در می‌زند. عاشق پاسخ می‌دهد که میان جان و جانان حتی به اندازهٔ یک مو هم جای غیر نیست. در پایان، نکتهٔ عرفانی آشکار می‌شود: در مقام وحدت، حتی ضمیر «او» نمی‌گنجد، چه رسد به دوگانگی «ما» و «تو».",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "عاشق سر مست با جانانه  ای\r\nهمنشین بودند در یک خانه  ای\r\nنازکی باریک بینی خوش لقا\r\nحلقه  ای زد بر در خلوتسرا\r\nگفت عاشق کیست بر در وقت شام\r\nگفت هستم بنده باریکک به نام\r\nگفت اگر مویی نگنجی در میان\r\nجان و جانانست و جانانست و جان\r\nاو نمی  گنجد که می  گوییم او\r\nاو نمی  گنجد چه جای ما و تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشق سر‌مست با جانانه‌ ای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمنشین بودند در یک خانه‌ ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنازکی باریک بینی خوش لقا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحلقه ‌ای زد بر در خلوتسرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت عاشق کیست بر در وقت شام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفت هستم بنده باریکک به نام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت اگر موئی نگنجی در میان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجان و جانانست و جانانست و جان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاو نمی‌ گنجد که می‌ گوئیم او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاو نمی‌ گنجد چه جای ما و تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "انهای",
       "PlainText": "عاشق سر مست با جانانه  ای\r\nهمنشین بودند در یک خانه  ای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشق سر‌مست با جانانه‌ ای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمنشین بودند در یک خانه‌ ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ا",
       "PlainText": "نازکی باریک بینی خوش لقا\r\nحلقه  ای زد بر در خلوتسرا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنازکی باریک بینی خوش لقا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحلقه ‌ای زد بر در خلوتسرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ام",
       "PlainText": "گفت عاشق کیست بر در وقت شام\r\nگفت هستم بنده باریکک به نام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت عاشق کیست بر در وقت شام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفت هستم بنده باریکک به نام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ان",
       "PlainText": "گفت اگر مویی نگنجی در میان\r\nجان و جانانست و جانانست و جان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت اگر موئی نگنجی در میان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجان و جانانست و جانانست و جان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "و",
       "PlainText": "او نمی  گنجد که می  گوییم او\r\nاو نمی  گنجد چه جای ما و تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاو نمی‌ گنجد که می‌ گوئیم او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاو نمی‌ گنجد چه جای ما و تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: عاشق خوشحال و سرمست در کنار معشوقش در یک خانه زندگی می‌کردند."
+      "CoupletSummary": "هوش مصنوعی: عاشقی مست و بی‌خود با معشوق خود در یک خانه با هم نشسته و همدم بودند."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: زنی زیبا و دلربا با دقت و نازکی خاصی بر در محلی که نزدیک به تنهایی است، حلقه زد."
+      "CoupletSummary": "هوش مصنوعی: شخصی ظریف و باریک‌اندام و باریک‌بین و خوش‌رو آمد و حلقهٔ در آن خلوتگاه را کوبید."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: در وقت غروب، یکی از عاشقان نزد در آمد و گفت: «عاشق کیست؟» او پاسخ داد: «من هستم، بنده‌ای ساده و نازک»."
+      "CoupletSummary": "هوش مصنوعی: عاشق پرسید: هنگام شب چه کسی پشت در است؟ او پاسخ داد: بنده‌ای هستم که نامم «باریکک» است."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اگر به اندازه‌ی یک موی نازک هم فاصله‌ای بین جان و محبوب وجود نداشته باشد، پس همه چیز در ارتباط با جان و محبوب است."
+      "CoupletSummary": "هوش مصنوعی: عاشق گفت: اگر به اندازهٔ یک مو هم باریک باشی، میان ما جایی برایت نیست؛ این‌جا فقط جان است و جانان، و جان و جانان یکی شده‌اند."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: او چنان بزرگ و عظیم است که نمی‌توانیم به سادگی او را تعریف کنیم. در واقع، او فراتر از درک ماست و هیچ‌جا برای وجود ما و تو در مقایسه با او وجود ندارد."
+      "CoupletSummary": "هوش مصنوعی: در این خلوت وحدت حتی «او» هم که از او سخن می‌گوییم نمی‌گنجد، پس جایی برای «ما» و «تو» که نشانهٔ دوگانگی‌اند کجا خواهد بود؟"
     },
     {
       "VOrder": 10,

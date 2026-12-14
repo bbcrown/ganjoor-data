@@ -6,7 +6,7 @@
   "FullUrl": "/saadi/mavaez/masnaviat/sh12",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این اشعار گفته شده است که مرغی که از دام فرار کرده به سختی باز می‌گردد و کسی نمی‌تواند دوباره آن را بگیرد. برای بازگرداندن کسانی که رفته‌اند، باید با محبت و لطف عمل کرد، نه با زور و زورگویی.",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه اندرزی است دربارهٔ آنچه یک بار از دست رفته است. سعدی پرندهٔ رهاشده از دام و سخنِ گفته‌شده را مثال می‌آورد که دیگر بازنمی‌گردند. سپس نتیجه می‌گیرد که اگر کسی از ما رمید، تنها با لطف و نرمی می‌توان او را بازگرداند و با جنگ و آزار، دوری‌اش بیشتر می‌شود.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "نشنیدم که مرغ رفته ز دام\r\nباز گردید و سر گفته به کام\r\nمرغ وحشی که رفت بر دیوار\r\nکه تواند گرفت دیگر بار\r\nرفتگان را به لطف باز آرند\r\nنه به جنگش بتر بیازارند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنشنیدم که مرغ رفته ز دام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباز گردید و سرّ گفته به کام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرغ وحشی که رفت بر دیوار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه تواند گرفت دیگر بار؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرفتگان را به لطف باز آرند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه به جنگش بتر بیازارند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ام",
       "PlainText": "نشنیدم که مرغ رفته ز دام\r\nباز گردید و سر گفته به کام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنشنیدم که مرغ رفته ز دام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباز گردید و سرّ گفته به کام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ار",
       "PlainText": "مرغ وحشی که رفت بر دیوار\r\nکه تواند گرفت دیگر بار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرغ وحشی که رفت بر دیوار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه تواند گرفت دیگر بار؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ازارند",
       "PlainText": "رفتگان را به لطف باز آرند\r\nنه به جنگش بتر بیازارند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرفتگان را به لطف باز آرند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه به جنگش بتر بیازارند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -62,7 +69,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: هرگز نشنیده‌ام که پرنده‌ای که در دام گرفتار شده، دوباره به خانه‌اش بازگشته باشد و راز خود را با کسی در میان گذاشته باشد."
+      "CoupletSummary": "هوش مصنوعی: نشنیده‌ام که پرنده‌ای که از دام گریخته دوباره به دام بازگردد، یا رازی که به زبان آمده دوباره به دهان بازگردد. یعنی آنچه از دست رفت و سخنی که گفته شد، برگشتنی نیست."
     },
     {
       "VOrder": 2,
@@ -79,7 +86,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: پرنده وحشی که یک بار از دیوار پرواز کرد، دیگر چه کسی می‌تواند او را بار دیگر بگیرد؟"
+      "CoupletSummary": "هوش مصنوعی: پرندهٔ وحشی‌ای که پرید و روی دیوار نشست، چه کسی می‌تواند دوباره آن را بگیرد؟ کسی که رمیده و دور شده، به‌آسانی دوباره به دست نمی‌آید."
     },
     {
       "VOrder": 4,
@@ -96,7 +103,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: کسانی که رفته‌اند را با محبت و مهربانی برمی‌گردانند، نه با جنگ و تنش که تنها به آنها آسیب می‌زند."
+      "CoupletSummary": "هوش مصنوعی: کسانی را که رمیده و رفته‌اند باید با مهربانی بازگرداند، نه اینکه با ستیز و درشتی بیشتر آزارشان داد و از خود دورترشان کرد."
     },
     {
       "VOrder": 6,

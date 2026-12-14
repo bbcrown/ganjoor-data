@@ -1,0 +1,56 @@
+{
+  "Id": 154223,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۰۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۰۰",
+  "FullUrl": "/taleb/divan/robaee/sh600",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: رباعی دربارهٔ حال عاشق یا عارفی است که با آنکه غم خوراک همیشگی اوست، از بند درد آزاد است و شاد می‌ماند. در پایان، این حال را به مستی ذاتی بازمی‌گرداند: گوینده هرگز هشیار نبوده و مانند چشم نرگس‌گون یار، مادرزاد مست است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ادیم",
+      "PlainText": "ماییم که از قیدالم آزادیم\r\nغم گر چه غذای ماست دایم شادیم\r\nهشیاری رانه رنگ دانیم و نه بوی\r\nچون نرگس یارمست مادر زادیم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمائیم که از قیدالم آزادیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغم‌گر چه غذای ماست دایم شادیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهشیاری‌رانه رنگ دانیم و نه بوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون نرگس یارمست مادر زادیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "مائیم که از قیدالم آزادیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ما کسانی هستیم که از بند رنج و درد آزاد شده‌ایم؛ هرچند غم همیشه خوراک ماست، همواره شادمانیم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "غم‌گر چه غذای ماست دایم شادیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "هشیاری‌رانه رنگ دانیم و نه بوی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از هشیاری نه رنگی می‌شناسیم و نه بویی، یعنی هیچ بهره‌ای از آن نداریم. مانند چشم مست و خمار یار (که شاعران آن را به نرگس مانند می‌کنند)، از روز تولد مست بوده‌ایم و مستی در سرشت ماست."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چون نرگس یارمست مادر زادیم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

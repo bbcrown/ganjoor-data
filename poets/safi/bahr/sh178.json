@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh178",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این ابیات به بیان زیبایی‌ها و ویژگی‌های الهی و انسانی می‌پردازند. در آغاز، تجلی نام‌های خداوند اشاره شده است و به سمت باطن انسان اشاره می‌شود که با صفات نیکو و خصال خوب احاطه شده است. نور باطن فرد بر زیبایی و سیرت او تأثیر مثبت دارد.",
+  "PoemSummary": "هوش مصنوعی: این بخش از «بحرالحقایق»، که فرهنگی منظوم از اصطلاحات صوفیه است، اصطلاح «طَول» را شرح می‌دهد. شاعر آن را از نام‌های الهی و همان تجلی نخستین می‌داند که به باطن بنده روی می‌آورد. نتیجهٔ این تجلی نیکو شدن اخلاق و صفات بنده است، چنان‌که خوی پسندیده و صفای رفتارش از نور درونش برمی‌خیزد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "طویل آمد ز اسماء الهی\r\nهمان اول تجلی با گواهی\r\nبسوی باطن عبد آورد رو\r\nکند خلق و صفاتش جمله نیکو\r\nخصال او ز نور باطن اوست\r\nصفا در سیرت مستحسن اوست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطویل آمد ز اسماء الهی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمان اول تجلی با گواهی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبسوی باطن عبد آورد رو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکند خلق و صفاتش جمله نیکو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخصال او ز نور باطن اوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصفا در سیرت مستحسن اوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "هی",
       "PlainText": "طویل آمد ز اسماء الهی\r\nهمان اول تجلی با گواهی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطویل آمد ز اسماء الهی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمان اول تجلی با گواهی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "و",
       "PlainText": "بسوی باطن عبد آورد رو\r\nکند خلق و صفاتش جمله نیکو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبسوی باطن عبد آورد رو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکند خلق و صفاتش جمله نیکو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ناوست",
       "PlainText": "خصال او ز نور باطن اوست\r\nصفا در سیرت مستحسن اوست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخصال او ز نور باطن اوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصفا در سیرت مستحسن اوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -58,7 +65,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: تجلی ابتدایی خداوند در اسماء و صفاتش به قدری گسترده و عظیم است که می‌توان آن را به وضوح مشاهده کرد."
+      "CoupletSummary": "هوش مصنوعی: «طَول» از نام‌های خداوند است و به معنای همان نخستین تجلی حق است که شاهد و گواه آن را تأیید می‌کند."
     },
     {
       "VOrder": 2,
@@ -75,7 +82,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: مردم به صفات نیکو و باطن خوب یک فرد توجه می‌کنند و او را به درستی می‌شناسند."
+      "CoupletSummary": "هوش مصنوعی: این تجلی رو به باطن بنده می‌آورد و خلق و خوی و همهٔ صفات او را نیکو می‌سازد."
     },
     {
       "VOrder": 4,
@@ -92,7 +99,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: ویژگی‌های او از روشنایی درونی‌اش سرچشمه می‌گیرد و پاکی در شخصیت زیبا و پسندیده‌اش نهفته است."
+      "CoupletSummary": "هوش مصنوعی: خصلت‌های نیک آن بنده از نور درون او سرچشمه می‌گیرد و صفا و پاکی در رفتار پسندیدهٔ او آشکار است."
     },
     {
       "VOrder": 6,

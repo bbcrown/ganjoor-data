@@ -1,0 +1,56 @@
+{
+  "Id": 153775,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۵۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۵۲",
+  "FullUrl": "/taleb/divan/robaee/sh152",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی طنزی بی‌پرده دربارهٔ خستگی و ناتوانی در سفر است. شاعر می‌گوید راه دراز مسافر را از شور و هوس تهی می‌کند. سپس شتر پیری را که در گل مانده و نمی‌تواند برخیزد، به سستی آلت مرد تریاکی مانند می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اکینیست",
+      "PlainText": "ره دورو لباس خاک را باکی نیست\r\nدر طبع مسافران هوسناکی نیست\r\nهر پیر شتر که در گل افتاد از ضعف\r\nبر خاسننش چو کیر تریاکی نیست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eره دورو لباس خاک را باکی نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر طبع مسافران هوسناکی نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر پیر شتر که در گل افتاد از ضعف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر خاسننش چو کیر تریاکی نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ره دورو لباس خاک را باکی نیست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: راه دراز است و کسی که جامهٔ خاک‌آلود سفر بر تن دارد از آن باکی ندارد؛ اما در سرشت مسافران خسته دیگر شور و هوسی نمانده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در طبع مسافران هوسناکی نیست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "هر پیر شتر که در گل افتاد از ضعف",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر شتر پیری که از ناتوانی در گل فرو افتد، برخاستنش مانند برخاستن آلت مرد تریاکی است؛ یعنی دیگر برنمی‌خیزد. شاعر با شوخی‌ای بی‌پرده، ناتوانی و فرسودگی را به سستی معتادان به تریاک مانند کرده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بر خاسننش چو کیر تریاکی نیست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

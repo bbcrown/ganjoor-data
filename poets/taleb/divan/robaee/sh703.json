@@ -1,0 +1,56 @@
+{
+  "Id": 154326,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۷۰۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۷۰۳",
+  "FullUrl": "/taleb/divan/robaee/sh703",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی هجوی تند در نکوهش زاهد ریاکار است. شاعر زاهد را آدمی پرادعا و تهی، فریبکار و سیه‌دل می‌خواند. در پایان با مبالغه می‌گوید او شاگرد ابوجهل و استاد ابلیس است؛ یعنی در نیرنگ از شیطان هم پیش افتاده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ادی",
+      "PlainText": "زاهد که بود مشت بروت و بادی\r\nزرق اندوزی سیه دل شیادی\r\nبوجهل لییم را کمین شاگردی\r\nابلیس رجیم را بهین استادی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزاهد که بود مشت بروت و بادی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزرق اندوزی، سیه دل شیادی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبوجهل لئیم را کمین شاگردی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eابلیس رجیم را بهین استادی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "زاهد که بود مشت بروت و بادی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: زاهد چیزی نیست جز مشتی سبیل و باد (ظاهری پرادعا و درونی تهی از غرور)؛ کسی است که ریا و فریب می‌اندوزد و دلی سیاه دارد و حیله‌گر است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "زرق اندوزی، سیه دل شیادی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بوجهل لئیم را کمین شاگردی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: او در پستی و دشمنی با حق، کمترین شاگرد ابوجهلِ فرومایه است و در فریبکاری، بهترین استادِ شیطانِ رانده‌شده؛ یعنی حتی ابلیس باید از او نیرنگ بیاموزد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "ابلیس رجیم را بهین استادی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

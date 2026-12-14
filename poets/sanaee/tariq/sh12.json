@@ -6,7 +6,7 @@
   "FullUrl": "/sanaee/tariq/sh12",
   "SourceName": "طریق التحقیق دکتر مؤذنی",
   "SourceUrlSlug": "tariqmo",
-  "PoemSummary": "هوش مصنوعی: این شعر به عظمت و قدرت دین حق اشاره دارد که از عمر پیامبر (ص) تامین شده است. اسلام با سرکوبی کبر و خودخواهی مشرکان، به ایجاد عدالت و تعادل در جامعه کمک کرده و عادات نادرست را از میان برده است. همچنین، شاعر به برتری پیامبر و تأثیر او بر دنیا اشاره می‌کند، به طوری که حتی دیوان نیز از سایه او فرار می‌کنند.",
+  "PoemSummary": "هوش مصنوعی: این بخش در ستایش عمر بن خطاب، خلیفهٔ دوم، است. سنایی او را مایهٔ نیرومندی و آبادانی دین، درهم‌شکنندهٔ غرور مشرکان، برپاکنندهٔ عدالت و براندازندهٔ بدعت می‌داند. در پایان، مقام او را برتر از آسمان می‌شمارد و می‌گوید که شیطان حتی از سایهٔ او می‌گریخت.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "قوت دین حق ز عمر بود\r\nخانه دین بدو معمر بود\r\n جگر مشرکان پر از خون کرد\r\n کبرشان از دماغ بیرون کرد\r\n از پی معدلت میان  او بست\r\n کمر عدل در جهان  او بست\r\n عادت بدعت از جهان برداشت\r\n که کژی جز که در کمان نداشت\r\n برتر از چرخ بود پایه او \r\n دیو بگریختی ز سایه او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقوّت دین حق ز عمّر بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخانهٔ دین بدو معمّر بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E جگر مشرکان پر از خون کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E کبرشان از دماغ بیرون کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E از پی معدلت میان‌، او بست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E کمر عدل در جهان‌، او بست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E عادت بدعت از جهان برداشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E که کژی جز که در کمان نداشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E برتر از چرخ بود پایهٔ او \u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E دیو بگریختی ز سایهٔ او \u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "عمربود",
       "PlainText": "قوت دین حق ز عمر بود\r\nخانه دین بدو معمر بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقوّت دین حق ز عمّر بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخانهٔ دین بدو معمّر بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ونکرد",
       "PlainText": "جگر مشرکان پر از خون کرد\r\n کبرشان از دماغ بیرون کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E جگر مشرکان پر از خون کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E کبرشان از دماغ بیرون کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "اناوبست",
       "PlainText": "از پی معدلت میان  او بست\r\n کمر عدل در جهان  او بست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E از پی معدلت میان‌، او بست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E کمر عدل در جهان‌، او بست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "داشت",
       "PlainText": "عادت بدعت از جهان برداشت\r\n که کژی جز که در کمان نداشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E عادت بدعت از جهان برداشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E که کژی جز که در کمان نداشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ایهاو",
       "PlainText": "برتر از چرخ بود پایه او \r\n دیو بگریختی ز سایه او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E برتر از چرخ بود پایهٔ او \u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E دیو بگریختی ز سایهٔ او \u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: پایه و قوت دین راستین به عمر بستگی دارد و خانه دین به وسیله او ساخته و پایدار شده است."
+      "CoupletSummary": "هوش مصنوعی: نیرومندی دین حق از عمر بود و خانهٔ دین به دست او آباد و برپا ماند. «عمّر» و «معمّر» با «عمر» جناس دارند."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: خون دل مشرکان را به جوش آورد و تکبر آنها را از بین برد."
+      "CoupletSummary": "هوش مصنوعی: او دل و جگر مشرکان را پر از خون و اندوه کرد و غرور و تکبرشان را از سرشان بیرون آورد."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: او برای برقراری عدالت در میان مردم، خود را به زحمت انداخت و در حقیقت، پایه‌های عدالت را در جهان بنا نهاد."
+      "CoupletSummary": "هوش مصنوعی: او برای برقراری دادگری کمر همت بست و کمربند عدالت را در جهان او بر میان بست؛ یعنی عدل را در جهان برپا کرد."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: عادت نادرست از دنیا رخت بربست، زیرا که هیچ نقصی جز در خم کمان وجود نداشت."
+      "CoupletSummary": "هوش مصنوعی: رسم و عادت بدعت‌گذاری را از جهان برانداخت؛ چنان راست‌رو بود که هیچ کژی‌ای جز خمیدگی کمان نزد او نبود."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: او از چرخ (آسمان) برتر است و سایه‌اش آن‌قدر قدرت دارد که دیوها از حضورش فرار می‌کنند."
+      "CoupletSummary": "هوش مصنوعی: مقام و پایگاه او از آسمان برتر بود و شیطان از سایهٔ او هم می‌گریخت؛ اشاره به حدیثی است که شیطان از راه عمر دوری می‌گزیند."
     },
     {
       "VOrder": 10,

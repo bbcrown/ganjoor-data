@@ -6,7 +6,7 @@
   "FullUrl": "/rhedayat/riazolarefin/ferdows/sh70",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: آقا محمد هاشم بن میرزا اسماعیل، عارف و یکی از مشایخ بزرگ سلسله ذهبیه کبرویه، در جوانی به نویسندگی و خدمت به سلطان پرداخت اما سپس از مقام خود استعفا داد و به خدمت سید قطب الدین شیرازی درآمد. او در روحانیت و عبادت بسیار مخلص بود و درگذشتش در سال ۱۱۹۹ هجری قمری در نزدیکی شیراز، تبدیل به زیارتگاه اهل نیاز شده است. آثار او شامل رسالاتی در زمینه معرفت و شعرهایی عرفانی است که به توحید و عشق الهی می‌پردازند. در غزلیاتش، او به دیدار حقیقت و عشق در دل انسان‌ها اشاره می‌کند و به تاثیرات وجود حق بر عالم و آدم می‌پردازد.",
+  "PoemSummary": "هوش مصنوعی: این بخش از تذکره به شرح حال آقامحمدهاشم شیرازی، عارف سلسلهٔ ذهبیه، می‌پردازد. او منصب دیوانی را رها کرد، مرید و داماد و جانشین سید قطب‌الدین شیرازی شد و در ۱۱۹۹ درگذشت و کنار حافظ به خاک سپرده شد. در پی آن ابیاتی از او آمده است دربارهٔ وحدت وجود و دیدن جمال یار در همهٔ کثرات، تمثیل جام و شراب و حباب و آب، برتری دل درویش بر کعبه و دانش عشق بر دانش کتاب. پایان شعر به فنای بنده در حق و بی‌خودی عاشق می‌رسد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "ای دوستان ای دوستان رفتم ز خود من بارها\r\nتا آنکه دیدم یار را در کسوت اغیارها\r\nوحدت چو آمد در نظر کثرت شد از پیش بصر\r\nبت ها شکستم سر به سر وارستم از ادبارها",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای دوستان ای دوستان رفتم ز خود من بارها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا آنکه دیدم یار را در کسوت اغیارها\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوحدت چو آمد در نظر کثرت شد از پیش بصر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبت‌ها شکستم سر به سر وارستم از ادبارها\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 16
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ارها",
       "PlainText": "ای دوستان ای دوستان رفتم ز خود من بارها\r\nتا آنکه دیدم یار را در کسوت اغیارها",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای دوستان ای دوستان رفتم ز خود من بارها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا آنکه دیدم یار را در کسوت اغیارها\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 16,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ا",
       "PlainText": "وحدت چو آمد در نظر کثرت شد از پیش بصر\r\nبت ها شکستم سر به سر وارستم از ادبارها",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوحدت چو آمد در نظر کثرت شد از پیش بصر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبت‌ها شکستم سر به سر وارستم از ادبارها\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 16,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ت",
       "PlainText": "ز نیک و بد ز چه رنجیم چون که می دانیم\r\nکه هرچه بر سر ما می رود مشیت اوست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز نیک و بد ز چه رنجیم چون که می‌دانیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه هرچه بر سر ما می‌رود مشیت اوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3,
+      "MetreRefSectionIndex": 35
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "د",
       "PlainText": "هرچند نبینند عیان مهر چو خفاش\r\nخورشید نهان نیست ز صاحب نظری چند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرچند نبینند عیان مهر چو خفاش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخورشید نهان نیست ز صاحب نظری چند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 10,
+      "MetreRefSectionIndex": 34
     },
     {
       "Index": 6,
@@ -67,7 +76,9 @@
       "RhymeLetters": "د",
       "PlainText": "غواص صفت غوطه درین لجه توحید\r\nخوردیم بسی تا که برآمد گهری چند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغواص صفت غوطه درین لُجّهٔ توحید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخوردیم بسی تا که برآمد گهری چند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 10,
+      "MetreRefSectionIndex": 34
     },
     {
       "Index": 7,
@@ -77,7 +88,9 @@
       "RhymeLetters": "م",
       "PlainText": "حجاب روی تو نبود بجز شؤون کمال\r\nمنم که روی ترا بی حجاب می بینم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحجاب روی تو نبود بجز شؤون کمال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمنم که روی ترا بی حجاب می‌بینم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3,
+      "MetreRefSectionIndex": 33
     },
     {
       "Index": 8,
@@ -87,7 +100,9 @@
       "RhymeLetters": "اری",
       "PlainText": "ظاهر نشان آن یار از هر کسی و یاری\r\nبینم جمال رویش در وجه هر نگاری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eظاهر نشان آن یار از هر کسی و یاری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبینم جمال رویش در وجه هر نگاری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 4,
+      "MetreRefSectionIndex": 32
     },
     {
       "Index": 9,
@@ -97,7 +112,9 @@
       "RhymeLetters": "دا",
       "PlainText": "چون بتابد بر دل آن نور خدا\r\nرنگ باطل ها شود ازوی جدا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون بتابد بر دل آن نور خدا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرنگ باطل‌ها شود ازوی جدا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 10,
@@ -107,7 +124,9 @@
       "RhymeLetters": "یم",
       "PlainText": "شبهه و شک نیست در ذات قدیم\r\nکه بود محتاج اثبات ای حکیم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشبهه و شک نیست در ذات قدیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه بود محتاج اثبات ای حکیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 11,
@@ -117,7 +136,9 @@
       "RhymeLetters": "وستاست",
       "PlainText": "این ولایت راه عشق دوست است\r\nلب دین است این نه قشر و پوست است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین ولایت راه عشق دوست است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلُبّ دین است این نه قشر و پوست است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 12,
@@ -127,7 +148,9 @@
       "RhymeLetters": "یش",
       "PlainText": "تا نباشد جذب معشوقان ز پیش\r\nعاشقان کی بگذرند از جان خویش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا نباشد جذب معشوقان ز پیش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعاشقان کی بگذرند از جان خویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 13,
@@ -137,7 +160,9 @@
       "RhymeLetters": "ادنه",
       "PlainText": "شاخ جنبان بینی اما باد نه\r\nبرگ رقصان بینی و شمشاد نه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاخ جنبان بینی اما باد نه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرگ رقصان بینی و شمشاد نه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 14,
@@ -147,7 +172,9 @@
       "RhymeLetters": "راب",
       "PlainText": "جمله عالم همچو جامی پر شراب\r\nعکس خورشید است کافتاده در آب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجمله عالم همچو جامی پر شراب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعکس خورشید است کافتاده در آب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 15,
@@ -157,7 +184,9 @@
       "RhymeLetters": "ارنه",
       "PlainText": "جمله ظلمت دیده و انوار نه\r\nعکس ها بینند روی یار نه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجمله ظلمت دیده و انوار نه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعکس‌ها بینند روی یار نه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 16,
@@ -167,7 +196,9 @@
       "RhymeLetters": "اشنه",
       "PlainText": "نقش ها بینی تو و نقاش نه\r\nدانه ها بینی و دانه پاش نه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنقش‌ها بینی تو و نقاش نه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدانه‌ها بینی و دانه پاش نه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 17,
@@ -177,7 +208,9 @@
       "RhymeLetters": "ست",
       "PlainText": "چون که برق نار عشق از دل بجست\r\nطور و موسی هر دو گردیدند مست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون که برق نار عشق از دل بجست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطور و موسی هر دو گردیدند مست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 18,
@@ -187,7 +220,9 @@
       "RhymeLetters": "هاست",
       "PlainText": "قلب درویشان حق خانه شه است\r\nاعظم از کعبه است کاین جا الله است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقلب درویشان حق خانهٔ شه است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاعظم از کعبه است کاین جا اللّه است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 19,
@@ -197,7 +232,9 @@
       "RhymeLetters": "ار",
       "PlainText": "حفر کن این چاه و گل از وی برآر\r\nتا خوری زین چاه آب خوشگوار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحفر کن این چاه و گل از وی برآر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا خوری زین چاه آب خوشگوار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 20,
@@ -207,7 +244,9 @@
       "RhymeLetters": "کی",
       "PlainText": "ظرف اگر صد هست می باشد یکی\r\nگفتمت گر عارف این مسلکی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eظرف اگر صد هست می‌باشد یکی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفتمت گر عارف این مسلکی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 21,
@@ -217,7 +256,9 @@
       "RhymeLetters": "داست",
       "PlainText": "جمله اشیا ظرف می می واحد است\r\nمی در آنها وصف خود را شاهد است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجمله اشیا ظرف می می واحد است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی در آنها وصف خود را شاهد است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 22,
@@ -227,7 +268,9 @@
       "RhymeLetters": "باب",
       "PlainText": "این حباب از آن پیدا چون قباب\r\nآب باشد ثابت و صنفی حباب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین حباب از آن پیدا چون قِباب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآب باشد ثابت و صنفی حباب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 23,
@@ -237,7 +280,9 @@
       "RhymeLetters": "رخواندهایم",
       "PlainText": "ما علوم عشق از بر خوانده ایم\r\nنز کتاب و نقش دفتر خوانده ایم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما علوم عشق از بر خوانده‌ایم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنز کتاب و نقش دفتر خوانده‌ایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 24,
@@ -247,7 +292,9 @@
       "RhymeLetters": "هشدیم",
       "PlainText": "چون ز سر عشق ما آگه شدیم\r\nاز خرد بیگانه و ابله شدیم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون ز سرّ عشق ما آگه شدیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز خرد بیگانه و ابله شدیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 25,
@@ -257,7 +304,9 @@
       "RhymeLetters": "البیم",
       "PlainText": "عشق روح و ماش همچون قالبیم\r\nاز دل و جان عشق را ما طالبیم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق روح و ماش همچون قالبیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز دل و جان عشق را ما طالبیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 26,
@@ -267,7 +316,9 @@
       "RhymeLetters": "ال",
       "PlainText": "الحذر زان مردمان بدخیال\r\nکانبیا قولند و شیطانی فعال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eالحذر زان مردمان بدخیال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکانبیا قولند و شیطانی فعال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 27,
@@ -277,7 +328,9 @@
       "RhymeLetters": "ی",
       "PlainText": "لیس محضم نیستم من هیچ شیء\r\nهستی از حق باشد و بنده است نی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلیس محضم نیستم من هیچ شیء\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهستی از حق باشد و بنده است نی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 28,
@@ -287,7 +340,9 @@
       "RhymeLetters": "یاست",
       "PlainText": "آنچه دارد عبد زان مولی است\r\nزین جهت عبد است گر خود فانی است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنچه دارد عبد زان مولی است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزین جهت عبد است گر خود فانی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 29,
@@ -297,7 +352,9 @@
       "RhymeLetters": "وش",
       "PlainText": "خواب و خور از من گرفت و چشم و گوش\r\nرفتم از خود او مرا شد عقل و هوش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخواب و خور از من گرفت و چشم و گوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرفتم از خود او مرا شد عقل و هوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 30,
@@ -307,7 +364,9 @@
       "RhymeLetters": "دا",
       "PlainText": "ساخت مجنونم چو کرد از خود جدا\r\nهمچو نی پیچید در من این صدا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eساخت مجنونم چو کرد از خود جدا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمچو نی پیچید در من این صدا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 31
     },
     {
       "Index": 31,
@@ -318,7 +377,8 @@
       "PlainText": "چون بتابد بر دل آن نور خدا\r\nرنگ باطل ها شود ازوی جدا\r\nشبهه و شک نیست در ذات قدیم\r\nکه بود محتاج اثبات ای حکیم\r\nاین ولایت راه عشق دوست است\r\nلب دین است این نه قشر و پوست است\r\nتا نباشد جذب معشوقان ز پیش\r\nعاشقان کی بگذرند از جان خویش\r\nشاخ جنبان بینی اما باد نه\r\nبرگ رقصان بینی و شمشاد نه\r\nجمله عالم همچو جامی پر شراب\r\nعکس خورشید است کافتاده در آب\r\nجمله ظلمت دیده و انوار نه\r\nعکس ها بینند روی یار نه\r\nنقش ها بینی تو و نقاش نه\r\nدانه ها بینی و دانه پاش نه\r\nچون که برق نار عشق از دل بجست\r\nطور و موسی هر دو گردیدند مست\r\nقلب درویشان حق خانه شه است\r\nاعظم از کعبه است کاین جا الله است\r\nحفر کن این چاه و گل از وی برآر\r\nتا خوری زین چاه آب خوشگوار\r\nظرف اگر صد هست می باشد یکی\r\nگفتمت گر عارف این مسلکی\r\nجمله اشیا ظرف می می واحد است\r\nمی در آنها وصف خود را شاهد است\r\nاین حباب از آن پیدا چون قباب\r\nآب باشد ثابت و صنفی حباب\r\nما علوم عشق از بر خوانده ایم\r\nنز کتاب و نقش دفتر خوانده ایم\r\nچون ز سر عشق ما آگه شدیم\r\nاز خرد بیگانه و ابله شدیم\r\nعشق روح و ماش همچون قالبیم\r\nاز دل و جان عشق را ما طالبیم\r\nالحذر زان مردمان بدخیال\r\nکانبیا قولند و شیطانی فعال\r\nلیس محضم نیستم من هیچ شیء\r\nهستی از حق باشد و بنده است نی\r\nآنچه دارد عبد زان مولی است\r\nزین جهت عبد است گر خود فانی است\r\nخواب و خور از من گرفت و چشم و گوش\r\nرفتم از خود او مرا شد عقل و هوش\r\nساخت مجنونم چو کرد از خود جدا\r\nهمچو نی پیچید در من این صدا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون بتابد بر دل آن نور خدا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرنگ باطل‌ها شود ازوی جدا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشبهه و شک نیست در ذات قدیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه بود محتاج اثبات ای حکیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین ولایت راه عشق دوست است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلُبّ دین است این نه قشر و پوست است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا نباشد جذب معشوقان ز پیش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعاشقان کی بگذرند از جان خویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاخ جنبان بینی اما باد نه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرگ رقصان بینی و شمشاد نه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجمله عالم همچو جامی پر شراب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعکس خورشید است کافتاده در آب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجمله ظلمت دیده و انوار نه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعکس‌ها بینند روی یار نه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn8\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنقش‌ها بینی تو و نقاش نه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدانه‌ها بینی و دانه پاش نه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn9\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون که برق نار عشق از دل بجست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطور و موسی هر دو گردیدند مست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn10\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقلب درویشان حق خانهٔ شه است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاعظم از کعبه است کاین جا اللّه است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn11\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحفر کن این چاه و گل از وی برآر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا خوری زین چاه آب خوشگوار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn12\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eظرف اگر صد هست می‌باشد یکی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفتمت گر عارف این مسلکی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn13\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجمله اشیا ظرف می می واحد است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی در آنها وصف خود را شاهد است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn14\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین حباب از آن پیدا چون قِباب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآب باشد ثابت و صنفی حباب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn15\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما علوم عشق از بر خوانده‌ایم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنز کتاب و نقش دفتر خوانده‌ایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn16\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون ز سرّ عشق ما آگه شدیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز خرد بیگانه و ابله شدیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn17\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق روح و ماش همچون قالبیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز دل و جان عشق را ما طالبیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn18\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eالحذر زان مردمان بدخیال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکانبیا قولند و شیطانی فعال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn19\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلیس محضم نیستم من هیچ شیء\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهستی از حق باشد و بنده است نی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn20\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنچه دارد عبد زان مولی است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزین جهت عبد است گر خود فانی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn21\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخواب و خور از من گرفت و چشم و گوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرفتم از خود او مرا شد عقل و هوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn22\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eساخت مجنونم چو کرد از خود جدا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمچو نی پیچید در من این صدا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 22
+      "CoupletsCount": 22,
+      "MetreId": 6
     },
     {
       "Index": 32,
@@ -329,7 +389,8 @@
       "PlainText": "ظاهر نشان آن یار از هر کسی و یاری\r\nبینم جمال رویش در وجه هر نگاری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eظاهر نشان آن یار از هر کسی و یاری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبینم جمال رویش در وجه هر نگاری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 4
     },
     {
       "Index": 33,
@@ -340,7 +401,8 @@
       "PlainText": "حجاب روی تو نبود بجز شؤون کمال\r\nمنم که روی ترا بی حجاب می بینم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحجاب روی تو نبود بجز شؤون کمال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمنم که روی ترا بی حجاب می‌بینم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3
     },
     {
       "Index": 34,
@@ -351,7 +413,8 @@
       "PlainText": "هرچند نبینند عیان مهر چو خفاش\r\nخورشید نهان نیست ز صاحب نظری چند\r\nغواص صفت غوطه درین لجه توحید\r\nخوردیم بسی تا که برآمد گهری چند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرچند نبینند عیان مهر چو خفاش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخورشید نهان نیست ز صاحب نظری چند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغواص صفت غوطه درین لُجّهٔ توحید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخوردیم بسی تا که برآمد گهری چند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 10
     },
     {
       "Index": 35,
@@ -362,7 +425,8 @@
       "PlainText": "ز نیک و بد ز چه رنجیم چون که می دانیم\r\nکه هرچه بر سر ما می رود مشیت اوست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز نیک و بد ز چه رنجیم چون که می‌دانیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه هرچه بر سر ما می‌رود مشیت اوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3
     }
   ],
   "Verses": [
@@ -371,7 +435,7 @@
       "Position": "Paragraph",
       "Text": "و هُوَ قدوة العارفین و شیخ المتاخرین آقامحمد هاشم بن میرزا اسماعیل. آن جناب در عنفوان شباب نویسندگی سلطان عهد را می‌نمود. در اواسط حال از منصب استیفا استعفا فرمود. سر ارادت برپای جناب عارف فاضل و سید کامل سید قطب الدین شیرازی که از مشایخ سلسلهٔ علیّهٔ ذهبیّهٔ کبرویه، بود نهاد. در خدمت آن حضرت به درجات عالیه فایض شد. شرف مصاهرت و خلافت دریافت. گویند آن جناب را حالات و کرامات عظیمه بود وپیوسته اوقات به عبادات و مجاهدات قلبیه و قالبیه مبادرت می‌نمود. آستانش مرجع طالبان طریقت و صومعه‌اش مجمع عالمان شریعت. نفسش مرده و دلش زنده. جسمش افسرده و روانش پاینده. عمر معقولی دریافته و آخرالامر در سنهٔ]۱۱۹۹[به جنت شتافته. مرقد آن جناب در خارج شیراز در جنب خواجه شمس الدین محمدحافظ زیارتگاه اهل نیاز است. آن جناب را رسالات معرفت دلالات است مانند مناهل التحقیق و ولایت نامه و غیره. از اوست:",
       "CoupletIndex": 0,
-      "CoupletSummary": "هوش مصنوعی: آقامحمد هاشم بن میرزا اسماعیل الگویی از عارفان و پیشوای بزرگان زمان خود بود. او در جوانی نویسنده‌ای تاثیرگذار محسوب می‌شد و در میانسالی از مقام استیفا کناره‌گیری کرد. سپس با ارادت به سید قطب الدین شیرازی، یکی از مشایخ بزرگ، به خدمات او مشغول شد و به مقام‌های بلند دست یافت. گفته می‌شود که او دارای حالاتی و کرامات بزرگی بود و همیشه در اعمال عبادی و مجاهدت‌های روحی و جسمی فعال بود. مکانش برای جویندگان حقیقت، پناهگاهی بود و محفلش مگس دانشمندان شریعت. او قلبی زنده و روحی پایدار داشت، هرچند جسمش به خواب رفته بود. عمرش به پایان معقول خود رسید و در سال ۱۱۹۹ به دیار باقی شتافت. آرامگاه او در نزدیکی شیراز، نزدیک مزار حافظ معروف به زیارتگاه نیازمندان است. همچنین تألیفاتش درباره معرفت شامل آثاری چون مناهل التحقیق و ولایت نامه و برخی دیگر است."
+      "CoupletSummary": "هوش مصنوعی: نویسنده آقامحمدهاشم پسر میرزا اسماعیل را پیشوای عارفان و شیخ متأخران می‌خواند. او در جوانی منشی پادشاه زمان بود، سپس از منصب مستوفی‌گری کناره گرفت و مرید سید قطب‌الدین شیرازی، از مشایخ سلسلهٔ ذهبیهٔ کبرویه، شد. به مقامات بلند رسید و افتخار دامادی و جانشینی او را یافت. گویند حالات و کرامات بزرگ داشت و همواره به عبادت و ریاضت ظاهری و باطنی مشغول بود. درگاهش پناه سالکان طریقت و خانقاهش محل گردآمدن عالمان شریعت بود. نفسش را کشته و دلش را زنده کرده بود. عمری طولانی کرد و در سال ۱۱۹۹ درگذشت. آرامگاهش بیرون شیراز، کنار حافظ، زیارتگاه اهل دل است. رساله‌هایی عرفانی مانند «مناهل التحقیق» و «ولایت‌نامه» دارد و این شعرها از اوست."
     },
     {
       "VOrder": 2,
@@ -385,7 +449,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ای دوستان، من بارها از خودم جدا شدم تا اینکه یار را در لباس دیگران دیدم."
+      "CoupletSummary": "هوش مصنوعی: ای دوستان، بارها از خود بی‌خود شدم تا سرانجام دریافتم که یار را در لباس و صورت دیگران و بیگانگان می‌بینم؛ یعنی همه‌چیز جلوهٔ اوست."
     },
     {
       "VOrder": 4,
@@ -402,7 +466,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: هنگامی که به معنای واحد در جهان نگاه می‌کنیم، همه چیزهای گوناگون و متنوع از جلو چشمم محو می‌شوند. من بت‌های فریبنده را یک‌باره شکست می‌زنم و از تمام بدی‌ها و مشکلات آزاد می‌شوم."
+      "CoupletSummary": "هوش مصنوعی: وقتی وحدت را دیدم، کثرت از جلوی چشمم کنار رفت. همهٔ بت‌ها را شکستم و از بدبختی‌ها و گرفتاری‌ها رها شدم."
     },
     {
       "VOrder": 6,
@@ -419,7 +483,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 35,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: ما چرا از خوبی‌ها و بدی‌ها رنج می‌بریم، وقتی می‌دانیم که هر چیزی که برای ما پیش می‌آید، نتیجه اراده و خواست اوست؟"
+      "CoupletSummary": "هوش مصنوعی: چرا از خوب و بد برنجیم، وقتی می‌دانیم هرچه بر ما می‌گذرد خواست خداست؟"
     },
     {
       "VOrder": 8,
@@ -436,7 +500,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 34,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اگرچه برخی نتوانند زیبایی و عشق را به وضوح ببینند، اما مانند خفاش که در روشنایی خورشید پنهان است، واقعیت و حقیقت برای اهل نظر و دانش پنهان نیست."
+      "CoupletSummary": "هوش مصنوعی: هرچند مردم بی‌بصیرت، مانند خفاش، خورشید را آشکارا نمی‌بینند، خورشید حقیقت از چند تن اهل بصیرت پنهان نیست."
     },
     {
       "VOrder": 10,
@@ -453,7 +517,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 34,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: ما در دریای عمیق توحید غوطه‌ور شدیم و چندین گوهر ارزشمند از آن به دست آوردیم."
+      "CoupletSummary": "هوش مصنوعی: ما مانند غواص بارها در دریای توحید فرو رفتیم تا چند گوهر معرفت به دست آمد."
     },
     {
       "VOrder": 12,
@@ -470,7 +534,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 33,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: حجاب و پوششی که بین من و تو وجود ندارد، تنها به خاطر ویژگی‌های عالی من است که توانسته‌ام چهره‌ات را بدون هیچ پوششی ببینم."
+      "CoupletSummary": "هوش مصنوعی: پردهٔ روی تو چیزی جز جلوه‌ها و مراتب کمال خود تو نیست؛ برای همین من روی تو را بی‌پرده می‌بینم."
     },
     {
       "VOrder": 14,
@@ -487,7 +551,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 32,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: من هر جا که نگاه می‌کنم، نشانه‌هایی از محبوبم را می‌بینم و زیبایی چهره‌اش را در صورت هر نقاشی می‌یابم."
+      "CoupletSummary": "هوش مصنوعی: نشانهٔ آن یار را آشکارا در هر کس و هر دوستی می‌بینم و زیبایی رویش را در چهرهٔ هر زیبارویی مشاهده می‌کنم."
     },
     {
       "VOrder": 16,
@@ -509,7 +573,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 31,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: وقتی که نور خدا بر دل بتابد، تمام زشتی‌ها و چیزهای بی‌اساس از آن دل دور می‌شود."
+      "CoupletSummary": "هوش مصنوعی: وقتی نور خدا بر دل بتابد، رنگ همهٔ باطل‌ها از دل پاک می‌شود."
     },
     {
       "VOrder": 19,
@@ -526,7 +590,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 31,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: شکی در وجود خداوند قدیم نیست، زیرا او نیازی به اثبات ندارد، ای حکیم."
+      "CoupletSummary": "هوش مصنوعی: ای حکیم، در ذات ازلی خدا شک و شبهه‌ای نیست که نیازمند اثبات و استدلال باشد."
     },
     {
       "VOrder": 21,
@@ -543,7 +607,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 31,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: این سرزمین، راهی است که به عشق دوستان منجر می‌شود و جوهره دین در آن نهفته است، نه فقط ظاهر و شکل آن."
+      "CoupletSummary": "هوش مصنوعی: این ولایت همان راه عشق به دوست است؛ این مغز و جوهر دین است، نه پوسته و ظاهر آن."
     },
     {
       "VOrder": 23,
@@ -560,7 +624,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 31,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: تا زمانی که معشوقان از دل عاشقان دور نباشند، چگونه می‌توانند جان خود را از عشق رها کنند؟"
+      "CoupletSummary": "هوش مصنوعی: تا کشش و جذبه از سوی معشوق نباشد، عاشقان هرگز از جان خود نمی‌گذرند؛ یعنی عشق عاشق از جذبهٔ معشوق آغاز می‌شود."
     },
     {
       "VOrder": 25,
@@ -577,7 +641,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 31,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: این بیت به تصویر کشیدن یک صحنه طبیعی می‌پردازد. در آن، دو عنصر طبیعی به نام‌های \u0022باد و برگ\u0022 و \u0022شمشاد\u0022 مطرح شده‌اند. در واقع، شاعر به ما می‌گوید که اگر دقت کنیم، تنها حرکات شاخ درختان را می‌بینیم که به خاطر وزش باد به شکلی زیبا در حال رقص هستند، در حالی که هیچ نشانه‌ای از برگ‌ها یا شمشادها در حال حرکت نیست. این تصویر به نوعی نشان‌دهنده آرامش و سکون در میان جنبش و فعالیت‌های طبیعی است."
+      "CoupletSummary": "هوش مصنوعی: شاخه را در حال جنبیدن می‌بینی ولی باد را نمی‌بینی؛ برگ را رقصان می‌بینی ولی آنچه را که آن را می‌رقصاند نمی‌بینی. یعنی آثار پیداست و مؤثر حقیقی پنهان."
     },
     {
       "VOrder": 27,
@@ -594,7 +658,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 31,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: تمام دنیا مانند جامی پر از شراب است که تصویر خورشید در آن آب منعکس شده است."
+      "CoupletSummary": "هوش مصنوعی: همهٔ جهان مانند جامی پر از شراب است که عکس خورشید در آن افتاده؛ جهان بازتاب نور حق است."
     },
     {
       "VOrder": 29,
@@ -611,7 +675,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 31,
       "SectionIndex2": 15,
-      "CoupletSummary": "هوش مصنوعی: همه‌ی تاریکی‌ها فقط سایه‌ها را می‌بینند و قادر نیستند زیبایی واقعی چهره‌ی محبوب را مشاهده کنند."
+      "CoupletSummary": "هوش مصنوعی: مردم همه تاریکی را دیده‌اند و نور را ندیده‌اند؛ عکس‌ها و بازتاب‌ها را می‌بینند ولی روی خود یار را نمی‌بینند."
     },
     {
       "VOrder": 31,
@@ -628,7 +692,7 @@
       "CoupletIndex": 15,
       "SectionIndex1": 31,
       "SectionIndex2": 16,
-      "CoupletSummary": "هوش مصنوعی: نگاه کن که چگونه آثار زیبای تو جلوه‌گر است و هنرمند را ببین که چطور با دقت و ظرافت این آثار را خلق کرده است، نه اینکه فقط به جزئیات و عناصر کوچک آن توجه کنی."
+      "CoupletSummary": "هوش مصنوعی: تو نقش‌ها را می‌بینی ولی نقاش را نمی‌بینی؛ دانه‌ها را می‌بینی ولی کسی را که آن‌ها را پاشیده نمی‌بینی."
     },
     {
       "VOrder": 33,
@@ -645,7 +709,7 @@
       "CoupletIndex": 16,
       "SectionIndex1": 31,
       "SectionIndex2": 17,
-      "CoupletSummary": "هوش مصنوعی: وقتی که پرتو آتش عشق از دل بیرون آمد، موسی و طور هر دو در حالت مستی و شگفتی قرار گرفتند."
+      "CoupletSummary": "هوش مصنوعی: وقتی برق آتش عشق از دل جهید، هم کوه طور و هم موسی مست و بی‌خود شدند؛ اشاره به تجلی خدا بر طور و بیهوش شدن موسی."
     },
     {
       "VOrder": 35,
@@ -662,7 +726,7 @@
       "CoupletIndex": 17,
       "SectionIndex1": 31,
       "SectionIndex2": 18,
-      "CoupletSummary": "هوش مصنوعی: قلب درویشان محلی برای حضور خداوند است که از کعبه نیز مقام بالاتری دارد، چرا که در اینجا وجود خدا را می‌توان احساس کرد."
+      "CoupletSummary": "هوش مصنوعی: دل درویشان حق خانهٔ پادشاه حقیقی است و از کعبه بزرگ‌تر است، چون خدا در آن جای دارد."
     },
     {
       "VOrder": 37,
@@ -679,7 +743,7 @@
       "CoupletIndex": 18,
       "SectionIndex1": 31,
       "SectionIndex2": 19,
-      "CoupletSummary": "هوش مصنوعی: این چاه را بکن و از آن خاک برداشت کن تا از این چاه آب خوشمزه‌ای بنوشی."
+      "CoupletSummary": "هوش مصنوعی: این چاه دل را بکن و گل و لای را از آن بیرون بیاور تا از آن آب گوارا بنوشی؛ یعنی دل را از آلودگی پاک کن تا به معرفت برسی."
     },
     {
       "VOrder": 39,
@@ -696,7 +760,7 @@
       "CoupletIndex": 19,
       "SectionIndex1": 31,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: اگر ظرفی صد تا باشد، در واقع تنها یک چیز است. به تو گفتم که اگر عارف هستی، این را بدان و بفهم."
+      "CoupletSummary": "هوش مصنوعی: اگر عارف این راه باشی، به تو گفتم که اگر صد ظرف هم باشد، شراب درون آن‌ها یکی است."
     },
     {
       "VOrder": 41,
@@ -713,7 +777,7 @@
       "CoupletIndex": 20,
       "SectionIndex1": 31,
       "SectionIndex2": 21,
-      "CoupletSummary": "هوش مصنوعی: تمام اشیاء، فضای موجودی هستند که واحدی از وجود را در خود جای داده‌اند. در این میان، هر یک از آن‌ها نشانه‌ای از ویژگی‌ها و صفات خود را نمایش می‌دهند."
+      "CoupletSummary": "هوش مصنوعی: همهٔ چیزها ظرف شراب‌اند و شراب یکی است؛ شرابِ درون آن‌ها گواه صفت خود است، یعنی حقیقت واحد در همه جلوه کرده است."
     },
     {
       "VOrder": 43,
@@ -730,7 +794,7 @@
       "CoupletIndex": 21,
       "SectionIndex1": 31,
       "SectionIndex2": 22,
-      "CoupletSummary": "هوش مصنوعی: این حبابی که می‌بینی، مانند آب است که به شکل قیمتی در آمده. این حباب، ظاهری زیبا دارد اما در حقیقت، هیچ چیز دائمی در آن وجود ندارد."
+      "CoupletSummary": "هوش مصنوعی: این حباب‌ها مانند گنبدهایی از آب پدید می‌آیند؛ آب پایدار و ثابت است و حباب فقط شکل و گونه‌ای گذرا از آن است."
     },
     {
       "VOrder": 45,
@@ -747,7 +811,7 @@
       "CoupletIndex": 22,
       "SectionIndex1": 31,
       "SectionIndex2": 23,
-      "CoupletSummary": "هوش مصنوعی: ما دانش و علوم عشق را از حفظ کرده‌ایم، نه از کتاب و نوشته‌های روی کاغذ."
+      "CoupletSummary": "هوش مصنوعی: ما علوم عشق را از بر و از دل آموخته‌ایم، نه از کتاب و نوشته‌های دفتر."
     },
     {
       "VOrder": 47,
@@ -764,7 +828,7 @@
       "CoupletIndex": 23,
       "SectionIndex1": 31,
       "SectionIndex2": 24,
-      "CoupletSummary": "هوش مصنوعی: وقتی از راز عشق خود آگاه شدیم، از عقل و خرد خود دور افتادیم و مانند افراد نادان و بی‌خود شدیم."
+      "CoupletSummary": "هوش مصنوعی: وقتی از راز عشق آگاه شدیم، با عقل بیگانه شدیم و در چشم دیگران نادان و دیوانه نمودیم."
     },
     {
       "VOrder": 49,
@@ -781,7 +845,7 @@
       "CoupletIndex": 24,
       "SectionIndex1": 31,
       "SectionIndex2": 25,
-      "CoupletSummary": "هوش مصنوعی: عشق به ما جان و روح می‌دهد و ما همچون قالبی هستیم که در آن عشق را جستجو می‌کنیم. دل و جان ما همه در پی عشق است."
+      "CoupletSummary": "هوش مصنوعی: عشق مانند روح است و ما مانند کالبد آنیم؛ ما با دل و جان خواهان عشقیم."
     },
     {
       "VOrder": 51,
@@ -798,7 +862,7 @@
       "CoupletIndex": 25,
       "SectionIndex1": 31,
       "SectionIndex2": 26,
-      "CoupletSummary": "هوش مصنوعی: از انسان‌های بداندیش بپرهیزید، چرا که اینها مانند پیامبرانی سخن می‌گویند و کارهای شیطانی انجام می‌دهند."
+      "CoupletSummary": "هوش مصنوعی: بپرهیز از مردمان بداندیش که سخنشان مانند پیامبران است ولی کارشان شیطانی است."
     },
     {
       "VOrder": 53,
@@ -815,7 +879,7 @@
       "CoupletIndex": 26,
       "SectionIndex1": 31,
       "SectionIndex2": 27,
-      "CoupletSummary": "هوش مصنوعی: من هیچ‌گونه موجودیتی از خود ندارم و تنها به عنوان بنده‌ای از حق وجود دارم."
+      "CoupletSummary": "هوش مصنوعی: من نیستیِ محضم و هیچ چیز نیستم؛ هستی از حق است و بنده از خود هستی ندارد."
     },
     {
       "VOrder": 55,
@@ -832,7 +896,7 @@
       "CoupletIndex": 27,
       "SectionIndex1": 31,
       "SectionIndex2": 28,
-      "CoupletSummary": "هوش مصنوعی: هر چیزی که بنده دارد، از مولایش است، به همین خاطر او بنده است، حتی اگر خود را فانی ببیند."
+      "CoupletSummary": "هوش مصنوعی: هرچه بنده دارد از مولای اوست؛ به همین سبب بنده است، هرچند در او فانی شده باشد."
     },
     {
       "VOrder": 57,
@@ -849,7 +913,7 @@
       "CoupletIndex": 28,
       "SectionIndex1": 31,
       "SectionIndex2": 29,
-      "CoupletSummary": "هوش مصنوعی: خواب و خوراک و همچنین دیدن و شنیدن را از من گرفت و به طور کلی از خودم دور شدم. او به من عقل و درک عطا کرد."
+      "CoupletSummary": "هوش مصنوعی: او خواب و خوراک و چشم و گوش را از من گرفت؛ از خود رفتم و او عقل و هوش من شد."
     },
     {
       "VOrder": 59,
@@ -866,7 +930,7 @@
       "CoupletIndex": 29,
       "SectionIndex1": 31,
       "SectionIndex2": 30,
-      "CoupletSummary": "هوش مصنوعی: مجنون وقتی از لیلا جدا شد، صدای ناله‌اش در من پیچید و مرا نیز متاثر کرد."
+      "CoupletSummary": "هوش مصنوعی: وقتی مرا از خودم جدا کرد، دیوانه‌ام ساخت و مانند نی، این نوا در من پیچید؛ اشاره به نی جداافتاده از نیستان."
     },
     {
       "VOrder": 61,

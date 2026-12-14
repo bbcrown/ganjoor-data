@@ -1,0 +1,56 @@
+{
+  "Id": 153704,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۸۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۸۱",
+  "FullUrl": "/taleb/divan/robaee/sh81",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر می‌گوید دلش نخست به چهرهٔ معشوق دل بسته بود، اما پس از رستن خط بر رخسار او، ناچار از آن عهد گذشت و دلباختهٔ خطش شد. در پایان با تشبیه چهره به خورشید و خط به سایه، این دگرگونی را گذر از خورشیدپرستی به سایه‌پرستی می‌نامد؛ و این شیوه‌ای ظریف برای ستایش خط معشوق است، نه بی‌وفایی به او.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ست",
+      "PlainText": "دل عهد وفا نخست با روی تو بست\r\nناچار کنون ساغر آن عهد شکست\r\nاز روی تو بگسست و بخط ت پیوست\r\nخورشید پرست بود شد سایه پرست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل عهد وفا نخست با روی تو بست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eناچار کنون ساغر آن عهد شکست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز روی تو بگسست و بخط‌ت پیوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخورشید پرست بود شد سایه پرست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دل عهد وفا نخست با روی تو بست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلِ من نخست پیمان وفاداری را با چهرهٔ تو بست، اما اکنون ناگزیر جام آن پیمان را شکست و آن عهد را رها کرد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "ناچار کنون ساغر آن عهد شکست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "از روی تو بگسست و بخط‌ت پیوست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دل از چهرهٔ تو برید و به خط (موی تازه‌رستهٔ گرد صورت) تو دل بست؛ پیش‌تر خورشیدپرست بود و اکنون سایه‌پرست شده است. یعنی چهره مانند خورشید است و خط مانند سایه‌ای بر آن، و دل از پرستش روی به پرستش خط روی آورده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "خورشید پرست بود شد سایه پرست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

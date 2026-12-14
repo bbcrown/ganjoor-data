@@ -6,7 +6,7 @@
   "FullUrl": "/khosro/gozide/masnaviatkh/sh15",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این شعر، نویسنده به معرفی یک پیشوای بزرگ، با ویژگی‌های ظاهری و معنوی، پرداخته است. او را به عنوان کوکب انبیاء معرفی می‌کند که به جایگاه والایی در عالم روحانی دست یافته است. این شخصیت از عالم مادی فراتر رفته و به عالم لاهوت دست یافته است. نور و وجود او به گونه‌ای است که تاریکی‌ها را روشن کرده و وجودش به طور خاص و منحصر به فرد است، به گونه‌ای که از هیچ چیز دیگری وابسته نیست. علم و معرفت او فراتر از کلمات و نوشته‌هاست و به راحتی می‌تواند مسائل دشوار را حل کند.",
+  "PoemSummary": "هوش مصنوعی: این بخش آغاز نعتی در ستایش پیامبر اسلام است. شاعر او را پیشوای همهٔ پیامبران می‌خواند که از عالم جسمانی فراتر رفته و در عالم الهی جای دارد. سپس به اندیشهٔ نور محمدی می‌پردازد که نخستین آفریده بود و با پدید آمدنش شب نیستی به صبح هستی بدل شد. در پایان، دانایی او را بی‌آموزش و کتاب و برگرفته از علم ازلی خداوند می‌داند.",
   "Metre": {
     "Id": 19,
     "Rhythm": "مفتعلن مفتعلن فاعلن (سریع مطوی مکشوف)"
@@ -21,7 +21,8 @@
       "PlainText": "پیش رو کوکبه انبیاء\r\nکوکبش از منزلت کبریاء\r\nاز حد ناسوت برون تاخته\r\nبر خط لاهوت وطن ساخته\r\nنور نخستش چو علم بر کشید\r\nشام عدم را سحرآمد پدید\r\nهستی او تا به عدم خانه بود\r\nنقش وجود از همه بیگانه بود\r\nبی خط و قرطاس زعلم ازل\r\nمشکل لوح و قلمش گشته حل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیش رو کوکبه انبیاء\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکوکبش از منزلت کبریاء\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز حد ناسوت برون تاخته\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر خط لاهوت وطن ساخته\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنور نخستش چو علم بر کشید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشام عدم را سحرآمد پدید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهستی او تا به عدم خانه بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنقش وجود از همه بیگانه بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی خط و قرطاس زعلم ازل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمشکل لوح و قلمش گشته حل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 19
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "یاء",
       "PlainText": "پیش رو کوکبه انبیاء\r\nکوکبش از منزلت کبریاء",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیش رو کوکبه انبیاء\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکوکبش از منزلت کبریاء\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "اخته",
       "PlainText": "از حد ناسوت برون تاخته\r\nبر خط لاهوت وطن ساخته",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز حد ناسوت برون تاخته\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر خط لاهوت وطن ساخته\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ید",
       "PlainText": "نور نخستش چو علم بر کشید\r\nشام عدم را سحرآمد پدید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنور نخستش چو علم بر کشید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشام عدم را سحرآمد پدید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "انهبود",
       "PlainText": "هستی او تا به عدم خانه بود\r\nنقش وجود از همه بیگانه بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهستی او تا به عدم خانه بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنقش وجود از همه بیگانه بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ل",
       "PlainText": "بی خط و قرطاس زعلم ازل\r\nمشکل لوح و قلمش گشته حل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی خط و قرطاس زعلم ازل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمشکل لوح و قلمش گشته حل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: در مقابل، ستاره‌ای از پیامبران قرار دارد که جایگاهش از مقام بزرگی برخوردار است."
+      "CoupletSummary": "هوش مصنوعی: پیامبر اسلام پیشاپیش کاروان و موکب همهٔ پیامبران است و ستارهٔ بخت و شکوه او از جایگاه عظمت و کبریایی خداوند سرچشمه می‌گیرد."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: از مرزهای دنیای مادی فراتر رفته و به قلمرو معنوی و الهی وارد شده است."
+      "CoupletSummary": "هوش مصنوعی: او از مرز عالم انسانی و جسمانی (ناسوت) بیرون رفته و در قلمرو عالم الهی (لاهوت) جای گرفته است."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اولین نور مانند پرچم، شب تاریکی را کنار زد و صبح زیبایی با سحر و روشنی خود پدیدار شد."
+      "CoupletSummary": "هوش مصنوعی: هنگامی که نور نخستین او (نور محمدی که پیش از همهٔ آفریدگان آفریده شد) مانند پرچمی برافراشته شد، شبِ تاریک نیستی پایان یافت و صبح هستی پدیدار گشت."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: وجود او تا زمانی که به عدم نرسیده بود، به‌گونه‌ای بود که هویت و اثرش از تمام چیزهای دیگر متمایز و جدا بود."
+      "CoupletSummary": "هوش مصنوعی: تا زمانی که هستی او هنوز در عالم نیستی پنهان بود، نقش وجود از همه چیز دور بود و هیچ آفریده‌ای پدید نیامده بود؛ یعنی آفرینش جهان به خاطر او و پس از او بود."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: بدون کاغذ و نوشتن، مشکلات علم ابدی حل شده و رازهای لوح و قلم روشن شده‌اند."
+      "CoupletSummary": "هوش مصنوعی: او بی‌آنکه خط و کاغذ و درس آموخته باشد، به یاری علم ازلی خداوند، رازهای دشوار لوح و قلم (سرنوشت و علم الهی) را دریافت؛ اشاره به امی بودن پیامبر است."
     },
     {
       "VOrder": 10,

@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/mot/sh345",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت سخن عاشقی است خطاب به همدمش. همدم بی‌قراری او را بی‌دلیل می‌پندارد، اما او می‌گوید جوش خونش از هوای محبوبی سرخ‌پوش است. سرخی جامهٔ معشوق با جوشیدن خون عاشق پیوند خورده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "مگو همدم مگو بیهوده جوشی می زند خونم\r\nکه جوشی از هوای سرخ پوشی می زند خونم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمگو همدم مگو بیهوده جوشی می‌زند خونم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه جوشی از هوای سرخ‌پوشی می‌زند خونم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 2
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "مگو همدم مگو بیهوده جوشی می‌زند خونم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای همدم، نگو که خونم بی‌دلیل به جوش آمده و بی‌قرار است. خون من از عشق و آرزوی محبوبی سرخ‌جامه به جوش آمده است."
     },
     {
       "VOrder": 2,

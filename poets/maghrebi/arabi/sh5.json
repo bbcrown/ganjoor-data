@@ -7,7 +7,7 @@
   "SourceName": "همراهان گنجور",
   "SourceUrlSlug": "hamrahan",
   "Language": "ar",
-  "PoemSummary": "هوش مصنوعی: این شعر به زیبایی و جمال معشوق اشاره دارد و بیان کننده‌ی ارتباط عمیق عشق و اتحاد با وجود الهی است. شاعر به توصیف صفات عالی و مکاشفات معنوی می‌پردازد و بر اهمیت عشق و فنا در آن تأکید می‌کند. او در ادامه به تأثیر عشق بر روح و قلب انسان اشاره می‌کند و می‌گوید که برای رسیدن به مقام محبوب باید از خود بگذرد. همچنین، وی به عواقب نزول و غیبت و ارتباط انسان با خالق اشاره می‌کند و عشق را راهی برای نزدیک شدن به خداوند و درک حقیقت هستی می‌داند. در نهایت، شاعر عشق را راهی به اتحاد با خدا و درک عمیق وجود می‌داند.",
+  "PoemSummary": "هوش مصنوعی: این ابیات عربی عرفانی از حکم زیبایی بر خواری عاشق و ناز معشوق آغاز می‌شود و سپس انسان کامل را جلوه‌گاه کامل حق و واسطهٔ فیض می‌ستاید. شاعر توصیه می‌کند که دانش را با دل و بی‌غرور از مردان حق بگیرند و تأکید می‌کند که وصال جز با فنای نفس ممکن نیست. در ادامه، با زبان ابن‌عربی، ظهور ذات حق در اعیان و کمال آن در انسان را بیان می‌کند و در پایان به وحدت وجود می‌رسد: سرگشته و سرگشتگی و بیابان همه جز او نیستند.",
   "Sections": [
     {
       "Index": 0,
@@ -29,7 +29,8 @@
       "RhymeLetters": "اق",
       "PlainText": "حکم الجمال بذله العشاق\r\nو بعشوه المعشوق فی الافاق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحکم الجمال بذله العشاق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو بعشوه المعشوق فی الافاق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -39,7 +40,8 @@
       "RhymeLetters": "اق",
       "PlainText": "یا اکمل مظهر الوجه الباق\r\nیا واسطه الفیض من الخلاق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا اکمل مظهر الوجه الباق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا واسطه الفیض من الخلاق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -49,7 +51,8 @@
       "RhymeLetters": "تمتبکممکارمالاخلاق",
       "PlainText": "ختمت بکم مظاهر الاشیاء\r\nتمت بکم مکارم الاخلاق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eختمت بکم مظاهر الاشیاء\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتمت بکم مکارم الاخلاق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -59,7 +62,8 @@
       "RhymeLetters": "ال",
       "PlainText": "خذوا العلم من افواه الرجال\r\nبقلب لا بعقل ذی عقال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخذوا العلم من افواه الرجال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبقلب لا بعقل ذی عقال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -69,7 +73,8 @@
       "RhymeLetters": "ولایقبلبنفسذیجلال",
       "PlainText": "و اقبل نحوهم روحا و قلبا\r\nولا یقبل بنفس ذی جلال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو اقبل نحوهم روحا و قلبا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eولا یقبل بنفس ذی جلال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -79,7 +84,8 @@
       "RhymeLetters": "ال",
       "PlainText": "من یطلب فی الحب من الحب وصال\r\nمن غیر فنا نفسه فهو محال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن یطلب فی الحب من الحب وصال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن غیر فنا نفسه فهو محال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -89,7 +95,8 @@
       "RhymeLetters": "دعنفسکفیالدربتقدموتعال",
       "PlainText": "ان تشبه تبلغ وصل المحبوب\r\nدع نفسک فی الدرب تقدم و تعال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eان تشبه تبلغ وصل المحبوب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدع نفسک فی الدرب تقدم و تعال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -99,7 +106,8 @@
       "RhymeLetters": "ال",
       "PlainText": "تعبنا من نزول و انتقال\r\nرمیتا من حلول و ارتحال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتعبنا من نزول و انتقال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرمیتا من حلول و ارتحال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 10,
@@ -109,7 +117,8 @@
       "RhymeLetters": "علیطرفمناطرافالجبال",
       "PlainText": "علی کهف ارینا مستریحا\r\nعلی طرف من اطراف الجبال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعلی کهف ارینا مستریحا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعلی طرف من اطراف الجبال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 11,
@@ -119,7 +128,8 @@
       "RhymeLetters": "ا",
       "PlainText": "حفرنا حفره فیها وقعنا\r\nوقوع الغیث فی صدق اللالی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحفرنا حفره فیها وقعنا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوقوع الغیث فی صدق اللالی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 12,
@@ -129,7 +139,8 @@
       "RhymeLetters": "ان",
       "PlainText": "العین بدت بکسوه الاعیان\r\nمنها ظهرت بصورت الاکوان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eالعین بدت بکسوه الاعیان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمنها ظهرت بصورت الاکوان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 13,
@@ -139,7 +150,8 @@
       "RhymeLetters": "فیمظهرکونجامعالانسان",
       "PlainText": "ماتم ظهورها کمالا الا\r\nفی مظهر کون جامع الانسان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eماتم ظهورها کمالا الا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفی مظهر کون جامع الانسان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 14,
@@ -149,7 +161,8 @@
       "RhymeLetters": "ن",
       "PlainText": "یا مبداء و مابدا من الاکوان\r\nیا مرجع یا یعود الی الرحمن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا مبداء و مابدا من الاکوان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا مرجع یا یعود الی الرحمن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 15,
@@ -159,7 +172,8 @@
       "RhymeLetters": "ان",
       "PlainText": "الحق بکم ینظر الی الاعیان\r\nسماک لاجل ذالک بالانسان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eالحق بکم ینظر الی الاعیان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسماک لاجل ذالک بالانسان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 16,
@@ -169,7 +183,8 @@
       "RhymeLetters": "ان",
       "PlainText": "یا خاتم نص حکمه القران\r\nیا لوح نصوص سوره الفرقان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا خاتم نص حکمه القران\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا لوح نصوص سوره الفرقان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 17,
@@ -179,7 +194,8 @@
       "RhymeLetters": "نطقتبکمالسنهالرحمن",
       "PlainText": "لاحب بکم لوایح التوحید\r\nنطقت بکم السنه الرحمن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلاحب بکم لوایح التوحید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنطقت بکم السنه الرحمن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 18,
@@ -189,7 +205,8 @@
       "RhymeLetters": "یاهو",
       "PlainText": "فی تیه هوی الحبیب قوم یا هو\r\nنادوا بندایا الهی یا هو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفی تیه هوی الحبیب قوم یا هو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنادوا بندایا الهی یا هو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 19,
@@ -199,7 +216,8 @@
       "RhymeLetters": "التیههموماهمالاهو",
       "PlainText": "ما التیه و ما القوم و ما التیاه\r\nالتیه هم و ما هم الا هو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما التیه و ما القوم و ما التیاه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالتیه هم و ما هم الا هو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -210,7 +228,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: زیبایی، فرمانروایی می‌کند بر دل‌های عاشقان و جاذبه معشوق در هر گوشه از عالم محسوس است."
+      "CoupletSummary": "هوش مصنوعی: زیبایی چنین حکم کرده است که عاشقان در همه جا خوار و فروتن باشند و معشوق در سراسر جهان ناز و کرشمه کند."
     },
     {
       "VOrder": 2,
@@ -227,7 +245,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: ای کامل‌ترین نمایاننده حقیقت جاودانی، ای واسطه‌ی فیض از جانب خالق!"
+      "CoupletSummary": "هوش مصنوعی: ای کامل‌ترین جلوه‌گاه روی همیشه‌پایندهٔ حق، و ای واسطهٔ رسیدن فیض از آفریدگار به آفریدگان. خطاب به انسان کامل یا پیامبر است."
     },
     {
       "VOrder": 4,
@@ -244,7 +262,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: با وجود شما، جلوه‌های ظاهری تمام شدند و شما موجب کامل شدن فضائل اخلاقی هستید."
+      "CoupletSummary": "هوش مصنوعی: جلوه‌گاه‌های همهٔ چیزها با تو به پایان و کمال رسید و خوی‌های بزرگوارانه با تو کامل شد؛ اشاره به حدیثی است که پیامبر برای کامل کردن مکارم اخلاق برانگیخته شد."
     },
     {
       "VOrder": 6,
@@ -261,7 +279,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: علم را از زبان مردان دریافت کنید، با دل و احساس نه با عقل و تفکر خردمند."
+      "CoupletSummary": "هوش مصنوعی: دانش را از زبان مردان حق و پیران راه بگیرید، با دل بپذیرید نه با عقلی که در بند و پایبند است."
     },
     {
       "VOrder": 8,
@@ -278,7 +296,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: به سوی آن‌ها با روح و قلبت رو کن، اما هیچ کس نمی‌تواند با وجود پر عظمت خود به آن‌ها نزدیک شود."
+      "CoupletSummary": "هوش مصنوعی: با جان و دل به سوی آنان روی بیاور، و با نفسی که خود را بزرگ می‌بیند و پرغرور است نزد آنان نرو."
     },
     {
       "VOrder": 10,
@@ -295,7 +313,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: کسی که در عشق بخواهد به وصال معشوق برسد بدون اینکه خودش را فدای عشق کند، امیدی به این کار ندارد."
+      "CoupletSummary": "هوش مصنوعی: هر که در عشق، وصال محبوب را بخواهد بی‌آنکه نفس خود را فانی کند، خواستهٔ او ناشدنی است."
     },
     {
       "VOrder": 12,
@@ -312,7 +330,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: اگر می‌خواهی به محبوب خود نزدیک شوی، خودت را در مسیر عشق آماده کن و گام به جلو بگذار."
+      "CoupletSummary": "هوش مصنوعی: اگر می‌خواهی به وصال محبوب برسی، خودت را در راه رها کن و پیش برو و بیا."
     },
     {
       "VOrder": 14,
@@ -329,7 +347,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: ما از نشستن و انتقال در رنج هستیم؛ و از آمدن و رفتن خسته شده‌ایم."
+      "CoupletSummary": "هوش مصنوعی: از فرود آمدن و جابه‌جا شدن، و از منزل کردن و کوچیدن پی‌درپی خسته و درمانده شدیم."
     },
     {
       "VOrder": 16,
@@ -346,7 +364,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: علی در غار آرام نشسته است و در کنار من، در میان کوه‌ها، به استراحت پرداخته است."
+      "CoupletSummary": "هوش مصنوعی: بر غاری در کناره‌ای از کناره‌های کوه، جایی برای آسودن و آرام گرفتن یافتیم."
     },
     {
       "VOrder": 18,
@@ -363,7 +381,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: ما در جایی حفره‌ای ایجاد کرده‌ایم و در آن جا افتادیم، همان گونه که باران در دل لعل‌ها فرو می‌افتد."
+      "CoupletSummary": "هوش مصنوعی: گودالی کندیم و در آن افتادیم، همچون افتادن باران در صدف که مروارید می‌شود؛ یعنی فرو رفتن در خود و خلوت مایهٔ گوهر شدن است."
     },
     {
       "VOrder": 20,
@@ -380,7 +398,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 0,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: چشم عمیق و بینا به سمت زیبایی‌ها می‌نگرد و از همان جا حقیقت‌های جهان به شکل‌های مختلف نمایان می‌شود."
+      "CoupletSummary": "هوش مصنوعی: ذات حق در جامهٔ اعیان آشکار شد و از آن، به صورت موجودات و هستی‌ها پدیدار گشت."
     },
     {
       "VOrder": 22,
@@ -397,7 +415,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 0,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: هیچ کدام از تجلیات کامل و تمام، جز در مظهر جامع انسان، قابل مشاهده نیستند."
+      "CoupletSummary": "هوش مصنوعی: آشکار شدن آن ذات به کمال نرسید مگر در جلوه‌گاهی که همهٔ هستی را در خود جمع دارد، یعنی انسان."
     },
     {
       "VOrder": 24,
@@ -414,7 +432,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 0,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: ای خدای آغاز و انجام جهانیان، یا ای کسی که همه چیز به سوی تو بازمی‌گردد."
+      "CoupletSummary": "هوش مصنوعی: ای سرآغاز همهٔ موجوداتی که پدید آمدند، و ای بازگشتگاهی که همه از راه آن به سوی خدای مهربان باز می‌گردند."
     },
     {
       "VOrder": 26,
@@ -431,7 +449,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 0,
       "SectionIndex2": 15,
-      "CoupletSummary": "هوش مصنوعی: به راستی، تنها به خاطر وجود انسان است که به چهره‌های واقعی نگاه می‌کنید."
+      "CoupletSummary": "هوش مصنوعی: حق به واسطهٔ تو به اعیان و موجودات می‌نگرد، و از همین رو تو را «انسان» نامید؛ یعنی تو مانند مردمک چشم حقی."
     },
     {
       "VOrder": 28,
@@ -448,7 +466,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 0,
       "SectionIndex2": 16,
-      "CoupletSummary": "هوش مصنوعی: این بیت به نوعی اشاره به این دارد که قرآن به عنوان یک منبع الهام و دانش در نظر گرفته شده و آیات آن جملگی روشنایی بخش و هدایتگر هستند. همچنین به نقش سوره فرقان به عنوان یک نشانه از حقانیت و راهنمایی اشاره شده است. در واقع، این متن به اهمیت و قدرت قرآن در هدایت انسان‌ها اشاره می‌کند."
+      "CoupletSummary": "هوش مصنوعی: ای مُهر و پایان‌بخش متن حکمت قرآن، و ای لوحی که متن سوره‌های فرقان بر آن نوشته شده است."
     },
     {
       "VOrder": 30,
@@ -465,7 +483,7 @@
       "CoupletIndex": 15,
       "SectionIndex1": 0,
       "SectionIndex2": 17,
-      "CoupletSummary": "هوش مصنوعی: دوست داشتن شما نشانه‌های یکتاپرستی است که زبان رحمان به آن‌ها سخن می‌گوید."
+      "CoupletSummary": "هوش مصنوعی: به واسطهٔ تو نشانه‌ها و پرتوهای توحید درخشید و زبان‌های خدای رحمان با تو به سخن آمد."
     },
     {
       "VOrder": 32,
@@ -482,7 +500,7 @@
       "CoupletIndex": 16,
       "SectionIndex1": 0,
       "SectionIndex2": 18,
-      "CoupletSummary": "هوش مصنوعی: در بیابان عشق، فریاد بزنید ای مردم، الهی، به یاد او ندا کنید."
+      "CoupletSummary": "هوش مصنوعی: گروهی در بیابان سرگشتگی عشق محبوب با فریاد «یا هو» بانگ برآوردند و ندا دادند: «خدایا، یا هو»."
     },
     {
       "VOrder": 34,
@@ -499,7 +517,7 @@
       "CoupletIndex": 17,
       "SectionIndex1": 0,
       "SectionIndex2": 19,
-      "CoupletSummary": "هوش مصنوعی: از کجا بیابم آن راه را و آن مردم را، و آن سرگردانی چیست؟ سرگردانی آنها فقط اوست."
+      "CoupletSummary": "هوش مصنوعی: بیابان سرگشتگی چیست و آن گروه کیست و سرگشته کدام است؟ آن بیابان خود همان گروه‌اند و آنان چیزی جز او نیستند؛ یعنی جز حق چیزی موجود نیست."
     },
     {
       "VOrder": 36,

@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh146",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: گوینده‌ی این رباعی عاشقی است که با وجود نام‌ها و لقب‌هایی که دوستان بر او می‌نهند، خود را به سبب عشق بدنام می‌داند. از رسوایی در دیار خود به تنگ آمده و تصمیم می‌گیرد به جایی برود که در آن ناشناس باشد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "هرچند نهند دوستان صد نامم\r\nاز دولت عشق من همان بدنامم\r\nرسوای دیار خویش بودن تا کی\r\nجای بروم که کس نداند نامم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرچند نهند دوستان صد نامم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز دولت عشق من همان بدنامم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرسوای دیار خویش بودن تا کی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجای بروم که کس نداند نامم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "هرچند نهند دوستان صد نامم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرچند دوستان صد نام و لقب گوناگون بر من بگذارند، من به برکت عشق همان بدنام و رسوای همیشگی‌ام. «دولت عشق» به طنز و از سر رضایت گفته شده است؛ یعنی بدنامی را عاشق از عشق دارد و آن را نعمت می‌شمارد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "رسوای دیار خویش بودن تا کی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا کی در شهر و دیار خودم رسوا و انگشت‌نما باشم؟ به جایی می‌روم که هیچ‌کس نام مرا نشناسد."
     },
     {
       "VOrder": 4,

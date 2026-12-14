@@ -1,0 +1,56 @@
+{
+  "Id": 155235,
+  "CatId": 3534,
+  "Title": "شماره ۱۰۶",
+  "FullTitle": "رضی‌الدین نیشابوری » رضی نامه (اشعار نویافته) » رباعیات » شماره ۱۰۶",
+  "FullUrl": "/rn/raziname/robaee/sh106",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی حالِ عاشقی را نشان می‌دهد که جرئتِ نگاهِ آشکار به معشوق را ندارد. او نخست به موی سیاه و گوشهٔ کلاهِ معشوق می‌نگرد و با صد نیرنگ و بهانه می‌کوشد سرانجام دزدانه یک نظر به رویِ ماه‌گونِ او بیندازد. نکتهٔ اصلیِ شعر، نگاهِ دزدیده و شرم و احتیاطِ عاشق است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اهشنگرم",
+      "PlainText": "اول به ره سر سیاهش نگرم\r\nوآنگاه به گوشه کلاهش نگرم\r\nصد بوالعجبی می کنم تا یک ره\r\nدزدیده به آن روی چو ماهش نگرم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاول به ره سر سیاهش نگرم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوآنگاه به گوشه کلاهش نگرم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصد بوالعجبی می‌کنم تا یک ره\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدزدیده به آن روی چو ماهش نگرم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "اول به ره سر سیاهش نگرم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نخست به فرقِ سرِ سیاه‌مویِ او (یا به راهی که آن سرِ سیاه‌موی از آن می‌گذرد) نگاه می‌کنم و سپس به گوشهٔ کلاهش چشم می‌دوزم؛ یعنی از ترسِ رسوایی، نگاهم را آرام‌آرام و از کناره‌ها به سوی او می‌برم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وآنگاه به گوشه کلاهش نگرم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "صد بوالعجبی می‌کنم تا یک ره",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: صدها ترفند و شیرین‌کاریِ شگفت به کار می‌بندم تا فقط یک بار بتوانم پنهانی به چهرهٔ ماه‌مانندش نگاه کنم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "دزدیده به آن روی چو ماهش نگرم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

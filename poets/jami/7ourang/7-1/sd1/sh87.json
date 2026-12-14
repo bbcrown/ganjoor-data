@@ -6,7 +6,7 @@
   "FullUrl": "/jami/7ourang/7-1/sd1/sh87",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این شعر، گوینده خود را به عنوان کمترین گدای خدا معرفی می‌کند و از او می‌خواهد که هر روز به درگاهش برسد و از زندگی‌اش طلب یاری کند. او بیان می‌کند که نفس و شیطان، دشمنان او هستند و مانند سگی در کمین نشسته‌اند. گوینده احساس می‌کند که این دشمنان او را خوار و بی‌پناه می‌بینند و از خدا درخواست می‌کند که او را از این بدی‌ها نجات دهد و هر آنچه که برایش بهتر است به او عطا کند.",
+  "PoemSummary": "هوش مصنوعی: این مناجات کوتاه، پس از بحث پناه‌جویی از شیطان، شاعر را گدای همیشگی درگاه خدا نشان می‌دهد که هر روز به دریوزه می‌آید. او نفس و شیطان را سگانی در کمین می‌خواند که اگر او را بی‌پناه ببینند پوستش را می‌درند. در پایان از خدا پناه در برابر این دشمنان و بخشیدن آنچه برایش بهتر است را می‌خواهد.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "ای خدا کمترین گدای توام\r\nچشم بر خوان کبریای توام\r\nمی رسم بر در تو هر روزه\r\nشی ء لله زنان به دریوزه\r\nنفس و شیطان که خصم دین منند\r\nچون سگان خفته در کمین منند\r\nگر چنین خوار و بی کسم نگرند\r\nپوست بر من چو پوستین بدرند\r\nاز بد این سگان امانم ده\r\nهر چه آنم به است آنم ده",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای خدا کمترین گدای توام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچشم بر خوان کبریای توام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی رسم بر در تو هر روزه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشی ء لله زنان به دریوزه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنفس و شیطان که خصم دین منند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون سگان خفته در کمین منند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر چنین خوار و بی کسم نگرند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپوست بر من چو پوستین بدرند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز بد این سگان امانم ده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر چه آنم به است آنم ده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ایتوام",
       "PlainText": "ای خدا کمترین گدای توام\r\nچشم بر خوان کبریای توام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای خدا کمترین گدای توام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچشم بر خوان کبریای توام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "وزه",
       "PlainText": "می رسم بر در تو هر روزه\r\nشی ء لله زنان به دریوزه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی رسم بر در تو هر روزه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشی ء لله زنان به دریوزه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ینمنند",
       "PlainText": "نفس و شیطان که خصم دین منند\r\nچون سگان خفته در کمین منند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنفس و شیطان که خصم دین منند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون سگان خفته در کمین منند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "رند",
       "PlainText": "گر چنین خوار و بی کسم نگرند\r\nپوست بر من چو پوستین بدرند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر چنین خوار و بی کسم نگرند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپوست بر من چو پوستین بدرند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "انمده",
       "PlainText": "از بد این سگان امانم ده\r\nهر چه آنم به است آنم ده",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز بد این سگان امانم ده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر چه آنم به است آنم ده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: پروردگارا، من کمترین درخواست‌کننده تو هستم و امیدوارم نگاهت به سفره بزرگتری که فراموش نکرده‌ای، باشد."
+      "CoupletSummary": "هوش مصنوعی: خدایا، من ناچیزترین گدای درگاه تو هستم و چشم امیدم به سفرهٔ بزرگی و عظمت توست."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: هر روز به در خانه‌ات می‌آیم و با خواهش چیزی از تو می‌طلبم، مانند شخصی که به درگاه خداوند می‌رسد."
+      "CoupletSummary": "هوش مصنوعی: هر روز به در خانهٔ تو می‌آیم و مانند گدایان «چیزی برای خدا» می‌گویم و دست نیاز دراز می‌کنم."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: نفس و شیطان که دشمن ایمان من هستند، مانند سگان خوابیده در کمین من هستند."
+      "CoupletSummary": "هوش مصنوعی: نفس و شیطان که دشمنان دین من هستند، مانند سگانی که خوابیده و پنهان‌اند، در کمین من نشسته‌اند."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اگر به من به چشم تحقیر نگاه کنند و مانند پوستین بی‌ارزش با من رفتار کنند، من نیز به آن‌ها پاسخ دندان‌شکنی خواهم داد."
+      "CoupletSummary": "هوش مصنوعی: اگر مرا چنین خوار و بی‌پناه ببینند، پوستم را مانند پوستینی از تنم می‌درند."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: از شر این سگان به من پناه ده، هر چیزی که هستم بهتر از این است که هستم."
+      "CoupletSummary": "هوش مصنوعی: خدایا، مرا از آسیب این سگان در امان بدار و هر چه برایم بهتر است همان را به من عطا کن."
     },
     {
       "VOrder": 10,

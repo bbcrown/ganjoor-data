@@ -6,7 +6,7 @@
   "FullUrl": "/hazin/manavi-hz/farhangname/sh7",
   "SourceName": "پروژهٔ بازبینی OCR",
   "SourceUrlSlug": "ocr",
-  "PoemSummary": "هوش مصنوعی: این شعر درباره زیبایی و جذبه شخصی خاص است که مانند سرو زیبا و آراسته است. او با ابروهای کمان‌سان و دو زلف خود دل‌های بسیاری را به بند کشیده و مژگانش همچون صف محشر، آشوبی ایجاد کرده است. خط و قلم او بالعکس زهد است و غم و شادی به هم آمیخته‌اند. رخسارش مانند لاله‌هاست و دل‌ها را به عشق و شوق می‌سوزاند. یاد او همچون پرتو نور، در دل شاعر روشنایی می‌بخشد و احساسات عمیقی را در او ایجاد می‌کند.",
+  "PoemSummary": "هوش مصنوعی: این بخش وصف زیبایی معشوق است. شاعر قامت او را به سرو، ابرویش را به کمان، زلفش را به کمند و مژگانش را به شمشیر مانند می‌کند. خط رخسارش زهد را باطل کرده و چهره‌اش لاله را از رشک سوزانده است. در پایان می‌گوید یاد آن چهره سینهٔ او را همچون بهشت می‌کند.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "بر وبرز  چون سرو آراسته\r\nنهالی ز گلزار جان خاسته\r\nدو ابرو کمان کش دو زلف از کمند\r\nدرافکنده آزاد دلها به بند\r\nصف محشر آشوب مژگان او\r\nبه خون تشنگان تیغ بندان او\r\nخطش دفتر زهد را برنوشت\r\nغمش شادی بخت را سرنوشت\r\nرخش لاله ها را جگر سوخته\r\nچراغ دل و دیده فروخته\r\nچو پرتو به دل یاد آن رو زند\r\nبه مینو مرا سینه پهلو زند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر وبرز ، چون سرو آراسته\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنهالی ز گلزار جان خاسته\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو ابرو کمان کش، دو زلف از کمند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدرافکنده آزاد دلها، به بند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصف محشر، آشوب مژگان او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه خون تشنگان، تیغ بندان او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخطش دفتر زهد را برنوشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغمش شادی بخت را، سرنوشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرخش لاله ها را، جگر سوخته\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچراغ دل و دیده، فروخته\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو پرتو به دل، یاد آن رو زند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه مینو، مرا سینه پهلو زند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "استه",
       "PlainText": "بر وبرز  چون سرو آراسته\r\nنهالی ز گلزار جان خاسته",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر وبرز ، چون سرو آراسته\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنهالی ز گلزار جان خاسته\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ند",
       "PlainText": "دو ابرو کمان کش دو زلف از کمند\r\nدرافکنده آزاد دلها به بند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو ابرو کمان کش، دو زلف از کمند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدرافکنده آزاد دلها، به بند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "اناو",
       "PlainText": "صف محشر آشوب مژگان او\r\nبه خون تشنگان تیغ بندان او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصف محشر، آشوب مژگان او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه خون تشنگان، تیغ بندان او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "رنوشت",
       "PlainText": "خطش دفتر زهد را برنوشت\r\nغمش شادی بخت را سرنوشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخطش دفتر زهد را برنوشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغمش شادی بخت را، سرنوشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "وخته",
       "PlainText": "رخش لاله ها را جگر سوخته\r\nچراغ دل و دیده فروخته",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرخش لاله ها را، جگر سوخته\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچراغ دل و دیده، فروخته\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -81,7 +92,9 @@
       "RhymeLetters": "وزند",
       "PlainText": "چو پرتو به دل یاد آن رو زند\r\nبه مینو مرا سینه پهلو زند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو پرتو به دل، یاد آن رو زند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه مینو، مرا سینه پهلو زند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -92,7 +105,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: به زیبایی و وقار، مانند درخت سروی که با ظرافت نمایان شده، که نشانه‌ای از زندگی و سرزندگی در گلزار دل است."
+      "CoupletSummary": "هوش مصنوعی: قد و بالای او مانند سروی آراسته است؛ گویی نهالی است که از گلستان جان روییده است."
     },
     {
       "VOrder": 2,
@@ -109,7 +122,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: دو ابروهای کمان‌مانند و دو زلفی که به صورت آزاد به دو طرف افتاده، دل‌ها را به بند کشیده‌اند."
+      "CoupletSummary": "هوش مصنوعی: دو ابرویش مانند کمانی است که کشیده شده و دو زلفش مانند کمند است و دل‌های آزاد را به دام و بند انداخته است."
     },
     {
       "VOrder": 4,
@@ -126,7 +139,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: در روز رستاخیز، به خاطر اشک‌های او، دل‌های تشنه به خون و دردهایی که از تیغ‌هایش به جان آمده‌اند، به هم می‌ریزند."
+      "CoupletSummary": "هوش مصنوعی: آشوبی که مژگانش به پا می‌کند مانند صف روز قیامت است و مژگانش برای تشنگان خون چون صفی از شمشیرهای بسته است."
     },
     {
       "VOrder": 6,
@@ -143,7 +156,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اتفاقات بدی که برای انسان می‌افتد، گاه می‌تواند به خوشبختی و سرنوشت خوب او منجر شود. غم و مشکلات، نوشته‌هایی هستند که بر سرنوشت ما تاثیر می‌گذارند و ممکن است در نهایت به شادی و خوشبختی منتهی شوند."
+      "CoupletSummary": "هوش مصنوعی: خط نورسته‌اش دفتر پارسایی و زهد را در هم پیچید و باطل کرد و غم عشق او سرنوشتی شد که شادی بخت را رقم زد."
     },
     {
       "VOrder": 8,
@@ -160,7 +173,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: گل‌های لاله درخشندگی و زیبایی خاصی دارند، اما دل و چشمان من به خاطر درد و غم، مانند چراغی که خاموش شده، به شدت تحت تأثیر قرار گرفته و از این زیبایی‌ها به شدت متاثر شده است."
+      "CoupletSummary": "هوش مصنوعی: چهره‌اش جگر لاله‌ها را از حسادت سوزانده است و چراغ دل و چشم را روشن کرده است."
     },
     {
       "VOrder": 10,
@@ -177,7 +190,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: وقتی که یاد آن معشوق در دل من روشن می‌شود، گویی در بهشت می‌اندیشم و این احساس در سینه‌ام درد و شوق را به وجود می‌آورد."
+      "CoupletSummary": "هوش مصنوعی: هنگامی که یاد آن چهره چون پرتوی بر دلم می‌تابد، سینه‌ام با بهشت برابری می‌کند."
     },
     {
       "VOrder": 12,

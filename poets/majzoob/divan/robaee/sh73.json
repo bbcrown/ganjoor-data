@@ -6,6 +6,7 @@
   "FullUrl": "/majzoob/divan/robaee/sh73",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی می‌گوید اندوه انسان از کم و زیادِ دنیا از آن است که خود را نمی‌شناسد. اگر انسان به حقیقت و ارزش خویش آگاه شود، درمی‌یابد که چیزی کم ندارد. غم تنها کسی را گرفتار می‌کند که در خواب غفلت است و آدمِ بیدار از آن آسوده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "انسان که ز بیش و کم الم دارد او\r\nگر داند کیست او چه کم دارد او\r\nغم انسان را گرفت و در خواب گرفت\r\nبیدار اگر بود چه غم دارد او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eانسان که ز بیش و کم الم دارد او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر داند کیست او چه کم دارد او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغم انسان را گرفت و در خواب گرفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیدار اگر بود چه غم دارد او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "انسان که ز بیش و کم الم دارد او",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: انسان که از زیادی و کمیِ دارایی‌های دنیا رنج و اندوه می‌برد، اگر می‌دانست که خودش کیست و چه مقامی دارد، درمی‌یافت که هیچ کمبودی ندارد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "غم انسان را گرفت و در خواب گرفت",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: غم انسان را در حالت خواب و غفلت گرفتار کرده است. اگر انسان بیدار و آگاه می‌بود، هیچ غمی نمی‌داشت."
     },
     {
       "VOrder": 4,

@@ -6,7 +6,7 @@
   "FullUrl": "/attar/mosibatname/mbkhsh7/sh7",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: سنجر به نزد زاهر می‌رود و به او می‌گوید که از وعظش برداشته شده است. زاهر به او هشدار می‌دهد که اگر حق را در شبان خود نبینی، کار زشتی مرتکب می‌شوی. او به سنجر می‌گوید که نباید خانه مردم را خراب کند تا خود به قدرت برسد و یا خون آنها را بریزد برای یک لقمه نان. زاهر سنجر را به چالش می‌کشد و می‌گوید تو که در کوی درویشان هستی، از آنها بدتر هستی.",
+  "PoemSummary": "هوش مصنوعی: این حکایت دیدار سلطان سنجر با شیخ زاهر را روایت می‌کند. سنجر از شیخ پند می‌خواهد و شیخ به‌جای ستایش، صریح به او می‌گوید که شبانِ مردم است و نباید گرگشان باشد. شیخ ستم شاه را برمی‌شمارد: ویران کردن خانهٔ مردم برای زینتی زرین و ریختن خون برای لقمه‌ای حرام. در پایان، پادشاه را با همهٔ شکوهش از گدایان کوی درویشان گداطبع‌تر می‌خواند.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "رفت سنجر پیش زاهر ناگهی\r\nگفت از وعظیم ده زاد رهی\r\nشیخ زاهر گفت بشنو این سخن\r\nچون شبانت کرد حق گرگی مکن\r\nخانه خلقی کنی زیر و زبر\r\nتا براندازی سرافساری بزر\r\nخون بریزی خلق را در صد مقام\r\nتا خوری یک لقمه وانگه حرام\r\nخوشه چین کوی درویشان تویی\r\nدر گدا طبعی بتر زیشان تویی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرفت سنجر پیش زاهر ناگهی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفت از وعظیم ده زاد رهی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشیخ زاهر گفت بشنو این سخن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون شبانت کرد حق گرگی مکن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخانهٔ خلقی کنی زیر و زبر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا براندازی سرافساری بزر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخون بریزی خلق را در صد مقام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا خوری یک لقمهٔ وانگه حرام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخوشه چین کوی درویشان توئی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر گدا طبعی بتر زیشان توئی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "هی",
       "PlainText": "رفت سنجر پیش زاهر ناگهی\r\nگفت از وعظیم ده زاد رهی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرفت سنجر پیش زاهر ناگهی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفت از وعظیم ده زاد رهی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ن",
       "PlainText": "شیخ زاهر گفت بشنو این سخن\r\nچون شبانت کرد حق گرگی مکن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشیخ زاهر گفت بشنو این سخن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون شبانت کرد حق گرگی مکن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ر",
       "PlainText": "خانه خلقی کنی زیر و زبر\r\nتا براندازی سرافساری بزر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخانهٔ خلقی کنی زیر و زبر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا براندازی سرافساری بزر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ام",
       "PlainText": "خون بریزی خلق را در صد مقام\r\nتا خوری یک لقمه وانگه حرام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخون بریزی خلق را در صد مقام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا خوری یک لقمهٔ وانگه حرام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "یشانتویی",
       "PlainText": "خوشه چین کوی درویشان تویی\r\nدر گدا طبعی بتر زیشان تویی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخوشه چین کوی درویشان توئی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر گدا طبعی بتر زیشان توئی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: سنجر به نزد زاهر رفت و ناگهان گفت: از وعظ و نصایح او اینگونه برخواسته و راهی شده‌ام."
+      "CoupletSummary": "هوش مصنوعی: سلطان سنجر روزی ناگهان نزد شیخ زاهر رفت و از او خواست که با پند و موعظه‌ای توشهٔ راه آخرتش را فراهم کند."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: شیخ زاهر می‌گوید به این سخن توجه کن: وقتی که شبانت به تو حق را گفت، مثل گرگ عمل نکن."
+      "CoupletSummary": "هوش مصنوعی: شیخ زاهر گفت: این سخن را بشنو؛ اکنون که خداوند تو را شبان و نگهبان مردم کرده است، خودت گرگ مردم مباش و به آنان ستم مکن."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اگر بخواهی جامعه‌ای را به هم بریزی و از پایه ویران کنی، در نهایت می‌توانی قدرت بزرگی را از سرزمین براندازی."
+      "CoupletSummary": "هوش مصنوعی: تو خانه و زندگی گروهی از مردم را ویران می‌کنی تا بتوانی افسار و سرافساری زرین بر اسبت بیندازی؛ یعنی برای تجملی ناچیز مردم را تباه می‌کنی."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اگر بخواهی در موقعیت‌های مختلف، به دیگران آسیب برسانی و به نفع خود استفاده کنی، در نهایت نتیجه‌اش این است که چیزی به دست می‌آوری که شایسته‌اش نیستی."
+      "CoupletSummary": "هوش مصنوعی: در جاهای بسیار خون مردم را می‌ریزی تا یک لقمه بخوری، و تازه آن لقمه هم حرام است."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: تو کسی هستی که در کوی درویشان، خوشه‌چینی می‌کنی و از نظر حال و طبع، از آن‌ها بهتر و برتر هستی."
+      "CoupletSummary": "هوش مصنوعی: تو در واقع خوشه‌چین کوی درویشان هستی و از دسترنج مردم تهیدست ریزه برمی‌چینی، و در گداصفتی و آزمندی از خود گدایان بدتری."
     },
     {
       "VOrder": 10,

@@ -6,7 +6,7 @@
   "FullUrl": "/attar/mosibatname/mbkhsh0/sh25",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: در این بیت‌ها، شاه به غلامی که از او خواسته تا تره‌خر را برایش بیاورد، می‌گوید که تو برای من هیچ ارزشی نداری. او اشاره می‌کند که فکر کردن به چنین مسائلی (نیم جو زر) از او که شهنشاه است، شایسته نیست. در واقع، او با این گفتار می‌خواهد به غلام بفهماند که باید به مقامات و مقامش بیشتر توجه کند و امور کوچک را رها کند.",
+  "PoemSummary": "هوش مصنوعی: شاهزاده‌ای در حضور پدر به غلامی می‌گوید با نیم‌جو زر برایش سبزی بخرد. شاه از این خُرده‌حسابی و تنگ‌نظری برمی‌آشوبد و او را فرومایه می‌خواند. شاه می‌گوید کسی که به چنین مقدار ناچیزی می‌اندیشد، باید سبزی‌فروش باشد و شایستهٔ پادشاهی نیست. پیام حکایت این است که بزرگی و سروری با همت بلند همراه است، نه با حساب‌گری در امور پست.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "گفت شهزادی مگر پیش پدر\r\nخواند یک روزی غلامی را بدر\r\nگفت برخیز ای غلام چست کار\r\nنیم جو زر تره خر پیش من آر\r\nشاه گفت ای مدبر و ای هیچکس\r\nتو خسیسی هیچ ناید از تو خس\r\nشاه را کز نیم جو اندیشه است\r\nگو ترا تره فروشی پیشه است\r\nزین قدر آنرا که آگاهی بود\r\nکی سزاوار شهنشاهی بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت شهزادی مگر پیش پدر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخواند یک روزی غلامی را بدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت برخیز ای غلام چست کار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیم جو زر تره خر پیش من آر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاه گفت ای مدبر و ای هیچکس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو خسیسی هیچ ناید از تو خس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاه را کز نیم جو اندیشه است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگو ترا تره فروشی پیشه است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزین قدر آنرا که آگاهی بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکی سزاوار شهنشاهی بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "پدر",
       "PlainText": "گفت شهزادی مگر پیش پدر\r\nخواند یک روزی غلامی را بدر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت شهزادی مگر پیش پدر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخواند یک روزی غلامی را بدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ار",
       "PlainText": "گفت برخیز ای غلام چست کار\r\nنیم جو زر تره خر پیش من آر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت برخیز ای غلام چست کار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیم جو زر تره خر پیش من آر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "س",
       "PlainText": "شاه گفت ای مدبر و ای هیچکس\r\nتو خسیسی هیچ ناید از تو خس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاه گفت ای مدبر و ای هیچکس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو خسیسی هیچ ناید از تو خس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "یشهاست",
       "PlainText": "شاه را کز نیم جو اندیشه است\r\nگو ترا تره فروشی پیشه است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاه را کز نیم جو اندیشه است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگو ترا تره فروشی پیشه است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "اهیبود",
       "PlainText": "زین قدر آنرا که آگاهی بود\r\nکی سزاوار شهنشاهی بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزین قدر آنرا که آگاهی بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکی سزاوار شهنشاهی بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: شاهزاده گفت که آیا یک روز غلامی را پیش پدر خوانده‌ای؟"
+      "CoupletSummary": "هوش مصنوعی: گفته‌اند روزی شاهزاده‌ای در حضور پدرش، غلامی را بیرون از جمع صدا زد."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: برخیز ای خدمتکار زر را جستجو کن و کاهو و تره را برای من بیاور."
+      "CoupletSummary": "هوش مصنوعی: به او گفت: ای غلام چابک، برخیز و به اندازهٔ نیم‌جو زر برایم سبزی بخر و بیاور."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: پادشاه گفت: ای فرد باهوش و ای کسی که به دیگران اهمیت نمی‌دهی، تو آدم بخیلی هستی و از تو هیچ چیز خوب و با ارزش نخواهد آمد."
+      "CoupletSummary": "هوش مصنوعی: شاه به پسرش گفت: ای بدبخت و ای بی‌ارزش، تو فرومایه‌ای و از تو حتی کاری به اندازهٔ خسی برنمی‌آید."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: شاهی که فقط به اندازه‌ی نصف یک سکه فکر می‌کند، باید بداند که تو به کار تره‌فروشی مشغولی."
+      "CoupletSummary": "هوش مصنوعی: شاهی که فکرش درگیر نیم‌جو زر باشد، بگو که کار تو سبزی‌فروشی است، نه پادشاهی."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: هر کسی که به اندازه‌ای آگاهی و دانایی داشته باشد، شایسته مقام و جایگاه پادشاهی خواهد بود."
+      "CoupletSummary": "هوش مصنوعی: کسی که ذهنش به چنین مقدار ناچیزی مشغول باشد و حساب آن را نگه دارد، کی شایستهٔ پادشاهی است؟"
     },
     {
       "VOrder": 10,

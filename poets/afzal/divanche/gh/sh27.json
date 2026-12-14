@@ -1,0 +1,71 @@
+{
+  "Id": 154638,
+  "CatId": 3506,
+  "Title": "شمارهٔ  ۲۷",
+  "FullTitle": "افضل‌الدین کرمانی » دیوانچهٔ اشعار » قصاید و قطعات » شمارهٔ  ۲۷",
+  "FullUrl": "/afzal/divanche/gh/sh27",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه دعوتی به بزم صبحگاهی است. شاعر از همراهان می‌خواهد سحرگاه شراب بیاورند، زیرا روزش از غم مانند شب تیره شده و تنها نور جام می‌تواند آن را روشن کند. در پایان می‌خواهد ساقی یا معشوقِ زیباروی ترک را خواب‌آلود و خمار از خواب بیدار کنند و به مجلس بیاورند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وربیارید",
+      "PlainText": "خیزید و پگه دختر انگور بیارید\r\nاز راه طرب هودج آن حور بیارید\r\nروز من سرگشته ز انده شب تیره است\r\nاز شمع قدح زودترک نور بیارید\r\nآن ترک سمن عارض شوریده سر زلف\r\nاز خواب برآریدش و مخمور بیارید",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخیزید و پگه دختر انگور بیارید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز راه طرب هودج آن حور بیارید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروز من سرگشته ز انده شب تیره است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز شمع قدح زودترک نور بیارید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن ترک سمن عارض شوریده سر زلف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز خواب برآریدش و مخمور بیارید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghete",
+      "CoupletsCount": 3,
+      "MetreId": 10
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "خیزید و پگه دختر انگور بیارید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: برخیزید و سحرگاه شراب، یعنی دختر انگور، را بیاورید. از سر شادی، کجاوهٔ آن حور، یعنی جام یا ظرف شراب، را حاضر کنید."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "از راه طرب هودج آن حور بیارید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "روز من سرگشته ز انده شب تیره است",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: روز من که سرگشته‌ام از شدت اندوه مانند شب تاریک شده است. زودتر از شمعِ جام، یعنی شراب درخشان، برایم روشنایی بیاورید."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "از شمع قدح زودترک نور بیارید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 5,
+      "Position": "Right",
+      "Text": "آن ترک سمن عارض شوریده سر زلف",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن زیباروی ترک را که چهره‌ای سپید چون یاسمن و زلفی آشفته دارد، از خواب بیدار کنید و با همان حال خماری و خواب‌آلودگی نزد من بیاورید."
+    },
+    {
+      "VOrder": 6,
+      "Position": "Left",
+      "Text": "از خواب برآریدش و مخمور بیارید",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "Id": 154129,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۰۶ - ۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۰۶ - ۳",
+  "FullUrl": "/taleb/divan/robaee/sh506",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی خود را طالب خطاب می‌کند و می‌گوید در پی درمان و شادی نیست و خون‌شدن دل را بر خندهٔ پنهانی ترجیح می‌دهد. سپس با تصویر شمشیر و پیکان و دشنه و نیشتر می‌گوید که وقتی زخم بزرگ در دسترس است، به زخم کوچک راضی نمی‌شود؛ این بیان عاشقی است که درد کامل عشق را می‌خواهد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انچهزنم",
+      "PlainText": "طالب من دردفال درمان چه زنم\r\nخون باد دلم خنده پنهان چه زنم\r\nتا تیغ رسد سینه به پیکان چه دهم\r\nتا دشنه بود نیش بشریان چه زنم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«طالب» من دردفال درمان چه زنم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخون باد دلم خندهٔ پنهان چه زنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا تیغ رسد سینه به پیکان چه دهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا دشنه بود نیش بشریان چه زنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "«طالب» من دردفال درمان چه زنم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای طالب، من که دردمندم چرا برای درمان فال بزنم و امید بهبود داشته باشم؟ بگذار دلم خون شود؛ چرا پنهانی لبخند بزنم و شادی را در دل نگه دارم؟"
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "خون باد دلم خندهٔ پنهان چه زنم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "تا تیغ رسد سینه به پیکان چه دهم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی شمشیر به من می‌رسد، چرا سینه‌ام را به نوک تیر بسپارم؟ و وقتی خنجر هست، چرا با نیشتر رگ بزنم؟ یعنی به زخم‌های کوچک بسنده نمی‌کنم و خواهان بزرگ‌ترین درد و زخم عشقم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تا دشنه بود نیش بشریان چه زنم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,6 +6,7 @@
   "FullUrl": "/bolmasal/parakande/sh18",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت پراکنده از شعری درباری است. شاعر امید دارد که وقتی خواجه از نامه و کار او آگاه شود، قصیده‌اش را بی‌درنگ به پادشاه برساند. پس خواجه را واسطهٔ رسیدن شعر خود به دربار می‌داند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "چو گردد آگه خواجه ز کارنامه من\r\nبه شهریار رساند سبک چکامة من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو گردد آگه خواجه ز کارنامهٔ من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه شهریار رساند سبک چکامة من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "چو گردد آگه خواجه ز کارنامهٔ من",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هنگامی که خواجه (وزیر یا بزرگِ ممدوح) از نوشته و شرح حال و کار من باخبر شود، قصیدهٔ مرا به‌زودی به پادشاه می‌رساند. شاعر امیدوار است که با میانجی‌گری خواجه، شعرش به دست شاه برسد."
     },
     {
       "VOrder": 2,

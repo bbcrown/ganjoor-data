@@ -6,7 +6,7 @@
   "FullUrl": "/bahar/manzoomebk/armaghanbk/sh74",
   "SourceName": "پروژهٔ بازبینی OCR",
   "SourceUrlSlug": "ocr",
-  "PoemSummary": "هوش مصنوعی: این متن درباره ضررهای فریب و خیانت در روابط زن و مرد صحبت می‌کند. بیان می‌شود که زنانی که دیگران را فریب می‌دهند، گناهکار هستند و این کار می‌تواند آسیب‌های زیادی به خانواده‌ها و نسل‌ها وارد کند. همچنین تأکید می‌شود که زنان پارسا و درستکار را باید از این مسیرهای فریب دور کرد، زیرا ظلم به آن‌ها از هر گونه دزدی بدتر است. در نهایت، این عمل به روح و روان آسیب می‌زند و موجب مشکلات زیادی می‌شود.",
+  "PoemSummary": "هوش مصنوعی: این فقره اندرزی کوتاه است که نخست به نثر و سپس در سه بیت مثنوی آمده است. بهار از فریفتن زن دیگران و منحرف کردن زن پارسا نهی می‌کند. او این گناه را بدتر از راهزنی می‌داند، زیرا هم روان گناهکار را سنگین‌بار می‌کند و هم خانواده‌ها را به ویرانی می‌کشاند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "به راه زنان دانه دل مپاش\r\nفریبنده جفت مردم مباش\r\nزن پارسا را مگردان ز راه\r\nکه از رهزنی بدتر است این گناه\r\nروان را گناه گران آورد\r\nبس آسیب در دودمان آورد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه راه زنان دانهٔ دل مپاش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفریبندهٔ جفت مردم مباش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزن پارسا را مگردان ز راه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه از رهزنی بدتر است این گناه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروان را گناه گران آورد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبس آسیب در دودمان آورد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "مپاش",
       "PlainText": "به راه زنان دانه دل مپاش\r\nفریبنده جفت مردم مباش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه راه زنان دانهٔ دل مپاش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفریبندهٔ جفت مردم مباش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "اه",
       "PlainText": "زن پارسا را مگردان ز راه\r\nکه از رهزنی بدتر است این گناه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزن پارسا را مگردان ز راه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه از رهزنی بدتر است این گناه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "اناورد",
       "PlainText": "روان را گناه گران آورد\r\nبس آسیب در دودمان آورد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروان را گناه گران آورد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبس آسیب در دودمان آورد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -56,7 +63,7 @@
       "Position": "Paragraph",
       "Text": "زن کسان مفریب‌، چه به روان ‌گناه گران بود.",
       "CoupletIndex": 0,
-      "CoupletSummary": "هوش مصنوعی: زنانی که دیگران را فریب می‌دهند، چه بر روحشان گناه سنگینی می‌باشد."
+      "CoupletSummary": "هوش مصنوعی: همسر دیگران را فریب مده، زیرا این کار برای روان و جان آدمی گناهی سنگین است."
     },
     {
       "VOrder": 2,
@@ -65,7 +72,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: در راه مردمان دانه‌های دل خود را نپاش، که فریبنده‌ای برای دیگران نباشی."
+      "CoupletSummary": "هوش مصنوعی: بر سر راه زنان دانهٔ دل مپاش و برای به دام انداختنشان دل‌بری مکن، و فریب‌دهندهٔ همسر مردم مباش."
     },
     {
       "VOrder": 3,
@@ -82,7 +89,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: زن پارسا را از مسیر خود منحرف نکن؛ زیرا این کار از دزدی و تجاوز به حریم دیگران بدتر است."
+      "CoupletSummary": "هوش مصنوعی: زن پاکدامن را از راه درست منحرف مکن، زیرا این گناه از راهزنی هم بدتر است."
     },
     {
       "VOrder": 5,
@@ -99,7 +106,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: گناه‌های روان باعث آسیب‌های زیادی در نسل‌ها می‌شود."
+      "CoupletSummary": "هوش مصنوعی: این کار بار گناهی سنگین بر روان می‌نهد و آسیب‌ها و زیان‌های فراوانی به خاندان‌ها می‌رساند."
     },
     {
       "VOrder": 7,

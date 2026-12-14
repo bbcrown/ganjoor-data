@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh125",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی با دل خود سخن می‌گوید و او را سرزنش می‌کند که عاشق شد، از او جدا شد و پندش را نشنید. نتیجهٔ این سرکشی آن شد که دل در خاک و خون غلتید. رباعی با این پرسش سرزنش‌آمیز پایان می‌یابد که دیدی از دلبران چه بر سرت آمد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "عاشق شدی و ز من رمیدی ای دل\r\nرفتی و به خاک و خون طپیدی ای دل\r\nتو گفته من نمی شنیدی ای دل\r\nدیدی که ز دلبران چه دیدی ای دل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشق شدی و ز من رمیدی ای دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرفتی و به خاک و خون طپیدی ای دل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو گفتهٔ من نمی‌شنیدی ای دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدیدی که ز دلبران چه دیدی ای دل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "عاشق شدی و ز من رمیدی ای دل",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دل، عاشق شدی و از من گریختی و فرمان مرا نبردی؛ رفتی و در خاک و خون غلتیدی و به رنج و زخم عشق گرفتار شدی."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "تو گفتهٔ من نمی‌شنیدی ای دل",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دل، تو به سخن و پند من گوش نمی‌دادی؛ اکنون دیدی که از معشوقان و دلبران چه جفا و آسیبی دیدی؟"
     },
     {
       "VOrder": 4,

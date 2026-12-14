@@ -6,7 +6,7 @@
   "FullUrl": "/rahi/tarane/sh18",
   "SourceName": "تبیان",
   "SourceUrlSlug": "tebyan",
-  "PoemSummary": "هوش مصنوعی: این شعر ابراز عشق و ارادت به یک معشوق است که به عنوان قبله دل‌ها و آرامش جان معرفی شده است. شاعر خود را عاشق و مجنون معشوق توصیف می‌کند و زیبایی و جذابیت او را ستایش می‌کند. در ادامه، با اشاره به نعمت‌هایی که عشق معشوق به همراه دارد، امید و شادابی در دل‌ها را القا می‌کند. بخش‌های پایانی شعر به توصیف زیبایی‌های سرزمین ایران و همچنین وضعیت دشوار دشمنان اشاره دارد. در کل، شعر ترکیبی از عشق، زیبایی، و ملیت است که الحق و انصاف را در برابر دشمنان به تصویر می‌کشد.",
+  "PoemSummary": "هوش مصنوعی: این ترانه با زبان عاشقانه آغاز می‌شود و معشوقی را که قبلهٔ دل‌ها و آرام جان است می‌ستاید. سپس از پایان دوران دشمنان و فرارسیدن صبح و شادی سخن می‌گوید و با بازی با واژهٔ «آذر»، معشوق را آذربایجان معرفی می‌کند. شاعر از نوازنده می‌خواهد آهنگ آذربایجان را بنوازد و بر رنج‌های تبریز اشک بریزد. ترانه با ستایش آذربایجان به‌عنوان جایگاه دلیران و جان و سر ایران و با شکست و درماندگی دشمن به پایان می‌رسد.",
   "Sections": [
     {
       "Index": 0,
@@ -27,7 +27,8 @@
       "RhymeLetters": "اتوییتو",
       "PlainText": "آرزوی ما تویی تو\r\nقبله دل ها تویی تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآرزوی ما تویی تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقبلهٔ دل‌ها تویی تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +38,8 @@
       "RhymeLetters": "کارامجانماتوییتو",
       "PlainText": "جان بی تو آرامی ندارد\r\nکآرام جان ما تویی تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجان بی‌تو آرامی ندارد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکآرامِ جانِ ما تویی تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +49,8 @@
       "RhymeLetters": "ویت",
       "PlainText": "عاشقم ای مه به رویت\r\nسرخوشم ای گل به بویت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشقم ای مه به رویت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسرخوشم ای گل به بویت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +60,8 @@
       "RhymeLetters": "زیباترازلیلیتوییتو",
       "PlainText": "مجنون تر از مجنون منم من\r\nزیباتر از لیلی تویی تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمجنون‌تر از مجنون منم من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزیباتر از لیلی تویی تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -67,7 +71,8 @@
       "RhymeLetters": "ن",
       "PlainText": "می ده به یاران کهن\r\nای ماه من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی ده به یاران کهن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای ماه من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -77,7 +82,8 @@
       "RhymeLetters": "یشد",
       "PlainText": "می ده که عمر دشمنان طی شد\r\nدور نشاط و نوبت می شد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی ده که عمر دشمنان طی شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدور نشاط و نوبتِ می شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -87,7 +93,8 @@
       "RhymeLetters": "رشد",
       "PlainText": "شب سحر شد\r\nمهر از افق جلوه گر شد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشب سحر شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمهر از افق جلوه‌گر شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -97,7 +104,8 @@
       "RhymeLetters": "سوزندهچوناذرشد",
       "PlainText": "آه دل درویشان\r\nسوزنده چون آذر شد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآه دل درویشان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسوزنده چون آذر شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 10,
@@ -107,7 +115,8 @@
       "RhymeLetters": "انکن",
       "PlainText": "مطرب به شهناز شوری عیان کن آهنگ آذربایجان کن\r\nبر خاک تبریز اشکی فرو ریز از فتنه گردون فغان کن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمطرب به شهناز، شوری عیان کن، آهنگ آذربایجان کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر خاک تبریز، اشکی فرو ریز، از فتنهٔ گردون فغان کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 11,
@@ -117,7 +126,8 @@
       "RhymeLetters": "انهازد",
       "PlainText": "برگو که عشقت آذر به جان ها زد\r\nوین شعله آتش بر خانمان ها زد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرگو که عشقت آذر به جان‌ها زد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین شعله آتش بر خانمان‌ها زد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 12,
@@ -127,7 +137,8 @@
       "RhymeLetters": "یرانتویی",
       "PlainText": "منزلگه شیران تویی\r\nجان و سر ایران تویی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمنزلگه شیران تویی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجان و سر ایران تویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 13,
@@ -137,7 +148,8 @@
       "RhymeLetters": "امتو",
       "PlainText": "فرخنده باد ایام تو\r\nکز نام تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفرخنده باد ایام تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز نام تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 14,
@@ -147,7 +159,8 @@
       "RhymeLetters": "ونشد",
       "PlainText": "آشفته خاطر دشمن دون شد\r\nمی در گلوی مدعی خون شد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآشفته خاطر دشمن دون شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی در گلوی مدعی خون شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -158,7 +171,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ما تنها به تو فکر می‌کنیم و تو محور و هدف احساسات ما هستی."
+      "CoupletSummary": "هوش مصنوعی: آرزو و خواستهٔ ما تنها تو هستی و تو قبله‌ای هستی که دل‌ها رو به سوی تو دارند."
     },
     {
       "VOrder": 2,
@@ -175,7 +188,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: زندگی بدون تو هیچ آرامشی ندارد، زیرا تو آرامش قلب من هستی."
+      "CoupletSummary": "هوش مصنوعی: جان ما بی تو آرام نمی‌گیرد، زیرا مایهٔ آرامش جان ما تنها تو هستی."
     },
     {
       "VOrder": 4,
@@ -192,7 +205,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: من به تو عاشق هستم، ای ماه! و از زیبایی روی تو خوشحالم. ای گل، از عطر تو شاداب و سرمستم."
+      "CoupletSummary": "هوش مصنوعی: ای که چون ماه زیبایی، عاشق روی تو هستم و ای که چون گلی، از بوی تو سرمست و شادمانم."
     },
     {
       "VOrder": 6,
@@ -209,7 +222,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: من از مجنون هم دیوانه‌ترم و تو زیباتر از لیلی هستی."
+      "CoupletSummary": "هوش مصنوعی: من از مجنون هم شیفته‌ترم و تو از لیلی هم زیباتری."
     },
     {
       "VOrder": 8,
@@ -226,7 +239,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: ای ماه من، تو به دوستان قدیمی نوشیدنی می‌دهی."
+      "CoupletSummary": "هوش مصنوعی: ای ماه من، به یاران قدیمی و وفادار شراب بده."
     },
     {
       "VOrder": 10,
@@ -243,7 +256,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: عمر دشمنان به پایان رسیده و دور شادابی و وقت نوشیدن مستی فرارسیده است."
+      "CoupletSummary": "هوش مصنوعی: شراب بده، زیرا روزگار دشمنان به سر آمد و اکنون هنگام شادی و نوبت باده‌نوشی رسیده است."
     },
     {
       "VOrder": 12,
@@ -260,7 +273,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: سپیده‌دم فرا رسید و ماه از افق نمایان شد."
+      "CoupletSummary": "هوش مصنوعی: شب تاریک به پایان رسید و سحر شد و خورشید از افق نمایان شد؛ کنایه از پایان دوران سختی و آغاز روشنایی."
     },
     {
       "VOrder": 14,
@@ -277,7 +290,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: دل درویشان به شدت می‌سوزد و ناراحت است، مانند آتشی که شعله ور شده است."
+      "CoupletSummary": "هوش مصنوعی: آه دل درویشان و دل‌سوختگان مانند آتش سوزان شد. «آذر» هم به معنای آتش است و هم به نام آذربایجان اشاره دارد."
     },
     {
       "VOrder": 16,
@@ -294,7 +307,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: ای موسیقی‌دان، برای شهناز شور و حالی نمایان کن و آهنگ زیبای آذربایجان را اجرا کن. بر دیار تبریز اشکی بریز و از فاجعه‌ها و دردهای دنیا ناله‌ای سر بده."
+      "CoupletSummary": "هوش مصنوعی: ای نوازنده، در آواز شهناز شور و هیجانی آشکار کن و آهنگ آذربایجان را بنواز. بر خاک تبریز اشک بریز و از آشوب و بیداد روزگار ناله سر بده."
     },
     {
       "VOrder": 18,
@@ -311,7 +324,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: بگو که عشق تو مانند آتشی سوزان در دل‌ها ایجاد کرده و این شعله‌ی آتش بر زندگی‌ها و خانواده‌ها تاثیر گذاشته است."
+      "CoupletSummary": "هوش مصنوعی: به آذربایجان بگو که عشق تو در جان‌ها آتش افکند و این شعله، خانه و کاشانهٔ بسیاری را سوزاند."
     },
     {
       "VOrder": 20,
@@ -328,7 +341,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 0,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: تو خانه و محل زندگی شیران هستی و جان و روح ایران به تو وابسته است."
+      "CoupletSummary": "هوش مصنوعی: ای آذربایجان، تو جایگاه دلیران و شیرمردانی و تو جان و سر ایران هستی."
     },
     {
       "VOrder": 22,
@@ -345,7 +358,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 0,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: روزهای تو خوش و مبارک باد که به خاطر نام توست."
+      "CoupletSummary": "هوش مصنوعی: روزگارت خجسته و مبارک باد، زیرا از نام تو...؛ جمله در بیت بعد کامل می‌شود."
     },
     {
       "VOrder": 24,
@@ -362,7 +375,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 0,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: دشمن پست دلشوره‌دار و ناراحت شده و در حالی که مدعی به شدت تحت فشار است، حالت خشم و نفرت به خود گرفته و در دل او احساس تنش و تیرگی ایجاد شده است."
+      "CoupletSummary": "هوش مصنوعی: از نام تو دشمن فرومایه پریشان‌خاطر شد و شراب در گلوی مدعی و بدخواه به خون بدل شد؛ یعنی شادی‌اش به اندوه و رنج تبدیل شد."
     },
     {
       "VOrder": 26,

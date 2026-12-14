@@ -1,0 +1,56 @@
+{
+  "Id": 153645,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۲",
+  "FullUrl": "/taleb/divan/robaee/sh22",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی تن آدمی را به اسبی سرکش و ناپایدار مانند می‌کند که چون نقشی بر آب گذراست و با پوست خود روح را پوشانده است. شاعر با بازی با دو عنصر خاک و باد نشان می‌دهد که این مرکب، هرگونه که رانده شود، یا بر باد می‌رود یا به خاک بازمی‌گردد. این خوانش احتمالی است و ممکن است مقصود شاعر وصف اسبی تیزرو باشد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اب",
+      "PlainText": "این توسن سیما که نقشی است بر آب\r\nبرچهره روح بسته از پوست نقاب\r\nبرباد رود گر که بود خاک عنان\r\nدر خاک رود گر بودش باد رکاب",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین توسن سیما که نقشی است بر آب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرچهرهٔ روح بسته از پوست نقاب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرباد رود گر که بود خاک عنان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر خاک رود گر بودش باد رکاب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "این توسن سیما که نقشی است بر آب",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: این تنِ سرکش که مانند اسبی رام‌نشده است، چون نقشی بر آب ناپایدار و گذراست. با پوست و جسم خود بر چهرهٔ روح پرده کشیده و آن را پوشانده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "برچهرهٔ روح بسته از پوست نقاب",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "برباد رود گر که بود خاک عنان",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر عنانش از خاک باشد، بر باد می‌رود و نابود می‌شود. اگر رکابش از باد باشد، به خاک فرو می‌رود. پس این تنِ ساخته از خاک و باد، هر راهی که برود، سرانجام فانی است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "در خاک رود گر بودش باد رکاب",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

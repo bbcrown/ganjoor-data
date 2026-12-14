@@ -6,7 +6,7 @@
   "FullUrl": "/hafez/montasab/sh62",
   "SourceName": "حمیدرضا محمدی",
   "SourceUrlSlug": "hrm",
-  "PoemSummary": "",
+  "PoemSummary": "هوش مصنوعی: این مثنوی کوتاه از بی‌نیازی و عظمت درگاه الهی سخن می‌گوید؛ جایی که خون صدها مظلوم به جوی نمی‌ارزد و پر جبرئیل را برای آتش‌افروزی کودکان می‌سوزانند. شاعر از این هیبت نتیجه می‌گیرد که کسی را یارای سخن گفتن نیست و در پایان به خود فرمان خاموشی می‌دهد و داوری را به علم خدا وامی‌گذارد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "درین وادی به بانگ سیل بشنو\r\nکه صد من خون مظلومان به یک جو\r\nپر جبریل را اینجا بسوزند\r\nبدان تا کودکان آتش فروزند\r\nسخن گفتن که را یاراست اینجا\r\nتعالی اله چه استغناست اینجا\r\nبرو حافظ درین معرض مزن دم\r\nسخن کوتاه کن والله اعلم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرین وادی به بانگ سیل بشنو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه صد من خون مظلومان به یک جو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپر جبریل را اینجا بسوزند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدان تا کودکان آتش فروزند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسخن گفتن که‌را یاراست اینجا؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتعالی اله چه استغناست اینجا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرو حافظ درین معرض مزن دم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسخن کوتاه کن والله اعلم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "و",
       "PlainText": "درین وادی به بانگ سیل بشنو\r\nکه صد من خون مظلومان به یک جو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرین وادی به بانگ سیل بشنو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه صد من خون مظلومان به یک جو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "وزند",
       "PlainText": "پر جبریل را اینجا بسوزند\r\nبدان تا کودکان آتش فروزند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپر جبریل را اینجا بسوزند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدان تا کودکان آتش فروزند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "استاینجا",
       "PlainText": "سخن گفتن که را یاراست اینجا\r\nتعالی اله چه استغناست اینجا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسخن گفتن که‌را یاراست اینجا؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتعالی اله چه استغناست اینجا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "م",
       "PlainText": "برو حافظ درین معرض مزن دم\r\nسخن کوتاه کن والله اعلم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرو حافظ درین معرض مزن دم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسخن کوتاه کن والله اعلم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -67,7 +76,8 @@
       "Text": "درین وادی به بانگ سیل بشنو",
       "CoupletIndex": 0,
       "SectionIndex1": 0,
-      "SectionIndex2": 2
+      "SectionIndex2": 2,
+      "CoupletSummary": "هوش مصنوعی: در این وادی پرخطر به خروش سیل گوش کن که می‌گوید اینجا صد من خون ستمدیدگان به اندازهٔ یک دانهٔ جو هم ارزش ندارد. یعنی در درگاه بی‌نیازی حق، رنج و خون مظلومان در ظاهر به حساب نمی‌آید."
     },
     {
       "VOrder": 2,
@@ -83,7 +93,8 @@
       "Text": "پر جبریل را اینجا بسوزند",
       "CoupletIndex": 1,
       "SectionIndex1": 0,
-      "SectionIndex2": 3
+      "SectionIndex2": 3,
+      "CoupletSummary": "هوش مصنوعی: اینجا پر جبرئیل را هم می‌سوزانند تا کودکان با آن آتش روشن کنند. یعنی حتی بزرگ‌ترین فرشتگان در این درگاه ارجی ندارند و بی‌ارزش شمرده می‌شوند."
     },
     {
       "VOrder": 4,
@@ -99,7 +110,8 @@
       "Text": "سخن گفتن که‌را یاراست اینجا؟",
       "CoupletIndex": 2,
       "SectionIndex1": 0,
-      "SectionIndex2": 4
+      "SectionIndex2": 4,
+      "CoupletSummary": "هوش مصنوعی: در اینجا چه کسی جرئت سخن گفتن دارد؟ خدا بلندمرتبه است؛ چه بی‌نیازی شگفتی در این درگاه حاکم است."
     },
     {
       "VOrder": 6,
@@ -115,7 +127,8 @@
       "Text": "برو حافظ درین معرض مزن دم",
       "CoupletIndex": 3,
       "SectionIndex1": 0,
-      "SectionIndex2": 5
+      "SectionIndex2": 5,
+      "CoupletSummary": "هوش مصنوعی: حافظ به خود می‌گوید: برو و در این جایگاه دم نزن، سخن را کوتاه کن که خدا داناتر است."
     },
     {
       "VOrder": 8,

@@ -6,6 +6,7 @@
   "FullUrl": "/bajeyee/mot/sh8",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت وصفی کوتاه از زیبایی معشوق است. شاعر قامت راست و بلند او را به سرو باغ و روی تابانش را به ماهی مانند می‌کند که شب را روشن می‌سازد. بیت به احتمال زیاد پاره‌ای از شعری بلندتر یا آغاز توصیفی عاشقانه است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "سهی قدی چو سرو بوستانی\r\nشب افروزی چو ماه آسمانی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسهی‌قدی چو سرو بوستانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشب‌افروزی چو ماه آسمانی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "سهی‌قدی چو سرو بوستانی",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در وصف معشوق می‌گوید: او بلندقامت و راست‌قامت است، همچون سروی که در باغ روییده، و چهره‌ای روشن دارد که شب را روشن می‌کند، مانند ماه آسمان."
     },
     {
       "VOrder": 2,

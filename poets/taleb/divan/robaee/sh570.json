@@ -1,0 +1,56 @@
+{
+  "Id": 154193,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۷۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۷۰",
+  "FullUrl": "/taleb/divan/robaee/sh570",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: گوینده با حسرت از روزگار همنشینی با معشوق یاد می‌کند؛ روزهایی که در خوردن و خواب همدم او بود و لطف و عتابش را یکسان به جان می‌پذیرفت. در بیت دوم، معشوق را به خورشیدِ شتابان و خود را به سایه‌ای مانند می‌کند که همواره در رکاب او بود. لحن رباعی دلتنگی برای وصالی ازدست‌رفته است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ابتبودم",
+      "PlainText": "خوش آنکه حریف خورد و خوابت بودم\r\nپیمانه کش لطف و عتابت بودم\r\nهرجا که چو مهر می شدی گرم عنان\r\nچون سایه ملازم رکابت بودم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخوش آنکه حریف خورد و خوابت بودم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیمانه کش لطف و عتابت بودم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرجا که چو مهر می‌شدی گرم عنان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون سایه ملازم رکابت بودم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "خوش آنکه حریف خورد و خوابت بودم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خوشا روزگاری که همدم و همراه تو در خوردن و خوابیدن بودم و هم مهربانی تو را می‌چشیدم و هم سرزنش و خشم تو را، چنان‌که باده‌نوش پیمانه را سر می‌کشد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "پیمانه کش لطف و عتابت بودم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "هرجا که چو مهر می‌شدی گرم عنان",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر جا که تو مانند خورشید شتابان و پرشور می‌تاختی، من مانند سایه همیشه همراه رکاب تو بودم و از تو جدا نمی‌شدم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چون سایه ملازم رکابت بودم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

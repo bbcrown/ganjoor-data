@@ -1,0 +1,56 @@
+{
+  "Id": 154688,
+  "CatId": 3508,
+  "Title": "شمارهٔ  ۱",
+  "FullTitle": "افضل‌الدین کرمانی » اشعار نویافته » شمارهٔ  ۱",
+  "FullUrl": "/afzal/no/sh1",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این دو بیت اندرزی است در نکوهش طمع و ستایش قناعت. شاعر طمع را گیاهی زهرناک و نیاز و فروتنی را شرابی گوارا می‌داند. سپس دو راه شرافتمندانه پیش می‌نهد: یا قناعت همای‌وار به روزی اندک، یا همت بلند بازوار در طلب.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ار",
+      "PlainText": "کشت طمع مجوز که نباتی است زهرناک\r\nجام نیاز خور که شرابی است خوشگوار\r\nیا چون همای گیر قناعت گه خورش\r\nیا نه چو باز باش به همت گه شکار",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکشت طمع مجوز که نباتی است زهرناک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجام نیاز خور که شرابی است خوشگوار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا چون همای گیر قناعت گه خورش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا نه چو باز باش به همت گه شکار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Generic",
+      "CoupletsCount": 2,
+      "MetreId": 1
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "کشت طمع مجوز که نباتی است زهرناک",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در کشتزار طمع نچر و از آن چیزی مجوی، زیرا گیاهی زهرآگین است؛ به جای آن جام فروتنی و نیاز را بنوش که شرابی گوارا و دلپذیر است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "جام نیاز خور که شرابی است خوشگوار",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "یا چون همای گیر قناعت گه خورش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: یا مانند هما هنگام خوردن قناعت پیشه کن و به اندک (مانند استخوانی که هما می‌خورد) بسنده کن، یا مانند باز هنگام شکار بلندهمت باش و جز شکار والا را نجوی."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "یا نه چو باز باش به همت گه شکار",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

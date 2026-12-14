@@ -1,0 +1,56 @@
+{
+  "Id": 153948,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۲۵",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۲۵",
+  "FullUrl": "/taleb/divan/robaee/sh325",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش ممدوحی صاحب ملک و قدرت است. شاعر بخت او را هم‌پایهٔ مقام بلندش می‌داند و می‌گوید اقبال سراپای وجود او را می‌پسندد. سپس با تصویر اسپند سوزاندن برای دفع چشم‌زخم می‌گوید آسمان‌ها ستارهٔ بخت دشمن او را می‌سوزانند تا گزندی به ملک او نرسد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ند",
+      "PlainText": "ای کوکب بخت تو چو قدر تو بلند\r\nوی هرسر هو بر تنت اقبال پسند\r\nافلاک بملک تو پی دفع گزند\r\nسوزند ستاره عدو را چو سپند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای کوکب بخت تو چو قدر تو بلند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوی هرسر هو بر تنت اقبال پسند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eافلاک بملک تو پی دفع گزند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسوزند ستارهٔ عدو را چو سپند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای کوکب بخت تو چو قدر تو بلند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که ستارهٔ بخت تو مانند مقام و منزلتت بلند است، و هر سر موی بدنت مورد پسند و خوشایند اقبال و بخت نیک است. یعنی سراپای وجودت محبوب سعادت است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وی هرسر هو بر تنت اقبال پسند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "افلاک بملک تو پی دفع گزند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آسمان‌ها برای دور کردن آسیب و چشم‌زخم از ملک و حکومت تو، ستارهٔ بخت دشمنت را مانند اسپند در آتش می‌سوزانند. یعنی فلک بخت دشمن را نابود می‌کند تا تو در امان بمانی، همان‌گونه که اسپند را برای دفع چشم‌زخم دود می‌کنند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "سوزند ستارهٔ عدو را چو سپند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "Id": 154347,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۷۲۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۷۲۴",
+  "FullUrl": "/taleb/divan/robaee/sh724",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش ممدوحی سخندان و اهل قلم است. شاعر می‌گوید شیرینی سخن پیرو قلم اوست و اندیشه زیورِ پای قلمش. سپس خورشید را خالی بر چهرهٔ ضمیر او و آینه را تصویری از طبع روشنش می‌شمارد تا روشنی دل و فکر او را برتر از همه نشان دهد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "الی",
+      "PlainText": "ای نیشکر نطق زکلکت تالی\r\nاندیشه بپای قلمت خلخالی\r\nخورشید زچهره ضمیرت خالی\r\nآیینه ز طبع روشنت تمثالی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای نیشکر نطق زکلکت تالی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاندیشه بپای قلمت خلخالی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخورشید زچهرهٔ ضمیرت خالی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآئینه ز طبع روشنت تمثالی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای نیشکر نطق زکلکت تالی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که نیشکرِ سخن (شیرینی گفتار) در پیِ قلم تو می‌آید و از آن پیروی می‌کند؛ اندیشه همچون خلخالی (زیوری) است که بر پای قلم تو بسته شده است. یعنی شیرینی سخن تابع قلم توست و اندیشه زیورِ قلم تو و همراه آن است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "اندیشه بپای قلمت خلخالی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "خورشید زچهرهٔ ضمیرت خالی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خورشید تنها خالی بر چهرهٔ ضمیر روشن توست و آینه فقط تصویری و بازتابی از طبع روشن تو است. یعنی روشنی خورشید و آینه در برابر روشنی ضمیر و طبع تو ناچیز است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "آئینه ز طبع روشنت تمثالی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

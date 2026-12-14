@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/mot/sh396",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ یک‌بیتی گلهٔ عاشق از معشوق است. عاشق می‌گوید سخن‌گفتن معشوق با دیگران به کنایه و اشاره، ستمی آشکار در حق اوست. بازی لفظی شاعر در تقابل «کنایه» (سخن پوشیده) با «صریح» (آشکار) است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "با غیر تو را کنایه کردن\r\nظلم است صریح در حق من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا غیر تو را کنایه کردن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eظلم است صریح در حق من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "با غیر تو را کنایه کردن",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اینکه تو با دیگران به کنایه و اشاره سخن بگویی (و رازونیاز پنهانی کنی)، آشکارا ستمی در حق من است. شاعر از گوشه‌چشم و اشارهٔ معشوق به رقیبان گله می‌کند و آن را بی‌وفایی به خود می‌شمارد."
     },
     {
       "VOrder": 2,

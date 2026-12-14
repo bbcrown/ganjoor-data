@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/robaee/sh33",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق در این رباعی آرزو می‌کند که معشوقِ بی‌درد نیز مانند خودش گرفتار عشق شود. به نظر او تنها کسی که از جام عشق مست شده باشد، به حال عاشق آگاه می‌شود. آن‌گاه معشوق می‌تواند وقتی عاشق غم دلش را می‌گوید، درد او را دریابد. نکتهٔ رباعی در این است که مستیِ عشق را مایهٔ «هشیاری» و فهم درد دیگری می‌داند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ای کاش که هم چو من گرفتار شوی\r\nاز مستی جام عشق هشیار شوی\r\nتا من غم دل به پیش تو می گفتم\r\nاز درد دلم مگر خبردار شوی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای کاش که هم چو من گرفتار شوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز مستی جام عشق هشیار شوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا من غم دل به پیش تو می‌گفتم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز درد دلم مگر خبردار شوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ای کاش که هم چو من گرفتار شوی",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کاش تو هم مانند من گرفتار و دلباختهٔ عشق شوی و با مستیِ جام عشق، به حال عاشقان آگاه و بیدار شوی."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "تا من غم دل به پیش تو می‌گفتم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا وقتی که من غم دلم را پیش تو بازگو می‌کنم، شاید از درد دل من باخبر شوی و آن را بفهمی."
     },
     {
       "VOrder": 4,

@@ -1,0 +1,56 @@
+{
+  "Id": 154124,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۰۱ - ۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۰۱ - ۳",
+  "FullUrl": "/taleb/divan/robaee/sh501",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: گوینده بی‌قراری و سوز درونی خود را وصف می‌کند. او میان کفر و دین سرگردان و خونین‌دل است و چون موج آتش بر خاک می‌غلتد. آن‌گاه خود را آهی جوشان در سینهٔ آسمان و اشکی غلتان بر چهرهٔ زمین می‌خواند تا نشان دهد اندوهش آسمان و زمین را پر کرده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ینمیغلطم",
+      "PlainText": "پیوسته بخون کفر و دین می غلطم\r\nبر خاک چو موج آتشین می غلطم\r\nچون آه بسینه فلک می جوشم\r\nچون اشک بچهره زمین می غلطم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیوسته بخون کفر و دین می‌غلطم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر خاک چو موج آتشین می‌غلطم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون آه بسینهٔ فلک می‌جوشم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون اشک بچهرهٔ زمین می‌غلطم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "پیوسته بخون کفر و دین می‌غلطم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همواره در خونِ کفر و دین غوطه‌ورم؛ یعنی کشمکشِ کفر و ایمان مرا خونین و آشفته کرده است. مانند موجی از آتش، بی‌قرار بر خاک می‌غلتم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بر خاک چو موج آتشین می‌غلطم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چون آه بسینهٔ فلک می‌جوشم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مانند آهی که از سینه برمی‌آید، در سینهٔ آسمان می‌جوشم و ناآرامم. و مانند اشکی که بر چهره می‌لغزد، بر روی زمین می‌غلتم؛ یعنی آه و اشکِ من آسمان و زمین را فراگرفته است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چون اشک بچهرهٔ زمین می‌غلطم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh200",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق در این غزل از معشوق می‌خواهد که از سر مهر نگاهی به او بیندازد. او شیرینی لب معشوق را می‌ستاید و او را هم دشمن جان و هم نور چشم خود می‌خواند. سپس آمادگی‌اش را برای فدا کردن جان در برابر خبری از وصال یا یک کرشمهٔ یار بیان می‌کند. در پایان، شاعر با تخلص «خاقان» می‌پذیرد که وصفش تنها بخش کوچکی از زیبایی معشوق را بیان کرده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "چه شود جانب حسرت نگری\r\nاز سر مهرگشایی نظری\r\nکور آن دیده که گردد نگران\r\nبا وجود تو به سوی دگری\r\nشهد از لعل لبت می ریزد\r\nای که از شیره جان خوب تری\r\nدوستان تازه جوانی دیدم\r\nدشمن جانی و نور بصری\r\nمژده باد صبا جان بدهم\r\nگر بیارد ز وصالت خبری\r\nجان به راه تو به یک عشوه دهم\r\nنیست در عشق جز اینم ثمری\r\nوصف حسنت نتواند خاقان\r\nوصف کرده است ولی مختصری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه شود جانب حسرت نگری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز سر مهرگشایی نظری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکور آن دیده که گردد نگران\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا وجود تو به سوی دگری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشهد از لعل لبت می‌ریزد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای که از شیره جان خوب‌تری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدوستان تازه جوانی دیدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدشمن جانی و نور بصری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمژده باد صبا جان بدهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر بیارد ز وصالت خبری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجان به راه تو به یک عشوه دهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیست در عشق جز اینم ثمری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوصف حسنت نتواند خاقان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوصف کرده است ولی مختصری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 30
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "چه شود جانب حسرت نگری",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چه می‌شود اگر به سوی منِ حسرت‌زده نگاهی کنی و از روی مهربانی نظری به من بیندازی."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "کور آن دیده که گردد نگران",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: کور باد آن چشمی که با وجود تو به کس دیگری نگاه کند."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "شهد از لعل لبت می‌ریزد",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از لب سرخ و یاقوت‌گونت عسل می‌چکد. ای کسی که از شیرهٔ جان هم شیرین‌تر و نیکوتری."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "دوستان تازه جوانی دیدم",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دوستان، جوانی تازه‌رو دیدم که هم دشمن جان من است و هم روشنی چشمم."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "مژده باد صبا جان بدهم",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر باد صبا از وصال تو خبری بیاورد، جانم را به پاس این مژده نثارش می‌کنم."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "جان به راه تو به یک عشوه دهم",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در برابر یک ناز و کرشمهٔ تو جانم را در راهت فدا می‌کنم. حاصل من از عشق جز همین جان‌بازی نیست."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "وصف حسنت نتواند خاقان",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خاقان (شاعر) نمی‌تواند زیبایی تو را چنان‌که هست وصف کند. آنچه گفته تنها اندکی از آن است."
     },
     {
       "VOrder": 14,

@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh37",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این بیت‌ها، شاعر به مفهوم برزخ و وحدت وجود اشاره می‌کند. او بیان می‌کند که برزخ، یکی از مراحل ابتدایی و مهم در شناخت هستی است. در واقع، این برزخ، اولین و اصلی‌ترین مرحله‌ای است که پیش از دیگر عوالم وجود دارد و در آن، انسان به شناختی عمیق‌تر از حقیقت و کلام الهی می‌رسد.",
+  "PoemSummary": "هوش مصنوعی: این بخش از فرهنگ منظوم اصطلاحات صوفیانه، اصطلاح «برزخ جامع» را تعریف می‌کند. شاعر آن را همان مرتبهٔ واحدیت و تعین اول می‌داند. به گفتهٔ او این برزخ، برزخ اول و اعظم است و بر همهٔ عالم‌ها و برزخ‌ها پیشی دارد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "دگر از برزخ جاکع بتفسیر\r\nکنم در واحدیت بر تو تعبیر\r\nخود آن اول تعین در کلامست\r\nدر آن برزخ مرایابی ظلامست\r\nبود این برزخ اولی و اعظم\r\nز عالمهای و برزخها مقدم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگر از برزخ جاکع بتفسیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکنم در واحدیت بر تو تعبیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخود آن اول تعین در کلامست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر آن برزخ مرایابی ظلامست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود این برزخ اولی و اعظم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز عالمهای و برزخها مقدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "یر",
       "PlainText": "دگر از برزخ جاکع بتفسیر\r\nکنم در واحدیت بر تو تعبیر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگر از برزخ جاکع بتفسیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکنم در واحدیت بر تو تعبیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "لامست",
       "PlainText": "خود آن اول تعین در کلامست\r\nدر آن برزخ مرایابی ظلامست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخود آن اول تعین در کلامست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر آن برزخ مرایابی ظلامست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "م",
       "PlainText": "بود این برزخ اولی و اعظم\r\nز عالمهای و برزخها مقدم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود این برزخ اولی و اعظم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز عالمهای و برزخها مقدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -58,7 +65,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: دیگر از دوران میان زندگی و مرگ می‌گذرم و حالا می‌خواهم در مورد یگانگی تو، صحبت کنم."
+      "CoupletSummary": "هوش مصنوعی: اکنون «برزخ جامع» را شرح می‌دهم و آن را برای تو به «واحدیت»، یعنی مرتبهٔ جامع اسما و صفات الهی، تعبیر می‌کنم. («جاکع» ظاهراً همان «جامع» است.)"
     },
     {
       "VOrder": 2,
@@ -75,7 +82,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: در ابتدا، وجود اصلی در کلام و سخن تجلی می‌یابد و در دنیایی میان دو عالم، هم جستجو و هم تاریکی وجود دارد."
+      "CoupletSummary": "هوش مصنوعی: در زبان اهل معرفت، برزخ جامع همان «تعین اول»، یعنی نخستین ظهور ذات، است. احتمالاً مصراع دوم را باید «مرایا بی‌ظلام است» خواند؛ یعنی آینه‌ها در این برزخ از تیرگی پاک‌اند و حقیقت را بی‌کدورت نشان می‌دهند."
     },
     {
       "VOrder": 4,
@@ -92,7 +99,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: این برزخ، نخستین و بزرگ‌ترین است از میان تمامی دنیاها و برزخ‌ها که وجود دارد."
+      "CoupletSummary": "هوش مصنوعی: این برزخ نخستین و بزرگ‌ترین برزخ است و بر همهٔ عالم‌ها و برزخ‌های دیگر مقدم است، زیرا اصل و سرچشمهٔ همهٔ آن‌هاست."
     },
     {
       "VOrder": 6,

@@ -6,6 +6,7 @@
   "FullUrl": "/ferdousi/shahname/anooshirvan/sh29",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
+  "PoemSummary": "هوش مصنوعی: این بیت‌ها آغاز داستان بوزرجمهر است و فردوسی در آن دربارهٔ ارزش خواب سخن می‌گوید. او خواب را بهره‌ای از پیامبری می‌داند، به‌ویژه خوابی که پادشاه می‌بیند. به باور او ستارگان و گردون رازهای آینده را آشکار می‌کنند و جان‌های روشن آن‌ها را در خواب به‌روشنی می‌بینند. این مقدمه زمینه را برای خواب انوشیروان در بخش بعدی آماده می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "نگر خواب را بیهده نشمری\r\nیکی بهره دانی ز پیغمبری\r\nبه ویژه که شاه جهان بیندش\r\nروان درخشنده بگزیندش\r\nستاره زند رای با چرخ و ماه\r\nسخنها پراگنده کرده به راه\r\nروانهای روشن ببیند به خواب\r\nهمه بودنیها چوآتش برآب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنگر خواب را بیهده نشمری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیکی بهره دانی ز پیغمبری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه ویژه که شاه جهان بیندش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروان درخشنده بگزیندش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eستاره زند رای با چرخ و ماه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسخنها پراگنده کرده به راه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروانهای روشن ببیند به خواب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه بودنیها چوآتش برآب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 593
+      "CoupletsCount": 593,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -26,7 +28,9 @@
       "RhymeLetters": "ری",
       "PlainText": "نگر خواب را بیهده نشمری\r\nیکی بهره دانی ز پیغمبری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنگر خواب را بیهده نشمری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیکی بهره دانی ز پیغمبری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -36,7 +40,9 @@
       "RhymeLetters": "یندش",
       "PlainText": "به ویژه که شاه جهان بیندش\r\nروان درخشنده بگزیندش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه ویژه که شاه جهان بیندش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروان درخشنده بگزیندش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -46,7 +52,9 @@
       "RhymeLetters": "اه",
       "PlainText": "ستاره زند رای با چرخ و ماه\r\nسخنها پراگنده کرده به راه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eستاره زند رای با چرخ و ماه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسخنها پراگنده کرده به راه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -56,7 +64,9 @@
       "RhymeLetters": "اب",
       "PlainText": "روانهای روشن ببیند به خواب\r\nهمه بودنیها چوآتش برآب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروانهای روشن ببیند به خواب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه بودنیها چوآتش برآب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -67,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: به خواب خود بیهوده ارزش نده؛ چرا که دانشی از پیامبران را در پس آن می‌توانی بیابی."
+      "CoupletSummary": "هوش مصنوعی: بنگر که خواب را بیهوده و بی‌معنا نپنداری؛ خواب را بهره‌ای از پیامبری بدان، یعنی گونه‌ای آگاهی از غیب است."
     },
     {
       "VOrder": 2,
@@ -84,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: به ویژه اینکه شاه دنیا او را ببیند و او را با درخشش و زیبایی انتخاب کند."
+      "CoupletSummary": "هوش مصنوعی: به‌ویژه هنگامی که پادشاه جهان آن را ببیند و روان روشن او آن خواب را برگزیند و دریابد."
     },
     {
       "VOrder": 4,
@@ -101,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: ستاره‌ها نظر و پیام‌هایی از آسمان دارند و ماه نیز رازها و سخنان گوناگونی را در دل شب پخش می‌کند."
+      "CoupletSummary": "هوش مصنوعی: ستارگان با چرخ گردون و ماه به رای‌زنی می‌نشینند و سخنان و نشانه‌های آینده را در راه می‌پراکنند، یعنی رازهای سرنوشت به این شیوه آشکار می‌شود."
     },
     {
       "VOrder": 6,
@@ -118,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: در خواب، روح‌های روشن تمام موجودات را مانند آتش بر روی آب مشاهده می‌کنند."
+      "CoupletSummary": "هوش مصنوعی: جان‌های روشن و پاک همهٔ رویدادهای آینده را در خواب می‌بینند، چنان روشن و آشکار که پرتو آتش بر روی آب دیده می‌شود."
     },
     {
       "VOrder": 8,

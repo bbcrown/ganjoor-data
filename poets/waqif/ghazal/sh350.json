@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghazal/sh350",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این غزل با ردیف پرسشیِ «که می‌آرد» یکسره زبانِ حسرت و بی‌کسیِ عاشقی دورمانده است. شاعر می‌پرسد چه کسی جز دل گرفتار تاب جفا دارد، و پی‌درپی کسی را می‌جوید که سرمهٔ خاک پای یار، خبر دل یا نامهٔ معشوق را برایش بیاورد. در پایان، واقف خود را از رنج هجران در آستانهٔ مرگ می‌بیند و در انتظار مژدهٔ شفاست.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "تاب جور و جفا که می آرد\r\nجز دل مبتلا که می آرد\r\nگر نداری سری به زلف تو دل\r\nبر سرم این بلا که می آرد\r\nدیده مشتاق خاک پای کسی است\r\nبه من این توتیا که می آرد\r\nخبر دل که گشته دشمن کام\r\nدوستان از شما که می آرد\r\nبرگ عیشی ازان نهال بهشت\r\nبهر این بینوا که می آرد\r\nپیش او نام ما کسی نبرد\r\nنامه او به ما که می آرد\r\nواقف از رنج هجر می میرد\r\nهان نوید شفا که می آرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتاب جور و جفا که می‌آرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز دل مبتلا که می‌آرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر نداری سری به زلف تو دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر سرم این بلا که می‌آرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدیده مشتاق خاک پای کسی است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه من این توتیا که می‌آرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخبر دل که گشته دشمن کام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدوستان از شما که می‌آرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرگ عیشی ازان نهال بهشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبهر این بینوا که می‌آرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیش او نام ما کسی نبرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنامهٔ او به ما که می‌آرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eواقف از رنج هجر می‌میرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهان نوید شفا که می‌آرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "تاب جور و جفا که می‌آرد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چه کسی جز دلِ گرفتارِ عشق می‌تواند ستم و بی‌وفایی را تحمل کند؟ تنها دل عاشق است که تاب این جفاها را دارد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "گر نداری سری به زلف تو دل",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دل، اگر تو سودای زلف یار را نداری، پس این بلا را چه کسی بر سر من می‌آورد؟ یعنی گرفتاری من از دلبستگی تو به زلف معشوق است."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "دیده مشتاق خاک پای کسی است",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چشمم آرزومند خاک پای معشوق است تا آن را سرمهٔ چشم کند؛ چه کسی این سرمهٔ شفابخش را برایم می‌آورد؟"
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "خبر دل که گشته دشمن کام",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دوستان، کدام‌یک از شما خبر دلم را برایم می‌آورد؛ دلی که به حالی افتاده که دشمنان به کام خود رسیده‌اند و شادند؟"
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "برگ عیشی ازان نهال بهشت",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چه کسی از آن قامت معشوق که مانند نهالی بهشتی است، برگ و نصیبی از شادی برای این عاشق بی‌نوا می‌آورد؟"
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "پیش او نام ما کسی نبرد",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هیچ‌کس نزد معشوق نامی از ما نمی‌برد؛ پس چه کسی نامهٔ او را برای ما خواهد آورد؟"
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "واقف از رنج هجر می‌میرد",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: واقف از درد جدایی در حال مرگ است؛ آهای، چه کسی مژدهٔ درمان و بهبود را برایش می‌آورد؟"
     },
     {
       "VOrder": 14,

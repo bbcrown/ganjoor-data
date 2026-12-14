@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh118",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق از معشوقی می‌گوید که هوش از سرش ربوده و یادش هر دو جهان را از دلش برده است. او بلبل را به شکیبایی در غم عشق فرا می‌خواند و می‌گوید زهر از دست یار شیرین‌تر از شکر از دست دیگران است. در پایان شاعر با تخلص «خاقان» عاشقی را آیینی می‌داند که با زهدفروشی سازگار نیست و باید زنار بست.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ای آن که ربوده از سرم هوش\r\nخواهم که بگیرمت در آغوش\r\nباد یاد تو یاد هر دو عالم\r\nیک باره ز دل شده فراموش\r\nچون من به غمش صبور بنشین\r\nای بلبل دل شکسته مخروش\r\nگر غیر دهد شکر چو زهر است\r\nور زهر دهد ز دست او نوش\r\nاین مذهب عاشقی ست خاقان\r\nزنار ببند و زهد مفروش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای آن که ربوده از سرم هوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخواهم که بگیرمت در آغوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباد یاد تو یاد هر دو عالم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک باره ز دل شده فراموش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون من به غمش صبور بنشین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای بلبل دل شکسته مخروش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر غیر دهد شکر چو زهر است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eور زهر دهد ز دست او نوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین مذهب عاشقی‌ست خاقان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزنار ببند و زهد مفروش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ای آن که ربوده از سرم هوش",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که هوش و خرد را از سرم برده‌ای، آرزو دارم تو را در آغوش بگیرم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "باد یاد تو یاد هر دو عالم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با یاد تو، یاد هر دو جهان، یعنی دنیا و آخرت، یکباره از دلم رفته و فراموش شده است. «باد» به احتمال زیاد «با» بوده است."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "چون من به غمش صبور بنشین",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر به بلبل دل‌شکسته می‌گوید: ناله و فریاد مکن و مانند من در غم معشوق شکیبا بنشین."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "گر غیر دهد شکر چو زهر است",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر کسی جز معشوق شکر بدهد، برای عاشق مانند زهر تلخ است. اما اگر معشوق زهر بدهد، از دست او شیرین و گواراست و باید آن را نوشید."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "این مذهب عاشقی‌ست خاقان",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خاقان (شاعر) به خود می‌گوید: آیین عاشقی همین است. زنار ببند، یعنی از ظاهرِ دینداری دست بکش، و زهد و پارسایی خود را به رخ دیگران مکش."
     },
     {
       "VOrder": 10,

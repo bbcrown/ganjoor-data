@@ -6,7 +6,7 @@
   "FullUrl": "/shabestari/saadatname/bab2/fasl1/sh1",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: در این شعر به صفات عظیم خداوند اشاره شده است. شاعر از عظمت و جلال خداوند صحبت می‌کند و به خواندن سورۀ حدید و آخر سورۀ حشر توصیه می‌کند تا ایمان را تازه کند. سپس به ویژگی‌های خداوند اشاره می‌کند که او اول و آخر است و هم باطن و هم ظاهر را در بر دارد. در نهایت، از خواندن آیات قرآن یاد می‌کند و به اهمیت تأمل در آن‌ها اشاره می‌کند.",
+  "PoemSummary": "هوش مصنوعی: این بخش آغاز باب صفات خداوند در سعادت‌نامه است و اثبات می‌کند که خدای صاحب جلال و اکرام به صفات حقیقی و بزرگ متصف است. شاعر برای گواه به آغاز سورهٔ حدید و پایان سورهٔ حشر اشاره می‌کند و آیهٔ «هو الاول و الآخر و الظاهر و الباطن» را می‌آورد. در پایان، از دلیل نقلی قرآن به دلیل عقلی گذر می‌کند و خواننده را برای شنیدن برهان خرد آماده می‌سازد.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "هست موصوف آن صفات عظام\r\nایزد ذوالجلال و الاکرام\r\nاول سورۀ حدید بخوان\r\nو آخر حشر تازه کن ایمان\r\nوهوالاول اوست والآخر\r\nزانکه هم باطن است و هم ظاهر\r\nبس که خواندی تو آیت قرآن\r\nاندرین بشنو از خرد برهان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهست موصوف آن صفات عظام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eایزد ذوالجلال و الاکرام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاوّل سورۀ حدید بخوان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو آخر حشر تازه کن ایمان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«وهوالاول» اوست «والآخر»\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزانکه هم «باطن» است و هم «ظاهر»\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبس که خواندی تو آیت قرآن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاندرین بشنو از خرد برهان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ام",
       "PlainText": "هست موصوف آن صفات عظام\r\nایزد ذوالجلال و الاکرام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهست موصوف آن صفات عظام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eایزد ذوالجلال و الاکرام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ان",
       "PlainText": "اول سورۀ حدید بخوان\r\nو آخر حشر تازه کن ایمان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاوّل سورۀ حدید بخوان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو آخر حشر تازه کن ایمان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ر",
       "PlainText": "وهوالاول اوست والآخر\r\nزانکه هم باطن است و هم ظاهر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«وهوالاول» اوست «والآخر»\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزانکه هم «باطن» است و هم «ظاهر»\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ان",
       "PlainText": "بس که خواندی تو آیت قرآن\r\nاندرین بشنو از خرد برهان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبس که خواندی تو آیت قرآن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاندرین بشنو از خرد برهان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: خداوند دارای ویژگی‌های بزرگ و شگرف است و همه صفات عالی و ارجمند را داراست."
+      "CoupletSummary": "هوش مصنوعی: خداوند صاحب شکوه و بزرگواری است که به آن صفت‌های بزرگ و والا متصف است و آن صفات حقیقتاً از آنِ اوست."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: ابتدا سوره حدید را بخوان و سپس با خواندن آخرین آیات سوره حشر، ایمان خود را تازه کن."
+      "CoupletSummary": "هوش مصنوعی: آغاز سورهٔ حدید را بخوان که صفات خدا را برمی‌شمارد، و با آیات پایانی سورهٔ حشر که نام‌ها و صفات الهی را یاد می‌کند ایمانت را تازه کن."
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: او آغاز و پایان است، زیرا هم درونی و هم بیرونی وجود دارد."
+      "CoupletSummary": "هوش مصنوعی: به گفتهٔ قرآن، او اول است و آخر، و هم باطن است و هم ظاهر؛ یعنی آغاز و انجام همه چیز و پنهان و آشکار هستی اوست."
     },
     {
       "VOrder": 6,
@@ -123,7 +132,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: به خاطر اینکه تو بارها آیات قرآن را خوانده‌ای، اکنون به صدای خرد گوش کن و از آن استدلال بگیر."
+      "CoupletSummary": "هوش مصنوعی: تو آیه‌های قرآن را در این باره بسیار خوانده‌ای؛ اکنون در همین موضوع دلیل عقلی را هم بشنو."
     },
     {
       "VOrder": 8,

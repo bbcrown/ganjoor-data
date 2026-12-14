@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh363",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این ابیات شاعر به تسلی دل اشاره می‌کند و می‌گوید نوری که دل را روشن می‌کند، جلوه‌ای از زیبایی‌های الهی است. این نور به سرعت ظاهر می‌شود و سپس از بین می‌رود. این آثار زیبا بخشی از احسان و جمال خداوند است که قلب را به سوی خود جذب می‌کند. زمانی که دل زیبایی‌های آن وجود را می‌بیند، از خود بی‌خود می‌شود و به تدریج محو و مجنون آن زیبایی می‌گردد.",
+  "PoemSummary": "هوش مصنوعی: این بخش از «بحرالحقایق» اصطلاح صوفیانهٔ «لائمه» را شرح می‌دهد. لائمه نوری است که ناگهان بر دل سالک می‌تابد و زود محو می‌شود و آن را «بارقه» یا «خطره» هم می‌نامند. این نور اثری از جمال حق است که دل را به سوی او می‌کشد و سالک را به‌تدریج بی‌خود و فانی و شیدا می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "بده از لایمه دل را تسلی\r\nکه آن نوریست فوری در تجلی\r\nبود بربارقه یا خطره موسوم\r\nکه گرد زود ظاهر زود معدوم\r\nخود آن آثار حسن حقتعالی است\r\nدل از وی منجذب سوی دل آراست\r\nبرفت از خود چو دید آنحسن موزون\r\nشود تا رفته رفته محو و مجنون",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبده از لائمه دل را تسلی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه آن نوریست فوری در تجلی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود بربارقه یا خطره موسوم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه گرد زود ظاهر زود معدوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخود آن آثار حسن حقتعالی است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل از وی منجذب سوی دل آراست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرفت از خود چو دید آنحسن موزون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشود تا رفته رفته محو و مجنون\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "لی",
       "PlainText": "بده از لایمه دل را تسلی\r\nکه آن نوریست فوری در تجلی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبده از لائمه دل را تسلی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه آن نوریست فوری در تجلی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "وم",
       "PlainText": "بود بربارقه یا خطره موسوم\r\nکه گرد زود ظاهر زود معدوم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود بربارقه یا خطره موسوم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه گرد زود ظاهر زود معدوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "است",
       "PlainText": "خود آن آثار حسن حقتعالی است\r\nدل از وی منجذب سوی دل آراست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخود آن آثار حسن حقتعالی است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل از وی منجذب سوی دل آراست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "ون",
       "PlainText": "برفت از خود چو دید آنحسن موزون\r\nشود تا رفته رفته محو و مجنون",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرفت از خود چو دید آنحسن موزون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشود تا رفته رفته محو و مجنون\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: دل را تسلی بده، زیرا که آن نور زود و آشکار است در ظهور."
+      "CoupletSummary": "هوش مصنوعی: دل را با شرح «لائمه» آرام کن؛ لائمه نوری است که ناگهان و به‌سرعت بر دل جلوه می‌کند و آشکار می‌شود."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: این بیت به این معناست که چیزی که به سرعت و به نحو ناگهانی ظاهر می‌شود، ممکن است به همان سرعت نیز از بین برود و تمام زیبایی و جلوه‌اش به زودی محو گردد. به عبارتی دیگر، بعضی از چیزها که به چشم می‌آیند، دوام و ماندگاری ندارند و فاقد عمق و ثبات هستند."
+      "CoupletSummary": "هوش مصنوعی: این نور «بارقه» یا «خطره» نیز نامیده می‌شود، زیرا زود پیدا می‌شود و زود ناپدید می‌گردد."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: خود آن زیبایی‌ها نشانه‌ی عظمت پروردگار است و دل من به سوی آن زیبایی‌ها جذب شده است."
+      "CoupletSummary": "هوش مصنوعی: این نور نشانه‌ای از زیبایی حق‌تعالی است و دل به‌سبب آن به سوی معشوقِ دل‌آرا کشیده می‌شود."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: وقتی آن زیبایی را دید، از خود بی خبر شد و به تدریج مجنون و فارغ از خویشتن گشت."
+      "CoupletSummary": "هوش مصنوعی: سالک وقتی آن زیبایی موزون را می‌بیند، از خود بی‌خود می‌شود و کم‌کم در آن محو و شیدا می‌گردد."
     },
     {
       "VOrder": 8,

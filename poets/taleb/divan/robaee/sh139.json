@@ -1,0 +1,56 @@
+{
+  "Id": 153762,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۳۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۳۹",
+  "FullUrl": "/taleb/divan/robaee/sh139",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی سه مادهٔ مستی‌آور را با هم می‌سنجد. شراب خوش است اما بی‌ادبی می‌آورد و افیون نشئه‌ای پر از کبر و خشم دارد. در برابر، «یار سبزپوش» آرام و درویش‌وار و حکیمانه است و شر و شوری ندارد. لحن شعر طنزآمیز است و به‌احتمال، آن مادهٔ سبز را بر شراب و افیون برتری می‌دهد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "بست",
+      "PlainText": "می رند خوشیست لیک پرنی ادبست\r\nافیون همه نشاء جلال و غضبست\r\nدرویش و حکیم مشرب و بی شروشور\r\nآن یارک سبز پوش یعنی عنبست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌رند خوشیست، لیک پرنی ادبست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eافیون همه نشاء جلال و غضبست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرویش و حکیم مشرب و بی‌شروشور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن یارک سبز پوش یعنی عنبست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "می‌رند خوشیست، لیک پرنی ادبست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شراب رندی خوش‌باش و دلپذیر است، اما بسیار بی‌ادب است و آدم را به گستاخی می‌کشد. نشئهٔ افیون نیز سراسر کبر و تندی و خشم است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "افیون همه نشاء جلال و غضبست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "درویش و حکیم مشرب و بی‌شروشور",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اما آن یار کوچک سبزپوش، یعنی «عنب»، درویش‌مسلک و حکیم‌خوی است و آشوب و شر به پا نمی‌کند. به احتمال زیاد مراد گیاهی سبز و مستی‌آور مانند شاهدانه (قنّب) است و «عنب» در متن ممکن است صورت تحریف‌شدهٔ آن باشد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "آن یارک سبز پوش یعنی عنبست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

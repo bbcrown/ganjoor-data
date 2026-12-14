@@ -6,7 +6,7 @@
   "FullUrl": "/bolandeghbal/divan/masnavi/b4/sh24",
   "SourceName": "چکامه",
   "SourceUrlSlug": "chekameh",
-  "PoemSummary": "هوش مصنوعی: به کسی آسیب نرسان و غفلت مکن، زیرا عواقب کارها همیشه وجود دارد. اگر کسی در زمین جو بکارد، باید در زمان درو انتظار گندم نداشته باشد. امیدوارم روح او در بهشت شاد باشد، چون این نصیحت برای تو نوشته شده است. نیکوکاری کن و آن را در آب بریز، زیرا خداوند به تو جزای خوبی خواهد داد.",
+  "PoemSummary": "هوش مصنوعی: این بخش کوتاه پندی است دربارهٔ مکافات عمل. شاعر خواننده را از بدی کردن بازمی‌دارد و با تمثیل کاشتن جو و درو نکردن گندم یادآوری می‌کند که هر کس نتیجهٔ کار خود را می‌بیند. در پایان سخن مشهور «تو نیکی می‌کن و در دجله انداز» را با دعا برای گویندهٔ آن نقل می‌کند و توصیه می‌کند که بی‌چشمداشت نیکی کنیم، زیرا خداوند پاداش آن را بازمی‌گرداند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "با کسی بد مکن مشو غافل\r\nاز مکافات هستی ارعاقل\r\nدر زمینی کس ار بکارد جو\r\nنبرد گندم او به وقت درو\r\nشاد بادا روان او به بهشت\r\nکز برای نصیحت تو نوشت\r\nرو نکویی کن و در آب انداز\r\nکه دهد ایزدت به صحرا باز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا کسی بد مکن مشو غافل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز مکافات هستی ارعاقل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر زمینی کس ار بکارد جو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنبرد گندم او به وقت درو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاد بادا روان او به بهشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز برای نصیحت تو نوشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرو نکوئی کن و در آب انداز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه دهد ایزدت به صحرا باز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ل",
       "PlainText": "با کسی بد مکن مشو غافل\r\nاز مکافات هستی ارعاقل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا کسی بد مکن مشو غافل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز مکافات هستی ارعاقل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "و",
       "PlainText": "در زمینی کس ار بکارد جو\r\nنبرد گندم او به وقت درو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر زمینی کس ار بکارد جو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنبرد گندم او به وقت درو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "شت",
       "PlainText": "شاد بادا روان او به بهشت\r\nکز برای نصیحت تو نوشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاد بادا روان او به بهشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز برای نصیحت تو نوشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "از",
       "PlainText": "رو نکویی کن و در آب انداز\r\nکه دهد ایزدت به صحرا باز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرو نکوئی کن و در آب انداز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه دهد ایزدت به صحرا باز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: با کسی بد رفتار نکن و در عواقب اعمال خود غافل نباش، اگر عقل داری."
+      "CoupletSummary": "هوش مصنوعی: اگر خردمندی، به هیچ‌کس بدی نکن و از کیفر و پاداش کارها در جهان غافل مباش."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: اگر کسی در زمین خود جو بکارد، در زمان برداشت محصول، گندم خواهد داشت."
+      "CoupletSummary": "هوش مصنوعی: اگر کسی در زمینی جو بکارد، هنگام درو گندم برداشت نمی‌کند؛ یعنی هر کس نتیجهٔ همان کاری را می‌بیند که کرده است."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: روح او شاد باشد در بهشت، زیرا به خاطر نصیحت تو نوشته شده است."
+      "CoupletSummary": "هوش مصنوعی: روان آن کسی که برای پند دادن به تو این سخن را نوشت، در بهشت شاد باد. این بیت مقدمهٔ نقل سخن مشهور در بیت بعد است."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: زیبا رویی کن و در آب بینداز که خداوند در بیابان به تو پاداش می‌دهد."
+      "CoupletSummary": "هوش مصنوعی: برو نیکی کن و آن را در آب بینداز، یعنی بی‌چشمداشت نیکی کن، تا خداوند آن را در بیابان به تو بازگرداند."
     },
     {
       "VOrder": 8,

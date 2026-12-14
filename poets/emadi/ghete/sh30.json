@@ -6,6 +6,7 @@
   "FullUrl": "/emadi/ghete/sh30",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: شاعر به ممدوح یادآوری می‌کند که پارسال در عید به او صله داده، اما امسال خبری از بخشش نیست. او با طنز و خوارشمردن خود، خویش را همان «قلتبان» پارسال می‌نامد و می‌گوید نه عید تغییر کرده و نه او، پس بخشش هم نباید قطع شود.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "پار در عید بخششم کردی\r\nزآن خود امسال اثر نمی بینم\r\nاین همان موسم همایون است\r\nمن همان قلتبان پارینم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپار در عید بخششم کردی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآن خود امسال اثر نمی‌بینم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین همان موسم همایون است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن همان قلتبان پارینم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "پار در عید بخششم کردی",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: پارسال در عید به من بخشش و صله دادی، اما امسال از آن بخشش هیچ نشانی نمی‌بینم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "این همان موسم همایون است",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: این همان فصل فرخنده و همان عید است و من هم همان آدم بی‌شرم و گدای پارسالم؛ پس چیزی تغییر نکرده و باید باز هم ببخشی. شاعر با شوخی و تحقیر خود، طلب صله را یادآوری می‌کند."
     },
     {
       "VOrder": 4,

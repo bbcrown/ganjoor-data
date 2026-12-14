@@ -1,0 +1,56 @@
+{
+  "Id": 154677,
+  "CatId": 3507,
+  "Title": "شمارهٔ  ۱۱",
+  "FullTitle": "افضل‌الدین کرمانی » دیوانچهٔ اشعار » رباعیات » شمارهٔ  ۱۱",
+  "FullUrl": "/afzal/divanche/robaee/sh11",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی حالِ عاشق را در برابر لبخند و سخن گفتنِ معشوق وصف می‌کند. دهانِ معشوق به گل و پسته و سخنش به شکر تشبیه شده است. نتیجهٔ این دیدار آن است که عاشق عقل از کف می‌دهد و چشمش اشکِ گوهرمانند می‌بارد. مصراع نخست در متن ناقص است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ربگشاید",
+      "PlainText": "چون  از گل تر بگشاید\r\nوز قهقه پسته از شکر بگشاید\r\nجانم در طلبه خرد دربندد\r\nچشم سر کیسه گهر بگشاید",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون ... از گل تر بگشاید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز قهقه پسته از شکر بگشاید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجانم در طلبه خرد دربندد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچشم سر کیسه گهر بگشاید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "چون ... از گل تر بگشاید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هنگامی که معشوق دهانِ خود را که چون گلِ تازه است می‌گشاید و با خنده، دهانِ کوچکش که مانند پسته است، سخنانی شیرین چون شکر بر زبان می‌آورد. (یک واژه از مصراع نخست در متن افتاده است.)"
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وز قهقه پسته از شکر بگشاید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "جانم در طلبه خرد دربندد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در آن حال، جانم درِ صندوقچهٔ عقل را می‌بندد و خرد را کنار می‌گذارد، و چشمم سرِ کیسهٔ گوهر را باز می‌کند؛ یعنی اشک‌هایی چون مروارید فرو می‌ریزد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چشم سر کیسه گهر بگشاید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

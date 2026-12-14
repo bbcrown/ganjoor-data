@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh351",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به مفهوم لوح محفوظ اشاره دارد که همه چیز در آن ثبت و ضبط شده است. هیچ چیز خارج از این لوح وجود ندارد، چه رطب (تر) و چه یابس (خشک). این عالم به تفصیل و اجمال تقسیم می‌شود، به این معنا که ممکن است چیزهایی در عالم به صورت مشهود و دقیق تری وجود داشته باشند، اما در نهایت همهٔ آن‌ها به یک منبع واحد برمی‌گردند.",
+  "PoemSummary": "هوش مصنوعی: این بخش در شرح اصطلاح «کتاب مبین» است و آن را همان لوح محفوظ می‌داند که همهٔ موجودات در آن ثبت شده‌اند. شاعر با اشاره به آیهٔ «تر و خشک»، این دو واژه را به عالم تفصیل و عالم اجمال تأویل می‌کند. در پایان یادآور می‌شود که اجمال و تفصیل نسبی‌اند و هر مرتبه نسبت به مرتبهٔ دیگر مفصل‌تر یا مجمل‌تر است.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "کتاب بس مبینت لوح محفوظ\r\nبود کاشیاء در آن ضبط است و ملحوظ\r\nنباشد خارج از وی خود وجودی\r\nز رطب و یابس و نابود و بودی\r\nبود آن رطب و یابس اندر امثال\r\nمراد از عالم تفصیل و اجمال\r\nبنسبت آنهم ار باشی مشاهد\r\nمفصل تر یکی از دیگر آمد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکتاب بس مبینت لوح محفوظ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود کاشیاء در آن ضبط است و ملحوظ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنباشد خارج از وی خود وجودی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز رطب و یابس و نابود و بودی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود آن رطب و یابس اندر امثال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمراد از عالم تفصیل و اجمال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبنسبت آنهم ار باشی مشاهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمفصل‌تر یکی از دیگر آمد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "وظ",
       "PlainText": "کتاب بس مبینت لوح محفوظ\r\nبود کاشیاء در آن ضبط است و ملحوظ",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکتاب بس مبینت لوح محفوظ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود کاشیاء در آن ضبط است و ملحوظ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ودی",
       "PlainText": "نباشد خارج از وی خود وجودی\r\nز رطب و یابس و نابود و بودی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنباشد خارج از وی خود وجودی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز رطب و یابس و نابود و بودی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ال",
       "PlainText": "بود آن رطب و یابس اندر امثال\r\nمراد از عالم تفصیل و اجمال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود آن رطب و یابس اندر امثال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمراد از عالم تفصیل و اجمال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "د",
       "PlainText": "بنسبت آنهم ار باشی مشاهد\r\nمفصل تر یکی از دیگر آمد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبنسبت آنهم ار باشی مشاهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمفصل‌تر یکی از دیگر آمد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: کتاب بسیار روشنی است که در آن، حقیقت‌ها و وقایع مهمی ثبت شده و مورد توجه قرار گرفته‌اند."
+      "CoupletSummary": "هوش مصنوعی: مقصود از «کتاب مبین» لوح محفوظ است؛ لوحی که همهٔ چیزها در آن ثبت شده و منظور و ملاحظه شده است."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: هیچ چیزی بیرون از وجود او وجود ندارد، چه تر و چه خشک، چه نابود و چه باقی."
+      "CoupletSummary": "هوش مصنوعی: هیچ موجودی بیرون از آن لوح نیست؛ از تر و خشک گرفته تا آنچه هست و آنچه نیست، همه در آن آمده است. اشاره به آیهٔ «ولا رطب و لا یابس الا فی کتاب مبین» است."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: در دنیا همیشه چیزهای خوب و بد با هم وجود دارند و این نشان‌دهنده تنوع و تفاوت‌های موجود در زندگی است."
+      "CoupletSummary": "هوش مصنوعی: «تر و خشک» در این گونه تعبیرها کنایه است و مراد از آن عالم تفصیل و عالم اجمال است؛ یعنی هم آنچه گسترده و جزئی است و هم آنچه فشرده و کلی است."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اگر به آن موضوع دقت کنی، متوجه می‌شوی که یکی از آنها نسبت به دیگری، بیشتر و واضح‌تر قابل مشاهده است."
+      "CoupletSummary": "هوش مصنوعی: اگر خوب بنگری، این دو نسبت به هم سنجیده می‌شوند و یکی از دیگری مفصل‌تر و گسترده‌تر است؛ یعنی اجمال و تفصیل اموری نسبی‌اند."
     },
     {
       "VOrder": 8,

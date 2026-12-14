@@ -6,7 +6,7 @@
   "FullUrl": "/saghir/divan/masnavi/sh53",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این شعر، پیام به این شکل است که اگر غم و ناراحتی شما را فرسوده کرده، باید تلاش کنید تا آن را رفع کنید. علت اصلی غم، نارضایتی از وضعیت موجود است و برای رهایی از آن، باید به رضایت دست یابید. نارضایتی در حقیقت خود ملال و ناراحتی است و صحبت کردن درباره آن ممکن است تنها موجب ایجاد دردسر و ناراحتی بیشتر شود. در نهایت، باید به دنبال آرامش و رضایت باشید تا از غم و مشکلات رها شوید.",
+  "PoemSummary": "هوش مصنوعی: شاعر در این اندرز کوتاه راه رهایی از غم را رضا دادن به خواست خدا می‌داند. به گفتهٔ او ریشهٔ غم ناخشنودی است و ناخشنودی از چون‌وچرا کردن در کار خداوند برمی‌خیزد. چنین اعتراضی گستاخی و دخالت بیجاست و کیفرش همان ملال و اندوهی است که آدمی دچارش می‌شود.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "بکن پندی سرور آور ز من گوش\r\nگرت فرسود غم بر دفع آن کوش\r\nظهور غم بود از نارضایی\r\nرضا شو تا زغم یابی رهایی\r\nحقیقت نارضایی خود ملال است\r\nچرا گفتن بکار ذوالجلال است\r\nچرا گفتن بکار حق فضولی است\r\nسزای آن فضولی این ملولی است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبکن پندی سرور آور ز من گوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرت فرسود غم بر دفع آن کوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eظهور غم بود از نارضائی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرضا شو تا زغم یابی رهائی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحقیقت نارضائی خود ملال است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچرا گفتن بکار ذوالجلال است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچرا گفتن بکار حق فضولی است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسزای آن فضولی این ملولی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "وش",
       "PlainText": "بکن پندی سرور آور ز من گوش\r\nگرت فرسود غم بر دفع آن کوش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبکن پندی سرور آور ز من گوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرت فرسود غم بر دفع آن کوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ایی",
       "PlainText": "ظهور غم بود از نارضایی\r\nرضا شو تا زغم یابی رهایی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eظهور غم بود از نارضائی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرضا شو تا زغم یابی رهائی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "لالاست",
       "PlainText": "حقیقت نارضایی خود ملال است\r\nچرا گفتن بکار ذوالجلال است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحقیقت نارضائی خود ملال است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچرا گفتن بکار ذوالجلال است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "ولیاست",
       "PlainText": "چرا گفتن بکار حق فضولی است\r\nسزای آن فضولی این ملولی است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچرا گفتن بکار حق فضولی است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسزای آن فضولی این ملولی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: اگر از دل غمگین هستی، به من درس و نصیحتی بکن تا بتوانی آن را از خود دور کنی و به راستی تلاش کن تا این غم را از بین ببری."
+      "CoupletSummary": "هوش مصنوعی: از من اندرزی شادی‌بخش بشنو: اگر غم تو را فرسوده و ناتوان کرده است، برای دور کردن آن بکوش."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: وقتی از نارضایتی و غم رنج می‌کشی، با پذیرش رضا و رضایت، می‌توانی به رهایی از آن غم دست یابی."
+      "CoupletSummary": "هوش مصنوعی: غم از ناخشنودی و راضی نبودن به خواست خدا پدید می‌آید؛ پس به رضای خدا تن بده تا از غم رها شوی."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: احساس نارضایتی واقعی انسان، خود درد و رنجی است که به همراه دارد. بنابراین، چرا باید این احساس را با کلمات ابراز کنیم؟"
+      "CoupletSummary": "هوش مصنوعی: ناخشنودی در حقیقت همان ملال و اندوه است و از آن‌جا برمی‌خیزد که انسان دربارهٔ کار خداوند بزرگ و باشکوه چون‌وچرا می‌کند."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: چرا باید درباره‌ی کارهای خدا صحبت کنیم؟ این کار دخالت در امور اوست و نتیجه‌ی آن ناراحتی و بیقراری است."
+      "CoupletSummary": "هوش مصنوعی: چون‌وچرا کردن در کار خدا دخالت بیجا و گستاخی است و کیفر این گستاخی همین افسردگی و دل‌تنگی است که گریبان آدم را می‌گیرد."
     },
     {
       "VOrder": 8,

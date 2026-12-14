@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh25",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این رباعی تأملی دربارهٔ ناگزیری مرگ است. شاعر با افسوس می‌گوید که از این منزلِ دنیا باید رفت، خواه انسان دل‌یکدله باشد یا دودل. در پایان، مرگ را راهی می‌خواند که همه روزی باید آن را تنها و بی‌همراه بپیمایند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "افسوس کزین مرحله می باید رفت\r\nگر یک دله ور ده دله می باید رفت\r\nیک روز به پیش همه کس می آید\r\nآن راه که بی قافله می باید رفت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eافسوس کزین مرحله می‌باید رفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر یک دله ور ده دله می‌باید رفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیک روز به پیش همه‌کس می‌آید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن راه که بی‌قافله می‌باید رفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "افسوس کزین مرحله می‌باید رفت",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دریغ که باید از این منزلِ دنیا کوچ کرد؛ چه آدمی دل‌یکدله و ثابت‌قدم باشد و چه دودل و پریشان‌خاطر، به‌هرحال رفتن ناگزیر است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "یک روز به پیش همه‌کس می‌آید",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: روزی برای همهٔ مردم آن راهی پیش می‌آید که باید تنها و بی‌همراه و بی‌کاروان پیمود؛ یعنی راه مرگ که هر کس به‌تنهایی می‌رود."
     },
     {
       "VOrder": 4,

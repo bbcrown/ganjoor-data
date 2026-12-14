@@ -6,7 +6,7 @@
   "FullUrl": "/saadi/boostan/bab1/sh18",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: شخصی در حله با عابدی صحبت کرد و گفت که او فرماندهی داشته و کلاهی بر سر داشته است. او از موفقیت‌های خود در کمک به دولت عراق صحبت کرد و به طمع داشتن کرمان اشاره کرد، اما ناگهان دچار مشکلی شد. در پایان، او به دیگران توصیه می‌کند که از تجربیات مردگان درس بگیرند و از غفلت پرهیز کنند.",
+  "PoemSummary": "هوش مصنوعی: در این حکایت، جمجمهٔ پوسیدهٔ پادشاهی با عابدی سخن می‌گوید و از قدرت و پیروزی‌های گذشته‌اش، از جمله گرفتن عراق، یاد می‌کند. او در آرزوی گرفتن کرمان بود که مرگ سر رسید و کرم‌ها سرش را خوردند؛ بازی لفظی میان «کرمان» به معنی سرزمین و «کرمان» به معنی کرم‌ها نکتهٔ اصلی حکایت است. سعدی در پایان خواننده را به بیداری از غفلت و عبرت گرفتن از مردگان فرا می‌خواند.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "شنیدم که یک بار در حله ای\r\nسخن گفت با عابدی کله ای\r\nکه من فر فرماندهی داشتم\r\nبه سر بر کلاه مهی داشتم\r\nسپهرم مدد کرد و نصرت وفاق\r\nگرفتم به بازوی دولت عراق\r\nطمع کرده بودم که کرمان خورم\r\nکه ناگه بخوردند کرمان سرم\r\nبکن پنبه غفلت از گوش هوش\r\nکه از مردگان پندت آید به گوش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشنیدم که یک بار در حله‌ای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسخن گفت با عابدی کله‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه من فر فرماندهی داشتم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه سر بر کلاه مهی داشتم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسپهرم مدد کرد و نصرت وفاق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرفتم به بازوی دولت عراق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطمع کرده بودم که کرمان خورم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه ناگه بخوردند کرمان سرم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبکن پنبهٔ غفلت از گوش هوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه از مردگان پندت آید به گوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "لهای",
       "PlainText": "شنیدم که یک بار در حله ای\r\nسخن گفت با عابدی کله ای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشنیدم که یک بار در حله‌ای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسخن گفت با عابدی کله‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "هیداشتم",
       "PlainText": "که من فر فرماندهی داشتم\r\nبه سر بر کلاه مهی داشتم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه من فر فرماندهی داشتم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه سر بر کلاه مهی داشتم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "اق",
       "PlainText": "سپهرم مدد کرد و نصرت وفاق\r\nگرفتم به بازوی دولت عراق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسپهرم مدد کرد و نصرت وفاق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرفتم به بازوی دولت عراق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "رم",
       "PlainText": "طمع کرده بودم که کرمان خورم\r\nکه ناگه بخوردند کرمان سرم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطمع کرده بودم که کرمان خورم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه ناگه بخوردند کرمان سرم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "وش",
       "PlainText": "بکن پنبه غفلت از گوش هوش\r\nکه از مردگان پندت آید به گوش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبکن پنبهٔ غفلت از گوش هوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه از مردگان پندت آید به گوش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: روزی در شهری به نام حلّه، شخصی با عابدی که موی سرش برآمده بود، صحبت‌هایی انجام داد."
+      "CoupletSummary": "هوش مصنوعی: شنیده‌ام که روزی در آبادی یا شهری، جمجمه‌ای پوسیده با مردی عابد سخن گفت."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: من به مقام فرماندهی رسیده بودم و بر سرم کلاهی از افتخار داشتم."
+      "CoupletSummary": "هوش مصنوعی: جمجمه گفت: من روزگاری شکوه و قدرت فرمانروایی داشتم و تاج بزرگی و سروری بر سر می‌نهادم."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: در زندگی‌ام، آسمان یا سرنوشت به من کمک کرد و توانستم از حمایت و قدرت دولت عراق بهره‌مند شوم."
+      "CoupletSummary": "هوش مصنوعی: بخت و آسمان یاری‌ام کرد و پیروزی همراهم شد و با نیروی اقبال، سرزمین عراق را گرفتم."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: من خیال کردم به کرمان می‌روم و از آنجا استفاده می‌کنم، اما ناگهان توجهی غیرمنتظره تمام برنامه‌هایم را به هم ریخت."
+      "CoupletSummary": "هوش مصنوعی: آرزو داشتم سرزمین کرمان را هم بگیرم و از آن بهره ببرم، اما ناگهان کرم‌ها سرم را خوردند. «کرمان» هم نام سرزمین است و هم جمع «کرم»، و این بازی لفظی نشان می‌دهد مرگ پیش از رسیدن به آرزو فرا رسید."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: در اینجا گفته شده که باید از خواب غفلت بیدار شوی و هوشیار باشی، زیرا ممکن است از تجارب و آموزه‌های کسانی که از دنیا رفته‌اند، درس‌هایی را بشنوی و از آن‌ها بهره‌مند شوی."
+      "CoupletSummary": "هوش مصنوعی: سعدی نتیجه می‌گیرد: پنبهٔ غفلت را از گوش خرد بیرون بیاور و هوشیار باش، چون حتی از مردگان هم پند و عبرت به گوشت می‌رسد."
     },
     {
       "VOrder": 10,

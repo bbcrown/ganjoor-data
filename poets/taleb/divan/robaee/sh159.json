@@ -1,0 +1,56 @@
+{
+  "Id": 153782,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۵۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۵۹",
+  "FullUrl": "/taleb/divan/robaee/sh159",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از شدت سوز درون و ناتوانی خود سخن می‌گوید. نالهٔ او جهان را آشفته می‌کند، ولی دستِ کوتاهش او را زیر ستم روزگار نگه داشته است. در پایان، آهِ سیاه و پیچانش را به مار سیاهی مانند می‌کند که دود دلش چون جقه بر سرِ آن نشسته است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اهمنست",
+      "PlainText": "آشوب جهان تاله جانکاه منست\r\nسرکوب زمانه دشت کوتاه منست\r\nچون مارسیه که رویدش موی زفرق\r\nدود دل من اتاقه آه منست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآشوب جهان تالهٔ جانکاه منست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسرکوب زمانه دشت‌کوتاه منست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون مارسیه که رویدش موی زفرق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدود دل من اُتاقه آه منست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آشوب جهان تالهٔ جانکاه منست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نالهٔ جان‌فرسای من چنان سوزناک است که آشوب و فتنه در جهان به پا می‌کند. اما آنچه مرا زیر ضربه و ستم روزگار نگه داشته، دستِ کوتاه و ناتوانی خود من است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "سرکوب زمانه دشت‌کوتاه منست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چون مارسیه که رویدش موی زفرق",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آهِ من مانند مار سیاهی است که از سرش مو روییده باشد. دودی که از دل سوخته‌ام برمی‌خیزد، همچون جقه و پرِ تزئینی بر سرِ این آه نشسته است. شاعر آهِ سیاه و پیچانِ خود را به مار و دود دلش را به جقهٔ آن مار تشبیه کرده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "دود دل من اُتاقه آه منست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

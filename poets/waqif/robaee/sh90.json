@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh90",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: عاشق در این رباعی حال خود را برای محبوب شرح می‌دهد: دلی اندوهگین، آهی سرد و جانی رنجیده که همنشین غم و درد است. در پایان می‌گوید بیش از این شرح نمی‌دهد، چون رنج‌هایش طوماری است چنان دراز که گشودنش ممکن نیست.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "جانان منم و دل خزین و دم سرد\r\nجانی آزرده هم نشین غم و درد\r\nزین بیش چه گویمت که دارم به بغل\r\nطومار مصیبتی که وا نتوان کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجانان منم و دل خزین و دم سرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجانی آزرده هم‌نشین غم و درد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزین بیش چه گویمت که دارم به بغل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطومار مصیبتی که وا نتوان کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "جانان منم و دل خزین و دم سرد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای محبوب، حال من این است که دلی غمگین و اندوهگین دارم و آه سرد از سینه برمی‌آورم؛ جانی رنجیده دارم که همدم غم و درد شده است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "زین بیش چه گویمت که دارم به بغل",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بیش از این چه برایت بگویم؟ در آغوش خود طوماری از مصیبت‌ها دارم که چنان بلند و سنگین است که نمی‌توان آن را گشود و خواند."
     },
     {
       "VOrder": 4,

@@ -1,0 +1,56 @@
+{
+  "Id": 154094,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۷۱ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۷۱ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh471",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی لاغری و سبک‌باری را بر فربهی برتری می‌دهد. در بیت نخست مثالی از چوگان می‌آورد که سوار سبک‌تر چابک‌تر است و گوی را می‌برد. در بیت دوم نتیجه می‌گیرد که نیروی دین و ایمان از غذای روح است و پرخوری و سیر کردن تن، ایمان ضعیف را قوی نمی‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انضعیف",
+      "PlainText": "فربه نبرد گوی ز میدان ضعیف\r\nزیرا که سبکتر است جولان ضعیف\r\nدین از غذی روح توانا گردد\r\nفربه نشود بلقمه ایمان ضعیف",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفربه نبرد گوی ز میدان ضعیف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزیرا که سبکتر است جولان ضعیف\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدین از غذی روح توانا گردد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفربه نشود بلقمه ایمان ضعیف\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "فربه نبرد گوی ز میدان ضعیف",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آدم چاق و تن‌پرور در میدان رقابت نمی‌تواند گوی پیروزی را از آدم لاغر و نحیف برباید، چون لاغر سبک‌تر است و چابک‌تر می‌تازد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "زیرا که سبکتر است جولان ضعیف",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "دین از غذی روح توانا گردد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دین با غذای روح، یعنی معرفت و عبادت، نیرومند می‌شود. ایمانِ ضعیف با لقمه و خوردن چاق و قوی نمی‌شود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "فربه نشود بلقمه ایمان ضعیف",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

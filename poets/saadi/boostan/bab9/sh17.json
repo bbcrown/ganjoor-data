@@ -6,7 +6,7 @@
   "FullUrl": "/saadi/boostan/bab9/sh17",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این شعر، شاعر به موضوع شرم و خجالت می‌پردازد. یک جوان که در محضر شیخی نشسته، به خاطر رفتار یا وضعیت خود خجالت زده است. اما پیرمرد به او یادآوری می‌کند که نباید از خود شرم کند بلکه باید از خداوند خویش خجالت بکشد. او تأکید می‌کند که باید توجه خود را به حق و خداوند متمرکز کند و از شرم از دیگران دوری کند. در واقع، مهمترین نکته این است که انسان باید خود را در برابر خداوند احساس مسئولیت کند و نه در برابر نگاه دیگران.",
+  "PoemSummary": "هوش مصنوعی: مردی سرگرم گناه است و چون پیری نیک‌نام از کنارش می‌گذرد، از او شرمنده می‌شود. پیر برآشفته به او یادآوری می‌کند که خدا همیشه حاضر است و شایسته‌تر است که از او شرم کند تا از مردم. پیام حکایت این است که پرهیز از گناه باید به خاطر خدا باشد، نه از ترس آبروی نزد مردم.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "یکی متفق بود بر منکری\r\nگذر کرد بر وی نکو محضری\r\nنشست از خجالت عرق کرده روی\r\nکه آیا خجل گشتم از شیخ کوی\r\nشنید این سخن پیر روشن روان\r\nبر او بر بشورید و گفت ای جوان\r\nنیاید همی شرمت از خویشتن\r\nکه حق حاضر و شرم داری ز من\r\nنیاسایی از جانب هیچ کس\r\nبرو جانب حق نگه دار و بس\r\nچنان شرم دار از خداوند خویش\r\nکه شرمت ز بیگانگان است و خویش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی متفق بود بر منکری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگذر کرد بر وی نکو محضری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنشست از خجالت عرق کرده روی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه آیا! خجل گشتم از شیخ کوی!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشنید این سخن پیر روشن روان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر او بر بشورید و گفت ای جوان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیاید همی شرمت از خویشتن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه حق حاضر و شرم داری ز من؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیاسایی از جانب هیچ کس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرو جانب حق نگه دار و بس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنان شرم دار از خداوند خویش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه شرمت ز بیگانگان است و خویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ری",
       "PlainText": "یکی متفق بود بر منکری\r\nگذر کرد بر وی نکو محضری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی متفق بود بر منکری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگذر کرد بر وی نکو محضری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "وی",
       "PlainText": "نشست از خجالت عرق کرده روی\r\nکه آیا خجل گشتم از شیخ کوی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنشست از خجالت عرق کرده روی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه آیا! خجل گشتم از شیخ کوی!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "وان",
       "PlainText": "شنید این سخن پیر روشن روان\r\nبر او بر بشورید و گفت ای جوان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشنید این سخن پیر روشن روان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر او بر بشورید و گفت ای جوان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ن",
       "PlainText": "نیاید همی شرمت از خویشتن\r\nکه حق حاضر و شرم داری ز من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیاید همی شرمت از خویشتن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه حق حاضر و شرم داری ز من؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "س",
       "PlainText": "نیاسایی از جانب هیچ کس\r\nبرو جانب حق نگه دار و بس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیاسایی از جانب هیچ کس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرو جانب حق نگه دار و بس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -81,7 +92,9 @@
       "RhymeLetters": "خویش",
       "PlainText": "چنان شرم دار از خداوند خویش\r\nکه شرمت ز بیگانگان است و خویش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنان شرم دار از خداوند خویش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه شرمت ز بیگانگان است و خویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -92,7 +105,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: شخصی که در یک کار نادرست و ناشایست با من همراه بود، ناگهان با فردی نیکو و محترم برخورد کرد."
+      "CoupletSummary": "هوش مصنوعی: کسی با یک کار ناپسند و گناه همراه و سرگرم بود، که مردی نیک‌نام و درست‌کار از کنارش گذشت."
     },
     {
       "VOrder": 2,
@@ -109,7 +122,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: خجالت باعث شد که او عرق کند و نتواند به سادگی روی خود را نشان دهد، چون احساس گناه و شرم از پیش کسی که در کوی و زندگی‌اش حضور دارد، او را در مضیقه قرار داده است."
+      "CoupletSummary": "هوش مصنوعی: گنهکار از شرم نشست و چهره‌اش عرق کرد و گفت: وای! از شیخ محله شرمنده شدم."
     },
     {
       "VOrder": 4,
@@ -126,7 +139,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: پیر با خرد و دانا از این سخن شنید و به شدت تحت تأثیر قرار گرفت و به جوان گفت:"
+      "CoupletSummary": "هوش مصنوعی: آن پیر روشن‌دل این سخن را شنید، بر او برآشفت و گفت: ای جوان،"
     },
     {
       "VOrder": 6,
@@ -143,7 +156,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: آیا از خودت شرم نمی‌کنی وقتی که خداوند همیشه حاضر است و تو از من شرم داری؟"
+      "CoupletSummary": "هوش مصنوعی: آیا از خودت شرم نمی‌کنی که خدا حاضر و ناظر است و تو از من شرم داری؟"
     },
     {
       "VOrder": 8,
@@ -160,7 +173,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: از هیچ‌کس ناامید نشو و فقط به سوی حق متمرکز باش."
+      "CoupletSummary": "هوش مصنوعی: از سوی هیچ آدمی آسودگی و رهایی نمی‌یابی؛ برو و تنها حرمت خدا را نگه دار."
     },
     {
       "VOrder": 10,
@@ -177,7 +190,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: از خداوند خود به اندازه‌ای شرم داشته باش که این شرم حتی بیشتر از آن باشد که از بیگانگان و دیگران حس می‌کنی."
+      "CoupletSummary": "هوش مصنوعی: همان‌گونه از پروردگارت شرم کن که از بیگانگان و خویشان شرم می‌کنی."
     },
     {
       "VOrder": 12,

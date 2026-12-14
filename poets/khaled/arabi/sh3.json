@@ -7,7 +7,7 @@
   "SourceName": "سید جابر موسوی",
   "SourceUrlSlug": "sjm",
   "Language": "ar",
-  "PoemSummary": "هوش مصنوعی: این متن به توصیف شخصیت و ویژگی‌های رسول خدا (ص) می‌پردازد. در ابتدا به رنگ چهره و زیبایی چشمان او اشاره می‌کند و بعد از نسب او، به خانواده و مادرش (آمنه دختر وهب) اشاره دارد. سپس به محل تولد و زندگی وی در مکانی به نام بدر و همچنین مدت زمانی که او در مدینه (طیبه) زندگی کرده، اشاره می‌کند. در نهایت، به مرگ او و تأثیر وجودش بر مردم اشاره شده است.",
+  "PoemSummary": "هوش مصنوعی: این مثنوی عربی در وصف پیامبر اسلام است و ویژگی‌های ظاهری او را برمی‌شمارد: رنگ چهره، چشم‌ها، گونه و قامت معتدلش. سپس نسب او را از سوی پدر و مادر می‌آورد و تاریخ‌های مهم زندگی‌اش را یاد می‌کند: بعثت در چهل‌سالگی در مکه، هجرت در پنجاه‌وسه‌سالگی، ده سال اقامت در مدینه و درگذشت در شصت‌وسه‌سالگی. پایان شعر مرگ پیامبر را به غروب ماه در یثرب تشبیه می‌کند که آن شهر را پاک و خوشبو ساخت.",
   "Sections": [
     {
       "Index": 0,
@@ -30,7 +30,8 @@
       "PlainText": "خیر خلق الله غطریف العرب\r\nوصفه الآتی علی کل وجب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخیر خلق الله غطریف العرب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوصفه الآتی علی کل وجب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +42,8 @@
       "PlainText": "ایبض اللون لحمر قد یمیل\r\nادعج العینین ذوخد اسیل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eایبض اللون لحمر قد یمیل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eادعج العینین ذوخد اسیل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -52,7 +54,8 @@
       "PlainText": "ابن عبدالله عبدالمطلب\r\nهاشم عبدالمناف اسال اجب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eابن عبدالله عبدالمطلب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهاشم عبدالمناف اسال اجب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -63,7 +66,8 @@
       "PlainText": "هاشمی من قریش آمنه\r\nبنت وهب امه اعلم موطنه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهاشمی من قریش آمنه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبنت وهب امه اعلم موطنه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -74,7 +78,8 @@
       "PlainText": "بدر سماه ببطحاء جلا\r\nو بها للاربعین ارسلا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبدر سماه ببطحاء جلا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو بها للاربعین ارسلا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -85,7 +90,8 @@
       "PlainText": "قده کما و کیفا اعتدل\r\nفی ثلاث بعد خمسین انتقل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقده کما و کیفا اعتدل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفی ثلاث بعد خمسین انتقل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -96,7 +102,8 @@
       "PlainText": "هاجرا فی طیبه عشرا ثوی\r\nشیبه عشرین شعرا ما احتوی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهاجرا فی طیبه عشرا ثوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشیبه عشرین شعرا ما احتوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -107,7 +114,8 @@
       "PlainText": "مع ثلاث عاش ستین سنه\r\nفی توفیه تکل الالسنه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمع ثلاث عاش ستین سنه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفی توفیه تکل الالسنه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 10,
@@ -118,7 +126,8 @@
       "PlainText": "غاب بیضا و جهه فی یثرب\r\nطیبتها یا لها من مغرب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغاب بیضا و جهه فی یثرب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطیبتها یا لها من مغرب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -129,7 +138,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: بهترین مخلوق خداوند، مردی با کمالات عربی است که در هر جا ظاهر می‌شود."
+      "CoupletSummary": "هوش مصنوعی: پیامبر بهترین آفریدهٔ خدا و سرور بزرگوار و بخشندهٔ عرب است. دانستن اوصاف او که در ادامه می‌آید بر هر کسی واجب است."
     },
     {
       "VOrder": 2,
@@ -146,7 +155,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: چشم‌هایی سیاه و زیبا با رنگی گرمی که به قرمزی می‌زند، و چهره‌ای نرم و لطیف که دل را به خود می‌کشد."
+      "CoupletSummary": "هوش مصنوعی: رنگ چهره‌اش سفید بود و اندکی به سرخی می‌زد. چشمانی درشت و بسیار سیاه و گونه‌ای هموار و کشیده داشت."
     },
     {
       "VOrder": 4,
@@ -163,7 +172,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: این جمله به اصل و نسب شخصی اشاره دارد و به طور خاص به این نکته می‌پردازد که او فرزند عبدالله و نوه عبدالمطلب و از خاندان هاشم و عبدالمناف است. به عبارت دیگر، این فرد به یک خانواده مهم و مشهور تعلق دارد."
+      "CoupletSummary": "هوش مصنوعی: او پسر عبدالله، پسر عبدالمطلب، پسر هاشم، پسر عبدمناف است. اگر بپرسی، پاسخت را می‌دهم."
     },
     {
       "VOrder": 6,
@@ -180,7 +189,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: من هاشمی هستم، از قبیله قریش و مادر من آمنه، دختر وهب است. من محل زندگی‌ام را به خوبی می‌دانم."
+      "CoupletSummary": "هوش مصنوعی: او از خاندان هاشم و از قبیلهٔ قریش است. مادرش آمنه دختر وهب است. زادگاهش را نیز بدان."
     },
     {
       "VOrder": 8,
@@ -197,7 +206,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: در آسمان، ماهی درخشان بر فراز دشت می‌درخشد و برای چهل شب به تماشای آن می‌نشینند."
+      "CoupletSummary": "هوش مصنوعی: او ماه شب چهارده بود که آسمانش سرزمین بطحا، یعنی مکه، بود و در آنجا درخشید. در همان‌جا در چهل‌سالگی به پیامبری برانگیخته شد."
     },
     {
       "VOrder": 10,
@@ -214,7 +223,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: قد و قامت تو به خوبی و به چه زیبایی در سه مرحله پس از پنجاه سالگی به تعادل رسیده است."
+      "CoupletSummary": "هوش مصنوعی: قامتش هم در اندازه و هم در چگونگی معتدل و متناسب بود. در پنجاه‌وسه‌سالگی از مکه هجرت کرد."
     },
     {
       "VOrder": 12,
@@ -231,7 +240,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: در این بیت به این نکته اشاره می‌شود که در یک مکان خاص (طیبه) ده شاعر بزرگ در سنین مختلف (از جوانی تا میانسالی) گرد هم آمده‌اند و هیچ‌کدام از آن‌ها نمی‌توانند تمام خبرها و داستان‌ها را در خود جای دهند. به نوعی، این بیانگر تنوع و غنای ادبیات و شعر در آن زمان است."
+      "CoupletSummary": "هوش مصنوعی: پس از هجرت ده سال در مدینه (طیبه) ماند. موهای سپیدش به بیست تار نمی‌رسید."
     },
     {
       "VOrder": 14,
@@ -248,7 +257,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: با توزیع شصت سال زندگی، به سادگی نمی‌توان از بیان خاموشی سخن گفت."
+      "CoupletSummary": "هوش مصنوعی: شصت‌وسه سال زندگی کرد. زبان‌ها از ادای حق ستایش او ناتوان و خسته می‌شوند."
     },
     {
       "VOrder": 16,
@@ -265,7 +274,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: سفید و روشنایی در مدینه‌ای که به خوشی و زیبایی مشهور است، می‌تابد و چه زیبایی‌ای دارد."
+      "CoupletSummary": "هوش مصنوعی: آن ماه با چهره‌ای سپید و درخشان در یثرب غروب کرد، یعنی درگذشت، و آن شهر را پاک و خوشبو ساخت. چه غروبگاه شگفت و فرخنده‌ای!"
     },
     {
       "VOrder": 18,

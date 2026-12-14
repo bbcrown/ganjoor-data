@@ -1,0 +1,56 @@
+{
+  "Id": 154706,
+  "CatId": 3508,
+  "Title": "شمارهٔ  ۱۹",
+  "FullTitle": "افضل‌الدین کرمانی » اشعار نویافته » شمارهٔ  ۱۹",
+  "FullUrl": "/afzal/no/sh19",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: قطعه‌ای کوتاه در عذرخواهی از محبوب یا دوستی که از شاعر رنجیده است. شاعر می‌گوید دیگر تاب تحمل این دلگیری را ندارد و در برابر آن تنها عذرش زاری و التماس است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ارینیست",
+      "PlainText": "از من آزرده ای و طبع مرا\r\nبیش از این برگ بردباری نیست\r\nپیش آزار طبع تو ما را\r\nهیچ عذری ورای زاری نیست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز من آزرده‌ای و طبع مرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیش از این برگ بردباری نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیش آزار طبع تو ما را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهیچ عذری ورای زاری نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Generic",
+      "CoupletsCount": 2,
+      "MetreId": 9
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "از من آزرده‌ای و طبع مرا",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو از من رنجیده و دلگیر شده‌ای، و طبع و توان من بیش از این تاب و تحمل این رنجش را ندارد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بیش از این برگ بردباری نیست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "پیش آزار طبع تو ما را",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در برابر رنجش و آزردگی تو، من هیچ عذر و چاره‌ای جز گریه و ناله و التماس ندارم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "هیچ عذری ورای زاری نیست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

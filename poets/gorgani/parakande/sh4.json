@@ -6,6 +6,7 @@
   "FullUrl": "/gorgani/parakande/sh4",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت پراکنده بخشی از یک مدیحه است. شاعر در ستایش بخشندگی ممدوح، آز را چون موجودی پرخور تصویر می‌کند که از فراوانی عطای او چنان سیر شده که پیوسته آروغ می‌زند. مبالغه در این است که بخشش ممدوح حتی حرص سیری‌ناپذیر را هم سیر کرده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "از فرط عطای او زند آز\r\nپیوسته ز امتلا زراغن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز فرط عطای او زند آز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیوسته ز اِمتلا زَراغن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "از فرط عطای او زند آز",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بخشش ممدوح چنان فراوان است که حتی آز، که هرگز سیر نمی‌شود، از بس پر و سیر شده پیوسته آروغ می‌زند. «زراغن» واژه‌ای کهن به معنای آروغ است. یعنی بخشش او حرص را هم سیر کرده است."
     },
     {
       "VOrder": 2,

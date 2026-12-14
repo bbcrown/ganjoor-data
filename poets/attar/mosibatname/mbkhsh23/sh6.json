@@ -6,7 +6,7 @@
   "FullUrl": "/attar/mosibatname/mbkhsh23/sh6",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: مردی معروف به پیش یک شیخ رفت و از سر بی‌خودی و حالت ناامیدی زار زار گریست. او گفت که از عبودیت خسته شده و به ربوبیت هم نمی‌تواند دست یابد. او احساس می‌کرد که نه در این دنیا و نه در آن دنیا چیزی ندارد و نمی‌داند چگونه باید عمل کند. شیخ به او گفت که باید همیشه به یاد خدا باشد و اگر می‌خواهد حقیقت را بیابد، باید به علم و عمل توجه کند و ریشه آن را در فهم ازلی جستجو کند. همچنین تأکید کرد که باید چشمش را به علم و عمل نداشته باشد و بیشتر بر لوح ازل متمرکز شود.",
+  "PoemSummary": "هوش مصنوعی: مردی نامدار نزد شیخی می‌گرید و می‌گوید از بندگی سیر شده و از سوی حق هم بهره‌ای نمی‌یابد و میان این دو سرگردان است. شیخ به او می‌گوید پیوسته سر بر زمین بکوبد و در درماندگی بماند. عطار سپس نتیجه می‌گیرد که هرچند ظاهراً راه از علم و عمل می‌گذرد، در حقیقت باید به تقدیر ازلی چشم داشت و بر کردار خود تکیه نکرد.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "پیش شیخی رفت مردی نامدار\r\nاز سر بی خویشیی بگریست زار\r\nگفت سیرم از عبودیت همی\r\nوز ربوبیت بمن نرسد دمی\r\nمانده ام بی این و بی آن من مدام\r\nچون کنم گفتا که سر می زن مدام\r\nاین سخن را گر محل آید پدید\r\nاز سر علم و عمل آید پدید\r\nچشم باید داشت بر لوح ازل\r\nچند دارم چشم بر علم و عمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیش شیخی رفت مردی نامدار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز سر بی خویشئی بگریست زار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت سیرم از عبودیت همی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز ربوبیت بمن نرسد دمی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمانده ام بی این و بی آن من مدام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون کنم گفتا که سر می زن مدام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین سخن را گر محل آید پدید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز سر علم و عمل آید پدید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچشم باید داشت بر لوح ازل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچند دارم چشم بر علم و عمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ار",
       "PlainText": "پیش شیخی رفت مردی نامدار\r\nاز سر بی خویشیی بگریست زار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیش شیخی رفت مردی نامدار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز سر بی خویشئی بگریست زار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "می",
       "PlainText": "گفت سیرم از عبودیت همی\r\nوز ربوبیت بمن نرسد دمی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت سیرم از عبودیت همی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز ربوبیت بمن نرسد دمی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "نمدام",
       "PlainText": "مانده ام بی این و بی آن من مدام\r\nچون کنم گفتا که سر می زن مدام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمانده ام بی این و بی آن من مدام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون کنم گفتا که سر می زن مدام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "لایدپدید",
       "PlainText": "این سخن را گر محل آید پدید\r\nاز سر علم و عمل آید پدید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین سخن را گر محل آید پدید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز سر علم و عمل آید پدید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ل",
       "PlainText": "چشم باید داشت بر لوح ازل\r\nچند دارم چشم بر علم و عمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچشم باید داشت بر لوح ازل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچند دارم چشم بر علم و عمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: مردی معروف به پیش یک شیخ رفت و از روی نداشتن آرامش و حسی عمیق، به شدت گریه کرد."
+      "CoupletSummary": "هوش مصنوعی: مردی سرشناس نزد شیخی رفت و از سر بی‌خودی و بی‌قراری به‌سختی گریست."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: گفت که از بندگی خسته‌ام و دیگر نمی‌توانم هیچ لحظه‌ای در بند خداوند بمانم."
+      "CoupletSummary": "هوش مصنوعی: گفت: از بندگی و طاعت خسته و سیر شده‌ام، و از سوی پروردگاری و عالم ربوبیت هم هیچ بهره و نفحه‌ای به من نمی‌رسد."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: من در حالتی بلاتکلیف هستم و نمی‌دانم چه کار کنم. در پاسخ به این حال، گفته شده که باید به طور مداوم و پیوسته بر سر کارها و مشغولیت‌هایم بزنم و فعالیت کنم."
+      "CoupletSummary": "هوش مصنوعی: گفت: پیوسته میان این دو مانده‌ام، نه بندگی دارم و نه بهره‌ای از حق؛ چه کنم؟ شیخ پاسخ داد: همواره سر بر زمین بکوب، یعنی در همین درماندگی و ناامیدی بمان و سوگواری کن."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اگر این سخن در جای خود مطرح شود، از سر دانش و عمل به وضوح مشخص خواهد شد."
+      "CoupletSummary": "هوش مصنوعی: اگر این سخن جایگاه و پذیرشی بیابد، تنها از راه دانش و عمل به دست می‌آید."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: انسان باید توجه کند به سرنوشت و تقدیر ازلی‌اش، نه تنها به دانشی که دارد و کارهایی که انجام می‌دهد."
+      "CoupletSummary": "هوش مصنوعی: اما باید به لوح ازل و تقدیر پیشین خداوند چشم دوخت؛ تا کی به دانش و کردار خود امید ببندم؟ یعنی کار به خواست و قسمت ازلی است نه به علم و عمل بنده."
     },
     {
       "VOrder": 10,

@@ -6,7 +6,7 @@
   "FullUrl": "/bahar/mostazadbk/sh9",
   "SourceName": "پروژهٔ بازبینی OCR",
   "SourceUrlSlug": "ocr",
-  "PoemSummary": "هوش مصنوعی: در این شعر، پروانه، شمع و گل در شب با هم به گفتگو درباره دشواری‌های زندگی می‌پردازند. اما با سپیده‌دم، پروانه و شمع از میان می‌روند و فقط گل باقی می‌ماند. در نهایت، راوی تنها می‌ماند و احساس تنهایی می‌کند.",
+  "PoemSummary": "هوش مصنوعی: این رباعی مستزاد شب‌نشینی پروانه و شمع و گل را نشان می‌دهد که از جفای روزگار با هم شکوه می‌کنند. با رسیدن صبح، پروانه و شمع سوخته و نابود شده‌اند و نسیم صبا گل را هم پرپر می‌کند و با خود می‌برد. در پایان شاعر، که شاهد این ماجرا بوده، تنها و بی‌همدم می‌ماند و این سرانجام، ناپایداری همه‌چیز و تنهایی آدمی را نشان می‌دهد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "پروانه و شمع و گل شبی آشفتند\r\nدر طرف چمن\r\nوز جور و جفای دهر با هم گفتند\r\nبسیار سخن\r\nشد صبح  نه پروانه به جا بود و نه شمع\r\nناگاه صبا\r\nبر گل بوزید و هر دو با هم رفتند\r\nمن ماندم و من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپروانه و شمع و گل شبی آشفتند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر طرف چمن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوز جور و جفای دهر با هم گفتند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبسیار سخن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشد صبح‌، نه پروانه به جا بود و نه شمع\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eناگاه صبا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر گل بوزید و هر دو با هم رفتند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن ماندم و من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "RobaeeMostazad",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 24
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ن",
       "PlainText": "پروانه و شمع و گل شبی آشفتند\r\nدر طرف چمن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپروانه و شمع و گل شبی آشفتند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر طرف چمن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ن",
       "PlainText": "وز جور و جفای دهر با هم گفتند\r\nبسیار سخن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوز جور و جفای دهر با هم گفتند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبسیار سخن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ا",
       "PlainText": "شد صبح  نه پروانه به جا بود و نه شمع\r\nناگاه صبا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشد صبح‌، نه پروانه به جا بود و نه شمع\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eناگاه صبا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "منماندمومن",
       "PlainText": "بر گل بوزید و هر دو با هم رفتند\r\nمن ماندم و من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر گل بوزید و هر دو با هم رفتند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن ماندم و من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: در باغی، پروانه، شمع و گل با هم در یک شب ناآرام شدند و در کنار چمن به هم برخورد کردند."
+      "CoupletSummary": "هوش مصنوعی: شبی پروانه و شمع و گل در گوشه‌ای از چمن پریشان و آشفته‌حال شدند."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: از ظلم و بی‌عدالتی زمانه، بارها با هم حرف زدند و به بحث و گفتگو پرداختند."
+      "CoupletSummary": "هوش مصنوعی: آن سه از ستم و بی‌وفایی روزگار با یکدیگر بسیار درد دل کردند."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: صبح فرا رسیده بود و نه پروانه‌ای در آنجا بود و نه شمعی، ناگهان نسیم صبحگاهی وزید."
+      "CoupletSummary": "هوش مصنوعی: چون صبح شد، نه از پروانه نشانی ماند و نه از شمع؛ پروانه در شمع سوخته و شمع نیز تا پایان سوخته و خاموش شده بود. ناگهان نسیم صبحگاهی وزید."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: نسیم به گلستان وزید و هر دو به دور رفتند، اما من تنها ماندم و خود را تنها دیدم."
+      "CoupletSummary": "هوش مصنوعی: نسیم بر گل وزید و گلبرگ‌ها را پراکند و گل هم از میان رفت؛ گویا گل و نسیم هر دو با هم رفتند. از آن جمع تنها من ماندم، تنها و بی‌همدم."
     },
     {
       "VOrder": 8,

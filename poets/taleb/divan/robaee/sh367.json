@@ -1,0 +1,56 @@
+{
+  "Id": 153990,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۶۷",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۶۷",
+  "FullUrl": "/taleb/divan/robaee/sh367",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش شراب است و آن را مایهٔ پختگی و کمال انسان خام می‌داند. شاعر شراب را به آتشی تشبیه می‌کند و در پایان با تصویری زیرکانه می‌گوید این آتش حتی خشتِ خامِ خم را می‌پزد، پس آدمی خام را نیز پخته می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "امبودپختهشود",
+      "PlainText": "خامی که می آشام بود پخته شود\r\nطفلی که بمی رام بود پخته شود\r\nمی نار بسیطی است که چون شعله زند\r\nخشت خم اگر خام بود پخته شود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخامی که می آشام بود پخته شود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطفلی که بمی رام بود پخته شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌نار بسیطی است که چون شعله زند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخشت خم اگر خام بود پخته شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "خامی که می آشام بود پخته شود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: انسان خام و بی‌تجربه اگر شراب بنوشد پخته و کامل می‌شود؛ حتی کودکی که با شراب انس گیرد و رام آن شود نیز به پختگی می‌رسد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "طفلی که بمی رام بود پخته شود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "می‌نار بسیطی است که چون شعله زند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شراب آتشی گسترده و فراگیر است که چون شعله‌ور شود، خشتِ خم را هم اگر خام باشد می‌پزد. یعنی وقتی شراب ظرفِ گلیِ خود را پخته می‌کند، نوشنده‌اش را هم پخته می‌کند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "خشت خم اگر خام بود پخته شود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,7 +6,7 @@
   "FullUrl": "/koosaj/borzooname/sh1",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این متن به توحید و خداوندی می‌پردازد که خالق زمین و زمان است. خداوندی که بر بندگانش حکمرانی می‌کند و روزی‌دهنده و رهنماست. در اینجا تأکید شده که خداوند برتر از زمان و مکان است و تمام بندگان باید بدانند که او یکی است و هیچ تصوری از او نمی‌تواند به ذهن خطور کند.",
+  "PoemSummary": "هوش مصنوعی: این بیت‌ها سرآغاز برزونامه و ستایش خداوند به شیوهٔ آغاز شاهنامه است. شاعر خدا را آفریدگار آسمان و زمین و زمان و مکان، روزی‌دهنده و راهنما و فرمانروای بندگان می‌خواند و بر یگانگی او تأکید می‌کند. در پایان می‌گوید خدا برتر از زمان و مکان است و اندیشهٔ آدمی به شناخت کامل او نمی‌رسد.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "به نام خداوند کون و مکان\r\nخدای زمین و خدای زمان\r\nخداوند ما و نه مانند ما\r\nخداوند روزی ده رهنما\r\nخدایی که چرخ روان آفرید\r\nمکان و زمین و زمان آفرید\r\nخدایی که بر بندگان پادشاست\r\nخدایی که روزی ده رهنماست\r\nخداوند هست و خداوند نیست\r\nهمه بندگانیم و ایزد یکی ست\r\nکه او برتر است از زمان و مکان\r\nبدو کی رسد بندگان را گمان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه نام خداوند کون و مکان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخدای زمین( و) خدای زمان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخداوند ما و نه مانند ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخداوند روزی ده رهنما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخدایی که چرخ روان آفرید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمکان (و) زمین و زمان آفرید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخدایی که بر بندگان پادشاست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخدایی که روزی ده رهنماست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخداوند هست و خداوند نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه بندگانیم و ایزد یکی ست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه او برتر است از زمان و مکان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدو کی رسد بندگان را گمان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ان",
       "PlainText": "به نام خداوند کون و مکان\r\nخدای زمین و خدای زمان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه نام خداوند کون و مکان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخدای زمین( و) خدای زمان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ما",
       "PlainText": "خداوند ما و نه مانند ما\r\nخداوند روزی ده رهنما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخداوند ما و نه مانند ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخداوند روزی ده رهنما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "انافرید",
       "PlainText": "خدایی که چرخ روان آفرید\r\nمکان و زمین و زمان آفرید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخدایی که چرخ روان آفرید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمکان (و) زمین و زمان آفرید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "است",
       "PlainText": "خدایی که بر بندگان پادشاست\r\nخدایی که روزی ده رهنماست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخدایی که بر بندگان پادشاست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخدایی که روزی ده رهنماست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "یست",
       "PlainText": "خداوند هست و خداوند نیست\r\nهمه بندگانیم و ایزد یکی ست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخداوند هست و خداوند نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه بندگانیم و ایزد یکی ست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -81,7 +92,9 @@
       "RhymeLetters": "ان",
       "PlainText": "که او برتر است از زمان و مکان\r\nبدو کی رسد بندگان را گمان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه او برتر است از زمان و مکان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدو کی رسد بندگان را گمان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -92,7 +105,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: به نام خداوندی که آسمان و زمین را خلق کرده و صاحب زمان و مکان است."
+      "CoupletSummary": "هوش مصنوعی: سخن را به نام خدایی آغاز می‌کنم که آفریدگار و صاحب هستی و جهان است؛ خدای زمین و خدای زمان."
     },
     {
       "VOrder": 2,
@@ -109,7 +122,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: خداوندی که ما را آفریده و هیچ‌کس مثل او نیست، روزی‌دهنده‌ای است که ما را به راه درست هدایت می‌کند."
+      "CoupletSummary": "هوش مصنوعی: او پروردگار ماست، اما هیچ شباهتی به ما ندارد؛ خدایی است که روزی می‌دهد و راه را نشان می‌دهد."
     },
     {
       "VOrder": 4,
@@ -126,7 +139,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: خدای بزرگی که جهان و همه چیز در آن را به حرکت درآورد، این زمین و زمان را نیز خلق کرد."
+      "CoupletSummary": "هوش مصنوعی: خدایی که آسمانِ گردان را آفرید و جا و زمین و زمان را پدید آورد."
     },
     {
       "VOrder": 6,
@@ -143,7 +156,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: خداییتی که بر بندگانش سلطنت دارد و روزی‌دهنده و راهنمای آنهاست."
+      "CoupletSummary": "هوش مصنوعی: خدایی که فرمانروای بندگان است و روزی‌دهنده و راهنمای آنان است."
     },
     {
       "VOrder": 8,
@@ -160,7 +173,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: خداوند وجود دارد و همچنین وجود ندارد. همه ما بندگان او هستیم و در نهایت، او یکی است."
+      "CoupletSummary": "هوش مصنوعی: او آفریدگار هر چیزی است که هست و هر چیزی که نیست؛ همهٔ ما بندهٔ اوییم و خدا یکی است و شریکی ندارد."
     },
     {
       "VOrder": 10,
@@ -177,7 +190,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: او برتری دارد بر زمان و مکان؛ از این رو، چگونه ممکن است که بندگان به او گمان ببرند؟"
+      "CoupletSummary": "هوش مصنوعی: زیرا او برتر از زمان و مکان است؛ پس پندار و اندیشهٔ بندگان کی می‌تواند به حقیقت او برسد؟"
     },
     {
       "VOrder": 12,

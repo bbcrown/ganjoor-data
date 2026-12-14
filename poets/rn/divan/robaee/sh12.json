@@ -1,0 +1,56 @@
+{
+  "Id": 155037,
+  "CatId": 3528,
+  "Title": "شماره ۱۲",
+  "FullTitle": "رضی‌الدین نیشابوری » دیوان اشعار » رباعیات » شماره ۱۲",
+  "FullUrl": "/rn/divan/robaee/sh12",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی گلایهٔ عاشقی دل‌سوخته از ستمگری معشوق است. شاعر با پرسشی سرزنش‌آمیز می‌پرسد که چرا معشوق همواره ستم می‌کند و یک بار هم جوانمردی نشان نمی‌دهد. در پایان امید دارد که اگر حال او را به معشوق بگویند، بفهمد که سزاوار رفتاری بهتر است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اشت",
+      "PlainText": "آخر همه تخم جور می باید کاشت\r\nیک رایت مردی نباید افراشت\r\nگر با تو بگویند بدانی آخر\r\nکاین سوخته دل را به از این باید داشت",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآخر همه تخم جور می‌باید کاشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک رایت مردی نباید افراشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر با تو بگویند بدانی آخر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکاین سوخته دل را به از این باید داشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آخر همه تخم جور می‌باید کاشت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر با گلایه از معشوق می‌پرسد: آیا باید همیشه فقط تخم ستم کاشت و حتی یک بار هم پرچم جوانمردی و بزرگواری را برافراشت؟ یعنی چرا یک بار هم از سر مردانگی و مهربانی رفتار نمی‌کنی؟"
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "یک رایت مردی نباید افراشت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گر با تو بگویند بدانی آخر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر کسی حال مرا به تو بگوید، سرانجام خواهی فهمید که با این عاشق دل‌سوخته باید بهتر از این رفتار کرد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "کاین سوخته دل را به از این باید داشت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

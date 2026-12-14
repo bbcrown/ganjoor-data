@@ -1,0 +1,56 @@
+{
+  "Id": 153812,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۸۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۸۹",
+  "FullUrl": "/taleb/divan/robaee/sh189",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش بخشندگی ممدوح است. شاعر دست او را به ابری گنج‌بار مانند می‌کند و بخشش را سرشت او می‌داند. در پایان، با اشاره به باور قدیم که مار نگهبان گنج است، می‌گوید دستش چنان گنجی است که حتی مار نیز از دور هوس دیدن آن را دارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یدنگنج",
+      "PlainText": "ای کار کفت چو ابر باریدن گنج\r\nوی شغل طبیعت تو باریدن گنج\r\nگنج است ترا دست عجب نیست که مار\r\nاز دور نماید هوس دیدن گنج",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای کار کفت چو ابر باریدن گنج\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوی شغل طبیعت تو باریدن گنج\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگنج است ترا دست، عجب نیست که مار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز دور نماید هوس دیدن گنج\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای کار کفت چو ابر باریدن گنج",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که کار دستت مانند ابر، باراندن گنج است و پیشه و سرشت تو نیز گنج‌افشانی است. یعنی بخشندگی تو مانند باران ابر بی‌دریغ و همیشگی است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وی شغل طبیعت تو باریدن گنج",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گنج است ترا دست، عجب نیست که مار",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دست تو خود گنج است؛ پس شگفت نیست که مار، که در باور قدیم نگهبان گنج است، از دور آرزوی دیدن این گنج را نشان دهد. یعنی حتی نگهبان گنج‌ها هم شیفتهٔ دست بخشندهٔ توست."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "از دور نماید هوس دیدن گنج",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "Id": 152330,
+  "CatId": 3496,
+  "Title": "شمارهٔ  ۴۰۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » غزلیات » شمارهٔ  ۴۰۱",
+  "FullUrl": "/taleb/divan/ghazal/sh401",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: عاشق در این غزل از سوختگی کامل در آتش عشق می‌گوید: آن‌قدر سوخته که نه ناله‌ای برایش مانده و نه نفسی. عشق، هوس و تمنا را در او سوزانده و از دیدن محمل و شنیدن بانگ جرس بی‌تاب می‌شود. در پایان می‌گوید بال و پرش چنان سوخته که دیگر توان پرواز در هوای عشق ندارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "سمسوختهاست",
+      "PlainText": "شعله عشق تو چون خار و خسم سوخته است\r\nبرگ یک ناله ندارم بنفسم سوخته است\r\nسنگ راه طلبم خار تمنایی نیست\r\nشعله عشق تو در دل هوسم سوخته است\r\nچون نیاید دلم از دیدن محمل بسماع\r\nمنکه تأثیر فغان جرسم سوخته است\r\nپاسبان نفسم کین دل افروخته را\r\nتا بر آورده ام از دل قفسم سوخته است\r\nنیست طالب هوس عشق مرا پروازی\r\nپر پروانه و بال مگسم سوخته است",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشعلهٔ عشق تو چون خار و خسم سوخته است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرگ یک ناله ندارم بنفسم سوخته است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسنگ راه طلبم خار تمنایی نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشعلهٔ عشق تو در دل هوسم سوخته است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون نیاید دلم از دیدن محمل بسماع\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمنکه تأثیر فغان جرسم سوخته است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپاسبان نفسم کین دل افروخته را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا بر آورده ام از دل قفسم سوخته است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیست «طالب» هوس عشق مرا پروازی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپر پروانه و بال مگسم سوخته است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghazal",
+      "CoupletsCount": 5,
+      "MetreId": 7
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "شعلهٔ عشق تو چون خار و خسم سوخته است",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شعلهٔ عشق تو مرا مانند خار و خس سوزانده است. دیگر توشهٔ یک ناله هم ندارم، چون نفسم نیز سوخته است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "برگ یک ناله ندارم بنفسم سوخته است",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "سنگ راه طلبم خار تمنایی نیست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در راه طلب، هیچ خارِ آرزویی سنگ راه من نیست، زیرا شعلهٔ عشق تو هوس را در دلم سوزانده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "شعلهٔ عشق تو در دل هوسم سوخته است",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 5,
+      "Position": "Right",
+      "Text": "چون نیاید دلم از دیدن محمل بسماع",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چرا دلم از دیدن محمل یار به وجد و سماع نیاید؟ من کسی هستم که اثر نالهٔ زنگ کاروان مرا سوزانده است."
+    },
+    {
+      "VOrder": 6,
+      "Position": "Left",
+      "Text": "منکه تأثیر فغان جرسم سوخته است",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 7,
+      "Position": "Right",
+      "Text": "پاسبان نفسم کین دل افروخته را",
+      "CoupletIndex": 3,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من نگهبان نفس خود هستم، چون این دل شعله‌ور را از سینه بیرون آورده‌ام و قفس سینه‌ام از آتش آن سوخته است."
+    },
+    {
+      "VOrder": 8,
+      "Position": "Left",
+      "Text": "تا بر آورده ام از دل قفسم سوخته است",
+      "CoupletIndex": 3,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 9,
+      "Position": "Right",
+      "Text": "نیست «طالب» هوس عشق مرا پروازی",
+      "CoupletIndex": 4,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: طالب، هوسِ عشق دیگر توان پرواز به من نمی‌دهد. هم پر پروانه‌وارم سوخته و هم بال مگس‌مانندم؛ یعنی چیزی برای پریدن برایم نمانده است."
+    },
+    {
+      "VOrder": 10,
+      "Position": "Left",
+      "Text": "پر پروانه و بال مگسم سوخته است",
+      "CoupletIndex": 4,
+      "SectionIndex1": 0
+    }
+  ]
+}

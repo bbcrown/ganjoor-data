@@ -1,0 +1,56 @@
+{
+  "Id": 154159,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۳۶ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۳۶ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh536",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی شادیِ شبی را بیان می‌کند که وصالِ یار به جای حسرتِ هجران نشسته و جلوهٔ معشوق چشمِ شاعر را پر کرده است. در بیت دوم شاعر می‌گوید حتی هر گردی که از راهِ معشوق برخاسته برای چشمش آشنا و گرامی بوده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ادرچشمم",
+      "PlainText": "امشب حسرت نیافت جادر چشمم\r\nوصل آمد و کرد جلوها در چشمم\r\nاز رهگذر شاهد مقصود نخاست\r\nگردی که نیامد آشنا در چشمم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eامشب حسرت نیافت جادر چشمم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوصل آمد و کرد جلوها در چشمم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز رهگذر شاهد مقصود نخاست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگردی که نیامد آشنا در چشمم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "امشب حسرت نیافت جادر چشمم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: امشب دیگر حسرت و افسوسِ دوری در چشمم جایی نداشت، زیرا وصالِ یار فرا رسید و جلوه‌های گوناگونش را در برابر چشمم آشکار کرد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وصل آمد و کرد جلوها در چشمم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "از رهگذر شاهد مقصود نخاست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از راهی که معشوقِ مطلوب از آن می‌گذشت، هیچ گردی برنخاست که برای چشمم آشنا و خوشایند نباشد. یعنی هر ذرهٔ غبارِ راهِ یار برای چشمم آشنا و چون سرمه عزیز بود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "گردی که نیامد آشنا در چشمم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

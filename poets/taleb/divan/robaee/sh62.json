@@ -1,0 +1,56 @@
+{
+  "Id": 153685,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۲",
+  "FullUrl": "/taleb/divan/robaee/sh62",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از سرگشتگی خود می‌نالد: هم خودش گمراه است و هم راهنمایش خیال ناممکن در سر دارد. سپس امید را به بیابانی تشبیه می‌کند که راهش دشوار است و پای آرزویش پر از خار، و با پرسشی ناامیدانه می‌پرسد که این راه را چگونه می‌توان پیمود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یشاست",
+      "PlainText": "گمراهم و رهبرم محال اندیش است\r\nصد قافله آوارگیم در پیش است\r\nچون وادی امید کنم طی که مرا\r\nره مشکل و پای آرزو پرنیش است",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگمراهم و رهبرم محال اندیش است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصد قافله آوارگیم در پیش است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون وادی امید کنم طی، که مرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eره مشکل و پای آرزو پرنیش است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گمراهم و رهبرم محال اندیش است",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من راه را گم کرده‌ام و راهنمایم هم در اندیشهٔ امری ناممکن و خیال‌باف است؛ از این رو سرگردانی‌ای به اندازهٔ صد کاروان پیش روی من است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "صد قافله آوارگیم در پیش است",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چون وادی امید کنم طی، که مرا",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چگونه بیابان امید را بپیمایم، در حالی که راه دشوار است و پای آرزوی من پر از خار و زخم است؟"
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "ره مشکل و پای آرزو پرنیش است",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

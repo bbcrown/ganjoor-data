@@ -1,0 +1,56 @@
+{
+  "Id": 153655,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۲",
+  "FullUrl": "/taleb/divan/robaee/sh32",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف زیبایی معشوق است. شاعر در بیت نخست خط چهرهٔ او را به هاله‌ای گرد ماه و خال کنار لبش را به مگسی بر شهد مانند می‌کند. در بیت دوم از تماشای خود می‌گوید که در آن همهٔ تنش چشم و همهٔ چشمش نگاه به روی معشوق می‌شود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "هست",
+      "PlainText": "خطش بر رخ چو هاله برگرد مهست\r\nبر شهد لبش مگس ز خال سیهست\r\nجسمم در دیدنش سرا پا چشمست\r\nوآن چشم بروی او سراسر نگهست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخطش بر رخ چو هاله برگرد مهست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر شهد لبش مگس ز خال سیهست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجسمم در دیدنش سرا پا چشمست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوآن چشم بروی او سراسر نگهست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "خطش بر رخ چو هاله برگرد مهست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خط (موی تازه‌رستهٔ) چهرهٔ معشوق مانند هاله‌ای است که گرد ماهِ رخسارش حلقه زده است. خال سیاه کنار لبش هم مانند مگسی است که بر شهدِ شیرین لب او نشسته است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بر شهد لبش مگس ز خال سیهست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "جسمم در دیدنش سرا پا چشمست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هنگام دیدن معشوق، سراسر تن من چشم می‌شود و همهٔ آن چشم نیز یکسره نگاه به روی اوست؛ یعنی تمام وجودم در تماشای او محو می‌شود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "وآن چشم بروی او سراسر نگهست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

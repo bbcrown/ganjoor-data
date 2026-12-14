@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh71",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل عاشقانه در وصف زیبایی معشوق است. شاعر روی او را برتر از خورشید، چشمش را آهن‌ربای دل سنگدلان و زلف و کاکلش را عنبرافشان و جان‌بخش می‌داند. غبار قدم معشوق را غم‌زدا و آمدن او را مایهٔ گشوده شدن درِ بخت می‌شمارد. در بیت پایانی با تخلص «خاقان» بوی کاکل او را به نافهٔ مشک چین مانند می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ز خورشید فلک دل می رباید\r\nمه من گر ز برقع رخ نماید\r\nمگر آهن ربا شد چشم مستت\r\nکه از آهن دلان دل  می رباید\r\nنسیم زلف تو عنبرفشان است\r\nشمیم کاکلت جان می فزاید\r\nچو خاکستر کز او آینه پاک است\r\nغبار مقدمت غم می زداید\r\nدر اقبال بر رویم شود باز\r\nچو آن مه پیکرم از در درآید\r\nدهد بر یاد خاقان نافه چین\r\nگره چون از خم کاکل گشاید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز خورشید فلک دل می‌رباید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمه من گر ز برقع رخ نماید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمگر آهن‌ربا شد چشم مستت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه از آهن‌دلان دل‌ می‌رباید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنسیم زلف تو عنبرفشان است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشمیم کاکلت جان می‌فزاید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو خاکستر کز او آینه پاک است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغبار مقدمت غم می‌زداید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرِ اقبال بر رویم شود باز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو آن مه‌پیکرم از در درآید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدهد بر یاد خاقان نافهٔ چین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگره چون از خم کاکل گشاید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ز خورشید فلک دل می‌رباید",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر ماه من، یعنی معشوق، روی خود را از نقاب بیرون آورد، حتی از خورشید آسمان هم دل می‌برد و او را شیفتهٔ خود می‌کند."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "مگر آهن‌ربا شد چشم مستت",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر می‌پرسد: آیا چشم مست تو آهن‌ربا شده است که حتی دل سنگدلان و سخت‌دلان را هم به سوی خود می‌کشد؟"
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "نسیم زلف تو عنبرفشان است",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نسیمی که از زلف تو برمی‌خیزد بوی عنبر می‌پراکند و بوی خوش کاکل تو به جان نیرو و زندگی می‌بخشد."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "چو خاکستر کز او آینه پاک است",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همان‌گونه که خاکستر آینه را از زنگار پاک می‌کند، گرد و غبار قدم تو نیز غم را از دل می‌زداید."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "درِ اقبال بر رویم شود باز",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرگاه آن معشوق ماه‌اندام از در به خانه‌ام بیاید، درِ بخت و سعادت به روی من گشوده می‌شود."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "دهد بر یاد خاقان نافهٔ چین",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی معشوق گره از پیچ‌وتاب کاکلش باز می‌کند، بوی آن، نافهٔ مشک چین را به یاد خاقان (شاعر) می‌آورد. یعنی زلف او به خوشبویی مشک ختن است."
     },
     {
       "VOrder": 12,

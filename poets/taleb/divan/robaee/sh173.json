@@ -1,0 +1,56 @@
+{
+  "Id": 153796,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۷۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۷۳",
+  "FullUrl": "/taleb/divan/robaee/sh173",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: عاشق از رنجوری روزافزون دل و دور شدن از آسایش شکایت می‌کند. سپس با بازی بر واژهٔ «شور» می‌گوید نمک و لب لعل معشوق شورانگیز و شورند، اما بخت بد او از همه شورتر است و ریشهٔ رنجش همین بدبختی است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ورتراست",
+      "PlainText": "هرروز دلم ز ناله رنجورتر است\r\nراهم بدیار عافیت دورتر است\r\nکان نمک و لعل تو این هردو بطعم\r\nشورنده ولی بخت بمن شورتر است",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرروز دلم ز ناله رنجورتر است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eراهم بدیار عافیت دورتر است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکان نمک و لعل تو این هردو بطعم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشورنده ولی بخت بمن شورتر است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "هرروز دلم ز ناله رنجورتر است",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلم هر روز از ناله و زاری بیمارتر و آزرده‌تر می‌شود و راه من به سرزمین آسایش و سلامت هر روز دورتر می‌گردد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "راهم بدیار عافیت دورتر است",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "کان نمک و لعل تو این هردو بطعم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ملاحت و نمکِ زیبایی تو و لب لعل‌گونه‌ات هر دو در مزه شورند و دل را به شور و آشوب می‌اندازند، اما بخت من از آن‌ها هم شورتر است؛ یعنی بدبختی من از شوری که زیبایی تو برمی‌انگیزد بیشتر است. شاعر با دو معنای «شور» (مزهٔ شور و بخت بد و نیز هیجان و آشوب) بازی کرده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "شورنده ولی بخت بمن شورتر است",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

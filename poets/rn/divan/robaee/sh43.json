@@ -1,0 +1,56 @@
+{
+  "Id": 155068,
+  "CatId": 3528,
+  "Title": "شماره ۴۳",
+  "FullTitle": "رضی‌الدین نیشابوری » دیوان اشعار » رباعیات » شماره ۴۳",
+  "FullUrl": "/rn/divan/robaee/sh43",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی سخن عاشقی است که از معشوق جدا شده و می‌رود. او جز حسرت فراوان، اشک خونین و دل پرخون چیزی با خود نمی‌برد. در پایان، روزگار وصال را که دل بر سفرهٔ آن نشسته بود، با اندوه امروزِ هجران مقایسه می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ونبردیم",
+      "PlainText": "رفتیم و هزار حسرت افزون بردیم\r\nواین اشک چو رخسار تو گلگون بردیم\r\nوآن دل که به خوان وصلت اندر بودی\r\nاز غصه هجران تو پر خون بردیم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرفتیم و هزار حسرت افزون بردیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eواین اشک چو رخسار تو گلگون بردیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوآن دل که به خوان وصلت اندر بودی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز غصه هجران تو پر خون بردیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "رفتیم و هزار حسرت افزون بردیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از کوی تو رفتیم و بیش از هزار حسرت و افسوس با خود بردیم؛ و این اشک‌های سرخ و خونین را که همچون چهرهٔ گلگون تو سرخ است، همراه خود بردیم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "واین اشک چو رخسار تو گلگون بردیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "وآن دل که به خوان وصلت اندر بودی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: و آن دلی را که روزگاری بر سفرهٔ وصال تو نشسته و از دیدارت بهره‌مند بود، اکنون از اندوه جدایی تو لبریز از خون و غم با خود بردیم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "از غصه هجران تو پر خون بردیم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

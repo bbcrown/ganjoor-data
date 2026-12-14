@@ -1,0 +1,56 @@
+{
+  "Id": 154187,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۶۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۶۴",
+  "FullUrl": "/taleb/divan/robaee/sh564",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی خودستایی شاعرانهٔ طالب آملی است. شاعر سبک و شیوهٔ خود را ممتاز می‌داند و خود را از آه وارستگان سرافرازتر می‌شمارد. سپس با تضادی میان بی‌بال‌وپری‌اش و پرواز بلندش در سخن، برتری خود را در شاعری نشان می‌دهد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ازترم",
+      "PlainText": "آنم که ز طرز خویش ممتاز ترم\r\nوز آه مجردان سر افرازترم\r\nبال و پر موری نه ودر اوج سخن\r\nاز همت خود بلند پروازترم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که ز طرز خویش ممتاز ترم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز آه مجردان سر افرازترم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبال و پر موری نه ودر اوج سخن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز همت خود بلند پروازترم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنم که ز طرز خویش ممتاز ترم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که به سبب شیوهٔ خاص خودم از دیگران برجسته‌ترم، و از آهِ وارستگان و مجردان (که به آسمان بالا می‌رود) سربلندترم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وز آه مجردان سر افرازترم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بال و پر موری نه ودر اوج سخن",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با آنکه حتی به اندازهٔ مورچه‌ای بال و پر ندارم، در اوج سخن‌سرایی از همت بلند خودم هم بلندپروازترم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "از همت خود بلند پروازترم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

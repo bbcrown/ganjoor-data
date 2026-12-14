@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh39",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل عاشقانه دربارهٔ سربلندی دل عاشق از عشق معشوق است. شاعر شگفت‌زده است که معشوقِ شاه‌گونه در دل درویش‌وار و ویران او جا گرفته است. سپس می‌گوید فدایی معشوق در برابر آسمان سر خم نمی‌کند، عاشق او از همهٔ جهان می‌گذرد و نوشندهٔ شراب از دست او به آب حیات نیازی ندارد. در پایان، خاقان می‌گوید حتی صد پری هم نمی‌تواند نگاهش را از یار برگرداند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "بس که مهر تو ای صنم دیده است\r\nدلم از افتخار بالیده است\r\nور نه شاهی به خانه درویش\r\nحیرتم من چگونه گنجیده است\r\nشاه باز محبتت چون جغد\r\nدل ویرانه ام پسندیده  است\r\nسر فرو ناورد به چرخ برین\r\nهر که دور سر تو گردیده است\r\nهر که نرد محبتت بازد\r\nبا همه کاینات برچیده است\r\nنکند میل چشمه حیوان\r\nآن که می از کف تو نوشیده است\r\nجلوه گر صد پری کند خاقان\r\nچشم از غیر یار پوشیده است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبس که مهر تو ای صنم دیده است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدلم از افتخار بالیده است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eور نه شاهی به خانهٔ درویش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحیرتم من چگونه گنجیده است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاه‌باز محبتت چون جغد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل ویرانه‌ام پسندیده‌ است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسر فرو ناورد به چرخِ برین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر که دور سر تو گردیده است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که نرد محبتت بازد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا همه کائنات برچیده است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنکند میل چشمهٔ حیوان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن که می از کف تو نوشیده است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجلوه گر صد پری کند، خاقان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچشم از غیر یار پوشیده است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "بس که مهر تو ای صنم دیده است",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق، دلم از بس که مهر و محبت تو را دیده، از سربلندی و افتخار بزرگ و بالیده شده است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "ور نه شاهی به خانهٔ درویش",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر چنین نبود، در شگفتم که چگونه پادشاهی چون تو در خانهٔ کوچک درویشی چون من، یعنی دلم، جا گرفته است."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "شاه‌باز محبتت چون جغد",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاهین بلندپرواز عشق تو، مانند جغدی که ویرانه را برمی‌گزیند، دل ویران مرا برای ماندن پسندیده است."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "سر فرو ناورد به چرخِ برین",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: کسی که گرد سر تو گشته و فدایی تو شده، در برابر آسمان بلند هم سر فرود نمی‌آورد."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "هر که نرد محبتت بازد",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر کس در بازی نرد عشق تو شرکت کند، همهٔ هستی را باخته و از همهٔ جهان دل کنده و بساطش را با آن برچیده است."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "نکند میل چشمهٔ حیوان",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: کسی که از دست تو شراب نوشیده، دیگر به آب حیات نیز رغبتی ندارد."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "جلوه گر صد پری کند، خاقان",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر صد پری‌روی هم خود را جلوه دهند، خاقان چشم از همه جز یار خود بسته است."
     },
     {
       "VOrder": 14,

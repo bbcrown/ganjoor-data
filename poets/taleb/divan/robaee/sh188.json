@@ -1,0 +1,56 @@
+{
+  "Id": 153811,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۸۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۸۸",
+  "FullUrl": "/taleb/divan/robaee/sh188",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش بزرگی بخشنده است. شاعر نخست می‌گوید که شکوه و توجه ممدوح فرودستان را به اوج می‌رساند. سپس، ظاهراً به هنگام بیماری او، تپش تند نبضش را نه نشانهٔ بیماری، بلکه موج‌زدنِ دریای بخشندگی دستش می‌شمارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وج",
+      "PlainText": "ای برده بچرخ از حشم چشمت فوج\r\nوی فرق حضیض را رسانیده باوج\r\nشریان تو نیست مضطرب کآمده است\r\nدریای کفت ز نبض موجی در موج",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای برده بچرخ از حشم چشمت فوج\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوی فرق حضیض را رسانیده باوج\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشریان تو نیست مضطرب کآمده است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدریای کفت ز نبض موجی در موج\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای برده بچرخ از حشم چشمت فوج",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که با شکوه و نظرِ تو گروه‌گروه مردم به آسمان رسیده‌اند (به مقام بلند رسیده‌اند)، و ای کسی که سرِ افتادگان و فرودستان را به اوج بلندی رسانده‌ای."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وی فرق حضیض را رسانیده باوج",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "شریان تو نیست مضطرب کآمده است",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تند زدنِ نبضت از پریشانی و بیماریِ رگ تو نیست؛ بلکه دریای دستِ بخشنده‌ات است که موج‌درموج در نبضت پیدا شده است. یعنی تپش نبض را نشانهٔ جوشش بخشندگی ممدوح می‌داند، نه نشانهٔ بیماری."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "دریای کفت ز نبض موجی در موج",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

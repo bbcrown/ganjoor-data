@@ -6,7 +6,7 @@
   "FullUrl": "/bahar/tasnifbk/sh16",
   "SourceName": "پروژهٔ بازبینی OCR",
   "SourceUrlSlug": "ocr",
-  "PoemSummary": "هوش مصنوعی: این شعر درباره عشق و غم و زیبایی زنانه است. شاعر به عشق و غم خود از قمر اشاره می‌کند و بیان می‌کند که هیچ غم دیگری ندارد. او به زیبایی خاص زن اشاره می‌کند و اینکه هیچ کس به زیبایی و هنر او نمی‌رسد. او همچنین از زنان می‌خواهد که جهل را کنار بگذارند و به هنر و آداب اهمیت دهند. در نهایت، شاعر از محبوب خود می‌خواهد که دل خدا را به کسی ندهد و تأکید می‌کند که گل کسی را آزار نمی‌بیند. این اشعار نه تنها به زیبایی و عشق می‌پردازند بلکه به مهم بودن آگاهی و هنر در زندگی زنان نیز اشاره دارند.",
+  "PoemSummary": "هوش مصنوعی: این تصنیف در دستگاه سه‌گاه با زبان عاشقانه آغاز می‌شود و در ستایش یار، به وضع زنان می‌رسد. شاعر از زندانی‌بودن زنان و نادانی و خواری آنان شکوه می‌کند و آن را سرنوشتی تلخ می‌داند. در بند دوم، زن هنرمند و باسواد را می‌ستاید و از زنان می‌خواهد کتاب بخوانند و حجاب را کنار بگذارند و به حرف بدگویان اعتنا نکنند.",
   "Sections": [
     {
       "Index": 0,
@@ -26,7 +26,8 @@
       "RhymeLetters": "",
       "PlainText": "به دل جز غم آن قمر ندارم\r\nخوشم ز آنکه غم دگر ندارم\r\nکند داغ دلم همیشه تازه\r\nاز این مطلب تازه تر ندارم  تکرار\r\nقسم خورده که رخساره نپوشد\r\nبه جز با من دلداده نجوشد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه دل جز غم آن قمر ندارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخوشم ز آنکه غم دگر ندارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکند داغ دلم همیشه تازه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز این مطلب تازه‌تر ندارم (‌تکرار)\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقسم خورده که رخساره نپوشد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه جز با من دلداده نجوشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 1,
@@ -46,7 +47,8 @@
       "RhymeLetters": "د",
       "PlainText": "زنی کاو به جهان هنر ندارد\r\nز حسن بشری خبر ندارد\r\nبناز ای زن با هنر که عالم\r\nگلی از تو شکفته تر ندارد\r\nزنانی که به جهل در حجابند\r\nز آداب و هنر بهره نیابند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزنی کاو به جهان هنر ندارد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز حسن بشری خبر ندارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبناز ای زن با هنر که عالم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگلی از تو شکفته‌تر ندارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزنانی که به جهل در حجابند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز آداب و هنر بهره نیابند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 10
+      "CoupletsCount": 10,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 2,
@@ -56,7 +58,8 @@
       "RhymeLetters": "",
       "PlainText": "جمال بشر تویی\r\nز گل تازه تر تویی\r\nبه پاکی سمر تویی\r\nکه رشگ قمر تویی\r\nعزیزم\r\nدر عالم\r\nجای زن\r\nباید باشد بر روی دیده\r\nزن در زندان\r\nیارب که دیده\r\nچه  شد عزیزان که حال نسوان - بود بدینسان زار\r\nسیاهکاری و جهل و خواری - بود مدامش کار\r\nوای بهارا بهارا مزن دم خدا را ز راز نهان\r\nوای که ما را که ما را مقدر شد این از جهان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجمال بشر تویی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز گل تازه‌تر تویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه پاکی سمر تویی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه رشگ قمر تویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعزیزم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر عالم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجای زن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباید باشد بر روی دیده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزن در زندان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیارب که دیده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه‌ شد عزیزان که حال نسوان - بود بدینسان زار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسیاهکاری و جهل و خواری -‌بود مدامش کار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوای بهارا بهارا مزن دم خدا را ز راز نهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوای که ما را، که ما را، مقدر شد این از جهان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 10
+      "CoupletsCount": 10,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -66,7 +69,8 @@
       "RhymeLetters": "هواییبهجزاینبهسرندارم",
       "PlainText": "هوایی به جز این به سر ندارم\r\nهوایی به جز این به سر ندارم",
       "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eهوایی به جز این به سر ندارم\u003C/p\u003E\r\n\u003Cp\u003Eهوایی به جز این به سر ندارم\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -76,7 +80,8 @@
       "RhymeLetters": "",
       "PlainText": "فرو خوان کتاب را\r\nبرافکن حجاب را\r\nازبن بیش تر به گل\r\nمپوش آفتاب را\r\nای دلبر جان پرور\r\nطی شد عمرم  در آرزویت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفرو خوان کتاب را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرافکن حجاب را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eازبن بیش‌تر به گل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمپوش آفتاب را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای دلبر، جان پرور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطی شد عمرم ‌در آرزویت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 4,
@@ -86,7 +91,8 @@
       "RhymeLetters": "ی",
       "PlainText": "که چون تو دلبر چراکنی سر به ذلت و خواری\r\nخدا نماید ز دیده بد تو را نگهداری\r\nآه نگارا نگارا مده دل خدا را به حرف کسی\r\nوای که گل را زیانی نباشد ز خار و خسی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه چون تو دلبر چراکنی سر به ذلت و خواری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخدا نماید ز دیدهٔ بد تو را نگهداری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآه نگارا نگارا مده دل خدا را به حرف کسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوای که گل را زیانی نباشد ز خار و خسی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 5,
@@ -96,7 +102,8 @@
       "RhymeLetters": "ت",
       "PlainText": "چنین زن به جهان ثمر ندارد\r\nروزم باشد چو تار مویت",
       "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eچنین زن به جهان ثمر ندارد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn2\u0022\u003E\u003Cp\u003Eروزم باشد چو تار مویت\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreRefSectionIndex": 1
     }
   ],
   "Verses": [
@@ -104,7 +111,8 @@
       "VOrder": 1,
       "Position": "Paragraph",
       "Text": "۱",
-      "CoupletIndex": 0
+      "CoupletIndex": 0,
+      "CoupletSummary": "هوش مصنوعی: شمارهٔ بند نخست تصنیف است."
     },
     {
       "VOrder": 2,
@@ -113,7 +121,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 1,
-      "CoupletSummary": "هوش مصنوعی: من فقط به خاطر غم آن قمر در دل خود ناراحت هستم و خوشحالم که غم دیگری ندارم."
+      "CoupletSummary": "هوش مصنوعی: در دلم جز غم عشق آن یار ماه‌روی چیزی نیست و خوشحالم که غم دیگری ندارم."
     },
     {
       "VOrder": 3,
@@ -130,7 +138,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 1,
-      "CoupletSummary": "هوش مصنوعی: درد دل من همیشه تازه و زنده است و برایم از این موضوع تازه‌تر و ناراحت‌کننده‌تر وجود ندارد."
+      "CoupletSummary": "هوش مصنوعی: این غم عشق همیشه داغ دلم را تازه می‌کند و سخنی تازه‌تر از این ندارم."
     },
     {
       "VOrder": 5,
@@ -147,7 +155,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 1,
-      "CoupletSummary": "هوش مصنوعی: او قسم خورده که چهره‌اش را تنها برای من آشکار کند و با کسی غیر از من عاشقانه رفتار نکند."
+      "CoupletSummary": "هوش مصنوعی: یار سوگند خورده که چهره‌اش را نپوشاند و جز با من که دلباخته‌ام با کسی معاشرت و هم‌نشینی نکند."
     },
     {
       "VOrder": 7,
@@ -164,7 +172,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: من هیچ فکر و آرزویی جز این ندارم."
+      "CoupletSummary": "هوش مصنوعی: آرزویی جز این در سر ندارم."
     },
     {
       "VOrder": 9,
@@ -181,7 +189,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: تو زیباترین و تازه‌ترین جلوه‌ی بشری."
+      "CoupletSummary": "هوش مصنوعی: ای یار، تو زیبایی آدمی را به کمال داری و از گل تازه‌تر و شاداب‌تری."
     },
     {
       "VOrder": 11,
@@ -198,7 +206,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: تو به پاکی و زیبایی سمر، و به اندازه‌ی قمر، درخشان و جذابی."
+      "CoupletSummary": "هوش مصنوعی: تو به پاکدامنی زبانزدی و ماه به زیبایی تو رشک می‌برد."
     },
     {
       "VOrder": 13,
@@ -215,7 +223,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: عزیزم در جهان وجود دارد."
+      "CoupletSummary": "هوش مصنوعی: ای عزیزم، در این جهان..."
     },
     {
       "VOrder": 15,
@@ -232,7 +240,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: بهتر است زن در جایگاهی محترم و مورد توجه قرار داشته باشد."
+      "CoupletSummary": "هوش مصنوعی: جای زن باید بر روی چشم باشد، یعنی باید او را بسیار گرامی داشت."
     },
     {
       "VOrder": 17,
@@ -249,7 +257,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: زنی در زندان به یاد کسی است که به او فکر می‌کند و احساساتش را در مورد او بیان می‌کند. او در حال تجربه کردن حس تنهایی و غم ناشی از دوری است."
+      "CoupletSummary": "هوش مصنوعی: خدایا، چه کسی دیده است که زن را در زندان نگه دارند؟ اشاره به محبوس‌بودن زنان در خانه و حجاب است."
     },
     {
       "VOrder": 19,
@@ -266,7 +274,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: چه بر سر عزیزان آمده است که حال زنان این چنین زار و در رنج و عذاب هستند؟ آیا همیشه کارشان در چنگ جهل و نادانی و بی‌احترامی بوده است؟"
+      "CoupletSummary": "هوش مصنوعی: ای عزیزان، چه شده که حال زنان چنین زار و پریشان است و همیشه گرفتار تیره‌روزی و نادانی و خواری‌اند؟"
     },
     {
       "VOrder": 21,
@@ -283,7 +291,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: آه ای بهار، چرا دم نزنید؟ این راز پنهانی را نگوید. وای از وضعیت ما که این سرنوشت برای ما از دنیا رقم خورده است."
+      "CoupletSummary": "هوش مصنوعی: شاعر به خود می‌گوید: ای بهار، تو را به خدا از این راز پنهان سخن مگو؛ افسوس که سرنوشت ما از جهان همین شده است."
     },
     {
       "VOrder": 23,
@@ -297,7 +305,8 @@
       "VOrder": 24,
       "Position": "Paragraph",
       "Text": "۲‌",
-      "CoupletIndex": 12
+      "CoupletIndex": 12,
+      "CoupletSummary": "هوش مصنوعی: شمارهٔ بند دوم تصنیف است."
     },
     {
       "VOrder": 25,
@@ -306,7 +315,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 1,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: زنی که در جهان هنر ندارد و از زیبایی‌های انسانی چیزی نمی‌داند."
+      "CoupletSummary": "هوش مصنوعی: زنی که در جهان هنر و دانشی ندارد، از زیبایی واقعی انسانی بی‌بهره است."
     },
     {
       "VOrder": 26,
@@ -323,7 +332,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 1,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ای زن با هنر، تو زیبایی و هنرمندی که هیچ چیزی در جهان به اندازه تو ناز و لطافت ندارد."
+      "CoupletSummary": "هوش مصنوعی: ای زن هنرمند و دانا، به خود ببال، زیرا جهان گلی شکفته‌تر و زیباتر از تو ندارد."
     },
     {
       "VOrder": 28,
@@ -340,7 +349,7 @@
       "CoupletIndex": 15,
       "SectionIndex1": 1,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: زنان که به دلیل نادانی و جهل، خود را در حجاب قرار داده‌اند، از آداب و هنر واقعی بی‌بهره خواهند بود."
+      "CoupletSummary": "هوش مصنوعی: زنانی که به سبب نادانی در حجاب مانده‌اند، از ادب و هنر بهره‌ای نمی‌برند."
     },
     {
       "VOrder": 30,
@@ -357,7 +366,7 @@
       "CoupletIndex": 16,
       "SectionIndex1": 1,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: چنین زنی در دنیا فایده‌ای ندارد."
+      "CoupletSummary": "هوش مصنوعی: چنین زنی در جهان ثمر و فایده‌ای ندارد."
     },
     {
       "VOrder": 32,
@@ -366,7 +375,7 @@
       "CoupletIndex": 17,
       "SectionIndex1": 1,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: کتاب را با دقت بخوان و پرده را کنار بزن."
+      "CoupletSummary": "هوش مصنوعی: کتاب را بخوان و حجاب را کنار بگذار."
     },
     {
       "VOrder": 33,
@@ -383,7 +392,7 @@
       "CoupletIndex": 18,
       "SectionIndex1": 1,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: آفتاب را بیش از حد در زیر گل‌ها پنهان نکن."
+      "CoupletSummary": "هوش مصنوعی: بیش از این خورشید چهره‌ات را با گل نپوشان؛ یعنی زیبایی و وجود خود را پنهان مکن."
     },
     {
       "VOrder": 35,
@@ -400,7 +409,7 @@
       "CoupletIndex": 19,
       "SectionIndex1": 1,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: ای محبوب من، عمر من در آرزوی تو سپری شد."
+      "CoupletSummary": "هوش مصنوعی: ای دلبر جان‌بخش، عمرم در آرزوی تو سپری شد."
     },
     {
       "VOrder": 37,
@@ -417,7 +426,7 @@
       "CoupletIndex": 20,
       "SectionIndex1": 1,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: روز من به آن زیبایی و لطافتی باشد مانند تار موی تو."
+      "CoupletSummary": "هوش مصنوعی: روزگارم مانند تار موی تو سیاه و تیره است."
     },
     {
       "VOrder": 39,
@@ -426,7 +435,7 @@
       "CoupletIndex": 21,
       "SectionIndex1": 1,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: چرا باید به خاطر تو خود را خوار کنم؟ خدا از دیده‌های بدت تو را محافظت می‌کند."
+      "CoupletSummary": "هوش مصنوعی: دلبری چون تو چرا باید عمر را در ذلت و خواری بگذراند؟ خدا تو را از چشم بد نگه دارد."
     },
     {
       "VOrder": 40,
@@ -443,7 +452,7 @@
       "CoupletIndex": 22,
       "SectionIndex1": 1,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: عزیزم، دل خدا را به حرف دیگران نده. واقعاً چه دردناک است اگر یک گل از خاری و بی‌ارزشی آسیب ببیند."
+      "CoupletSummary": "هوش مصنوعی: ای نگار، تو را به خدا به حرف دیگران دل مسپار؛ زیرا از خار و خس به گل زیانی نمی‌رسد، یعنی بدگویی مخالفان به تو آسیبی نمی‌زند."
     },
     {
       "VOrder": 42,

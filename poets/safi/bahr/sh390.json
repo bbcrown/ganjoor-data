@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh390",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: اگر در پی شناخت ظواهر هستی، به یاد داشته باش که حقیقت در محو شدن از ظواهر نهفته است. برای شناخت واقعیات، باید از اوصاف و عادات ناخواسته دست برداری و در عبادت ثابت قدم باشی. همچنین باید تلاش کنی تا رذایل را کنار بگذاری و به کسب علم، اخلاق و فضایل بپردازی.",
+  "PoemSummary": "هوش مصنوعی: این بخش اصطلاح صوفیانهٔ «محو ارباب ظواهر» را تعریف می‌کند.صفی‌علی‌شاه می‌گوید محو برای اهل ظاهر یعنی زدودن صفات و عادت‌های ناپسند و پایدار ماندن در عبادت، و کوشش برای ترک رذیلت‌ها با کسب دانش و اخلاق و فضیلت.ا",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "اگر داری تو سیری در ظواهر\r\nشنو محوی زمن زار باب ظاهر\r\nبود آن رفع هر اوصاف و عادات\r\nپس اثبات اقامت در عبادات\r\nنمودن سعی در ترک رذایل\r\nبکسب علم و اخلاق و فضایل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر داری تو سیری در ظواهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشنو محوی زمن زار باب ظاهر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود آن رفع هر اوصاف و عادات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپس اثبات اقامت در عبادات\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنمودن سعی در ترک رذایل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبکسب علم و اخلاق و فضایل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "اهر",
       "PlainText": "اگر داری تو سیری در ظواهر\r\nشنو محوی زمن زار باب ظاهر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاگر داری تو سیری در ظواهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشنو محوی زمن زار باب ظاهر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ادات",
       "PlainText": "بود آن رفع هر اوصاف و عادات\r\nپس اثبات اقامت در عبادات",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود آن رفع هر اوصاف و عادات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپس اثبات اقامت در عبادات\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ایل",
       "PlainText": "نمودن سعی در ترک رذایل\r\nبکسب علم و اخلاق و فضایل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنمودن سعی در ترک رذایل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبکسب علم و اخلاق و فضایل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -58,7 +65,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: اگر تو از ظواهر دنیا سیر و دلزده هستی، پس به عمق و باطن کارها توجه کن و از حالت ظاهری آن غافل نشو."
+      "CoupletSummary": "هوش مصنوعی: اگر سیر و سلوک تو در مرتبهٔ ظاهر است، از من دربارهٔ «محو» اهل ظاهر بشنو."
     },
     {
       "VOrder": 2,
@@ -75,7 +82,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: هر گونه اوصاف و عادات که انسان را از خدا دور می‌کند، باید کنار گذاشته شود، تا بتوان به طور واقعی در عبادت‌ها حضور داشت و تقرب جست."
+      "CoupletSummary": "هوش مصنوعی: محو اهل ظاهر آن است که همهٔ صفات و عادت‌های ناپسند از میان برداشته شود و پس از آن پایداری و ماندگاری در عبادت‌ها برقرار گردد."
     },
     {
       "VOrder": 4,
@@ -92,7 +99,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: تلاش برای دوری از صفات زشت و ناپسند، در راستای کسب دانش، رفتارهای اخلاقی و ویژگی‌های نیکو."
+      "CoupletSummary": "هوش مصنوعی: و آن عبارت است از کوشیدن برای رها کردن خوی‌های پست، از راه به دست آوردن دانش و اخلاق نیک و فضیلت‌ها."
     },
     {
       "VOrder": 6,

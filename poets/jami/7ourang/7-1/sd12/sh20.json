@@ -6,7 +6,7 @@
   "FullUrl": "/jami/7ourang/7-1/sd12/sh20",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به تفکر درباره کلام خدا و ویژگی‌های آن می‌پردازد. شاعر اشاره می‌کند که کلام خدا از صفات بندگان جداست و نباید آن را مانند معتزلی‌ها محدود و ناقص دانست. کلام خدا (قرآن) قدیم و ازلی است و نه جدید و حادث. اگر کلام مانند لباس باشد که عوض می‌شود، باز هم روح و جوهر اصل آن (خدا) تغییر نمی‌کند. در نهایت، بر عقل اصرار دارد که به کلام قدیم احترام بگذارد و آن را به‌درستی درک کند.",
+  "PoemSummary": "هوش مصنوعی: جامی در این بخش از اعتقادنامهٔ سلسلةالذهب، بر پایهٔ عقیدهٔ اشعری، قرآن را کلام قدیم و ازلی خدا می‌داند و دیدگاه معتزله دربارهٔ مخلوق بودن قرآن را رد می‌کند. او میان کلام قدیم و حروف و آوازهای حادثی که در خواندن پدید می‌آیند فرق می‌گذارد و این حروف را به جامه‌ای مانند می‌کند که عوض شدنش در صاحب جامه دگرگونی ایجاد نمی‌کند.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "چون کتاب خدا کلام خداست\r\nاز صفات کلام بنده جداست\r\nمکن از حق کران چو معتزلی\r\nلایزالیش دان و لم یزلی\r\nحرف و صوتی که نو به نو حادث\r\nمی شود نیست چون دو آن لابث\r\nباشد آن پیش عقل خرده شناس\r\nمر کلام قدیم را چو لباس\r\nدمبدم گر شود لباس بدل\r\nشخص صاحب لباس را چه خلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون کتاب خدا کلام خداست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز صفات کلام بنده جداست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمکن از حق کران چو معتزلی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلایزالیش دان و لم یزلی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحرف و صوتی که نو به نو حادث\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی شود نیست چون دو آن لابث\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباشد آن پیش عقل خرده شناس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمر کلام قدیم را چو لباس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدمبدم گر شود لباس بدل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشخص صاحب لباس را چه خلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "داست",
       "PlainText": "چون کتاب خدا کلام خداست\r\nاز صفات کلام بنده جداست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون کتاب خدا کلام خداست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز صفات کلام بنده جداست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "زلی",
       "PlainText": "مکن از حق کران چو معتزلی\r\nلایزالیش دان و لم یزلی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمکن از حق کران چو معتزلی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلایزالیش دان و لم یزلی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ث",
       "PlainText": "حرف و صوتی که نو به نو حادث\r\nمی شود نیست چون دو آن لابث",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحرف و صوتی که نو به نو حادث\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی شود نیست چون دو آن لابث\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "اس",
       "PlainText": "باشد آن پیش عقل خرده شناس\r\nمر کلام قدیم را چو لباس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباشد آن پیش عقل خرده شناس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمر کلام قدیم را چو لباس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ل",
       "PlainText": "دمبدم گر شود لباس بدل\r\nشخص صاحب لباس را چه خلل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدمبدم گر شود لباس بدل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشخص صاحب لباس را چه خلل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: کتاب خدا، به دلیل اینکه کلام خداوند است، ویژگی‌های کلام بندگان را ندارد و به همین دلیل از آن‌ها متمایز است."
+      "CoupletSummary": "هوش مصنوعی: چون کتاب خدا (قرآن) سخن خود خداوند است، از ویژگی‌های سخن بندگان جداست و مانند آن نیست."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: از حق به دور نباش، زیرا که او همیشگی و ازلی است و نباید به ویژگی‌های متغیر و زودگذر نسبتش دهی."
+      "CoupletSummary": "هوش مصنوعی: مانند معتزله کلام خدا را از ذات حق جدا و مخلوق مدان؛ آن را ازلی (همیشه بوده) و ابدی (همیشه پاینده) بدان."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: آنچه که جدیداً به وجود می‌آید، مانند صدا و کلام نیست که دائماً تغییر کند و دچار تحول شود."
+      "CoupletSummary": "هوش مصنوعی: حروف و آوازهایی که در خواندن قرآن پی‌درپی پدید می‌آیند حادث‌اند و مانند آن کلام قدیم پایدار و ماندگار نیستند."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: برای کسی که به خرد و فهم اهمیت می‌دهد، کلام قدیمی مانند لباسی است که به خوبی پوشیده شده و ارزش و زیبایی خود را دارد."
+      "CoupletSummary": "هوش مصنوعی: در نظر عقل باریک‌بین، این حروف و آوازها برای کلام قدیم خداوند مانند جامه‌ای هستند که بر آن پوشانده شده است."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: اگر هر لحظه لباس عوض شود، چه تفاوتی به حال شخصی که آن لباس را بر تن دارد، ایجاد می‌کند؟"
+      "CoupletSummary": "هوش مصنوعی: اگر جامه پیوسته عوض شود، در خود کسی که جامه را پوشیده هیچ کاستی و دگرگونی پدید نمی‌آید؛ همچنین تغییر و حدوث حروف و صداها به قدیم بودن کلام خدا آسیبی نمی‌زند."
     },
     {
       "VOrder": 10,

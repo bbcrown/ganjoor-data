@@ -6,7 +6,7 @@
   "FullUrl": "/omman/ganjinatolasrar/sh25",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: متن به بیان اهمیت همت و تلاش در سیر و سلوک عرفانی می‌پردازد و به شخصیت حضرت عباس (ع) به عنوان نماد همت و مجاهدت اشاره می‌کند. مؤلف درباره این موضوع می‌گوید که دستیابی به حقیقت و عشق به سادگی ممکن نیست و صرفاً با همت بلند و قابلیت‌های خاص ممکن می‌شود. در ادامه، به وقایع عاشورا و فداکاری‌های حضرت عباس در کنار امام حسین (ع) اشاره می‌شود. او با شجاعت و ایثار، به خاطر تشنگان و عشق به حق، با تیرها می‌جنگد و مشکی که بر دوش دارد، نماد عطش و محبت به اهل بیت است. در نهایت، روز عاشورا به عنوان نقطه عطفی برای عاشقان و پیروان حق و مصداقی از فداکاری در راه محبت بیان می‌شود که تا قیامت ادامه خواهد داشت.",
+  "PoemSummary": "هوش مصنوعی: این بخش با این نکته آغاز می‌شود که راه حقیقت همتی مردانه می‌خواهد و هر کسی شایستهٔ آن نیست. سپس با حکایتی کوتاه نشان می‌دهد که رسیدن به نور علی دشوار است. آن‌گاه حضرت عباس را پیشوای عاشقان حسین و هارونِ موسیِ توحید می‌خواند. در پایان، ماجرای آب آوردن او در روز عاشورا و سوراخ شدن مشک با زبانی عرفانی بیان می‌شود و جان‌بازی او گذشتن از هر دلبستگی و فنا در حسین معرفی می‌گردد.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "نه هر پرنده به پروانه می رسد در عشق\r\nکه بازماند اگر صد هزار پر دارد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنه هر پرنده به پروانه می‌رسد در عشق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه بازماند اگر صد هزار پر دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3
     },
     {
       "Index": 1,
@@ -32,7 +33,8 @@
       "PlainText": "آن شنیدستم یکی ز اصحاب حال\r\nکرده روزی از در رحمت سؤال\r\nکاندرین عهد از رفیقان طریق\r\nرهروان نعمت اللهی فریق\r\nکس رسد در جذبه بر نور علی\r\nگفت اگر او ایستد بر جا بلی\r\nلاجرم آن قدوه ی اهل نیاز\r\nآن بمیدان محبت یکه تاز\r\nآن قوی پشت خدا بینان ازو\r\nو آن مشوش حال بیدینان ازو\r\nموسی توحید را هارون عهد\r\nاز مریدان جمله کاملتر بجهد\r\nطالبان راه حق را بد دلیل\r\nرهنمای جمله بر شاه جلیل\r\nبد بعشاق حسینی پیشرو\r\nپاک خاطر آی و پاک اندیش رو\r\nمی گرفتی از شط توحید آب\r\nتشنگان را می رساندی با شتاب\r\nعاشقان را بود آب کار ازو\r\nرهروان را رونق بازار ازو\r\nروز عاشورا بچشم پر ز خون\r\nمشک بر دوش آمد از شط چون برون\r\nشد بسوی تشنه کامان رهسپر\r\nتیر باران بلا را شد سپر\r\nبس فرو بارید بر وی تیر تیز\r\nمشک شد بر حالت او اشک ریز\r\nاشک چندان ریخت بر وی چشم مشک\r\nتا که چشم مشک خالی شد ز اشک\r\nتا قیامت تشنه کامان ثواب\r\nمی خورند از رشحه ی آن مشک آب\r\nبر زمین آب تعلق پاک ریخت\r\nوز تعین بر سر آن خاک ریخت\r\nهستیش را دست از مستی فشاند\r\nجز حسین اندر میان چیزی نماند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن شنیدستم یکی ز اصحاب حال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرده روزی از در رحمت سؤال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکاندرین عهد از رفیقان طریق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرهروان نعمت اللهی فریق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکس رسد در جذبه بر نور علی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفت اگر او ایستد بر جا، بلی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلاجرم آن قدوه‌ی اهل نیاز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن بمیدان محبت یکه تاز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن قوی؛ پشت خدا بینان ازو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو آن مشوش؛ حال بیدینان ازو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eموسی توحید را، هارون عهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز مریدان، جمله کاملتر بجهد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطالبان، راه حق را بد دلیل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرهنمای جمله، بر شاه جلیل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn8\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبد بعشاق حسینی؛ پیشرو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپاک خاطر آی و پاک اندیش رو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn9\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی گرفتی از شط توحید آب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتشنگان را می‌رساندی با شتاب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn10\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشقان را بود آب کار ازو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرهروان را رونق بازار ازو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn11\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروز عاشورا بچشم پر ز خون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمشک بر دوش آمد از شط چون برون\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn12\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشد بسوی تشنه کامان رهسپر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتیر باران بلا را شد سپر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn13\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبس فرو بارید بر، وی تیر تیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمشک شد بر حالت او اشک ریز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn14\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاشک چندان ریخت بر وی چشم مشک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا که چشم مشک، خالی شد ز اشک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn15\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا قیامت تشنه کامان ثواب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌خورند از رشحه‌ی آن مشک آب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn16\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر زمین آب تعلق پاک ریخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز تعین بر سر آن، خاک ریخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn17\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهستیش را دست از مستی فشاند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز حسین اندر میان چیزی نماند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 17
+      "CoupletsCount": 17,
+      "MetreId": 6
     },
     {
       "Index": 3,
@@ -42,7 +44,9 @@
       "RhymeLetters": "ال",
       "PlainText": "آن شنیدستم یکی ز اصحاب حال\r\nکرده روزی از در رحمت سؤال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن شنیدستم یکی ز اصحاب حال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرده روزی از در رحمت سؤال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 4,
@@ -52,7 +56,9 @@
       "RhymeLetters": "ریق",
       "PlainText": "کاندرین عهد از رفیقان طریق\r\nرهروان نعمت اللهی فریق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکاندرین عهد از رفیقان طریق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرهروان نعمت اللهی فریق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 5,
@@ -62,7 +68,9 @@
       "RhymeLetters": "لی",
       "PlainText": "کس رسد در جذبه بر نور علی\r\nگفت اگر او ایستد بر جا بلی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکس رسد در جذبه بر نور علی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفت اگر او ایستد بر جا، بلی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 6,
@@ -72,7 +80,9 @@
       "RhymeLetters": "از",
       "PlainText": "لاجرم آن قدوه ی اهل نیاز\r\nآن بمیدان محبت یکه تاز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلاجرم آن قدوه‌ی اهل نیاز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن بمیدان محبت یکه تاز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 7,
@@ -82,7 +92,9 @@
       "RhymeLetters": "ینانازو",
       "PlainText": "آن قوی پشت خدا بینان ازو\r\nو آن مشوش حال بیدینان ازو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن قوی؛ پشت خدا بینان ازو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو آن مشوش؛ حال بیدینان ازو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 8,
@@ -92,7 +104,9 @@
       "RhymeLetters": "هد",
       "PlainText": "موسی توحید را هارون عهد\r\nاز مریدان جمله کاملتر بجهد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eموسی توحید را، هارون عهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز مریدان، جمله کاملتر بجهد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 9,
@@ -102,7 +116,9 @@
       "RhymeLetters": "لیل",
       "PlainText": "طالبان راه حق را بد دلیل\r\nرهنمای جمله بر شاه جلیل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطالبان، راه حق را بد دلیل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرهنمای جمله، بر شاه جلیل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 10,
@@ -112,7 +128,9 @@
       "RhymeLetters": "یشرو",
       "PlainText": "بد بعشاق حسینی پیشرو\r\nپاک خاطر آی و پاک اندیش رو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبد بعشاق حسینی؛ پیشرو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپاک خاطر آی و پاک اندیش رو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 11,
@@ -122,7 +140,9 @@
       "RhymeLetters": "اب",
       "PlainText": "می گرفتی از شط توحید آب\r\nتشنگان را می رساندی با شتاب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی گرفتی از شط توحید آب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتشنگان را می‌رساندی با شتاب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 12,
@@ -132,7 +152,9 @@
       "RhymeLetters": "ارازو",
       "PlainText": "عاشقان را بود آب کار ازو\r\nرهروان را رونق بازار ازو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشقان را بود آب کار ازو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرهروان را رونق بازار ازو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 13,
@@ -142,7 +164,9 @@
       "RhymeLetters": "ون",
       "PlainText": "روز عاشورا بچشم پر ز خون\r\nمشک بر دوش آمد از شط چون برون",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروز عاشورا بچشم پر ز خون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمشک بر دوش آمد از شط چون برون\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 14,
@@ -152,7 +176,9 @@
       "RhymeLetters": "سپر",
       "PlainText": "شد بسوی تشنه کامان رهسپر\r\nتیر باران بلا را شد سپر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشد بسوی تشنه کامان رهسپر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتیر باران بلا را شد سپر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 15,
@@ -162,7 +188,9 @@
       "RhymeLetters": "یز",
       "PlainText": "بس فرو بارید بر وی تیر تیز\r\nمشک شد بر حالت او اشک ریز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبس فرو بارید بر، وی تیر تیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمشک شد بر حالت او اشک ریز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 16,
@@ -172,7 +200,9 @@
       "RhymeLetters": "شک",
       "PlainText": "اشک چندان ریخت بر وی چشم مشک\r\nتا که چشم مشک خالی شد ز اشک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاشک چندان ریخت بر وی چشم مشک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا که چشم مشک، خالی شد ز اشک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 17,
@@ -182,7 +212,9 @@
       "RhymeLetters": "اب",
       "PlainText": "تا قیامت تشنه کامان ثواب\r\nمی خورند از رشحه ی آن مشک آب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا قیامت تشنه کامان ثواب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌خورند از رشحه‌ی آن مشک آب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 18,
@@ -192,7 +224,9 @@
       "RhymeLetters": "اکریخت",
       "PlainText": "بر زمین آب تعلق پاک ریخت\r\nوز تعین بر سر آن خاک ریخت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر زمین آب تعلق پاک ریخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز تعین بر سر آن، خاک ریخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 19,
@@ -202,7 +236,9 @@
       "RhymeLetters": "اند",
       "PlainText": "هستیش را دست از مستی فشاند\r\nجز حسین اندر میان چیزی نماند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهستیش را دست از مستی فشاند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز حسین اندر میان چیزی نماند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     }
   ],
   "Verses": [
@@ -211,7 +247,7 @@
       "Position": "Paragraph",
       "Text": "در بیان اینکه طی وادی طریقت و قطع جاده‌ی حقیقت را، همّتی مردانه در کارست که آن جامه مناسب براندام قابلیت هر کس و پای مجاهده‌ی هر نالایق را پایه‌ی دسترس نیست لمؤلفه:",
       "CoupletIndex": 0,
-      "CoupletSummary": "هوش مصنوعی: در مسیر سیر و سلوک صوفیانه و جستجوی حقیقت، تلاش و همت قوی و مردانه‌ای لازم است. این تلاش، مانند لباسی است که باید بر تن قابلیت‌های هر فردی بخورد، و راه تلاش برای رسیدن به این هدف برای کسانی که شرایط لازم را ندارند، هموار نیست."
+      "CoupletSummary": "هوش مصنوعی: این بخش دربارهٔ این است که پیمودن راه طریقت و رسیدن به حقیقت همتی مردانه می‌خواهد. این جامه به قامت استعداد هر کسی نمی‌آید و کوشش هر ناشایسته‌ای به آن پایه نمی‌رسد. سپس شاعر بیتی از خود می‌آورد."
     },
     {
       "VOrder": 2,
@@ -219,7 +255,7 @@
       "Text": "نه هر پرنده به پروانه می‌رسد در عشق",
       "CoupletIndex": 1,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: نه هر پرنده‌ای قادر است به معشوقش برسد، چرا که در عشق، حتی اگر پرهای زیادی داشته باشد، ممکن است باز هم در نهایت موفق نشود."
+      "CoupletSummary": "هوش مصنوعی: در عشق هر پرنده‌ای به پایهٔ پروانه، که خود را در آتش می‌سوزاند، نمی‌رسد. پرنده‌ای که همت این جان‌بازی را ندارد، اگر صد هزار پر هم داشته باشد، از راه بازمی‌ماند."
     },
     {
       "VOrder": 3,
@@ -233,7 +269,7 @@
       "Position": "Paragraph",
       "Text": "و در اینجا بر کمال همت حضرت عباس و نهایت قابلیت آن زبده‌ی ناس، سلام اللّه علیه بر مشرب اهل عرفان گوید:",
       "CoupletIndex": 2,
-      "CoupletSummary": "هوش مصنوعی: در اینجا به عزم راسخ و ویژگی‌های برجسته حضرت عباس سلام‌اللّه‌عليه اشاره می‌شود و بیان می‌گردد که او از نظر معنوی و عرفانی در مرتبه‌ای ویژه قرار دارد."
+      "CoupletSummary": "هوش مصنوعی: در این‌جا شاعر به روش اهل عرفان از کمال همت و نهایت شایستگی حضرت عباس، که برگزیدهٔ مردمان است، سخن می‌گوید."
     },
     {
       "VOrder": 5,
@@ -242,7 +278,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 1,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: روزی یکی از دوستان صادق، از درگاه رحمت الهی درخواست و سوالی کرد."
+      "CoupletSummary": "هوش مصنوعی: شنیده‌ام که روزی یکی از اهل حال، به امید رحمت و لطف، پرسشی کرد."
     },
     {
       "VOrder": 6,
@@ -259,7 +295,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 1,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: در این زمان، دوستانی که در مسیر هدایت و نعمت‌های الهی هستند، گروهی هستند که با هم در این راه حرکت می‌کنند."
+      "CoupletSummary": "هوش مصنوعی: پرسید: در این روزگار، از میان همراهان راه طریقت و سالکان گروه نعمت‌اللهی..."
     },
     {
       "VOrder": 8,
@@ -276,7 +312,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 1,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: کسی نمی‌تواند به مقام و نور علی (علی بن ابی‌طالب) برسد، مگر اینکه او خود بر سر پای خود بایستد و ثابت‌قدم باشد. اگر او در جای خود بایستد، آری، کسی می‌تواند به او نزدیک شود."
+      "CoupletSummary": "هوش مصنوعی: ...آیا کسی در حال جذبه به نور علی می‌رسد؟ پاسخ داد: آری، اگر علی خود در جای خود بایستد. یعنی چون علی پیوسته پیش می‌رود، رسیدن به او ممکن نیست."
     },
     {
       "VOrder": 10,
@@ -293,7 +329,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 1,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: بی شک، آن پیشوای نیازمندان در میدان محبت، بی رقیب و بی همتاست."
+      "CoupletSummary": "هوش مصنوعی: ناگزیر آن پیشوای اهل نیاز و عجز، یعنی عباس، تنها سوار تاخت‌وتاز در میدان محبت بود."
     },
     {
       "VOrder": 12,
@@ -310,7 +346,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 1,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: آنکه قوی و نیرومند است، در سایه و حمایت خداوند قرار دارد و آنکه در حالت نابسامانی و اضطراب است، به بی‌دینی و دوری از خداوند گرفتار آمده است."
+      "CoupletSummary": "هوش مصنوعی: او نیرومندی بود که خداشناسان به او پشتگرم بودند و حال بی‌دینان از او پریشان و آشفته بود."
     },
     {
       "VOrder": 14,
@@ -327,7 +363,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 1,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: موسی نماینده خالص توحید است و هارون در پیروی از او و در پی تحقق عهدی که با مریدان بسته شده، همه تلاش می‌کنند تا به کمال نزدیک‌تر شوند."
+      "CoupletSummary": "هوش مصنوعی: او برای حسین، که در یگانه‌پرستی مانند موسی بود، هارون روزگار بود. در کوشش و جهاد از همهٔ مریدان کامل‌تر بود."
     },
     {
       "VOrder": 16,
@@ -344,7 +380,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 1,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: در این بیت، به این موضوع اشاره شده است که افرادی که دنبال حقیقت هستند، گاهی به دلایل نادرست و بد، به رهبری و هدایت برخی شخصیت‌ها می‌پردازند. این موضوع می‌تواند به اشتباهات و انحرافاتی که در مسیر حقیقت ممکن است ایجاد شود، اشاره داشته باشد."
+      "CoupletSummary": "هوش مصنوعی: او راهنمای جویندگان راه حق بود و همه را به سوی آن شاه بزرگوار، یعنی حسین، رهبری می‌کرد."
     },
     {
       "VOrder": 18,
@@ -361,7 +397,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 1,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: ای کسانی که به عشق حسین (ع) آغشته‌اید، با قلبی پاک و تفکری صاف به جلو بروید."
+      "CoupletSummary": "هوش مصنوعی: او پیشروِ عاشقان حسین بود. پاک‌دل می‌آمد و پاک‌اندیش می‌رفت."
     },
     {
       "VOrder": 20,
@@ -378,7 +414,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 1,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: تو از رودخانهٔ توحید، آب می‌گرفتی و به سرعت به تشنه‌ها می‌رساندی."
+      "CoupletSummary": "هوش مصنوعی: او از رود توحید آب برمی‌داشت و با شتاب به تشنگان می‌رساند. این سخن هم به آب‌رسانی او در کربلا اشاره دارد و هم به سیراب کردن تشنگان معرفت."
     },
     {
       "VOrder": 22,
@@ -395,7 +431,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 1,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: عاشقان به وسیله‌ی او زندگی و انرژی می‌گیرند، و رهروان به واسطه‌ی او در تلاش و کسب و کار خود رونق و پیشرفت پیدا می‌کنند."
+      "CoupletSummary": "هوش مصنوعی: کار عاشقان به سبب او رونق و آبرو داشت و بازار سالکان از او گرم بود."
     },
     {
       "VOrder": 24,
@@ -412,7 +448,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 1,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: در روز عاشورا، کسی با چشم‌هایی پر از خون، مانند کسی که بر دوش خود مشک آب دارد، از کنار رودخانه بیرون آمد."
+      "CoupletSummary": "هوش مصنوعی: روز عاشورا که با چشمانی پر از خون و مشکی بر دوش از کنار فرات بیرون آمد..."
     },
     {
       "VOrder": 26,
@@ -429,7 +465,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 1,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: به سوی کسانی که تشنه نوشیدن هستند، راهی ادامه می‌یابد که در آن تیر و بلا به مانند سپری محافظت می‌کند."
+      "CoupletSummary": "هوش مصنوعی: ...به سوی تشنگان خیمه‌ها روانه شد و تن خود را سپر باران تیرهای بلا کرد."
     },
     {
       "VOrder": 28,
@@ -446,7 +482,7 @@
       "CoupletIndex": 15,
       "SectionIndex1": 1,
       "SectionIndex2": 15,
-      "CoupletSummary": "هوش مصنوعی: باران شدید مانند تیرهای تیز بر چهره او ریخت و چشمانش پر از اشک شد."
+      "CoupletSummary": "هوش مصنوعی: آن‌قدر تیر تیز بر او بارید که مشک هم بر حال او اشک ریخت. منظور این است که آب از سوراخ‌های تیر بیرون ریخت."
     },
     {
       "VOrder": 30,
@@ -463,7 +499,7 @@
       "CoupletIndex": 16,
       "SectionIndex1": 1,
       "SectionIndex2": 16,
-      "CoupletSummary": "هوش مصنوعی: چشم مشکل‌دار به قدری اشک ریخت که دیگر هیچ اشکی در آن نماند."
+      "CoupletSummary": "هوش مصنوعی: چشمِ مشک، یعنی سوراخ‌هایش، آن‌قدر بر او اشک ریخت که مشک از آب خالی شد."
     },
     {
       "VOrder": 32,
@@ -480,7 +516,7 @@
       "CoupletIndex": 17,
       "SectionIndex1": 1,
       "SectionIndex2": 17,
-      "CoupletSummary": "هوش مصنوعی: تا روز قیامت، افرادی که تشنه‌ی ثواب و پاداش هستند، از قطره‌ای که از آن مشک می‌ریزد، بهره‌مند خواهند شد."
+      "CoupletSummary": "هوش مصنوعی: تا روز قیامت، کسانی که تشنهٔ ثواب‌اند از قطره‌های آب آن مشک بهره می‌برند."
     },
     {
       "VOrder": 34,
@@ -497,7 +533,7 @@
       "CoupletIndex": 18,
       "SectionIndex1": 1,
       "SectionIndex2": 18,
-      "CoupletSummary": "هوش مصنوعی: آب پاکی روی زمین ریخته شده و از بالای آن خاکی به آن اضافه شده است."
+      "CoupletSummary": "هوش مصنوعی: او آب دلبستگی‌ها را یکسره بر زمین ریخت و بر سر خودبینی و هستیِ جداگانهٔ خود خاک افشاند. یعنی از هر وابستگی و منیّتی گذشت."
     },
     {
       "VOrder": 36,
@@ -514,7 +550,7 @@
       "CoupletIndex": 19,
       "SectionIndex1": 1,
       "SectionIndex2": 19,
-      "CoupletSummary": "هوش مصنوعی: هیچ چیز از وجودش باقی نمی‌ماند مگر حسین که در میانه است؛ پس مستی و حیاتش را از دست می‌دهد."
+      "CoupletSummary": "هوش مصنوعی: از سرِ مستیِ عشق، دست از هستی خود افشاند و آن را رها کرد، تا جایی که در میان جز حسین چیزی باقی نماند. این بیت به مقام فنا در محبوب اشاره دارد."
     },
     {
       "VOrder": 38,

@@ -1,0 +1,56 @@
+{
+  "Id": 154178,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۵۵",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۵۵",
+  "FullUrl": "/taleb/divan/robaee/sh555",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: عاشق در این رباعی خواستهٔ خود را از معشوق بسیار کوچک نشان می‌دهد. نه آرزوی محرمیت و همرازی با او را دارد و نه شنیدن سخنی از لبش را. تنها یک نگاه شوخ از او می‌خواهد و فروتنی خود را در برابر بلندپروازی دیگر عاشقان قرار می‌دهد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وازنهایم",
+      "PlainText": "مادر طلب محرمی راز نه ایم\r\nوز لعل لبت گوش بر آواز نه ایم\r\nیک شوخی از آن نگه گدایی داریم\r\nما چون دگران بلند پرواز نه ایم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمادر طلب محرمی راز نه‌ایم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز لعل لبت گوش بر آواز نه‌ایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیک شوخی از آن نگه گدائی داریم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eما چون دگران بلند پرواز نه‌ایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "مادر طلب محرمی راز نه‌ایم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ما در پی آن نیستیم که محرم راز تو شویم، و چشم‌انتظار شنیدن سخنی از لب سرخ و لعل‌گونِ تو هم نیستیم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وز لعل لبت گوش بر آواز نه‌ایم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "یک شوخی از آن نگه گدائی داریم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تنها یک نگاهِ شوخ و بازیگوش از چشمانت را گدایی می‌کنیم. ما مانند دیگران بلندپرواز و پرتوقع نیستیم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "ما چون دگران بلند پرواز نه‌ایم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

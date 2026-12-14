@@ -1,0 +1,56 @@
+{
+  "Id": 153937,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۱۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۱۴",
+  "FullUrl": "/taleb/divan/robaee/sh314",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش ممدوح است و برای بزم و رزم او تصویرهایی می‌سازد. شراب جامش را به آتش تر و گل باغش را به خورشید تشبیه می‌کند. سپس به شمشیر او می‌پردازد و با ایهام واژهٔ «جوهر»، هم به گوهر اصیل ممدوح اشاره دارد و هم به نقش‌های تیغ که مانند رشته‌های جواهر است. در پایان نیز برای پایداری او دعا می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "رماند",
+      "PlainText": "می در قدحت با آتش تر ماند\r\nگل در چمنت بشمع خاور ماند\r\nاز جوهر اصلی که زوالش مرساد\r\nتیغ توبه عقدهای گوهر ماند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی در قدحت با آتش تر ماند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگل در چمنت بشمع خاور ماند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز جوهر اصلی که زوالش مرساد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتیغ توبه عقدهای گوهر ماند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "می در قدحت با آتش تر ماند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شرابی که در جام توست به آتشی تر و روان می‌ماند، و گلی که در باغ توست به خورشید، یعنی شمع مشرق، شبیه است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "گل در چمنت بشمع خاور ماند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "از جوهر اصلی که زوالش مرساد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شمشیر تو به سبب جوهر و گوهر اصیلش، که آرزو می‌کنم هرگز زوال نپذیرد، به رشته‌های گوهر و مروارید می‌ماند. «جوهر» هم به معنای ذات و اصل است و هم به معنای نقش و موج درخشان روی تیغ، که شاعر آن را به رشتهٔ جواهر تشبیه کرده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تیغ توبه عقدهای گوهر ماند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

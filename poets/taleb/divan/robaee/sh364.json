@@ -1,0 +1,56 @@
+{
+  "Id": 153987,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۶۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۶۴",
+  "FullUrl": "/taleb/divan/robaee/sh364",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی تجربهٔ عاشقی را بیان می‌کند که عشق او را به راه طلب دوست کشانده است. در این راه هرچه غیر از معشوق بوده از نظرش پاک شده است. او مانند ماهی بی‌فلس از همهٔ پوشش‌ها و تعلقات، حتی دلق کهنهٔ زهد، برهنه شده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وستفکند",
+      "PlainText": "عشقم چو براه طلب دوست فکند\r\nپاک از نظرم هرچه بجز اوست فکند\r\nچون ماهی بی فلس شدم عریان سیر\r\nتار تنم از دلق کهن پوست فکند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشقم چو براه طلب دوست فکند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپاک از نظرم هرچه بجز اوست فکند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون ماهی بی‌فلس شدم عریان سیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتار تنم از دلق کهن پوست فکند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "عشقم چو براه طلب دوست فکند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی عشق مرا به راه جست‌وجوی دوست انداخت، هرچه جز او بود را یکسره از چشم و دلم بیرون کرد و دیگر جز او چیزی نمی‌بینم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "پاک از نظرم هرچه بجز اوست فکند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چون ماهی بی‌فلس شدم عریان سیر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مانند ماهیِ بی‌فلس، در این سفر کاملاً برهنه و بی‌پوشش شدم. رشته‌های تنم حتی دلق کهنه را هم مثل پوست انداخت؛ یعنی از هر تعلقی، حتی از خرقهٔ درویشی و پوشش تن، رها شدم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تار تنم از دلق کهن پوست فکند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

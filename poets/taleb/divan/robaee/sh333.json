@@ -1,0 +1,56 @@
+{
+  "Id": 153956,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۳۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۳۳",
+  "FullUrl": "/taleb/divan/robaee/sh333",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش پیامبر اسلام است. شاعر نخست زیبایی او را برتر از زیبایی یوسف و گلِ سرِ سبدِ جهان می‌داند. سپس با تشبیه انگشتری و نگین می‌گوید دل او سراسر از حق پر بود. در این تشبیه، واژهٔ «خاتم» هم به معنای انگشتری است و هم به لقب «خاتم پیامبران» اشاره دارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "مبود",
+      "PlainText": "محبوب خداکه یوسف از وی کم بود\r\nحسنش گل روی سبد عالم بود\r\nپر بود دلش ز حق چو خاتم ز نگین\r\nاو خاتم و حق نگین آن خاتم بود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمحبوب‌خداکه یوسف از وی‌کم‌بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحسنش گل روی سبد عالم بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپر بود دلش ز حق چو خاتم ز نگین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاو خاتم و حق نگین آن خاتم بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "محبوب‌خداکه یوسف از وی‌کم‌بود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن محبوب خدا (پیامبر اسلام) چنان زیبا بود که یوسف در زیبایی از او کمتر بود؛ زیبایی او مانند گلی بود که بر روی سبد جهان نهاده باشند و برترین و نمایان‌ترین جلوهٔ آن بود."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "حسنش گل روی سبد عالم بود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "پر بود دلش ز حق چو خاتم ز نگین",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دل او از حق پر بود، همان‌گونه که انگشتری با نگینش کامل و پر می‌شود. او انگشتری بود و حق نگینِ آن انگشتری. در این بیت به لقب «خاتم‌النبیین» نیز اشاره شده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "او خاتم و حق نگین آن خاتم بود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

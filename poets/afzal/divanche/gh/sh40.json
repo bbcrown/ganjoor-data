@@ -1,0 +1,56 @@
+{
+  "Id": 154651,
+  "CatId": 3506,
+  "Title": "شمارهٔ  ۴۰",
+  "FullTitle": "افضل‌الدین کرمانی » دیوانچهٔ اشعار » قصاید و قطعات » شمارهٔ  ۴۰",
+  "FullUrl": "/afzal/divanche/gh/sh40",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه در ستایش بخشندگی پادشاهی است که در جنگ پیکان‌های زرین به سوی دشمن می‌اندازد. نکتهٔ آن این است که حتی تیر او هم بخشش است: کشته با بهای پیکان کفن می‌خرد و زخمی با آن خود را درمان می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ان",
+      "PlainText": "شاهی که به روز رزم در میدان\r\nزرین فکند به دشمنان پیکان\r\nتا کشته او از آن کفن یابد\r\nتا خسته او بدان کند درمان",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاهی که به روز رزم در میدان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزرین فکند به دشمنان پیکان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا کشته او از آن کفن یابد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا خسته او بدان کند درمان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghete",
+      "CoupletsCount": 2,
+      "MetreId": 31
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "شاهی که به روز رزم در میدان",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: پادشاهی است که روز جنگ در میدان، پیکان‌های طلایی به سوی دشمنانش پرتاب می‌کند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "زرین فکند به دشمنان پیکان",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "تا کشته او از آن کفن یابد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا دشمنی که با تیر او کشته می‌شود، با بهای آن پیکان زرین برای خود کفن تهیه کند و دشمنی که زخمی می‌شود، با آن هزینهٔ درمان زخمش را بپردازد. یعنی بخشندگی شاه چنان است که حتی به دشمنانش نیز می‌رسد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تا خسته او بدان کند درمان",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

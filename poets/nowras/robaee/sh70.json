@@ -6,6 +6,7 @@
   "FullUrl": "/nowras/robaee/sh70",
   "SourceName": "حسین آقایی",
   "SourceUrlSlug": "aghaei",
+  "PoemSummary": "هوش مصنوعی: شاعر رو به معشوقِ ماه‌رو می‌پرسد که زلفِ خمیده بر چهرهٔ لاله‌گونِ او را چوگان بخواند یا زنجیر. سپس خود پاسخ می‌دهد که هر دو نام درست است: از آن رو که دلش را چون گوی ربوده، چوگان است و از آن رو که دلش را در بند کرده، زنجیر.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "بر عارض لاله رنگت ای بدر منیر\r\nچو گان گویم زلف تو را یا زنجیر\r\nچون گوی دلم ربود گفتم چوگان\r\nچون پای دلم ببست گفتم زنجیر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر عارض لاله رنگت ای بدر منیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو گان گویم زلف تو را یا زنجیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون گوی دلم ربود گفتم چوگان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون پای دلم ببست گفتم زنجیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "بر عارض لاله رنگت ای بدر منیر",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که چون ماه تمامِ تابانی، زلفی را که بر چهرهٔ سرخ‌رنگ چون لاله‌ات افتاده، چوگان بنامم یا زنجیر؟"
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "چون گوی دلم ربود گفتم چوگان",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چون زلفت دلم را مانند گوی ربود و با خود برد، آن را چوگان خواندم؛ و چون پای دلم را بست و اسیرش کرد، آن را زنجیر نامیدم. پس زلف تو هم چوگان است و هم زنجیر."
     },
     {
       "VOrder": 4,

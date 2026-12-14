@@ -6,7 +6,7 @@
   "FullUrl": "/moulavi/masnavi/daftar3/sh41",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: موسی در این شعر اعلام می‌کند که او فقط اطاعت‌کننده است و دستوری در این مورد ندارد. او به خداوند و حکمت الهی اشاره می‌کند و می‌گوید که در برابر مشکلات باید صبر کند تا خداوند تصمیم بگیرد و دشمنان را از یکدیگر جدا کند. او به نقش بنده‌وار خود تأکید می‌کند و تسلیم اراده الهی است.",
+  "PoemSummary": "هوش مصنوعی: در پاسخ به درخواست مهلت از سوی فرعون، موسی می‌گوید که فرمانی برای مهلت دادن ندارد و خود را تنها بندهٔ امر خدا می‌داند. او تأکید می‌کند که چیرگی فرعون و تنهایی خودش اهمیتی ندارد، چون پیروزی در دست او نیست و وظیفه‌اش فقط ایستادگی است. موسی تا رسیدن حکم الهی به ستیز ادامه می‌دهد و داوری میان دو طرف را به خدا وامی‌گذارد.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "گفت موسی این مرا دستور نیست\r\nبنده ام امهال تو مامور نیست\r\nگر تو چیری و مرا خود یار نیست\r\nبنده فرمانم بدانم کار نیست\r\nمی زنم با تو بجد تا زنده ام\r\nمن چه کاره نصرتم من بنده ام\r\nمی زنم تا در رسد حکم خدا\r\nاو کند هر خصم از خصمی جدا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت موسی این مرا دستور نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبنده‌ام امهال تو مامور نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر تو چیری و مرا خود یار نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبنده فرمانم بدانم کار نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌زنم با تو بجد تا زنده‌ام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن چه کارهٔ نصرتم من بنده‌ام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌زنم تا در رسد حکم خدا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاو کند هر خصم از خصمی جدا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ورنیست",
       "PlainText": "گفت موسی این مرا دستور نیست\r\nبنده ام امهال تو مامور نیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت موسی این مرا دستور نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبنده‌ام امهال تو مامور نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ارنیست",
       "PlainText": "گر تو چیری و مرا خود یار نیست\r\nبنده فرمانم بدانم کار نیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر تو چیری و مرا خود یار نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبنده فرمانم بدانم کار نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ندهام",
       "PlainText": "می زنم با تو بجد تا زنده ام\r\nمن چه کاره نصرتم من بنده ام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌زنم با تو بجد تا زنده‌ام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن چه کارهٔ نصرتم من بنده‌ام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "دا",
       "PlainText": "می زنم تا در رسد حکم خدا\r\nاو کند هر خصم از خصمی جدا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌زنم تا در رسد حکم خدا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاو کند هر خصم از خصمی جدا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: موسی گفت که این کار به من مربوط نیست و من تحت فرمان تو نیستم."
+      "CoupletSummary": "هوش مصنوعی: موسی گفت: من اجازه ندارم که به تو مهلت بدهم؛ من بنده‌ام و دربارهٔ مهلت دادن به تو فرمانی نگرفته‌ام."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: اگر تو به من بی‌اعتنایی کنی و یاری از جانب خودت نداشته باشی، من به عنوان یک بنده، دانشی از کارهایم ندارم."
+      "CoupletSummary": "هوش مصنوعی: اگر تو چیره و نیرومندی و من یار و یاوری ندارم، باکی نیست؛ من بندهٔ فرمانم و با این حساب‌ها کاری ندارم."
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: من تا زمانی که زنده‌ام، با جدیت و تلاش به کار خود ادامه می‌دهم، چون به قدرت و عظمت خودم اعتقادی ندارم و فقط یک بنده هستم."
+      "CoupletSummary": "هوش مصنوعی: تا زنده‌ام با جدیت با تو می‌ستیزم؛ پیروزی دادن کار من نیست، من فقط بنده‌ام و وظیفه‌ام را انجام می‌دهم."
     },
     {
       "VOrder": 6,
@@ -123,7 +132,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: من با تمام وجود تلاش می‌کنم تا به فرمان خدا برسم و او هر دشمنی را از دشمن دیگر جدا کند."
+      "CoupletSummary": "هوش مصنوعی: آن‌قدر با تو مبارزه می‌کنم تا حکم خدا برسد؛ اوست که میان دو دشمن داوری می‌کند و هر یک را از دیگری جدا می‌سازد."
     },
     {
       "VOrder": 8,

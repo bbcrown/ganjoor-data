@@ -1,0 +1,56 @@
+{
+  "Id": 154334,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۷۱۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۷۱۱",
+  "FullUrl": "/taleb/divan/robaee/sh711",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در تعریف دل است و با چند تشبیه پیاپی پاسخ می‌دهد که دل چیست. شاعر دل را برای کتانِ عشق مهتاب می‌داند و آن را مانند زلف یار پر از پیچ و تاب می‌بیند. سپس دل را شبنمی رنگین در باغِ گریه و غنچه‌ای شاداب بر شاخهٔ آتش می‌شمارد. نکتهٔ اصلی این است که دل در میان سوز و اشکِ عشق می‌شکفد و تازه می‌ماند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ابی",
+      "PlainText": "دل چیست کتان عشق را مهتابی\r\nچون طره دلبران سراسر تابی\r\nدر گلشن گریه شبنم رنگینی\r\nبر گلبن شعله غنچه شادابی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل چیست کتان عشق را مهتابی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون طرهٔ دلبران سراسر تابی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر گلشن گریه شبنم رنگینی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر گلبن شعله غنچهٔ شادابی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دل چیست کتان عشق را مهتابی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دل چیست؟ دل برای کتانِ عشق مانند مهتاب است؛ همان‌گونه که مهتاب کتان را می‌پوساند و از هم می‌گسلد، دل نیز عشق را در خود می‌گدازد. دل مانند زلف خوبرویان سراسر پیچ و تاب و بی‌قراری است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "چون طرهٔ دلبران سراسر تابی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "در گلشن گریه شبنم رنگینی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دل در باغِ گریه همچون شبنمی رنگین (اشکِ خونین) است و بر بوتهٔ گلِ آتش، غنچه‌ای تازه و شاداب است؛ یعنی دل در میان اشک و سوز عشق می‌شکفد و طراوت می‌یابد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بر گلبن شعله غنچهٔ شادابی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -17,7 +17,8 @@
       "PlainText": "تو گویی تا قیامت زشت رویی\r\n بر او ختم است و بر یوسف نکویی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو گویی تا قیامت زشت‌رویی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E بر او ختم است، و بر یوسف نِکویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12
     },
     {
       "Index": 1,
@@ -28,7 +29,8 @@
       "PlainText": "شخصی نه چنان کریه منظر\r\n کز زشتی او خبر توان داد\r\nآن گه بغلی نعوذ باللٰه \r\nمردار به آفتاب مرداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشخصی، نه چنان کَریه‌ْمنظر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E کز زشتیِ او خبر توان داد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن گه بغلی، نَعُوُذ بِاللّٰه \u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمردار به آفتاب مرداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 13
     },
     {
       "Index": 2,
@@ -39,7 +41,8 @@
       "PlainText": "تشنه سوخته در چشمه روشن چو رسید\r\nتو مپندار که از پیل دمان اندیشد\r\nملحد گرسنه در خانه خالی بر خوان \r\nعقل باور نکند کز رمضان اندیشد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتشنهٔ سوخته در چشمهٔ روشن چو رسید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو مپندار که از پیلِ دَمان اندیشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمُلْحِدِ گُرْسِنِه در خانهٔ خالی بر خوان \u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعقل باور نکند، کز رمضان اندیشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 7
     },
     {
       "Index": 3,
@@ -50,7 +53,8 @@
       "PlainText": "هرگز آن را به دوستی مپسند \r\nکه رود جای ناپسندیده\r\nتشنه را دل نخواهد آب زلال\r\nنیم خورد دهان گندیده",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرگز آن را به دوستی مپسند \u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه رود جایِ ناپسندیده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتشنه را دل نخواهد آبِ زُلال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیم‌خوردِ دهانِ گندیده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -89,7 +93,7 @@
       "Text": "شخصی، نه چنان کَریه‌ْمنظر",
       "CoupletIndex": 3,
       "SectionIndex1": 1,
-      "CoupletSummary": "هوش مصنوعی: شخصی وجود ندارد که به اندازه‌ای زشت و نامناسب باشد که نتوان به وضوح از زشتی‌اش صحبت کرد."
+      "CoupletSummary": "هوش مصنوعی: کسی چنان زشت‌رو که زشتی‌اش را نمی‌توان وصف کرد و از آن خبر داد."
     },
     {
       "VOrder": 6,
@@ -155,7 +159,7 @@
       "Position": "Paragraph",
       "Text": "مَلِک را این لَطیفه پسند آمد و گفت: اکنون سیاه تو را بخشیدم؛ کنیزک را چه کنم؟ گفت: کنیزک، سیاه را بخش که نیم‌خوردهٔ او، هم او را شاید.",
       "CoupletIndex": 8,
-      "CoupletSummary": "هوش مصنوعی: سلطان این لطیفه را پسندید و گفت: حالا که سیاه را بخشیدم، با کنیزک چه کار کنم؟ پاسخ داد: کنیزک هم سیاه را ببخش، زیرا ممکن است او نیز نیمه‌خورده‌ای از او داشته باشد."
+      "CoupletSummary": "هوش مصنوعی: پادشاه این سخن نغز را پسندید و گفت: غلام سیاه را به تو بخشیدم؛ با کنیزک چه کنم؟ وزیر گفت: کنیزک را به همان سیاه ببخش، زیرا نیم‌خوردهٔ او شایستهٔ خود اوست."
     },
     {
       "VOrder": 15,
@@ -163,7 +167,7 @@
       "Text": "هرگز آن را به دوستی مپسند ",
       "CoupletIndex": 9,
       "SectionIndex1": 3,
-      "CoupletSummary": "هوش مصنوعی: هرگز کسی را به عنوان دوست قبول نکن که به جایی برود که مورد پسند تو نیست."
+      "CoupletSummary": "هوش مصنوعی: هرگز کسی را که به جای ناپسند و آلوده رفته است، برای دوستی و همنشینی خود مپسند."
     },
     {
       "VOrder": 16,

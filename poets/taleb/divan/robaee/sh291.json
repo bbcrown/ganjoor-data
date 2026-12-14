@@ -1,0 +1,56 @@
+{
+  "Id": 153914,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۹۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۹۱",
+  "FullUrl": "/taleb/divan/robaee/sh291",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش شاعر از هنر و اندیشهٔ خود است. شاعر می‌گوید بهار رنگ و طراوتش را از نفس او می‌گیرد و مرغ چمن آهنگ خود را از ناله‌اش می‌آموزد. در پایان، اندیشهٔ او را به صیقلی تشبیه می‌کند که زنگار را از آینهٔ دل تیره‌دلان می‌زداید.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "نگبرد",
+      "PlainText": "آنم که بهار از نفسم رنگ برد\r\nمرغ چمن از ناله ام آهنگ برد\r\nاندیشه صیقل از ضمیرم شب و روز\r\nزآیینه تیره خاطران زنگ برد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که بهار از نفسم رنگ برد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرغ چمن از ناله‌ام آهنگ برد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاندیشه صیقل از ضمیرم شب و روز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآئینه تیره خاطران زنگ برد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنم که بهار از نفسم رنگ برد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که بهار طراوت و رنگ خود را از نفس و سخن من می‌گیرد و بلبل و مرغ چمن آواز و نغمهٔ خود را از ناله و شعر من می‌آموزد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "مرغ چمن از ناله‌ام آهنگ برد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "اندیشه صیقل از ضمیرم شب و روز",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اندیشه‌ام که مانند صیقل است، شب و روز از ضمیر من برمی‌خیزد و زنگار را از آینهٔ دل کسانی که دلشان تیره و تار است می‌زداید؛ یعنی سخن و فکر من دل‌های تیره را روشن و پاک می‌کند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "زآئینه تیره خاطران زنگ برد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

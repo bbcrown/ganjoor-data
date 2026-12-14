@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh206",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به بیان موضوعاتی درباره اولیا و اسمای حضرت می‌پردازد. شاعر به وضوح و با کمک الهی، دانسته‌ها و معانی را برای مخاطب روشن می‌کند و از او می‌خواهد که در زمان دعا به یاد صفی بیفتد. به طور کلی، این متن دعوتی است به درک عمیق‌تر معنویات و ارتباط با خداوند.",
+  "PoemSummary": "هوش مصنوعی: این بخش کوتاه، مقدمهٔ گفتاری دربارهٔ بندگان حقیقی خداوند است. شاعر خبر می‌دهد که از اولیایی سخن خواهد گفت که در حقیقتِ خود مظهر نام‌های الهی‌اند، و وعده می‌دهد که این باب گسترده را به یاری حق شرح دهد. در پایان، با آوردن تخلص خود، از خواننده می‌خواهد که اگر او را با صفای دل شناخت، در دعا یادش کند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "کنون از اولیا گویم که درسر\r\nبوند اسمای حضرت را مظاهر\r\nخود این بابی بود مبسوط و مشروح\r\nبعون حق نمایم بر تو مفتوح\r\nچو دانستی صفی را از صفایی\r\nبیاد آور بهنگام دعایی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکنون از اولیا گویم که درسر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبوند اسمای حضرت را مظاهر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخود این بابی بود مبسوط و مشروح\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبعون حق نمایم بر تو مفتوح\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو دانستی صفی را از صفائی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیاد آور بهنگام دعائی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ر",
       "PlainText": "کنون از اولیا گویم که درسر\r\nبوند اسمای حضرت را مظاهر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکنون از اولیا گویم که درسر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبوند اسمای حضرت را مظاهر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "وح",
       "PlainText": "خود این بابی بود مبسوط و مشروح\r\nبعون حق نمایم بر تو مفتوح",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخود این بابی بود مبسوط و مشروح\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبعون حق نمایم بر تو مفتوح\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ایی",
       "PlainText": "چو دانستی صفی را از صفایی\r\nبیاد آور بهنگام دعایی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو دانستی صفی را از صفائی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیاد آور بهنگام دعائی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -58,7 +65,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: اکنون می‌خواهم درباره‌ی بندگان خاص خدا صحبت کنم که در خودشان تجلیات نام‌های الهی را دارند."
+      "CoupletSummary": "هوش مصنوعی: اکنون از اولیای خدا سخن می‌گویم که در باطن و حقیقتِ خود، جلوه‌گاه و مظهر نام‌های حضرت حق هستند؛ یعنی بندگان حقیقی که هر یک بندهٔ نامی از نام‌های خداوند است."
     },
     {
       "VOrder": 2,
@@ -75,7 +82,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: این موضوع به‌طور کامل و واضح توضیح داده خواهد شد و با کمک الهی، آن را به‌طور آشکار برای تو بیان می‌کنم."
+      "CoupletSummary": "هوش مصنوعی: این خود بابی گسترده و مفصل است و با یاری خداوند آن را برای تو می‌گشایم و روشن می‌کنم."
     },
     {
       "VOrder": 4,
@@ -92,7 +99,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: وقتی که کسی را با صفات خوب و نیکو می‌شناسی، در هنگام دعا و خواستن از خداوند آن ویژگی‌های مثبت را به خاطر بیاور."
+      "CoupletSummary": "هوش مصنوعی: اگر از روی صفای دل، صفی را شناختی، به هنگام دعا او را یاد کن و برایش دعا کن."
     },
     {
       "VOrder": 6,

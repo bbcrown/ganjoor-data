@@ -1,0 +1,56 @@
+{
+  "Id": 153746,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۲۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۲۳",
+  "FullUrl": "/taleb/divan/robaee/sh123",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی شکوهٔ دلی تنها و بی‌پناه است که نه راهی به مقصد دارد و نه آشنایی در جهان. شاعر خاک‌بر‌سری و مصیبتی را که روزگار بر او می‌ریزد ناگوار می‌داند، چون نشانی از قدم دوست در آن نیست؛ اگر چنین نشانی داشت، همان خاک برایش چون گل می‌شد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اییمیداشت",
+      "PlainText": "کاش این دل خسته ره بجایی می داشت\r\nیا در همه عالم آشنایی می داشت\r\nخاکی که زمانه بر سرم می بیزد\r\nگل بودی اگر نشان پایی می داشت",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکاش این دل خسته ره بجائی می‌داشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا در همه عالم آشنائی می‌داشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخاکی که زمانه بر سرم می‌بیزد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگل بودی اگر نشان پائی می‌داشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "کاش این دل خسته ره بجائی می‌داشت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کاش این دل خسته و رنجور راهی به جایی داشت و به مقصدی می‌رسید، یا دست‌کم در همهٔ جهان یک آشنا و همدم داشت."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "یا در همه عالم آشنائی می‌داشت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "خاکی که زمانه بر سرم می‌بیزد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خاکی که روزگار مانند غربال بر سر من می‌ریزد (نشانهٔ سوگ و خواری)، اگر نشان پای کسی (یار یا آشنایی) در آن بود، برایم چون گل خوشایند می‌شد؛ یعنی رنج اگر از راه دوست برسد گوارا است، اما این خاک بی‌نشان از هیچ آشنایی است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "گل بودی اگر نشان پائی می‌داشت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

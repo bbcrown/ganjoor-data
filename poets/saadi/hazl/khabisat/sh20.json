@@ -6,6 +6,7 @@
   "FullUrl": "/saadi/hazl/khabisat/sh20",
   "SourceName": "سایر",
   "SourceUrlSlug": "sayer",
+  "PoemSummary": "هوش مصنوعی: این قطعه از هزلیات سعدی است. گوینده که خود را پیر و نزدیک مرگ می‌بیند، تصمیم می‌گیرد از عشق‌بازی توبه کند. اما با یاد معشوق توبه‌اش را می‌شکند و در بیت پایانی، با زبانی رکیک و طنزآمیز، از برانگیخته شدن شهوتش سخن می‌گوید. طنز شعر در همین شکستن ناگهانی توبه است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "دوش گفتم ز عشق توبه کنم\r\nکه گه  رفتن از جهان آمد\r\n توبه کردم ازین سخن که مرا\r\n یاد آن یار دل ستان آمد\r\n بر زبان نام کون او بردم\r\n کیر را آب بر دهان آمد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدوش گفتم ز عشق توبه کنم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه گَه ِ رفتن از جهان آمد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E‌توبه کردم ازین سخن، که مرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E‌یاد آن یار دل‌ستان آمد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E‌بر زبان نام کون او بردم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E‌کیر را آب بر دهان آمد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "دوش گفتم ز عشق توبه کنم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دیشب با خود گفتم که از عشق‌بازی توبه کنم، چون پیر شده‌ام و هنگام رفتن از این دنیا نزدیک است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "‌توبه کردم ازین سخن، که مرا",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اما از همین تصمیم توبه کردم و آن را شکستم، زیرا یاد آن معشوقِ دل‌ربا به ذهنم آمد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "‌بر زبان نام کون او بردم",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا نام نشیمنگاه او را بر زبان آوردم، شهوتم برانگیخته شد؛ گویی آلت مردانه‌ام از هوس آب به دهان آورد. این بیت به شیوهٔ هزل و با واژه‌های رکیک گفته شده است."
     },
     {
       "VOrder": 6,

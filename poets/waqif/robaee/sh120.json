@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh120",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این رباعی شکوه از بخت و گردش آسمان است. گوینده می‌گوید روزگار هرگز به کام او نگشته و با او بدرفتاری کرده است. در پایان با اغراق می‌گوید حتی مرگ و رفتن به زیر خاک هم او را از ستم فلک نرهانده و دیگر پناهی نمانده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "یک روز به کام ما نشد دور فلک\r\nبسیار بد افتاده به ما طور فلک\r\nرفتیم به زیر خاک و آسوده نییم\r\nدیگر به کجا رویم از جور فلک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیک روز به کام ما نشد دور فلک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبسیار بد افتاده به ما طور فلک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرفتیم به زیر خاک و آسوده نییم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدیگر به کجا رویم از جور فلک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "یک روز به کام ما نشد دور فلک",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گردش روزگار حتی یک روز هم مطابق خواستهٔ ما نبود و رفتار و شیوهٔ آسمان با ما بسیار بد و ناسازگار بوده است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "رفتیم به زیر خاک و آسوده نییم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: حتی مُردیم و به زیر خاک رفتیم و باز هم آسوده نیستیم؛ دیگر برای گریختن از ستم روزگار به کجا می‌توانیم برویم؟"
     },
     {
       "VOrder": 4,

@@ -6,6 +6,7 @@
   "FullUrl": "/bajeyee/ghazal/sh31",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل عرفانی شرط‌های راه عشق را برمی‌شمارد: کناره گرفتن از دو جهان، رها کردن سروری و آمادگی برای فدا کردن سر، دست کشیدن از نام و نشان و از حساب سود و زیان، و پنهان شدن از خود. در پایان، شاعر ماندن در کنارهٔ دریا را مایهٔ آشفتگی می‌داند و می‌گوید باید به میان دریا رفت و یکسره در عشق غرق شد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "عشق را جویای جان باید شدن\r\nوز دو عالم بر کران باید شدن\r\nسروری از سر برون باید نهاد\r\nواندر این ره سرفشان باید شدن\r\nتا تو با نام و نشانی بر دری\r\nزآن که بی نام و نشان باید شدن\r\nدر غم سود و زیان بودن خطاست\r\nزآن که بی سود و زیان باید شدن\r\nحر خود اندر حجاب خود بنه\r\nاز خودت در ره نهان باید شدن\r\nدر کنار بحر بودن بلبله است\r\nاز کنار اندر میان باید شدن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق را جویای جان باید شدن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز دو عالم بر کران باید شدن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسروری از سر برون باید نهاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eواندر این ره سرفشان باید شدن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا تو با نام و نشانی بر دری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآن که بی‌نام و نشان باید شدن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر غم سود و زیان بودن خطاست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآن که بی‌سود و زیان باید شدن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحر(؟) خود اندر حجاب خود بنه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز خودت در ره نهان باید شدن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر کنار بحر بودن بلبله است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز کنار اندر میان باید شدن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 6
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "عشق را جویای جان باید شدن",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: برای رسیدن به عشق باید در جست‌وجوی جانِ حقیقی (جانان) بود و از هر دو جهان، دنیا و آخرت، کناره گرفت و دل به آن‌ها نبست."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "سروری از سر برون باید نهاد",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: باید هوس بزرگی و سروری را از سر بیرون کرد و در راه عشق آمادهٔ فدا کردن سر و جان شد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "تا تو با نام و نشانی بر دری",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا وقتی که به نام و نشان و آوازهٔ خود وابسته‌ای، پشت در مانده‌ای و به درون راه نداری؛ زیرا در این راه باید بی‌نام و نشان شد."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "در غم سود و زیان بودن خطاست",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نگران سود و زیان بودن خطاست، چون عاشق باید از حساب سود و زیان رها شود و به آن نیندیشد."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "حر(؟) خود اندر حجاب خود بنه",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خودِ خویش را در پرده بپوشان و کنار بگذار؛ در این راه باید از خودت پنهان شوی و خودی خود را فراموش کنی."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "در کنار بحر بودن بلبله است",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ماندن در کنارهٔ دریا مایهٔ آشفتگی و بی‌قراری است؛ باید از ساحل دل کند و به میان دریا رفت، یعنی به‌تمامی در عشق غرق شد."
     },
     {
       "VOrder": 12,

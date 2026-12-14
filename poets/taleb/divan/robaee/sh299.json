@@ -1,0 +1,56 @@
+{
+  "Id": 153922,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۹۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۹۹",
+  "FullUrl": "/taleb/divan/robaee/sh299",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از حالی سخن می‌گوید که در آن همهٔ اضداد زندگی‌اش یکسان شده‌اند: ننگ و نام، ناامیدی و کامروایی، و صبح و شام. در پایان با پرسشی طنزآمیز می‌گوید اگر این‌ها با هم خویشاوند نیستند، چرا این‌قدر به هم شبیه‌اند. حاصل سخن، بیان بی‌تفاوتی یا تیره‌روزیِ شاعر است که در آن خوب و بد زندگی‌اش از هم بازشناخته نمی‌شود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اممنبهممیماند",
+      "PlainText": "ننگ من و نام من بهم می ماند\r\nیاس من و کام من بهم می ماند\r\nگر نسبت خویشی بمیان نیست چرا\r\nصبح من و شام من بهم می ماند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eننگ من و نام من بهم می‌ماند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیاس من و کام من بهم می‌ماند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر نسبت خویشی بمیان نیست چرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصبح من و شام من بهم می‌ماند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ننگ من و نام من بهم می‌ماند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در زندگی من ننگ و نام، یعنی بدنامی و نیک‌نامی، با هم یکسان شده‌اند. ناامیدی و کامروایی‌ام نیز به هم شبیه‌اند و فرقی میانشان نمانده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "یاس من و کام من بهم می‌ماند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گر نسبت خویشی بمیان نیست چرا",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر میان این اضداد خویشاوندی و پیوندی نیست، پس چرا صبح و شام من هم شبیه یکدیگرند؟ یعنی روزگارم چنان تیره و یکنواخت است که روشنی و تاریکی‌اش یکی شده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "صبح من و شام من بهم می‌ماند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

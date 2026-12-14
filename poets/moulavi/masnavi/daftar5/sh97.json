@@ -6,7 +6,7 @@
   "FullUrl": "/moulavi/masnavi/daftar5/sh97",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به ما یادآوری می‌کند که اتکا به خداوند و توکل بر او از اهمیت بالایی برخوردار است. نویسنده می‌گوید که خداوند به هر کس که جان خود را تقدیم کند، نان و روزی می‌دهد. همچنین، هر کس که به دنبال پادشاهی و موفقیت باشد، باید بداند که لقمه نان هم در دسترس است. همه موجودات، چه زنده و چه غیر زنده، تحت نظر خدا روزی دریافت می‌کنند و هر کس سهم خود را خواهد داشت. در نهایت، این شعر تأکید می‌کند که صبر و تلاش در زندگی ضروری است و مشکلات تنها به دلیل بی‌صبری ماست.",
+  "PoemSummary": "هوش مصنوعی: در این بخش، خر در پاسخ به روباه که خشنودی او به قسمت را نمی‌پسندید، از توکل دفاع می‌کند. او می‌گوید خدایی که جان داده نان را هم می‌رساند و جانوران بی‌آنکه کسب کنند روزی می‌خورند. نتیجهٔ سخنش این است که روزی به صابر می‌رسد و رنجِ دوندگی برای روزی از بی‌صبری است.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "گفت از ضعف توکل باشد آن\r\nورنه بدهد نان کسی که داد جان\r\nهر که جوید پادشاهی و ظفر\r\nکم نیاید لقمه نان ای پسر\r\nدام و دد جمله همه اکال رزق\r\nنه پی کسپ اند نه حمال رزق\r\nجمله را رزاق روزی می دهد\r\nقسمت هر یک به پیشش می نهد\r\nرزق آید پیش هر که صبر جست\r\nرنج کوششها ز بی صبری تست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت از ضعف توکل باشد آن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eورنه بدهد نان کسی که داد جان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که جوید پادشاهی و ظفر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکم نیاید لقمهٔ نان ای پسر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدام و دد جمله همه اکال رزق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه پی کسپ‌اند نه حمال رزق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجمله را رزاق روزی می‌دهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقسمت هر یک به پیشش می‌نهد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرزق آید پیش هر که صبر جست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرنج کوششها ز بی‌صبری تست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ان",
       "PlainText": "گفت از ضعف توکل باشد آن\r\nورنه بدهد نان کسی که داد جان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت از ضعف توکل باشد آن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eورنه بدهد نان کسی که داد جان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ر",
       "PlainText": "هر که جوید پادشاهی و ظفر\r\nکم نیاید لقمه نان ای پسر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که جوید پادشاهی و ظفر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکم نیاید لقمهٔ نان ای پسر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "الرزق",
       "PlainText": "دام و دد جمله همه اکال رزق\r\nنه پی کسپ اند نه حمال رزق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدام و دد جمله همه اکال رزق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه پی کسپ‌اند نه حمال رزق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "هد",
       "PlainText": "جمله را رزاق روزی می دهد\r\nقسمت هر یک به پیشش می نهد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجمله را رزاق روزی می‌دهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقسمت هر یک به پیشش می‌نهد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ست",
       "PlainText": "رزق آید پیش هر که صبر جست\r\nرنج کوششها ز بی صبری تست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرزق آید پیش هر که صبر جست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرنج کوششها ز بی‌صبری تست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: اگر توکل تو ضعیف باشد، این نشانه آن است که فقط به خودت متکی هستی. در غیر این صورت، کسی که جانش را داد، باید در زندگی‌اش نان و روزی هم داشته باشد."
+      "CoupletSummary": "هوش مصنوعی: خر گفت: آن نگرانی و تلاش برای روزی از سستیِ توکل است؛ وگرنه کسی که جان داده، نان را هم می‌دهد."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: هر کسی که به دنبال قدرت و پیروزی باشد، همیشه به راحتی می‌تواند نان کسب کند، پسرم."
+      "CoupletSummary": "هوش مصنوعی: ای پسر، کسی که به دنبال پادشاهی و پیروزی (در عالم معنا) باشد، لقمه‌ای نان برایش کم نمی‌آید."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: تمام موجودات، اعم از حشرات و حیوانات، همگی از روزی خود بهره‌مند می‌شوند و نه به خاطر درآمدزایی و کار کردن به دنبال روزی‌اش هستند و نه به خاطر حمل و نقل روزی."
+      "CoupletSummary": "هوش مصنوعی: همهٔ حیوانات اهلی و وحشی فقط روزی می‌خورند؛ نه در پی کسب و کارند و نه بار روزی را بر دوش می‌کشند."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: تمامی موجودات از جانب روزی‌دهنده‌ی بزرگ، روزی خود را دریافت می‌کنند و هر یک از آنها بر اساس تقدیر و قسمت خود، این روزی را در مقابل او می‌یابند."
+      "CoupletSummary": "هوش مصنوعی: خدای روزی‌رسان به همه روزی می‌دهد و سهم هر کدام را جلوی او می‌گذارد."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: هر کسی که صبر و شکیبایی داشته باشد، روزی و نعمت به سراغش می‌آید، اما رنج و زحماتی که می‌کشد، به سبب بی‌صبری و شتاب‌زدگی اوست."
+      "CoupletSummary": "هوش مصنوعی: روزی به سراغ هر کسی که صبر پیشه کند می‌آید؛ رنجِ تلاش‌های تو از بی‌صبری خودت است."
     },
     {
       "VOrder": 10,

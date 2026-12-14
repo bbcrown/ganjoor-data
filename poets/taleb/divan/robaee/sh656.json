@@ -1,0 +1,56 @@
+{
+  "Id": 154279,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۵۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۵۶",
+  "FullUrl": "/taleb/divan/robaee/sh656",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی هجوی است دربارهٔ شخصی به نام طهماسقلی. شاعر او را دیوثی قدیمی می‌خواند که رویش از آهن سخت‌تر است و بی‌شرمی‌اش به آهن طعنه می‌زند. در پایان او را نادانی حریص وصف می‌کند که چوب و استخوان را می‌جود، چنان‌که گویی دندان اره در دهان دارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "هن",
+      "PlainText": "طهماسقلی همان قرمساق کهن\r\nکز سختی رو طعنه زند بر آهن\r\nخاید همه چوب و استخوان آن کودن\r\nگویی دندان اره دارد بدهن",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«طهماسقلی» همان قرمساق کهن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز سختی رو، طعنه زند بر آهن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخاید همه چوب و استخوان آن کودن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگوئی دندان اره دارد بدهن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "«طهماسقلی» همان قرمساق کهن",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: طهماسقلی همان دیوث و بی‌غیرت قدیمی است که از شدت پررویی و بی‌شرمی، رویش از آهن هم سخت‌تر است و بر آهن طعنه می‌زند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "کز سختی رو، طعنه زند بر آهن",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "خاید همه چوب و استخوان آن کودن",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن نادان کندذهن چوب و استخوان را می‌جود؛ گویی در دهانش دندان‌های اره دارد. یعنی شکمو و حریص است و هر چیزی را می‌خورد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "گوئی دندان اره دارد بدهن",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

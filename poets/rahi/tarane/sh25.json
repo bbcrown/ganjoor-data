@@ -6,7 +6,7 @@
   "FullUrl": "/rahi/tarane/sh25",
   "SourceName": "تبیان",
   "SourceUrlSlug": "tebyan",
-  "PoemSummary": "هوش مصنوعی: این شعر درباره حس عشق و دلتنگی صحبت می‌کند. شاعر از معشوقش می‌خواهد که به محفل او بیاید و به شادی و لذت بپردازند. او از نبودن معشوق در کنارش رنج می‌کشد و عشق و آرزویش را ابراز می‌کند. اشک و غم ناشی از جدایی از معشوق، احساس عمیق او را بیان می‌کند. در نهایت، شاعر از معشوق به عنوان تنها منبع آرامش و امید در زندگی‌اش یاد می‌کند.",
+  "PoemSummary": "هوش مصنوعی: این ترانه که برای دستگاه همایون سروده شده، خطاب عاشقی به معشوق است و از او می‌خواهد مست و شادمان یک شب به مجلسش بیاید. عاشق از گریه در هجران، سوختن چون شمعی بی‌پروانه و نداشتن صبر سخن می‌گوید و معشوق را تنها امید و آرام جان خود می‌خواند. بند «دور از لب خندان تو» در پایان تکرار می‌شود و التماس عاشق را مؤکد می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -27,7 +27,8 @@
       "RhymeLetters": "شین",
       "PlainText": "مست از شراب نوشین\r\nجانا بیا و بنشین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمست از شراب نوشین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجانا بیا و بنشین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +38,8 @@
       "RhymeLetters": "لمن",
       "PlainText": "یک شب به محفل من\r\nای شادی دل من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیک شب به محفل من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای شادی دل من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +49,8 @@
       "RhymeLetters": "انتو",
       "PlainText": "دور از لب خندان تو\r\nمیگریم از هجران تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدور از لب خندان تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمیگریم از هجران تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +60,8 @@
       "RhymeLetters": "دستمنودامانتو",
       "PlainText": "اشک غم و دامان من\r\nدست من و دامان تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاشک غم و دامان من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدست من و دامان تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -67,7 +71,8 @@
       "RhymeLetters": "شموایوای",
       "PlainText": "در آتشم وای وای\r\nچه میکشم وای وای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر آتشم، وای، وای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچه میکشم وای، وای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -77,7 +82,8 @@
       "RhymeLetters": "انهامکو",
       "PlainText": "روشنگر ویرانه ام کو\r\nشمعم ولی پروانه ام کو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروشنگر ویرانه ام کو؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشمعم ولی پروانه ام کو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -87,7 +93,8 @@
       "RhymeLetters": "ارم",
       "PlainText": "در سینه سوزد دل بی قرارم\r\nصبری که خواهی ندارم ندارم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر سینه سوزد دل بی قرارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصبری که خواهی ندارم، ندارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -97,7 +104,8 @@
       "RhymeLetters": "اتوییتو",
       "PlainText": "در صبح امید ما تویی تو\r\nافسونگر دلها تویی تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر صبح امید ما، تویی تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eافسونگر دلها، تویی تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 10,
@@ -107,7 +115,8 @@
       "RhymeLetters": "تنهاتوییتنهاتوییتو",
       "PlainText": "عشق من و آرام جانم\r\nتنها تویی تنها تویی تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق من و آرام جانم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتنها تویی تنها تویی تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 11,
@@ -117,7 +126,8 @@
       "RhymeLetters": "انتو",
       "PlainText": "دور از لب خندان تو\r\nمیگریم از هجران تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدور از لب خندان تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمیگریم از هجران تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 12,
@@ -127,7 +137,8 @@
       "RhymeLetters": "دستمنودامانتو",
       "PlainText": "اشک غم و دامان من\r\nدست من و دامان تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاشک غم و دامان من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدست من و دامان تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -138,7 +149,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: عشق بازی کن، بیا و بی‌پروا کنار ما بنشین."
+      "CoupletSummary": "هوش مصنوعی: ای محبوب، در حالی که از شراب شیرین مست هستی، بیا و کنار من بنشین."
     },
     {
       "VOrder": 2,
@@ -155,7 +166,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: یک شب به دور همی من بیای و خوشحالی من را افزایش بده."
+      "CoupletSummary": "هوش مصنوعی: ای مایهٔ شادی دلم، فقط یک شب به مجلس من بیا."
     },
     {
       "VOrder": 4,
@@ -172,7 +183,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: از لب خندان تو دور هستم و به خاطر بی‌نصیب بودن از حضورت، گریه می‌کنم."
+      "CoupletSummary": "هوش مصنوعی: دور از لب خندان تو، از درد جدایی‌ات گریه می‌کنم."
     },
     {
       "VOrder": 6,
@@ -189,7 +200,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اشک‌های غم در دامان من است و دامن تو در دست من قرار دارد."
+      "CoupletSummary": "هوش مصنوعی: اشک غم بر دامن من می‌ریزد و دست من به دامن تو آویخته است؛ یعنی با التماس از تو یاری و وصال می‌خواهم."
     },
     {
       "VOrder": 8,
@@ -206,7 +217,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: در آتش سوزان هستم و از درد و رنجی که می‌برم، بسیار نالانم."
+      "CoupletSummary": "هوش مصنوعی: در آتش عشق می‌سوزم؛ افسوس که چه رنجی می‌کشم."
     },
     {
       "VOrder": 10,
@@ -223,7 +234,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: من روشنی‌بخش این ویرانه‌ام، اما پروانه‌ای که دور شمع بچرخد، کجاست؟"
+      "CoupletSummary": "هوش مصنوعی: کسی که ویرانهٔ وجودم را روشن کند کجاست؟ من مانند شمع می‌سوزم، اما پروانه‌ام، یعنی معشوقی که گردم بگردد، کجاست؟"
     },
     {
       "VOrder": 12,
@@ -240,7 +251,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: دل ناآرام من در درونم می‌سوزد و من هیچ‌گونه صبری که به آن احتیاج دارم، ندارم."
+      "CoupletSummary": "هوش مصنوعی: دل بی‌قرارم در سینه می‌سوزد و آن صبر و شکیبایی را که از من انتظار داری ندارم."
     },
     {
       "VOrder": 14,
@@ -257,7 +268,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: در صبحی که مملو از امید است، تو همان کسی هستی که دل‌ها را می‌ربایی و جذبه‌ات همه‌جا را پر کرده است."
+      "CoupletSummary": "هوش مصنوعی: تنها تو مایهٔ روشنی صبح امید ما هستی و تنها تو دل‌ها را افسون می‌کنی و می‌فریبی."
     },
     {
       "VOrder": 16,
@@ -274,7 +285,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: عشق و آرامش من فقط تو هستی، و هیچ کس دیگری نیست."
+      "CoupletSummary": "هوش مصنوعی: عشق من و آرامش جانم فقط تو هستی و هیچ‌کس جز تو نیست."
     },
     {
       "VOrder": 18,
@@ -291,7 +302,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: دور از لبخند زیبا و خندان تو، به خاطر دوری‌ات با دل‌تنگی اشک می‌ریزم."
+      "CoupletSummary": "هوش مصنوعی: دور از لب خندان تو، از درد جدایی‌ات گریه می‌کنم؛ این بیت تکرار بند ترانه است."
     },
     {
       "VOrder": 20,
@@ -308,7 +319,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 0,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: من در اندوه خود اشک می‌ریزم و تو در کنار من هستی."
+      "CoupletSummary": "هوش مصنوعی: اشک غم بر دامن من است و دست من به دامن تو؛ با التماس وصالت را می‌خواهم."
     },
     {
       "VOrder": 22,

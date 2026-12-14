@@ -1,0 +1,56 @@
+{
+  "Id": 154846,
+  "CatId": 3519,
+  "Title": "شمارهٔ  ۲۷",
+  "FullTitle": "عایشهٔ مقریه » رباعیات » شمارهٔ  ۲۷",
+  "FullUrl": "/ayeshe/robaee/sh27",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: گوینده در این رباعی می‌گوید که هرچند آرزوی معشوق جانش را خواهد گرفت، لحظه‌ای از سودای او دست نمی‌کشد. در پایان سرسپردگی خود را به گیسوی بلند معشوق مانند می‌کند که بر پای او افتاده است، و پیمان می‌بندد که تا زنده است سر از پای او برندارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ایتوسر",
+      "PlainText": "گرچه نبرد جان ز تمنای تو سر\r\nخالی نکنم دمی ز سودای تو سر\r\nبر عمر گریزپای تا دست بود\r\nچون زلف تو برندارم از پای تو سر",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرچه نبرد جان ز تمنای تو سر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخالی نکنم دمی ز سودای تو سر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر عمر گریزپای تا دست بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون زلف تو برندارم از پای تو سر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گرچه نبرد جان ز تمنای تو سر",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرچند جانم از آرزوی تو سالم به در نمی‌برد و در این عشق از میان می‌رود، با این همه حتی یک لحظه هم سرم را از شوق و سودای تو خالی نمی‌کنم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "خالی نکنم دمی ز سودای تو سر",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بر عمر گریزپای تا دست بود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا زمانی که بر این عمر شتابان و گذرا دستی دارم و زنده‌ام، مانند گیسوی بلند تو که تا پایت فرو افتاده، سر از پای تو برنمی‌دارم و همیشه فروتن و سرسپردهٔ تو می‌مانم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چون زلف تو برندارم از پای تو سر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

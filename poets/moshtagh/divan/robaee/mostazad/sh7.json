@@ -6,7 +6,7 @@
   "FullUrl": "/moshtagh/divan/robaee/mostazad/sh7",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر از غم و اندوه عمیق شاعر حکایت می‌کند که به خاطر دوست یا عشقش، درد و زخم‌های عاطفی بسیاری را تحمل کرده است. او به مقایسه این دردها با مو و ریگ می‌پردازد و شدت این زخم‌ها را از هر عددی بیشتر می‌داند. در نهایت، بیانگر احساس تنهایی و غم‌انگیز او در مواجهه با رقبایش است.",
+  "PoemSummary": "هوش مصنوعی: این رباعیِ مستزاد از معشوقی می‌گوید که با رقیبانِ پست همراه شده و به همین سبب هر جا می‌رود رسوایی‌اش بر سر زبان‌هاست. شاعرِ دلداده از این ماجرا زخم‌ها و داغ‌هایی بی‌شمار بر جگر و دل خود دارد که آن‌ها را به موجِ دریا و ریگِ بیابان مانند می‌کند. پاره‌های افزوده («نه پنج و نه شش»، «نه هفت و نه هشت») بر بی‌شماری این دردها تأکید می‌کنند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "زان سرو سهی که با رقیبان پلشت\r\nهمراه چو گشت\r\nافتاد ز بام خلق را از وی طشت\r\nهرجا که گذشت\r\nزخمم به جگر فزون ز مو جست به بحر\r\nنه پنج و نه شش\r\nداغم در دل بیش ز ریگست به دشت\r\nنه هفت و نه هشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزان سرو سهی که با رقیبان پلشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمراه چو گشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eافتاد ز بام خلق را از وی طشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهرجا که گذشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزخمم به جگر فزون ز مو جست به بحر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه پنج و نه شش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eداغم در دل بیش ز ریگست به دشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه هفت و نه هشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "RobaeeMostazad",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 24
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "شت",
       "PlainText": "زان سرو سهی که با رقیبان پلشت\r\nهمراه چو گشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزان سرو سهی که با رقیبان پلشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمراه چو گشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "شت",
       "PlainText": "افتاد ز بام خلق را از وی طشت\r\nهرجا که گذشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eافتاد ز بام خلق را از وی طشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهرجا که گذشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ش",
       "PlainText": "زخمم به جگر فزون ز مو جست به بحر\r\nنه پنج و نه شش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزخمم به جگر فزون ز مو جست به بحر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه پنج و نه شش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "شت",
       "PlainText": "داغم در دل بیش ز ریگست به دشت\r\nنه هفت و نه هشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eداغم در دل بیش ز ریگست به دشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه هفت و نه هشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: از آن قامت بلند و زیبا که وقتی کنار رقبای زشت قرار می‌گیرد، به چه حالتی درمی‌آید."
+      "CoupletSummary": "هوش مصنوعی: از آن معشوقِ بلندقامت و راست‌قدِ چون سرو، هنگامی که با رقیبانِ ناپاک و پست همراه و هم‌نشین شد."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: خلق از او در حالتی متزلزل و بی‌ثباتی قرار گرفته‌اند و هر جا که او می‌گذرد، نشانی از سقوط و سرشکستگی مشاهده می‌شود."
+      "CoupletSummary": "هوش مصنوعی: هر جا که گذشت، رسوایی‌اش بر سر زبانِ مردم افتاد و آبرویش نزد همه رفت («طشت از بام افتادن» یعنی فاش شدنِ رسوایی)."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: زخمم به قدری عمیق و شدید است که نمی‌توان آن را به راحتی توصیف کرد؛ این درد از بسیاری از مشکلات و چالش‌ها بیشتر است و مانند دریا می‌باشد که نمی‌توان عمق واقعی‌اش را به آسانی مشخص کرد."
+      "CoupletSummary": "هوش مصنوعی: زخم‌هایی که از این غم بر جگرم نشسته از موج‌های دریا بیشتر است؛ نه پنج است و نه شش، یعنی بی‌شمار است."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: درد و رنجی که در دل دارم، از تعداد دانه‌های شن در دشت بیشتر است، نه به هفت می‌رسد و نه به هشت."
+      "CoupletSummary": "هوش مصنوعی: داغ‌هایی که بر دلم مانده از ریگ‌های بیابان افزون است؛ نه هفت است و نه هشت، یعنی شمردنی نیست."
     },
     {
       "VOrder": 8,

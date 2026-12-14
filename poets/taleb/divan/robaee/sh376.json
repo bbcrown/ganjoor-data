@@ -1,0 +1,56 @@
+{
+  "Id": 153999,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۷۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۷۶",
+  "FullUrl": "/taleb/divan/robaee/sh376",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از دیگران می‌خواهد با او، که دلی خسته دارد، صاف و یکرنگ باشند و دشمنی‌شان را متوجه بخت بد او کنند، نه خودش. سپس با غروری عاشقانه می‌گوید چون معشوقِ گل‌اندام یک شب در آغوش او آرمیده، آغوشش شایستهٔ طواف شده است؛ یعنی یک شب وصال، بدبختی و خستگی او را به افتخار بدل کرده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "افمیبایدکرد",
+      "PlainText": "دل با من خسته صاف می باید کرد\r\nبا طالع من مصاف می باید کرد\r\nآرامگه شاخ گلی بوده شبی\r\nآغوش مرا طواف می باید کرد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل با من خسته صاف می‌باید کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا طالع من مصاف می‌باید کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآرامگه شاخ گلی بوده شبی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآغوش مرا طواف می‌باید کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دل با من خسته صاف می‌باید کرد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با من که خسته و درمانده‌ام باید یکدل و بی‌کینه بود؛ اگر جنگی باید کرد، باید با بخت و طالع بد من جنگید، نه با خود من."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "با طالع من مصاف می‌باید کرد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "آرامگه شاخ گلی بوده شبی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آغوش من یک شب جای آرام گرفتن شاخهٔ گلی، یعنی معشوق نازک‌اندام، بوده است. از همین رو آغوشم چنان مقدس شده که باید مانند کعبه گردش طواف کرد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "آغوش مرا طواف می‌باید کرد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

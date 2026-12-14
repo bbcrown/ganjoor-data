@@ -1,0 +1,56 @@
+{
+  "Id": 154120,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۹۷ - ۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۹۷ - ۳",
+  "FullUrl": "/taleb/divan/robaee/sh497",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی آرزوی رهایی جان از قفس تن را بیان می‌کند. تن به زندانی با قفل استخوان و به رشته‌ای بر پای مرغ جان تشبیه شده است. شاعر در جست‌وجوی توانی است که این بند را بگسلد و جان را آزاد کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انبگشاییم",
+      "PlainText": "کو دست که قفل استخوان بگشاییم\r\nدر هر بن مو راه روان بگشاییم\r\nدرهم شکنم تار و پود تن زار\r\nوین رشته زپای مرغ جان بگشاییم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکو دست که قفل استخوان بگشائیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر هر بن مو راه روان بگشائیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرهم شکنم تار و پود تن زار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین رشته زپای مرغ جان بگشائیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "کو دست که قفل استخوان بگشائیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: کجاست دستی (توانی) که قفل زندان استخوان‌ها را باز کنیم و از ریشهٔ هر مو راهی برای بیرون رفتن جان بگشاییم؟ شاعر آرزو دارد جان از بند تن رها شود."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در هر بن مو راه روان بگشائیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "درهم شکنم تار و پود تن زار",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تار و پود این تن ناتوان را درهم بشکنم و این ریسمان تن را از پای پرندهٔ جان باز کنم تا آزاد پرواز کند. تن همچون رشته‌ای است که بر پای مرغ جان بسته شده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "وین رشته زپای مرغ جان بگشائیم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

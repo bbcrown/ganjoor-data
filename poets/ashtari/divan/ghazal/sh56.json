@@ -6,6 +6,7 @@
   "FullUrl": "/ashtari/divan/ghazal/sh56",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
+  "PoemSummary": "هوش مصنوعی: شاعر در این غزل غم عشق را مایهٔ خوشی خود می‌داند و شراب و درد عشق را عیشی کامل می‌شمارد. با آنکه دل و دلدار هر دو از دستش رفته‌اند، غم و ماتم و ناله را جانشین آنها و همدم خود کرده است. در بیت پایانی، با اشاره به شیرین و فرهاد، می‌گوید با وجود سرکشی یار، یاد روی او را همچنان در سر دارد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "خوشم ایدوست چون غمی دارم\r\nبا غم خویش عالمی دارم\r\nباده در جام و درد عشق بجان\r\nوه چه عیش فراهمی دارم\r\nشکر ایزد که ریش حرمان را\r\nباده ای هست و مرهمی دارم\r\nخانه جان تهی ز جانان نیست\r\nعیش اگر نیست ماتمی دارم\r\nدل و دلدار هر دو چون رفتند\r\nجای دلدار و دل غمی دارم\r\nهمدمم گو مباش در عالم\r\nناله تا هست همدمی دارم\r\nیار شیرین چو سرکشید از من\r\nیاد رویش بسر همی دارم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخوشم ایدوست، چون غمی دارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا غم خویش عالمی دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباده در جام و درد عشق بجان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوه چه عیش فراهمی دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشکر ایزد، که ریش حرمان را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباده ای هست و مرهمی دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخانه جان تهی ز جانان نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعیش اگر نیست، ماتمی دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل و دلدار، هر دو چون رفتند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجای دلدار و دل، غمی دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمدمم گو: مباش در عالم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eناله تا هست، همدمی دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیار شیرین چو سرکشید از من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیاد رویش بسر همی دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "خوشم ایدوست، چون غمی دارم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دوست، چون غمی دارم خوشحالم؛ با همین غم خود دنیایی برای خودم دارم و تنها نیستم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "باده در جام و درد عشق بجان",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شراب در جام است و درد عشق در جانم؛ چه خوشی کامل و آماده‌ای دارم."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "شکر ایزد، که ریش حرمان را",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خدا را شکر که برای زخم محرومی و ناکامی‌ام شرابی هست و مرهمی دارم."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "خانه جان تهی ز جانان نیست",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خانهٔ جانم از یاد معشوق خالی نیست؛ اگر شادی و خوشی ندارم، دست‌کم سوگ و اندوهِ او را دارم."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "دل و دلدار، هر دو چون رفتند",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چون هم دلم از دست رفت و هم دلدارم رفت، به جای آن دو غمی برایم مانده است."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "همدمم گو: مباش در عالم",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: به همدمم بگو اگر می‌خواهد در جهان نباشد؛ تا وقتی ناله دارم، همدمی برای خود دارم."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "یار شیرین چو سرکشید از من",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی یار شیرینم از من روی برگرداند و سرکشی کرد، یاد رویش را همچنان در سر دارم. نام «شیرین» با تخلص شاعر، فرهاد، پیوند دارد و به داستان فرهاد و شیرین اشاره می‌کند."
     },
     {
       "VOrder": 14,

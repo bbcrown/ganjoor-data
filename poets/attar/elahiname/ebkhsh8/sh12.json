@@ -6,7 +6,7 @@
   "FullUrl": "/attar/elahiname/ebkhsh8/sh12",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: کسی از ابلیس پرسید که چرا لعنت و شومی در وجود انسان‌ها قرار داده‌است. ابلیس پاسخ داد که لعنت مانند تیر شاهی است که باید به هدف بخورد. او تاکید کرد که نگاه اول باید به نشانه باشد تا تیر از کمان شلیک شود. به عبارتی، اگر می‌خواهی از لعنت و شوم بودن آگاه شوی، باید به دقت نگاه کنی و چشم‌ات را به نشانه‌ها مفتوح کنی.",
+  "PoemSummary": "هوش مصنوعی: در این حکایت کسی از ابلیس می‌پرسد که چرا لعنت خدا را چون گنجی در دل نگاه داشته است. ابلیس پاسخ می‌دهد که لعنت تیر شاه است و پیش از رها شدن هر تیر، کماندار به نشانه نگاه می‌کند. پس او به همین نگاه شاه دل خوش است، حتی اگر نتیجهٔ آن لعنت باشد. نکتهٔ عرفانی این است که باید به عنایت و نظر دوست توجه کرد، نه به رنج و عتابی که از آن نظر برمی‌آید.",
   "Metre": {
     "Id": 12,
     "Rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)"
@@ -21,7 +21,8 @@
       "PlainText": "کسی پرسید از ابلیس کای شوم\r\nچو ملعونی خویشت گشت معلوم\r\nچرا لعنت چنین در جان نهادی\r\nچو گنجی در دلش پنهان نهادی\r\nچنین گفت او که لعنت تیر شاهست\r\nولی اول نظر بر جایگاهست\r\nنظر باید در اول بر نشانه\r\nکه تا تیر از کمان گردد روانه\r\nتو این ساعت ازان تیری خبردار\r\nنظر گر چشم داری بر نظر دار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکسی پرسید از ابلیس کای شوم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو ملعونی خویشت گشت معلوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچرا لعنت چنین در جان نهادی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو گنجی در دلش پنهان نهادی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنین گفت او که لعنت تیر شاهست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eولی اوّل نظر بر جایگاهست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنظر باید در اول بر نشانه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه تا تیر از کمان گردد روانه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو این ساعت ازان تیری خبردار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنظر گر چشم داری بر نظر دار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "وم",
       "PlainText": "کسی پرسید از ابلیس کای شوم\r\nچو ملعونی خویشت گشت معلوم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکسی پرسید از ابلیس کای شوم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو ملعونی خویشت گشت معلوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "اننهادی",
       "PlainText": "چرا لعنت چنین در جان نهادی\r\nچو گنجی در دلش پنهان نهادی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچرا لعنت چنین در جان نهادی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو گنجی در دلش پنهان نهادی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "اهست",
       "PlainText": "چنین گفت او که لعنت تیر شاهست\r\nولی اول نظر بر جایگاهست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنین گفت او که لعنت تیر شاهست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eولی اوّل نظر بر جایگاهست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "انه",
       "PlainText": "نظر باید در اول بر نشانه\r\nکه تا تیر از کمان گردد روانه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنظر باید در اول بر نشانه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه تا تیر از کمان گردد روانه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ردار",
       "PlainText": "تو این ساعت ازان تیری خبردار\r\nنظر گر چشم داری بر نظر دار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو این ساعت ازان تیری خبردار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنظر گر چشم داری بر نظر دار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: کسی از ابلیس پرسید که چرا تو اینقدر بد شده‌ای و این صفت بدی به تو نسبت داده شده است؟"
+      "CoupletSummary": "هوش مصنوعی: کسی از ابلیس پرسید: ای بدشگون، وقتی دانستی که ملعون و رانده شده‌ای،"
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: چرا اینگونه نفرین را در وجودش قرار دادی، مانند گنجی که در دلش مخفی کرده است؟"
+      "CoupletSummary": "هوش مصنوعی: چرا لعنت را این‌گونه به جان پذیرفتی و آن را مانند گنجی در دل پنهان کردی و گرامی داشتی؟"
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: او گفت که نفرین بر تیر شاه است، اما اول باید به جایگاه توجه کرد."
+      "CoupletSummary": "هوش مصنوعی: ابلیس پاسخ داد: لعنت تیری است که از کمان پادشاه یعنی خداوند رها شده است، اما پیش از رها شدن تیر، نگاه او بر جایگاه و نشانه افتاده است."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: برای اینکه به هدف برسیم، ابتدا باید به نشانه دقت کنیم؛ زیرا تنها در این صورت است که تیر از کمان رها شده و به سوی هدف می‌رود."
+      "CoupletSummary": "هوش مصنوعی: کماندار نخست باید به نشانه نگاه کند تا پس از آن تیر از کمان روانه شود؛ پس لعنت نشان آن است که نگاه شاه پیش‌تر بر من افتاده است."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: اگر اکنون به اطرافت نگاه کنی و با دقت ببینی، می‌توانی از نشانه‌ها و نشانه‌های موجود در اطرافت آگاه شوی. اگر چشمی برای دیدن داشته باشی، می‌توانی به زیبایی‌ها و واقعیت‌های موجود پی ببری."
+      "CoupletSummary": "هوش مصنوعی: تو اکنون تنها از آن تیر خبر داری. اگر چشم بینا داری، به نگاه پیش از تیر توجه کن، نه به خود تیر."
     },
     {
       "VOrder": 10,

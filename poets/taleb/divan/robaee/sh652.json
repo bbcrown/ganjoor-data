@@ -1,0 +1,56 @@
+{
+  "Id": 154275,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۵۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۵۲",
+  "FullUrl": "/taleb/divan/robaee/sh652",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر می‌گوید ساده‌لوحان از او دلی آسوده و خاطری آباد چشم دارند. او پاسخ می‌دهد که دلِ پریشانِ طالب هرگز آرامش نمی‌یابد، همان‌گونه که سرِ بریده سر و سامانی ندارد. این رباعی شکوه‌ای است از پریشانیِ درمان‌ناپذیرِ دل.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ان",
+      "PlainText": "از من دل جمع و خاطر آبادان\r\nجویند صفی زساده لوحان جهان\r\nیاران دل طالب آنکهی جمعیت\r\nهیهات سر بریده آنکه سامان",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز من دل جمع و خاطر آبادان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجویند صفی زساده لوحان جهان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیاران دل «طالب» آنکهی جمعیت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهیهات سر بریده، آنکه سامان؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "از من دل جمع و خاطر آبادان",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گروهی از ساده‌دلانِ جهان از من دلی آرام و آسوده و خاطری شاد و آباد انتظار دارند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "جویند صفی زساده لوحان جهان",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "یاران دل «طالب» آنکهی جمعیت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای یاران، دلِ طالب کجا و آرامش و جمعیتِ خاطر کجا؟ افسوس، سرِ بریده چگونه سر و سامان داشته باشد؟ شاعر خود را به سرِ بریده‌ای مانند می‌کند که سامان‌یافتنش ناممکن است و با ترکیبِ «سر و سامان» بازی می‌کند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "هیهات سر بریده، آنکه سامان؟",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

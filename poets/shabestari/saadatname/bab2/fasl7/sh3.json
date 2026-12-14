@@ -6,7 +6,7 @@
   "FullUrl": "/shabestari/saadatname/bab2/fasl7/sh3",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: این شعر اشاره به بحث‌های بی‌نتیجه و لفظی دارد، که در واقع هیچ‌یک نمی‌توانند ذات و صفات حق را به درستی بیان کنند. حق مانند ذاتش قابل حصر و بیان نیست و انسان‌ها فقط از فهم خود صحبت می‌کنند. در پایان، وقتی نتوانستند به حقیقت دست یابند، به ناتوانی خود اعتراف می‌کنند. این شعر به محدودیت‌های فهم انسانی در شناخت خداوند اشاره دارد.",
+  "PoemSummary": "هوش مصنوعی: این بخش پایان بحث مراتب یقین است و شاعر می‌گوید همهٔ آنچه گفته شد بحثی لفظی بود و حقیقت در گفت‌وگو نمی‌گنجد. صفات حق مانند ذات او بی‌چون و بیرون از حصر است و اهل معرفت هرچند به قدر فهم خود کوشیدند، سرانجام به عجز خود اعتراف کردند. سخن با این حدیث به پایان می‌رسد که «تو را چنان‌که حق شناخت توست نشناختیم».",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "این همه بحث​های لفظی بود\r\nورنه در اصل نیست گفت و شنود\r\nصفت حق چو ذات بیچون است\r\nبه حقیقت ز حصر بیرون است\r\nگفت و گویی ز فهم خود کردند\r\nسعی خود را بجای آوردند\r\nآخرالامر چون فروماندند\r\nورق عجز خویش برخواندند\r\nغایة الواصفین عن صفتک\r\nماعرفناک حق معرفتک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین همه بحث​های لفظی بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eورنه در اصل نیست گفت و شنود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصفت حق چو ذات بیچون است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه حقیقت ز حصر بیرون است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت و گوئی ز فهم خود کردند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسعی خود را بجای آوردند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآخرالامر چون فروماندند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eورق عجز خویش برخواندند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغایة الواصفین عن صفتک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E«ماعرفناک حق معرفتک»\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ود",
       "PlainText": "این همه بحث​های لفظی بود\r\nورنه در اصل نیست گفت و شنود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین همه بحث​های لفظی بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eورنه در اصل نیست گفت و شنود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "وناست",
       "PlainText": "صفت حق چو ذات بیچون است\r\nبه حقیقت ز حصر بیرون است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصفت حق چو ذات بیچون است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه حقیقت ز حصر بیرون است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ردند",
       "PlainText": "گفت و گویی ز فهم خود کردند\r\nسعی خود را بجای آوردند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت و گوئی ز فهم خود کردند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسعی خود را بجای آوردند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "اندند",
       "PlainText": "آخرالامر چون فروماندند\r\nورق عجز خویش برخواندند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآخرالامر چون فروماندند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eورق عجز خویش برخواندند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "فتک",
       "PlainText": "غایة الواصفین عن صفتک\r\nماعرفناک حق معرفتک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغایة الواصفین عن صفتک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E«ماعرفناک حق معرفتک»\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: این همه صحبت‌های بی‌محتوا و کلامی بود، در حالی که در واقع بحث و گفتگویی در اصل وجود ندارد."
+      "CoupletSummary": "هوش مصنوعی: همهٔ این سخنان (دربارهٔ مراتب یقین و صفات حق) بحث‌هایی در سطح الفاظ بود؛ وگرنه در حقیقت امر، جای گفتن و شنیدن نیست و حقیقت در قالب سخن نمی‌گنجد."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: ویژگی‌های خداوند همچون ذات او بی‌پیرایه و بدون قید و شرط است، و در واقع به حقیقتی فراتر از تمامی محدودیت‌ها و قید و بندها تعلق دارد."
+      "CoupletSummary": "هوش مصنوعی: صفات خداوند مانند ذات او بی‌چون و بی‌مانند است و در حقیقت از هر حد و شمارشی بیرون است و در تعریف و حصر نمی‌گنجد."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: آنها با تلاش و گفتگو درباره درک خود، کوشش کردند تا به هدفشان برسند."
+      "CoupletSummary": "هوش مصنوعی: اهل نظر به اندازهٔ فهم خود دربارهٔ آن سخن گفتند و کوشش خود را به انجام رساندند."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: در نهایت، زمانی که به بن‌بست رسیدند، به عجز و ناتوانی خود اعتراف کردند."
+      "CoupletSummary": "هوش مصنوعی: سرانجام چون درماندند و به نهایت راه نرسیدند، به ناتوانی خود اقرار کردند و دفتر عجز خویش را خواندند."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: ما نتوانستیم تو را آن‌طور که شایسته‌ات است بشناسیم و وصف کنیم."
+      "CoupletSummary": "هوش مصنوعی: نهایت سخن وصف‌کنندگان دربارهٔ صفت تو این است که «تو را چنان‌که سزاوار شناختن توست نشناختیم»؛ یعنی غایت معرفت، اعتراف به عجز از شناخت حق است."
     },
     {
       "VOrder": 10,

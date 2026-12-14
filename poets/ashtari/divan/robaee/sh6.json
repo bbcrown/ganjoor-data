@@ -6,6 +6,7 @@
   "FullUrl": "/ashtari/divan/robaee/sh6",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از عمری پر از رنج و غم می‌گوید که هیچ شادی‌اش بی‌خار اندوه نبوده است. سپس با شکرگزاری خبر می‌دهد که دیشب بوتهٔ گل امیدش با بوسهٔ شبنم شاداب شده است. چرخش شعر از ناامیدی گذشته به زنده شدن تازهٔ امید است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "یک عمر اگر چه رنج و ماتم دیدم\r\nدر پای نشاط خار صد غم دیدم\r\nصد شکر که گلبن امیدم را دوش\r\nشاداب ز بوسه های شبنم دیدم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیک عمر اگر چه رنج و ماتم دیدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر پای نشاط، خار صد غم دیدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصد شکر که گلبن امیدم را دوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشاداب ز بوسه های شبنم دیدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "یک عمر اگر چه رنج و ماتم دیدم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرچند در تمام عمر رنج و سوگ دیدم و در کنار هر شادی، خار صدها غم را یافتم (هیچ شادی‌ای بی‌غم نبود)."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "صد شکر که گلبن امیدم را دوش",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اما خدا را صد بار شکر که دیشب بوتهٔ گل امیدم را با بوسه‌های شبنم تازه و شاداب دیدم؛ یعنی پس از آن همه رنج، امیدم دوباره زنده شد."
     },
     {
       "VOrder": 4,

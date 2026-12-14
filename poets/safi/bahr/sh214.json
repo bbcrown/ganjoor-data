@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh214",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این متن، به بیان مقام و جایگاه حق و ذات الهی پرداخته شده است. عبدالمهیمن، به عنوان تجلی حق، حضوری واضح و مشهود در تمامی موجودات دارد. او همچون نگهبان و شاهدی بر همه چیز، زمین و آسمان را در نظر دارد و برای اهل دل این حقیقت مبرهن است که او مظهر اسم \u0022مهیمن\u0022 است. به طور کلی، متن به عظمت و علم الهی اشاره می‌کند که در همه جا حاضر و ناظر است.",
+  "PoemSummary": "هوش مصنوعی: این بخش از بحرالحقایق «عبدالمهیمن» را معرفی می‌کند؛ یعنی بنده‌ای که مظهر نام «مهیمن»، به معنای نگهبان و گواه، است. او در هر چیزی حق را حاضر و ناظر می‌بیند. به همین سبب، به تعبیر عارفانه، خود نیز نگهبان و شاهد همهٔ آفریده‌ها، از زمین تا آسمان، می‌شود.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "بود عبدالمهیمن آنکه مشهود\r\nبود حقش خود از هر شییی موجود\r\nعیان بیند که ذات حق پدید است\r\nبهر شییی رقیب است و شهید است\r\nبنزد اهل دل باشد مبرهن\r\nکه هست او مظهر اسم مهیمن\r\nنگهدار است و شاهد ما سوا را\r\nبخود دارد نگه ارض و سما را",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود عبدالمهیمن آنکه مشهود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود حقش خود از هر شیئی موجود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعیان بیند که ذات حق پدید است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبهر شیئی رقیب است و شهید است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبنزد اهل دل باشد مبرهن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه هست او مظهر اسم مهیمن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنگهدار است و شاهد ما سوا را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبخود دارد نگه ارض و سما را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ود",
       "PlainText": "بود عبدالمهیمن آنکه مشهود\r\nبود حقش خود از هر شییی موجود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود عبدالمهیمن آنکه مشهود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود حقش خود از هر شیئی موجود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "یداست",
       "PlainText": "عیان بیند که ذات حق پدید است\r\nبهر شییی رقیب است و شهید است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعیان بیند که ذات حق پدید است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبهر شیئی رقیب است و شهید است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ن",
       "PlainText": "بنزد اهل دل باشد مبرهن\r\nکه هست او مظهر اسم مهیمن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبنزد اهل دل باشد مبرهن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه هست او مظهر اسم مهیمن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "ارا",
       "PlainText": "نگهدار است و شاهد ما سوا را\r\nبخود دارد نگه ارض و سما را",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنگهدار است و شاهد ما سوا را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبخود دارد نگه ارض و سما را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: عبدالمهیمن وجود دارد که حقش از هر چیز موجود، خود را نشان می‌دهد."
+      "CoupletSummary": "هوش مصنوعی: «عبدالمهیمن» یعنی بندهٔ خدای نگهبان، کسی است که حق را در هر چیزِ موجودی آشکارا مشاهده می‌کند."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: آشکار است که وجود خداوند در هر چیزی قابل مشاهده است و هر چیز در برابر او گواهی می‌دهد و رقیب او نیست."
+      "CoupletSummary": "هوش مصنوعی: او به چشم خود می‌بیند که ذات حق آشکار است و خدا بر هر چیزی نگهبان و ناظر و گواه است."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: برای افرادی که درک عمیق و دل‌سوزی دارند، روشن است که او نمایانگر نام توانگر و برتر است."
+      "CoupletSummary": "هوش مصنوعی: برای اهل دل و عارفان روشن و ثابت است که این بنده جلوه‌گاه و مظهر نام «مهیمن» خداوند است."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: نگهدار طوری است که به خود مراقبت از زمین و آسمان را دارد و ما را هم در نظر می‌گیرد."
+      "CoupletSummary": "هوش مصنوعی: چنین بنده‌ای، به سبب این مظهریت، نگهدار و گواه همهٔ ماسوی‌الله است و زمین و آسمان را در نگاه و نگهداری خود دارد."
     },
     {
       "VOrder": 8,

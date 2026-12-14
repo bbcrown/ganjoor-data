@@ -6,7 +6,7 @@
   "FullUrl": "/rahi/tarane/sh40",
   "SourceName": "تبیان",
   "SourceUrlSlug": "tebyan",
-  "PoemSummary": "هوش مصنوعی: شاعر در این شعر از شب جدایی و غم ناشی از دوری معشوق صحبت می‌کند. او شب را به سیاهی روزش تشبیه می‌کند و از درد و رنجی که در این شب‌ها می‌کشد، می‌گوید. دلش پر از غم و حسرت است و یاد معشوقش را نمی‌تواند فراموش کند. او اشک می‌ریزد و به شب خطاب می‌کند که چرا او را در این حال رها کرده. شاعر به شدت از فراق معشوق رنج می‌برد و حس می‌کند بدون او زندگی ارزش ندارد. در نهایت از شب می‌پرسد که از جانش چه می‌خواهد در حالی که او در عذاب است.",
+  "PoemSummary": "هوش مصنوعی: این ترانه خطابی است به شب جدایی که شاعر آن را به سیاهی روزگار، زلف معشوق و آه خود مانند می‌کند. او از شب می‌خواهد زودتر بگذرد و آن را گواه اشک و بی‌قراری خود در دوری یار می‌گیرد. در پایان، آسودگی معشوق را که سرمست می‌خوابد با بیداری و گریهٔ خود مقایسه می‌کند و می‌گوید جانش به لب رسیده و از شب می‌پرسد دیگر چه از او می‌خواهد.",
   "Sections": [
     {
       "Index": 0,
@@ -26,7 +26,8 @@
       "RhymeLetters": "اهیایشب",
       "PlainText": "ای شب جدایی\r\nکه چون روزم سیاهی ای شب\r\nکن شتابی آخر\r\nز جان من چه خواهی ای شب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای شب جدایی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه چون روزم سیاهی ای شب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکن شتابی آخر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز جان من چه خواهی ای شب؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 2,
@@ -36,7 +37,8 @@
       "RhymeLetters": "اهیامشب",
       "PlainText": "تیره همچون\r\nآهی امشب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتیره همچون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآهی امشب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -46,7 +48,8 @@
       "RhymeLetters": "",
       "PlainText": "جانم از غم\r\nکاهی ای شب\r\nتا که از آن گل دور افتادم\r\nخنده و شادی رفت از یادم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجانم از غم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکاهی ای شب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا که از آن گل دور افتادم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخنده و شادی رفت از یادم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -56,7 +59,8 @@
       "RhymeLetters": "",
       "PlainText": "بی مه رویش دمی نیاسودم\r\nبه سیل اشکم گواهی ای شب\r\nاو شب چون گل نهد ز مستی بر بالین سر\r\nمن دور از او کنم ز اشک خود بالین را تر\r\nخون دل از بس خوردم بی او محنت و خواری بردم بی او\r\nمردم بی او\r\nبی رخ آن گل دلم به جان آمد\r\nدگر از جانم چه خواهی ای شب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی مه رویش دمی نیاسودم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه سیل اشکم، گواهی ای شب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاو شب چون گل نهد ز مستی بر بالین سر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن دور از او، کنم ز اشک خود بالین را تر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخون دل از بس خوردم بی او، محنت و خواری بردم بی او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمردم بی او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی رخ آن گل دلم به جان آمد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدگر از جانم چه خواهی ای شب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -66,7 +70,8 @@
       "RhymeLetters": "",
       "PlainText": "نشان زلف دلبری ز بخت من سیه تری بلا و غم سراسری\r\nکنی به هجر یار من حدیث روزگار من بری ز کف قرار من\r\nسیه شد روزم",
       "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eنشان زلف دلبری، ز بخت من سیه تری، بلا و غم سراسری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn2\u0022\u003E\u003Cp\u003Eکنی به هجر یار من، حدیث روزگار من، بری ز کف قرار من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn3\u0022\u003E\u003Cp\u003Eسیه شد روزم\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -77,7 +82,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 1,
-      "CoupletSummary": "هوش مصنوعی: ای شب جدایی که سیاهی‌ات مرا مانند روز روشن می‌سازد."
+      "CoupletSummary": "هوش مصنوعی: ای شب جدایی، تو هم مانند روزگار من سیاه و تیره‌ای."
     },
     {
       "VOrder": 2,
@@ -94,7 +99,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 1,
-      "CoupletSummary": "هوش مصنوعی: ای شب، چرا این‌قدر به من فشار می‌آوری؟ چه چیزی از من می‌خواهی؟ خواهش می‌کنم شتاب نکن!"
+      "CoupletSummary": "هوش مصنوعی: ای شب، سرانجام شتاب کن و بگذر؛ از جان من دیگر چه می‌خواهی؟"
     },
     {
       "VOrder": 4,
@@ -111,7 +116,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: نشان زلف معشوقم بر شانس من بسیار بد است و بلایا و غم‌ها را همه جا احساس می‌کنم."
+      "CoupletSummary": "هوش مصنوعی: ای شب، تو نشانه‌ای از زلف سیاه معشوقی، از بخت من سیاه‌تری و سراسر بلا و غم هستی."
     },
     {
       "VOrder": 6,
@@ -120,7 +125,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: امشب مانند یک آهوی ترسیده و ناآرام هستم."
+      "CoupletSummary": "هوش مصنوعی: امشب تو مانند آه سوزان من تیره و تاری."
     },
     {
       "VOrder": 7,
@@ -137,7 +142,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: تو با دلتنگی یارم، قصه‌هایی از روزگار من را برایم روایت می‌کنی، در حالی که آرامشم را از من گرفته‌ای."
+      "CoupletSummary": "هوش مصنوعی: در دوری یار، ماجرای روزگار تلخ مرا بازگو می‌کنی و آرام و قرارم را از دستم می‌گیری."
     },
     {
       "VOrder": 9,
@@ -146,7 +151,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: ای شب، جانم مملو از غم و اندوه است."
+      "CoupletSummary": "هوش مصنوعی: ای شب، جانم را با غم می‌کاهی و فرسوده می‌کنی."
     },
     {
       "VOrder": 10,
@@ -163,7 +168,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: وقتی از آن گل فاصله گرفتم، دیگر خنده و شادی را فراموش کردم."
+      "CoupletSummary": "هوش مصنوعی: از وقتی که از آن معشوق گل‌مانند دور افتادم، خنده و شادی را از یاد بردم."
     },
     {
       "VOrder": 12,
@@ -180,7 +185,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: روزهای عمرم تاریک و ناامید شده است."
+      "CoupletSummary": "هوش مصنوعی: روزگارم سیاه و تیره شد."
     },
     {
       "VOrder": 14,
@@ -189,7 +194,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: من حتی لحظه‌ای آرام نداشتم بدون چهره‌ی زیبا و در این میان، اشک‌های من را شب گواهی می‌دهد."
+      "CoupletSummary": "هوش مصنوعی: بی‌روی ماه‌مانند او لحظه‌ای آرام نگرفتم، و ای شب، تو بر سیل اشک من گواهی."
     },
     {
       "VOrder": 15,
@@ -206,7 +211,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: او شب مانند گلی که در مستی بر بالین سر من می‌نشیند، دور از او، بالینم را از اشک‌هایم خیس می‌کنم."
+      "CoupletSummary": "هوش مصنوعی: او شب‌ها مانند گل، سرمست سر بر بالین می‌گذارد و آسوده می‌خوابد، اما من دور از او بالینم را با اشک خود خیس می‌کنم."
     },
     {
       "VOrder": 17,
@@ -223,7 +228,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: از بس که بدون او رنج و درد کشیدم، خون دل خوردم و با محنت زندگی کردم. بی او، زندگی برایم دشوار شده و گویی که مرده‌ام."
+      "CoupletSummary": "هوش مصنوعی: بی او آن‌قدر خون دل خوردم و رنج و خواری کشیدم که گویی مردم."
     },
     {
       "VOrder": 19,
@@ -240,7 +245,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: بی‌حضور آن گل، دل من به شدت نگران و پریشان است. از جانم چه توقع داری، ای شب تاریک؟"
+      "CoupletSummary": "هوش مصنوعی: بی‌روی آن معشوق گل‌رو جانم به لب رسیده است؛ ای شب، دیگر از جان من چه می‌خواهی؟"
     },
     {
       "VOrder": 21,

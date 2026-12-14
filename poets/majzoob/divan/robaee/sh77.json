@@ -6,6 +6,7 @@
   "FullUrl": "/majzoob/divan/robaee/sh77",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی خطاب به خواننده است و می‌گوید هر کس بخواهد مانند خورشید پرآوازه و مانند مردمک چشم یکسره نور شود، راهش این است که از هر چه غیر خداست فاصله بگیرد. نکتهٔ پایانی این است که روشنی و نام نیک از دل‌بریدن از ماسوی‌الله و نزدیکی به خدا به دست می‌آید.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "خواهی که چو آفتاب مشهور شوی\r\nچون مردمک دیده همه نور شوی\r\nاین ها همه می شود اگر جز به خدای\r\nنزدیک به هر چی می شوی دور شوی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخواهی که چو آفتاب مشهور شوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون مردمک دیده همه نور شوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین ها همه می‌شود اگر جز به خدای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنزدیک به هر چی می‌شوی دور شوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "خواهی که چو آفتاب مشهور شوی",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر می‌خواهی مانند خورشید نامدار و شناخته شوی و مانند مردمک چشم سراسر روشنایی و نور گردی،"
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "این ها همه می‌شود اگر جز به خدای",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همهٔ این‌ها برایت ممکن می‌شود به شرط آنکه از هر چیزی جز خدا که به آن نزدیک می‌شوی دوری کنی؛ یعنی از همه چیز جز خدا ببری و فقط به او نزدیک شوی."
     },
     {
       "VOrder": 4,

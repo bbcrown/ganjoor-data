@@ -1,0 +1,56 @@
+{
+  "Id": 154344,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۷۲۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۷۲۱",
+  "FullUrl": "/taleb/divan/robaee/sh721",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش شاعر از مقام خویش است. شاعر می‌گوید هیچ‌کس در بلندپروازی دل قدسیان را نخسته و بال فرشتگان را نشکسته است. سپس نتیجه می‌گیرد که مقدم داشتن دیگران بر او بی‌ادبی است، زیرا در جایگاه عرشی کسی بر او پیشی نگرفته است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ستستکسی",
+      "PlainText": "دل در برقدسیان نخستست کسی\r\nشهپال ملایک نشکستست کسی\r\nبرمن تقدیم این و آن بی ادبیست\r\nبر عرش مقدم ننشستست کسی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل در برقدسیان نخستست کسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشهپال ملایک نشکستست کسی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرمن تقدیم این و آن بی‌ادبیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر عرش مقدم ننشستست کسی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دل در برقدسیان نخستست کسی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هیچ‌کس دل فرشتگان و قدسیان را نخسته و آزرده نکرده و بال فرشتگان را نشکسته است. گویا شاعر به‌طور ضمنی می‌گوید این کار بلند تنها از او برآمده است؛ یعنی در پرواز و مقام از فرشتگان هم گذشته است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "شهپال ملایک نشکستست کسی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "برمن تقدیم این و آن بی‌ادبیست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اینکه این و آن را بر من پیش بدارند و برتر بنشانند بی‌ادبی است. هیچ‌کس پیش از من و بالاتر از من بر عرش ننشسته است. این سخن بیان مقام والای شاعر و ستایش از خود است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بر عرش مقدم ننشستست کسی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

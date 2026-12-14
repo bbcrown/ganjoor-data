@@ -1,0 +1,56 @@
+{
+  "Id": 154128,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۰۵ - ۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۰۵ - ۳",
+  "FullUrl": "/taleb/divan/robaee/sh505",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: گوینده در این رباعی خود را کسی معرفی می‌کند که دلش از غم شاد می‌شود و تنش از درد آباد می‌گردد. در بیت دوم شادی‌ها را به پرندگانی مانند می‌کند که اگر در دامش بیفتند، آن‌ها را قربانی غم می‌کند و رها می‌سازد. حاصل سخن دلبستگی شاعر به غم و بی‌اعتنایی او به خوشی است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ادکنم",
+      "PlainText": "آنم که بیوی غم دلی شاد کنم\r\nویرانه تن بدردی آباد کنم\r\nهر طایر عیشی که فتد در دامم\r\nقربانی غم سازم و آزاد کنم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که بیوی غم، دلی شاد کنم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eویرانهٔ تن، بدردی آباد کنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر طایر عیشی که فتد در دامم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقربانی غم سازم و آزاد کنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنم که بیوی غم، دلی شاد کنم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که دلم را با بوی غم شاد می‌کنم و ویرانهٔ تنم را با دردی آباد می‌سازم. یعنی شادی و آبادانی من در غم و درد است، نه در خوشی."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "ویرانهٔ تن، بدردی آباد کنم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "هر طایر عیشی که فتد در دامم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر پرندهٔ شادی و خوشی که در دام من بیفتد، آن را فدای غم می‌کنم و رهایش می‌سازم. یعنی شادی را نگه نمی‌دارم و از آن می‌گذرم تا غم بماند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "قربانی غم سازم و آزاد کنم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

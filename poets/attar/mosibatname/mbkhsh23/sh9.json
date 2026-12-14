@@ -6,7 +6,7 @@
   "FullUrl": "/attar/mosibatname/mbkhsh23/sh9",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: در این شعر، بوسعید مهنه به جمعی از صوفیان می‌گوید که آب خوب و خوشی که منتظرش بودند، به‌خاطر تأخیر در آمدنش از نیکویی خود دست برمی‌دارد. او تأکید می‌کند که هر چیزی زمان خاص خود را دارد و نمی‌توان بی‌موقع به آن دست یافت. این شعر به اهمیت نگهداری و نظم در کارها اشاره دارد و می‌گوید که تصمیمات و کارهای درست در زمان مناسب خود باید انجام شوند.",
+  "PoemSummary": "هوش مصنوعی: در این حکایت، صوفیان از خادمی که در آوردن آب دیر کرده بود شکایت می‌کنند. ابوسعید ابوالخیر آنان را از سرزنش او بازمی‌دارد و می‌گوید روزی هر کس، حتی جرعه‌ای آب، وقتی مقدّر دارد و پیش از آن به دست نمی‌آید. نتیجهٔ حکایت این است که حکم و نگهداری و روزی‌رسانی تنها از آنِ خداست و نباید بر اسباب و بندگان خرده گرفت.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "دیر میآمد یکی از آب باز\r\nصوفیان کرده زفان در وی دراز\r\nبوسعید مهنه گفت ای مردمان\r\nآب چون آرد فلانی این زمان\r\nزانکه آب خوش که آن روزی ماست\r\nدرنیامد تا شدی این کار راست\r\nچون درآید برکشد آن آب مرد\r\nچون توان بیوقت هرگز آب خورد\r\nحکم او راست و نگهدار اوست بس\r\nدر نگهداری نکوکار اوست بس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدیر میآمد یکی از آب باز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصوفیان کرده زفان در وی دراز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبوسعید مهنه گفت ای مردمان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآب چون آرد فلانی این زمان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزانکه آب خوش که آن روزی ماست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدرنیامد تا شدی این کار راست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون درآید برکشد آن آب مرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون توان بیوقت هرگز آب خورد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحکم او راست و نگهدار اوست بس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر نگهداری نکوکار اوست بس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "از",
       "PlainText": "دیر میآمد یکی از آب باز\r\nصوفیان کرده زفان در وی دراز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدیر میآمد یکی از آب باز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصوفیان کرده زفان در وی دراز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "مان",
       "PlainText": "بوسعید مهنه گفت ای مردمان\r\nآب چون آرد فلانی این زمان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبوسعید مهنه گفت ای مردمان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآب چون آرد فلانی این زمان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "است",
       "PlainText": "زانکه آب خوش که آن روزی ماست\r\nدرنیامد تا شدی این کار راست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزانکه آب خوش که آن روزی ماست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدرنیامد تا شدی این کار راست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "رد",
       "PlainText": "چون درآید برکشد آن آب مرد\r\nچون توان بیوقت هرگز آب خورد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون درآید برکشد آن آب مرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون توان بیوقت هرگز آب خورد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "اراوستبس",
       "PlainText": "حکم او راست و نگهدار اوست بس\r\nدر نگهداری نکوکار اوست بس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحکم او راست و نگهدار اوست بس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر نگهداری نکوکار اوست بس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: یک نفر از صوفیان، که دمدمی بود و دیر به جمع می‌رسید، با آب صحبت مواجه شده بود و در نتیجه کلامش طولانی شده بود."
+      "CoupletSummary": "هوش مصنوعی: یکی از خادمان که برای آوردن آب رفته بود دیر برمی‌گشت و صوفیان زبان به بدگویی و شکایت از او گشوده بودند."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: بوسعید مهنه گفت: ای مردم، در این زمان آب چگونه به دست فلانی خواهد آمد؟"
+      "CoupletSummary": "هوش مصنوعی: ابوسعید ابوالخیر مهنه‌ای به آنان گفت: ای مردم، فلانی اکنون چگونه می‌تواند آب بیاورد؟"
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: به خاطر اینکه آب خوب و خوش که روزگاری متعلق به ما بوده، نیامده است تا این کار به درستی انجام شود."
+      "CoupletSummary": "هوش مصنوعی: زیرا آب گوارایی که روزیِ مقدّر ماست هنوز وقتش نرسیده و فرا نیامده است تا این کار سامان بگیرد و او آب را بیاورد."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: وقتی که آب مرد بیرون می‌آید، مانند این است که او را می‌کشد. چگونه می‌تواند در زمانی غیرمناسب آب بنوشد؟"
+      "CoupletSummary": "هوش مصنوعی: هر گاه وقتِ آن روزی برسد، آن مرد آب را برمی‌کشد و می‌آورد؛ هرگز نمی‌توان پیش از وقتِ مقدّر آب نوشید."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: حکم و اراده او صحیح است و او خود حافظ و نگهدار است. بنابراین، نگهداری از نیکوکاران و خوبان نیز به عهده اوست."
+      "CoupletSummary": "هوش مصنوعی: فرمان و تقدیر تنها از آنِ خداست و نگهدار بندگان فقط اوست؛ و در نگهداری و پرورش آنان نیکوکار حقیقی تنها اوست."
     },
     {
       "VOrder": 10,

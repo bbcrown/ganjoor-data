@@ -1,0 +1,86 @@
+{
+  "Id": 152559,
+  "CatId": 3496,
+  "Title": "شمارهٔ  ۶۳۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » غزلیات » شمارهٔ  ۶۳۰",
+  "FullUrl": "/taleb/divan/ghazal/sh630",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این غزل خود را به کالایی تشبیه می‌کند که در پی خریدار است. امید دارد که عشق و غم معشوق یا باده‌فروش او را بخرند، و هشدار می‌دهد که شیرینی او با نیش همراه است. در بیت پایانی با تخلص خود اعتراف می‌کند که در بازار روزگار کالایی کساد است که نه در مستی خریدار دارد و نه در هشیاری.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وشمبخرد",
+      "PlainText": "بشنود عشق گر این جوش و خروشم بخرد\r\nور ببیند غم او حلقه بگوشم بخرد\r\nنیست مأیوس دل از مشتریم دانم اگر\r\nمحتسب رو کندم باده فروشم بخرد\r\nهست خرمای مرا خویشی نزدیک بخار\r\nنیش بردل خورد آن خسته که نوشم بخرد\r\nدر کف دهر یکی جنس کسادم طالب\r\nنه بمستیم فروشد نه بهوشم بخرد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبشنود عشق گر این جوش و خروشم بخرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eور ببیند غم او حلقه بگوشم بخرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیست مأیوس دل از مشتریم دانم اگر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمحتسب رو کندم باده فروشم بخرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهست خرمای مرا خویشی نزدیک بخار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیش بردل خورد آن خسته که نوشم بخرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر کف دهر یکی جنس کسادم «طالب»\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه بمستیم فروشد نه بهوشم بخرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghazal",
+      "CoupletsCount": 4,
+      "MetreId": 7
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "بشنود عشق گر این جوش و خروشم بخرد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر عشق این شور و فریاد مرا بشنود، مرا می‌خرد؛ و اگر غمِ او ببیند که من بندهٔ حلقه‌به‌گوش اویم، مرا به بندگی می‌پذیرد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "ور ببیند غم او حلقه بگوشم بخرد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "نیست مأیوس دل از مشتریم دانم اگر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلم از یافتن خریدار ناامید نیست. می‌دانم اگر محتسب از من روی بگرداند، باده‌فروش مرا می‌خرد؛ یعنی اگر اهل زهد و شریعت مرا نپسندند، اهل می و مستی قدرم را می‌دانند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "محتسب رو کندم باده فروشم بخرد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 5,
+      "Position": "Right",
+      "Text": "هست خرمای مرا خویشی نزدیک بخار",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خرمای من با خار خویشی نزدیک دارد؛ یعنی شیرینی من با تلخی و آزار همراه است. پس آن دلخسته‌ای که نوش مرا بخرد، بر دلش نیش هم می‌خورد."
+    },
+    {
+      "VOrder": 6,
+      "Position": "Left",
+      "Text": "نیش بردل خورد آن خسته که نوشم بخرد",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 7,
+      "Position": "Right",
+      "Text": "در کف دهر یکی جنس کسادم «طالب»",
+      "CoupletIndex": 3,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: طالب در دست روزگار کالایی بی‌رونق و بی‌خریدار است؛ روزگار نه در حال مستی او را می‌فروشد و نه در حال هشیاری او را می‌خرد."
+    },
+    {
+      "VOrder": 8,
+      "Position": "Left",
+      "Text": "نه بمستیم فروشد نه بهوشم بخرد",
+      "CoupletIndex": 3,
+      "SectionIndex1": 0
+    }
+  ]
+}

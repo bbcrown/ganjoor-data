@@ -6,7 +6,7 @@
   "FullUrl": "/bahar/tasnifbk/sh9",
   "SourceName": "پروژهٔ بازبینی OCR",
   "SourceUrlSlug": "ocr",
-  "PoemSummary": "هوش مصنوعی: این شعر از احساسات عاطفی عمیقی سخن می‌گوید. شاعر خواهان نسیم سحر است تا او را از بلبل خسته‌اش باخبر کند و از او می‌خواهد که آشیانش را تر کند و از درد و ناله گل بگوید. در ادامه، توصیفی از دلدار و یار خود دارد که او را در همه جا همراه خود احساس می‌کند و با یاد او غم‌هایش را فراموش می‌کند. شاعر از درد و رنج درونی خود صحبت می‌کند و خود را به مرغی بی‌بال و پر تشبیه می‌کند که دلتنگ و آزرده است. در نهایت، او به نوشیدن می (مشروب) به عنوان چاره‌ای برای تسکین آلامش اشاره می‌کند.",
+  "PoemSummary": "هوش مصنوعی: این تصنیف در دستگاه ابوعطا با خطاب به نسیم سحر آغاز می‌شود که پیام شاعر را به بلبل خسته برساند تا از بی‌وفایی گل بنالد. سپس به وصف شب و گل و دعوت به باده می‌رسد و معشوق را یار و همراه و دلخواه خود می‌خواند و هشدار می‌دهد که آه عاشق روزی دامن او را می‌گیرد. شاعر کوه غم را مانند فرهاد با جام می از ریشه برمی‌کند و در پایان خود را پرنده‌ای بی‌بال و پر و شاخه‌ای بی‌برگ و بار و دل‌آزرده توصیف می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -26,7 +26,8 @@
       "RhymeLetters": "رکن",
       "PlainText": "نسیم سحر بر چمن گذر کن\r\nزمن بلبل خسته را خبرکن\r\nبگو آشیان را ز دیده  ترکن\r\nز بیداد گل آه و ناله سرکن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنسیم سحر بر چمن گذر کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزمن بلبل خسته را خبرکن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبگو آشیان را ز دیده‌ ترکن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز بیداد گل آه و ناله سرکن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 2,
@@ -36,7 +37,8 @@
       "RhymeLetters": "ل",
       "PlainText": "سکوت شب و نوای بلبل\r\nشکرخنده زد به چهره گل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسکوت شب و نوای بلبل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشکرخنده زد به چهرهٔ گل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -46,7 +48,8 @@
       "RhymeLetters": "منتوییتو",
       "PlainText": "یار من گلزار من تویی تو\r\nدلدار من تویی تو\r\nهمه جا همراه من تویی\r\nدلخواه من تویی تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیار من گلزار من تویی تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدلدار من تویی تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمه‌جا همراه من تویی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدلخواه من تویی تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -56,7 +59,8 @@
       "RhymeLetters": "م",
       "PlainText": "گر شود دلم کوه درد و غم\r\nچاره اش به یک جام می کنم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر شود دلم کوه درد و غم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچاره‌اش به یک جام می کنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -66,7 +70,8 @@
       "RhymeLetters": "وپر",
       "PlainText": "من همان مرغ بی بال وپر\r\nشاخ بی برگ و بر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن همان مرغ بی‌بال وپر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشاخ بی‌برگ و بر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -76,7 +81,8 @@
       "RhymeLetters": "وپر",
       "PlainText": "من همان مرغ بی بال و پر\r\nشاخ بی برگ و بر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن همان مرغ بی بال و پر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشاخ بی برگ و بر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -86,7 +92,8 @@
       "RhymeLetters": "",
       "PlainText": "شبی سحرکن -  شبی سحرکن\r\nکنار بستان - به یاد مستان - بنوش می\r\nروزی آهم گیرد دامنت - سوزد با منت\r\nهمچو فرهادش از ریشه برکنم\r\nدل آزرده ام\r\nدل آزرده ام",
       "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eشبی سحرکن -‌ شبی سحرکن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn2\u0022\u003E\u003Cp\u003Eکنار بستان -‌به یاد مستان -‌بنوش می\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn3\u0022\u003E\u003Cp\u003Eروزی آهم گیرد دامنت -‌سوزد با منت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn4\u0022\u003E\u003Cp\u003Eهمچو فرهادش از ریشه برکنم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn5\u0022\u003E\u003Cp\u003Eدل آزرده‌ام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn6\u0022\u003E\u003Cp\u003Eدل آزرده‌ام\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -97,7 +104,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 1,
-      "CoupletSummary": "هوش مصنوعی: نسیم صبحگاهی بر روی چمن‌ها بوزد و از من برای بلبل خسته خبر بیاورد."
+      "CoupletSummary": "هوش مصنوعی: ای نسیم سحرگاهی، از روی چمن بگذر و از طرف من به بلبل خسته و رنجور پیغام برسان."
     },
     {
       "VOrder": 2,
@@ -114,7 +121,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 1,
-      "CoupletSummary": "هوش مصنوعی: به دیگران بگو که با دیدن این حال و روز به درد و رنج خود توجه نکنند و از بی‌عدالتی و ظلم گلایه کن و فریاد برآورند."
+      "CoupletSummary": "هوش مصنوعی: به بلبل بگو آشیانه‌اش را با اشک چشم خیس کند و از ستم و بی‌وفایی گل آه و ناله سر دهد."
     },
     {
       "VOrder": 4,
@@ -131,7 +138,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: شب را به یک شب جادویی تبدیل کن."
+      "CoupletSummary": "هوش مصنوعی: به او بگو شبی را تا سحر بیدار بماند و به صبح برساند."
     },
     {
       "VOrder": 6,
@@ -140,7 +147,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: سکوت شب و آواز دل‌نشین بلبل باعث شگفتی و زیبایی گل شده است."
+      "CoupletSummary": "هوش مصنوعی: در سکوت شب، آواز بلبل چنان بود که گل در برابرش لبخندی شیرین زد و شکفت."
     },
     {
       "VOrder": 7,
@@ -157,7 +164,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: در کنار باغ، به یاد دوستان شاداب، شرابی بنوش."
+      "CoupletSummary": "هوش مصنوعی: در کنار باغ و به یاد مستان و عاشقان، شراب بنوش."
     },
     {
       "VOrder": 9,
@@ -166,7 +173,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: دوست من، تو گلزار زندگی‌ام هستی و تویی که دل من به تو بستگی دارد."
+      "CoupletSummary": "هوش مصنوعی: ای محبوب، یار من و گلستان من تو هستی و دلبر من فقط تویی."
     },
     {
       "VOrder": 10,
@@ -183,7 +190,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: تو همیشه در کنار من هستی و برای من بهترین و محبوب‌ترین هستی."
+      "CoupletSummary": "هوش مصنوعی: همه‌جا تو همراه منی و آرزو و خواستهٔ دل من تو هستی."
     },
     {
       "VOrder": 12,
@@ -200,7 +207,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: روزی خواهد رسید که آه و ناله‌ام دامنت را خواهد گرفت و با زخم‌ها و رنج‌هایت می‌سوزد."
+      "CoupletSummary": "هوش مصنوعی: روزی آه سوزان من دامن تو را خواهد گرفت و تو هم همراه من در آتش آن خواهی سوخت."
     },
     {
       "VOrder": 14,
@@ -209,7 +216,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اگر دردم و غمم مثل کوهی بزرگ شود، برای درمان آن به یک لیوان شراب پناه می‌برم."
+      "CoupletSummary": "هوش مصنوعی: اگر دلم مانند کوهی از درد و غم شود، با یک جام شراب آن را چاره می‌کنم."
     },
     {
       "VOrder": 15,
@@ -226,7 +233,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: می‌خواهم او را به‌طور کامل از ریشه خارج کنم، مانند فرهاد که کوه را برید."
+      "CoupletSummary": "هوش مصنوعی: مانند فرهاد که کوه بیستون را کند، این کوه غم را از ریشه برمی‌کنم."
     },
     {
       "VOrder": 17,
@@ -235,7 +242,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: من مانند مرغی هستم که نه بال و پر دارد و نه می‌تواند پرواز کند. همچنین مثل شاخه‌ای هستم که هیچ برگی ندارد و بی‌ثمر است."
+      "CoupletSummary": "هوش مصنوعی: من همان پرندهٔ بی‌بال و پری هستم که نمی‌تواند پرواز کند، و همان شاخهٔ بی‌برگ و بی‌میوه."
     },
     {
       "VOrder": 18,
@@ -252,7 +259,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: دل من دچار ناراحتی و رنجش است."
+      "CoupletSummary": "هوش مصنوعی: من دلی رنجیده و آزرده دارم."
     },
     {
       "VOrder": 20,
@@ -261,7 +268,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: من مثل پرنده‌ای هستم که نه بال دارد و نه پر، و یا مانند درختی هستم که بدون برگ و شاخه است."
+      "CoupletSummary": "هوش مصنوعی: تکرار بند پیشین: من پرنده‌ای بی‌بال و پر و شاخه‌ای بی‌برگ و بارم."
     },
     {
       "VOrder": 21,
@@ -278,7 +285,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: دل من ناراحت و مایوس است."
+      "CoupletSummary": "هوش مصنوعی: تکرار: دلم آزرده و رنجیده است."
     }
   ]
 }

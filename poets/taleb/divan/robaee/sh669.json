@@ -1,0 +1,56 @@
+{
+  "Id": 154292,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۶۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۶۹",
+  "FullUrl": "/taleb/divan/robaee/sh669",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی گلایه از نبودن زیبایی راستین و دل‌ربای حقیقی است. شاعر می‌گوید ناز و کرشمه فراوان است و از هر نگاهی دو جهان عشوه می‌بارد، اما زیبایی‌ای که در جان منزل کند و کرشمه‌ای که به‌راستی بر دل بتازد و آن را بگیرد یافت نمی‌شود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "لکو",
+      "PlainText": "آن حسن که در جان کندت منزل کو\r\nو آن نوع شمایل که شوی مایل کو\r\nاینک دو جهان عشوه بهر گوشه چشم\r\nآن عشوه که تاختی زند بر دل کو",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن حسن که در جان کندت منزل کو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو آن نوع شمایل که شوی مایل کو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاینک دو جهان عشوه بهر گوشه چشم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن عشوه که تاختی زند بر دل کو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آن حسن که در جان کندت منزل کو",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن زیبایی‌ای که در جانت جا بگیرد و ماندگار شود کجاست؟ و آن گونه شمایل و سیمایی که دلت به آن مایل و گرفتار شود کجاست؟"
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "و آن نوع شمایل که شوی مایل کو",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "اینک دو جهان عشوه بهر گوشه چشم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اکنون در هر گوشهٔ چشمی (در هر نگاه زیبارویان) به اندازهٔ دو جهان ناز و کرشمه هست، اما آن کرشمه‌ای که بر دل یورش بیاورد و آن را تسخیر کند کجاست؟"
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "آن عشوه که تاختی زند بر دل کو",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

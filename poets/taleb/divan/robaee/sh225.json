@@ -1,0 +1,56 @@
+{
+  "Id": 153848,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۲۵",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۲۵",
+  "FullUrl": "/taleb/divan/robaee/sh225",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی می‌گوید دگرگونی و رهایی دل بی‌سوز و گداز درونی به دست نمی‌آید. تا اشک از مژگان نچکد، دل خسته به فکر درمان نمی‌افتد. تا ناله از ژرفای دل نجوشد، آتش عشق شعله نمی‌کشد و به گریبان نمی‌رسد. پس گریه و ناله، اگر از صمیم دل باشند، مقدمهٔ درمان و آشکارشدن عشق‌اند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اننکند",
+      "PlainText": "تا گریه ترشحی ز مژگان نکند\r\nیک ره دل خسته یاد درمان نکند\r\nتا ناله ز مغز دل نگیرد جوشی\r\nیک شعله زیارت گریبان نکند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا گریه ترشحی ز مژگان نکند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک ره دل خسته یاد درمان نکند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا ناله ز مغز دل نگیرد جوشی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک شعله زیارت گریبان نکند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "تا گریه ترشحی ز مژگان نکند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا وقتی که گریه از مژگان قطره‌ای نچکاند و اشکی جاری نشود، دل رنجور و بیمار حتی یک بار هم به فکر درمان نمی‌افتد. یعنی گریه آغاز چاره و شفای دل است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "یک ره دل خسته یاد درمان نکند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "تا ناله ز مغز دل نگیرد جوشی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا ناله از عمق و مغز دل نجوشد و برنخیزد، هیچ شعله‌ای به گریبان نمی‌رسد. یعنی تا سوز درون از ژرفای دل برنیاید، آتش عشق آشکار نمی‌شود و به گریبان نمی‌گیرد؛ گریبان‌سوختن یا چاک‌زدن نشانهٔ بی‌قراری عاشق است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "یک شعله زیارت گریبان نکند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

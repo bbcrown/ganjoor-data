@@ -6,6 +6,7 @@
   "FullUrl": "/shahid/parakande/sh13",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت عاشقانه از شهید بلخی حال عاشقی را نشان می‌دهد که پیوسته و دزدانه در کوی معشوق پرسه می‌زند. تنها امید او این است که معشوق را لحظه‌ای بر بام ببیند. واژهٔ کهن «ابیشه» به معنای «همیشه» بر پیوستگی این انتظار تأکید می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "در کوی تو ابیشه همی گردم ای نگار\r\nدزدیده تا مگرت ببینم به بام بر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر کوی تو ابیشه همی گردم ای نگار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدزدیده تا مگرت ببینم به بام بر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 1
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "در کوی تو ابیشه همی گردم ای نگار",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای محبوب زیبا، همیشه پنهانی در کوی تو می‌گردم، به این امید که شاید تو را بر بام خانه‌ات ببینم."
     },
     {
       "VOrder": 2,

@@ -1,0 +1,56 @@
+{
+  "Id": 153665,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۲",
+  "FullUrl": "/taleb/divan/robaee/sh42",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی خود را با تخلص «طالب» خطاب می‌کند و می‌گوید چون خداوند همسفر اوست، باید با اطمینان در راه گام بردارد، زیرا کار به دلخواه پیش می‌رود. در مصراع‌های پایانی از خود می‌خواهد قدمی بردارد و به پشت سر بنگرد تا ببیند آن همراه گام‌به‌گام با او می‌آید و از هر قدمش آگاه است. پیام شعر توکل و دلگرمی به همراهی همیشگی خداوند در سفر زندگی است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اهست",
+      "PlainText": "طالب چو رفیق سفرت اللهست\r\nهمراهی کن که کار خاطر خواهست\r\nگامی بزن و رو بغفا کن کاینک\r\nوفیق قدم بر قدمت آگاهست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E(طالب) چو رفیق سفرت اللهست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمراهی کن که کار خاطر خواهست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگامی بزن و رو بغفا کن کاینک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوفیق قدم بر قدمت آگاهست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "(طالب) چو رفیق سفرت اللهست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای طالب، اکنون که همسفر و همراه تو در این راه خداوند است، همراهی کن و با او پیش برو؛ زیرا کار چنان است که دل می‌خواهد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "همراهی کن که کار خاطر خواهست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گامی بزن و رو بغفا کن کاینک",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گامی بردار و به پشت سرت بنگر؛ می‌بینی که آن همراه، گام‌به‌گام با تو می‌آید و از هر قدمت آگاه است. واژه‌های «بغفا» و «وفیق» احتمالاً همان «بقفا» (به پشت سر) و «رفیق» است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "وفیق قدم بر قدمت آگاهست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

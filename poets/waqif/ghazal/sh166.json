@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghazal/sh166",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این غزل عاشقانه و عارفانه با ستایش زخم تیر معشوق آغاز می‌شود و دل عاشق را از مهر او روشن می‌داند. شاعر در میانهٔ غزل فقر را کیمیای وجود آدمی می‌شمارد و از کوتاهی عمر، که مانند جرقه زود خاموش می‌شود، اندوه می‌خورد. سپس دلِ گرفتار خود را به پرندهٔ خوش‌آوازی در دام معشوق تشبیه می‌کند که نباید کشته شود. غزل با برتر دانستن حصیر درویشی بر حریر به پایان می‌رسد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "تیر تو به سینه جای گیر است\r\nپیکان تو سخت دلپذیر است\r\nجز مهر تو نیست در ضمیرم\r\nنازم که ضمیر من منیر است\r\nفقر است اکسیر خاک آدم\r\nاین نسخه مجرب فقیر است\r\nچشم تو اگرچه می دهد دل\r\nمژگان تو در گرفت و گیر است\r\nداغم که چراغ زندگانی\r\nمانند شرار زود میر است\r\nچون مرغ دلم به دامت افتاد\r\nزنهار مکش که خوش  صفیر است\r\nدر گوشه مسکنت حصیری\r\nواقف بر ما به از حریر است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتیر تو به سینه جای‌گیر است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیکان تو سخت دلپذیر است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجز مهر تو نیست در ضمیرم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنازم که ضمیر من منیر است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفقر است اکسیر خاک آدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین نسخه مجرب فقیر است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچشم تو اگرچه می‌دهد دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمژگان تو در گرفت و گیر است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eداغم که چراغ زندگانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمانند شرار زود میر است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون مرغ دلم به دامت افتاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزنهار مکش که خوش‌ صفیر است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر گوشهٔ مسکنت حصیری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eواقف بر ما به از حریر است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "تیر تو به سینه جای‌گیر است",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تیری که تو می‌زنی در سینه جا می‌گیرد و می‌ماند، و پیکان تو برای من بسیار خوشایند است. عاشق از زخم معشوق لذت می‌برد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "جز مهر تو نیست در ضمیرم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در درون من جز محبت تو چیزی نیست، و به همین سبب افتخار می‌کنم که دلم روشن است. «مهر» هم به معنای محبت است و هم خورشید، و روشنی دل از همین مهر است."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "فقر است اکسیر خاک آدم",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: فقر و درویشی کیمیایی است که خاک وجود آدمی را به زر بدل می‌کند. این نسخه را من که فقیرم آزموده‌ام."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "چشم تو اگرچه می‌دهد دل",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرچند چشم تو دل می‌دهد و دلداری می‌کند، مژگانت سرگرم گرفتن و ربودن دل است. چشم دل می‌بخشد و مژه دل می‌رباید."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "داغم که چراغ زندگانی",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اندوهگین و داغدارم که چراغ عمر مانند جرقهٔ آتش زود خاموش می‌شود."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "چون مرغ دلم به دامت افتاد",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اکنون که دلِ من مانند پرنده‌ای در دام تو گرفتار شده، مبادا آن را بکشی، زیرا خوش‌آواز است و برایت نغمه می‌خواند."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "در گوشهٔ مسکنت حصیری",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای واقف، برای ما حصیری در گوشهٔ فقر و تنگدستی از جامهٔ ابریشمین بهتر است."
     },
     {
       "VOrder": 14,

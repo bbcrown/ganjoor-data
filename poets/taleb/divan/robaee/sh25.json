@@ -1,0 +1,56 @@
+{
+  "Id": 153648,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۵",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۵",
+  "FullUrl": "/taleb/divan/robaee/sh25",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی بیماری تب خود را با سوز هجران دوست می‌سنجد. می‌گوید آتش درونش چنان است که پیش از آنکه تب او را بسوزاند، او بستر تب را گرم کرده است. در پایان نتیجه می‌گیرد که در آتشکدهٔ فراق، او و تب هر دو یکدیگر را می‌سوزانند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "شتب",
+      "PlainText": "تا گرم ز پهلویم نشد مفرش تب\r\nدر من نگرفت شعله سرکش تب\r\nالقصه در آتشکده فرقت دوست\r\nتب ز آتش من سوزد و من ز آتش تب",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا گرم ز پهلویم نشد مفرش تب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر من نگرفت شعلهٔ سرکش تب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eالقصه در آتشکدهٔ فرقت دوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتب ز آتش من سوزد و من ز آتش تب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "تا گرم ز پهلویم نشد مفرش تب",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا بستر تب از تماس پهلوی من گرم نشد، شعلهٔ سرکش تب در من نگرفت؛ یعنی آتش درونی من از تب داغ‌تر بود و نخست بستر تب را گرم کردم، سپس تب در من اثر کرد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در من نگرفت شعلهٔ سرکش تب",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "القصه در آتشکدهٔ فرقت دوست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خلاصه آنکه در آتشکدهٔ دوری از دوست، کار به جایی رسیده که تب از آتش عشق من می‌سوزد و من از آتش تب می‌سوزم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تب ز آتش من سوزد و من ز آتش تب",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

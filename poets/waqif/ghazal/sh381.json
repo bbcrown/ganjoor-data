@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghazal/sh381",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: عاشق در این غزل بر چیزهای خوشی که از دست داده حسرت می‌خورد: دل همدمش، گرفتاری در زلف یار، رشتهٔ الفت و حضور در کوی معشوق. از مجنون و منصور حلاج به‌عنوان نمونه‌های عاشق پاک‌باز یاد می‌کند. در پایان از بی‌اعتنایی معشوق گله دارد که واقف از کویش رفت و او حتی یادی از وفاداری‌اش نکرد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "جدا شد دل ز من یاری خوشی بود\r\nبه نام ایزد که غمخواری خوشی بود\r\nچو مجنون مرد من از کار رفتم\r\nمحبت پیشه هم کاری خوشی بود\r\nچرا دل را ز زلف آزاد کردی\r\nبه زنجیرت گرفتاری خوشی بود\r\nگذشت از سر جوانمردانه منصور\r\nز خیل عشق سرداری خوشی بود\r\nگسستی رشته الفت چه کردی\r\nبه ساز ما همین تاری خوشی بود\r\nز کویت رفته واقف عاشق زار\r\nنگفتی عاشق زاری خوشی بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجدا شد دل ز من یاری خوشی بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه نام ایزد که غمخواری خوشی بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو مجنون مرد من از کار رفتم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمحبت پیشه هم کاری خوشی بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچرا دل را ز زلف آزاد کردی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه زنجیرت گرفتاری خوشی بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگذشت از سر جوانمردانه منصور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز خیل عشق سرداری خوشی بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگسستی رشتهٔ الفت چه کردی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه ساز ما همین تاری خوشی بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز کویت رفته واقف عاشق زار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنگفتی عاشق زاری خوشی بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "جدا شد دل ز من یاری خوشی بود",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلم از من جدا شد؛ یار و همدم خوبی بود. ماشاءالله که غمخوار خوبی برایم بود."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "چو مجنون مرد من از کار رفتم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی مجنون مُرد، من هم از کار افتادم؛ عاشقی هم پیشه و کار خوبی بود. یعنی با رفتن مجنون، کار عشق‌ورزی بی‌رونق شد و من هم ناتوان ماندم."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "چرا دل را ز زلف آزاد کردی",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق، چرا دل را از بند زلفت رها کردی؟ گرفتار زنجیر زلف تو بودن حال خوشی بود."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "گذشت از سر جوانمردانه منصور",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: منصور حلاج جوانمردانه از سر خود گذشت؛ او در سپاه عشق سردار و پیشوای خوبی بود. «سرداری» با «از سر گذشتن» و بر دار رفتن او ایهام دارد."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "گسستی رشتهٔ الفت چه کردی",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: رشتهٔ دوستی را پاره کردی؛ این چه کاری بود؟ در ساز زندگی ما همین یک تار، یعنی پیوند الفت، خوش‌نوا بود."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "ز کویت رفته واقف عاشق زار",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: واقف، آن عاشق نالان، از کوی تو رفت و تو حتی نگفتی که عاشق زار و دلسوخته‌ی خوبی بود."
     },
     {
       "VOrder": 12,

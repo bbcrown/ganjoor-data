@@ -1,0 +1,56 @@
+{
+  "Id": 153802,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۷۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۷۹",
+  "FullUrl": "/taleb/divan/robaee/sh179",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی حال عاشق را در دوری از دوست وصف می‌کند. شاعر می‌گوید بی‌دوست، شادی‌اش مانند شادیِ مجلسی بی‌شراب و رونقش مانند رونق خانه‌ای ویران، یعنی پوچ و بی‌بهره است. در پایان، خود را به شامی دلگیر و ابری جدا از خورشید تشبیه می‌کند که تیره و گریان است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ابمبیدوست",
+      "PlainText": "باعشرت بزم بی شرابم بی دوست\r\nبارونق خانه خرابم بی دوست\r\nدلگیر و فسرده شام دیدار ملول\r\nچون ابر جدا ز آفتابم بی دوست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباعشرت بزم بی شرابم بی‌دوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبارونق خانهٔ خرابم بی دوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدلگیر و فسرده شام دیدار ملول\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون ابر جدا ز آفتابم بی دوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "باعشرت بزم بی شرابم بی‌دوست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بی‌دوست، شادی و خوشیِ من مانند شادیِ مجلسی است که شراب ندارد و رونق من مانند رونق خانه‌ای ویران است؛ یعنی هیچ شادی و رونقی ندارم. شاعر با طعنه می‌گوید شادیِ او بی‌دوست چیزی جز نام نیست."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بارونق خانهٔ خرابم بی دوست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "دلگیر و فسرده شام دیدار ملول",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بی‌دوست، مانند شامگاه، دلتنگ و افسرده و بیزار و خسته‌چهره‌ام. مانند ابری هستم که از خورشید دور مانده است: تیره و تاریک و گریان."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چون ابر جدا ز آفتابم بی دوست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

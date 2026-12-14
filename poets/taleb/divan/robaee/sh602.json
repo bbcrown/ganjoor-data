@@ -1,0 +1,56 @@
+{
+  "Id": 154225,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۰۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۰۲",
+  "FullUrl": "/taleb/divan/robaee/sh602",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش معشوق است و او را جانشین همهٔ لذت‌های دیگر می‌داند. چشم مست او جای شراب و جام را می‌گیرد و نیم‌نگاهش برای مست کردن کافی است. بوی او نیز چنان است که عاشق بوییدن گل را بر خود حرام می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ام",
+      "PlainText": "بامستی چشم توچه مینا وچه جام\r\nاز نیم نگه کار تمامست تمام\r\nتا باد نسیم تو رساند بمشام\r\nبوییدن گل بما حرامست حرام",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبامستی چشم‌توچه مینا وچه جام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز نیم نگه کار تمامست تمام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا باد نسیم تو رساند بمشام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبوئیدن گل بما حرامست حرام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "بامستی چشم‌توچه مینا وچه جام",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با وجود مستی‌ای که چشم تو می‌بخشد، دیگر نیازی به شیشهٔ شراب و جام نیست. تنها با نیم‌نگاهی از تو، کار (مست شدن و از خود رفتن ما) به‌کلی تمام است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "از نیم نگه کار تمامست تمام",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "تا باد نسیم تو رساند بمشام",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا وقتی که باد، بوی خوش تو را به مشام ما می‌رساند، بوییدن گل بر ما کاملاً حرام است. یعنی با وجود بوی تو، به هیچ خوشبوی دیگری نیازی نداریم و رو نمی‌کنیم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بوئیدن گل بما حرامست حرام",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

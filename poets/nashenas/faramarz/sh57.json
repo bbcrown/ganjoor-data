@@ -6,7 +6,7 @@
   "FullUrl": "/nashenas/faramarz/sh57",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: شخصی به دریا دانش اشاره می‌کند و او را معلم فرهنگ و علم می‌داند. همچنین از درختی سخن می‌گوید که به شکلی عجیب و بلند شده و بر شاخه‌هایش روشنایی دیده می‌شود. او از اینکه این درخت چقدر بلند است تعجب کرده و می‌خواهد معنای آن را بفهمد.",
+  "PoemSummary": "هوش مصنوعی: در این بخش کوتاه، فرامرز پرسش تازه‌ای از پیر برهمن می‌کند. او پیر را دریای دانش و سرور فرهیختگان می‌خواند و از درختی رازآمیز می‌پرسد که از همهٔ چیزها بلندتر است. فرامرز از پیر می‌خواهد معنای این درخت را روشن کند و پاسخ آن در بخش بعد می‌آید.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "دگر گفت کای بحر دانشوری\r\nتو فرهنگیان را یکایک سری\r\nدرختی شنیدم همه برشده\r\nزاشیا یکایک فراتر شده\r\nندانم چه باشد بدان سان بلند\r\nبود روشن این شاخ بر هوشمند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگر گفت کای بحر دانشوری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو فرهنگیان را یکایک سری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرختی شنیدم همه برشده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزاشیا یکایک فراتر شده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eندانم چه باشد بدان سان بلند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود روشن این شاخ بر هوشمند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ری",
       "PlainText": "دگر گفت کای بحر دانشوری\r\nتو فرهنگیان را یکایک سری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگر گفت کای بحر دانشوری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو فرهنگیان را یکایک سری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "رشده",
       "PlainText": "درختی شنیدم همه برشده\r\nزاشیا یکایک فراتر شده",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرختی شنیدم همه برشده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزاشیا یکایک فراتر شده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ند",
       "PlainText": "ندانم چه باشد بدان سان بلند\r\nبود روشن این شاخ بر هوشمند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eندانم چه باشد بدان سان بلند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود روشن این شاخ بر هوشمند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -62,7 +69,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: کسی دیگر گفت: ای دریای دانش و آگاهی، تو به هر یک از فرهنگیان به ویژه نگاه کن."
+      "CoupletSummary": "هوش مصنوعی: فرامرز باز به پیر برهمن گفت: ای دریای دانش، تو سرور و پیشوای همهٔ دانشمندان و فرهیختگانی."
     },
     {
       "VOrder": 2,
@@ -79,7 +86,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: درختی را دیدم که از همه اطرافش بلندتر شده و به صورت تک تک از زمین بلند شده است."
+      "CoupletSummary": "هوش مصنوعی: شنیده‌ام درختی هست که سراسر به بالا رفته و از همهٔ چیزها بلندتر شده است."
     },
     {
       "VOrder": 4,
@@ -96,7 +103,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: نمی‌دانم این شاخی که به این صورت بلند و روشن است، چه خاصیتی دارد که بر دانایی من تأثیر می‌گذارد."
+      "CoupletSummary": "هوش مصنوعی: نمی‌دانم آن درخت با چنین بلندی چیست؛ این شاخه (این رمز) برای مرد دانا روشن و آشکار است، پس تو آن را برایم بگشا."
     },
     {
       "VOrder": 6,

@@ -7,7 +7,7 @@
   "SourceName": "همراهان گنجور",
   "SourceUrlSlug": "hamrahan",
   "Language": "ar",
-  "PoemSummary": "هوش مصنوعی: در این شعر، شاعر به وصف زیبایی و عینیت ذات الهی پرداخته و بیان می‌کند که صفات خداوند به ذات او ظهور یافته‌اند. او از غیاب و حضور خداوند در عالم هستی سخن می‌گوید و تأکید می‌کند که هر زیبایی که در جهان وجود دارد، نشأت‌گرفته از خداوند است. شاعر با تکیه بر زیبایی‌های طبیعی و انسانی، ارتباط عمیق خود را با خداوند بیان می‌کند و می‌گوید که هر شکایت و شکرگزار نماهایی از حضور او هستند. در نهایت، شاعر زیبایی را به عنوان حقیقت اصلی خداوند معرفی کرده و به یک پیوند معنوی بین خود و الهی اشاره می‌کند.",
+  "PoemSummary": "هوش مصنوعی: این شعر عربی عرفانی دربارهٔ رابطهٔ ذات و صفات و ظهور حق در موجودات است. شاعر می‌گوید خدا در جلوهٔ خود پنهان است و نورش حجاب اوست، و هر زیبایی و هر عشقی جلوهٔ جمال اوست. سپس با زبان غزل عربی، جای‌های نامدار و معشوقانی چون لیلی و سلمی را تنها آینه‌های جمال معشوق حقیقی می‌شمارد. در پایان، معشوق را هم دیده و هم بیننده، و ظاهر و اول می‌خواند و خود را باطن و آخر.",
   "Sections": [
     {
       "Index": 0,
@@ -29,7 +29,8 @@
       "RhymeLetters": "ات",
       "PlainText": "بدت ذاتی باعلام الصفات\r\nصفاتی کلها ظهرت بذات",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبدت ذاتی باعلام الصفات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصفاتی کلها ظهرت بذات\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -39,7 +40,8 @@
       "RhymeLetters": "لماظهرتظلالالکمنات",
       "PlainText": "و شمس الذات قد غابت حجابا\r\nلما ظهرت ظلال الکمنات",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو شمس الذات قد غابت حجابا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلما ظهرت ظلال الکمنات!؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -49,7 +51,8 @@
       "RhymeLetters": "ظاهر",
       "PlainText": "بکماله ما فی الوجود مظاهر\r\nو جماله فیها و منها ظاهر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبکماله ما فی الوجود مظاهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو جماله فیها و منها ظاهر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -59,7 +62,8 @@
       "RhymeLetters": "انوارهحجبلهوستایر",
       "PlainText": "و لقد تجلی و اختفی بظهوره\r\nانواره حجب له و ستایر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو لقد تجلی و اختفی بظهوره\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eانواره حجب له و ستایر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -69,7 +73,8 @@
       "RhymeLetters": "وسفورهامنهعلیهسافر",
       "PlainText": "سفرت به الاکوان طرا اوبدا\r\nو سفورها منه علیه سافر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسفرت به الاکوان طرا اوبدا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو سفورها منه علیه سافر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -79,7 +84,8 @@
       "RhymeLetters": "انالذیقدغابعنهاحاضر",
       "PlainText": "ما غاب عن عین غیابه فرقه\r\nان الذی قدغاب عنها حاضر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما غاب عن عین غیابه فرقه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eان الذی قدغاب عنها حاضر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -89,7 +95,8 @@
       "RhymeLetters": "لمتحتجبابصارناوبصایر",
       "PlainText": "عن وجهه المستور نورا ساطعا\r\nلم تحتجب ابصار نا و بصایر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعن وجهه المستور نورا ساطعا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلم تحتجب ابصار نا و بصایر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -99,7 +106,8 @@
       "RhymeLetters": "لرایتهفیکلشاکشاکر",
       "PlainText": "لو غبت عن شکوی الانام و شکرها\r\nلرایته فی کل شاک شاکر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلو غبت عن شکوی الانام و شکرها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلرایته فی کل شاک شاکر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 10,
@@ -109,7 +117,8 @@
       "RhymeLetters": "وجمالهفیکلحبسافر",
       "PlainText": "کل الجمال جمال عن احببته\r\nو جماله فی کل حب سافر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکل الجمال جمال عن احببته\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو جماله فی کل حب سافر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 11,
@@ -119,7 +128,8 @@
       "RhymeLetters": "والیهمنکلحبصابر",
       "PlainText": "ان الجمال حقیقه منه یدا\r\nو الیه من کل حب صابر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eان الجمال حقیقه منه یدا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو الیه من کل حب صابر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 12,
@@ -129,7 +139,8 @@
       "RhymeLetters": "ولقدکالمیاسقلبیطایر",
       "PlainText": "یا سروه البستان یا غصن النقی\r\nولقدک المیاس قلبی طایر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا سروه البستان یا غصن النقی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eولقدک المیاس قلبی طایر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 13,
@@ -139,7 +150,8 @@
       "RhymeLetters": "والمنحنیلولاکموالحاجر",
       "PlainText": "ما طیبه و السلع و الواد الحمی\r\nو المنحنی لولاکم و الحاجر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما طیبه و السلع و الواد الحمی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو المنحنی لولاکم و الحاجر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 14,
@@ -149,7 +161,8 @@
       "RhymeLetters": "ماهذهالعمرانلولاعامر",
       "PlainText": "ما هذه الاطلال لولا انتم\r\nما هذه العمران لولا عامر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما هذه الاطلال لولا انتم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eما هذه العمران لولا عامر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 15,
@@ -159,7 +172,8 @@
       "RhymeLetters": "الامرایاحسنکمومظاهر",
       "PlainText": "ما فی و ما سلمی و ما لیلی الحمی\r\nالا مرا یا حسنکم و مظاهر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما فی و ما سلمی و ما لیلی الحمی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالا مرا یا حسنکم و مظاهر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 16,
@@ -169,7 +183,8 @@
       "RhymeLetters": "ومعالملجمالکمومناظر",
       "PlainText": "کل الملاح ارایک و مدارک\r\nو معالم لجمالکم و مناظر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکل الملاح ارایک و مدارک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو معالم لجمالکم و مناظر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 17,
@@ -179,7 +194,8 @@
       "RhymeLetters": "فیکلمنظوروانتالناظر",
       "PlainText": "انت الجمیل لک الجمال حقیقه\r\nفی کل منظور و انت الناظر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eانت الجمیل لک الجمال حقیقه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفی کل منظور و انت الناظر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 18,
@@ -189,7 +205,8 @@
       "RhymeLetters": "یااولابظهورهانااخر",
       "PlainText": "یا ظاهرا فی نوره انا باطن\r\nیا اولا بظهوره انا اخر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا ظاهرا فی نوره انا باطن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا اولا بظهوره انا اخر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -200,7 +217,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ذات تو به خوبی صفاتش آشکار است و تمامی این صفات به وضوح در وجودت نمایان شده‌اند."
+      "CoupletSummary": "هوش مصنوعی: ذات من به‌واسطهٔ نشانه‌های صفات آشکار شد و همهٔ صفات من نیز به‌واسطهٔ ذات پدیدار شدند. ذات و صفات یکدیگر را آشکار می‌کنند."
     },
     {
       "VOrder": 2,
@@ -217,7 +234,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: نور ذات حق به واسطه حجاب‌هایی پنهان شده است، زمانی که سایه‌های رازها نمایان شدند."
+      "CoupletSummary": "هوش مصنوعی: آیا خورشید ذات از آن رو پنهان شد و در حجاب رفت که سایه‌های اعیانِ نهفته پدیدار شدند؟ یعنی ظهور کثرت‌ها پرده‌ای بر ذات شد."
     },
     {
       "VOrder": 4,
@@ -234,7 +251,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: در تمام هستی، زیبایی‌ها و جلوه‌های حق در هر چیز و از هر چیز نمایان است."
+      "CoupletSummary": "هوش مصنوعی: به سبب کمال او، هرچه در هستی است جلوه‌گاه اوست و جمال او در آن‌ها و از آن‌ها آشکار است."
     },
     {
       "VOrder": 6,
@@ -251,7 +268,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: او به‌راستی که با ظهورش، نورهایش را نمایان کرده و در عین حال، به وسیله پرده‌ها و حجاب‌های مختلف، از دید پنهان است."
+      "CoupletSummary": "هوش مصنوعی: او جلوه کرد و در همان جلوه‌گری پنهان شد؛ نورهای خود او پرده‌ها و حجاب‌های اویند. شدت ظهور، سبب پنهانی اوست."
     },
     {
       "VOrder": 8,
@@ -268,7 +285,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: سفرت به دنیا و هستی، مقدمه‌ای بر دنیای جدیدی است و سفر به آن را به عهده خودت بگذار."
+      "CoupletSummary": "هوش مصنوعی: همهٔ موجودات همواره به‌واسطهٔ او از پرده بیرون آمدند و این پرده‌برداری از اوست و هم به سوی او بازمی‌گردد."
     },
     {
       "VOrder": 10,
@@ -285,7 +302,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: ما از چشم او دور هستیم اما او که از ما دور است، در واقع همیشه در کنار ماست."
+      "CoupletSummary": "هوش مصنوعی: او از چشمی که غیابش جدایی است غایب نشده است؛ آن‌که گمان می‌رود از چشم غایب است، در حقیقت حاضر است."
     },
     {
       "VOrder": 12,
@@ -302,7 +319,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: چهره‌ای که پوشیده است، نوری درخشان دارد که دیدگان ما و بینش‌هامان نمی‌توانند آن را پنهان کنند."
+      "CoupletSummary": "هوش مصنوعی: چشم‌ها و بصیرت‌های ما از چهرهٔ پوشیدهٔ او که نوری درخشان است در حجاب نماندند و آن را می‌بینند."
     },
     {
       "VOrder": 14,
@@ -319,7 +336,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: اگر از شکایت مردم دور شوم و به سپاسگویی بپردازم، در هر مسأله‌ای، نشانه‌ای از شکرگزاری را در هر شاکی می‌بینم."
+      "CoupletSummary": "هوش مصنوعی: اگر از توجه به شکایت و سپاس مردم فارغ شوی، او را در هر شکایت‌کننده و هر سپاسگزاری خواهی دید."
     },
     {
       "VOrder": 16,
@@ -336,7 +353,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: تمام زیبایی‌ها در دل کسی که دوستش داری نهفته است و این زیبایی در همه عشق‌ها آشکار می‌شود."
+      "CoupletSummary": "هوش مصنوعی: هر زیبایی، زیبایی همان کسی است که دوستش دارم و جمال او در هر عشقی آشکار است."
     },
     {
       "VOrder": 18,
@@ -353,7 +370,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: زیبایی، حقیقتی است که از او سرچشمه می‌گیرد و به سمت او، از هر عشق استقامت‌داری می‌رود."
+      "CoupletSummary": "هوش مصنوعی: زیبایی در حقیقت از او آغاز شده و از هر عشقی سرانجام به سوی او بازمی‌گردد."
     },
     {
       "VOrder": 20,
@@ -370,7 +387,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 0,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: ای سرو باغ یا شاخه خوشبو، دل من به شوق تو پرواز می‌کند."
+      "CoupletSummary": "هوش مصنوعی: ای سرو بوستان و ای شاخهٔ تپهٔ ریگزار، دل من برای قامت خرامان تو پرواز می‌کند."
     },
     {
       "VOrder": 22,
@@ -387,7 +404,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 0,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: ما در دشت‌های پاکیزه، در زمین‌های بارور و در نهرهای خنک زندگی می‌کنیم و همه این زیبایی‌ها به خاطر وجود شما و محبت‌های شماست."
+      "CoupletSummary": "هوش مصنوعی: طیبه و کوه سلع و وادی و حِمی و منحنی و حاجر، اگر شما نبودید چه ارزشی داشتند؟ این جای‌های نامدار شعر عربی تنها به سبب معشوق معنا دارند."
     },
     {
       "VOrder": 24,
@@ -404,7 +421,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 0,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: این ویرانه‌ها چه معنا دارند اگر شما نبودید؟ این آبادانی‌ها چه ارزشی دارند اگر عامر نباشد؟"
+      "CoupletSummary": "هوش مصنوعی: این ویرانه‌ها و آثار دیار اگر شما نبودید چه بودند؟ و این آبادی‌ها اگر آبادکننده‌ای نبود چه بودند؟"
     },
     {
       "VOrder": 26,
@@ -421,7 +438,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 0,
       "SectionIndex2": 15,
-      "CoupletSummary": "هوش مصنوعی: در این بیت، شاعر به زیبایی و جذابیت یک معشوق اشاره می‌کند و می‌گوید که هیچ چیز در زندگی، چه در روز و چه در شب، نمی‌تواند به اندازه‌ی زیبایی چهره‌ی محبوبش اهمیت داشته باشد. در واقع، او تمام چیزهای دیگر را بی‌ارزش می‌داند و تنها به یاد محبوبش دل خوش است."
+      "CoupletSummary": "هوش مصنوعی: میّه و سلمی و لیلای حِمی چیزی جز آینه‌ها و جلوه‌گاه‌های زیبایی شما نیستند."
     },
     {
       "VOrder": 28,
@@ -438,7 +455,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 0,
       "SectionIndex2": 16,
-      "CoupletSummary": "هوش مصنوعی: تمام زیبایی‌ها و مناظر دنیا، به خاطر زیبایی شماست."
+      "CoupletSummary": "هوش مصنوعی: همهٔ زیبارویان تخت‌گاه‌ها و منزلگاه‌های تو و نشانه‌ها و منظره‌های جمال شمایند."
     },
     {
       "VOrder": 30,
@@ -455,7 +472,7 @@
       "CoupletIndex": 15,
       "SectionIndex1": 0,
       "SectionIndex2": 17,
-      "CoupletSummary": "هوش مصنوعی: تو زیبایی، حقیقت زیبایی در هر منظره‌ای تویی و تو ناظر آن."
+      "CoupletSummary": "هوش مصنوعی: زیبای حقیقی تویی و زیبایی در حقیقت از آنِ توست؛ در هر دیده‌شده‌ای تو هستی و بیننده نیز تویی."
     },
     {
       "VOrder": 32,
@@ -472,7 +489,7 @@
       "CoupletIndex": 16,
       "SectionIndex1": 0,
       "SectionIndex2": 18,
-      "CoupletSummary": "هوش مصنوعی: یا در نورش ظاهری وجود دارد و یا در باطنش باطن دیگری نهفته است، یا ابتدا با ظاهرش آشنا می‌شویم و در نهایت به باطن آن پی می‌بریم."
+      "CoupletSummary": "هوش مصنوعی: ای که در نور خود آشکاری، من پنهانم؛ ای که با ظهورت نخستینی، من واپسینم. اشاره به آیهٔ «هو الاول و الآخر و الظاهر و الباطن» است."
     },
     {
       "VOrder": 34,

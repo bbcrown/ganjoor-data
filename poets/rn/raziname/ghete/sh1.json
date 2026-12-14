@@ -1,0 +1,86 @@
+{
+  "Id": 155115,
+  "CatId": 3533,
+  "Title": "شمارهٔ  ۱",
+  "FullTitle": "رضی‌الدین نیشابوری » رضی نامه (اشعار نویافته) » قطعات » شمارهٔ  ۱",
+  "FullUrl": "/rn/raziname/ghete/sh1",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این قطعه هجوی است دربارهٔ صاحب‌منصبی کچل با لقبی مانند فلان‌الدوله که جز به خود نمی‌اندیشد. شاعر می‌گوید سال‌ها به امید توجه او صبر کرده، اما عمرش گذشته و کارش همچنان به کام حسودان مانده است. در پایان، هم ممدوح را با دشنامی تحقیر می‌کند و هم خود را سرزنش می‌کند که عمرش را بر درگاه چنین کسی تلف کرده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یشاست",
+      "PlainText": "اسیر کل فلان دوله ای که در امروز\r\nز کل خلق جهان مر ورا غم خویش است\r\nچو سوی من نظری می نکرد می گفتم\r\nکز این سپس بکند روزگار در پیش است\r\nکنون برآمد عمری و همچنان کارم\r\nبه کام طبع حسود و دل بداندیش است\r\nسزای آن که کند عمر خویشتن ضایع\r\nبر آستان چنین غر زنی از این بیش است",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاسیر کل فلان دوله‌ای که در امروز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز کل خلق جهان مر ورا غم خویش است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو سوی من نظری می‌نکرد می‌گفتم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز این سپس بکند روزگار در پیش است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکنون برآمد عمری و همچنان کارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه کام طبع حسود و دل بداندیش است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسزای آن که کند عمر خویشتن ضایع\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر آستان چنین غر زنی از این بیش است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghete",
+      "CoupletsCount": 4,
+      "MetreId": 3
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "اسیر کل فلان دوله‌ای که در امروز",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گرفتار ممدوحی کچل با لقبِ فلان‌الدوله شده‌ام که امروز از میان همهٔ مردم جهان فقط غم خودش را می‌خورد و به دیگران اعتنایی ندارد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "ز کل خلق جهان مر ورا غم خویش است",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چو سوی من نظری می‌نکرد می‌گفتم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی به من توجهی نمی‌کرد، با خود می‌گفتم از این پس به کارم می‌رسد، زمان هنوز در پیش است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "کز این سپس بکند روزگار در پیش است",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 5,
+      "Position": "Right",
+      "Text": "کنون برآمد عمری و همچنان کارم",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اکنون عمری گذشته و هنوز کار من همان‌گونه است که حسودان و بدخواهان می‌خواهند، یعنی هیچ گشایشی نیافته‌ام."
+    },
+    {
+      "VOrder": 6,
+      "Position": "Left",
+      "Text": "به کام طبع حسود و دل بداندیش است",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 7,
+      "Position": "Right",
+      "Text": "سزای آن که کند عمر خویشتن ضایع",
+      "CoupletIndex": 3,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: کسی که عمر خود را بر درگاه چنین آدم پست و بی‌غیرتی تباه کند، سزاوار کیفری بیش از این است. شاعر خود را به سبب امید بستن به چنین کسی سرزنش می‌کند."
+    },
+    {
+      "VOrder": 8,
+      "Position": "Left",
+      "Text": "بر آستان چنین غر زنی از این بیش است",
+      "CoupletIndex": 3,
+      "SectionIndex1": 0
+    }
+  ]
+}

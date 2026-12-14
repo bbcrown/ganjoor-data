@@ -1,0 +1,56 @@
+{
+  "Id": 153649,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۶",
+  "FullUrl": "/taleb/divan/robaee/sh26",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی با اغراقی شاعرانه شدت سوز درونی گوینده را وصف می‌کند. نفس او آسمان را می‌سوزاند و اشکش لاله را. در پایان می‌گوید آهی از دلش برخاست که حتی کیفیت شراب را در رگ تاک سوزاند؛ یعنی غمش چاره‌پذیر نیست و حتی سرچشمهٔ شادی و مستی را نابود کرده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اکبسوخت",
+      "PlainText": "برق نفسم خرمن افلاک بسوخت\r\nاشکم دامان لاله در خاک بسوخت\r\nسر زد ز دلم آهی کز گرمی آن\r\nکیفیت باده در رگ تاک بسوخت",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرق نفسم خرمن افلاک بسوخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاشکم دامان لاله در خاک بسوخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسر زد ز دلم آهی کز گرمی آن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکیفیت باده در رگ تاک بسوخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "برق نفسم خرمن افلاک بسوخت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آه آتشین من مانند برق، خرمن آسمان‌ها را سوزاند و اشک سوزانم دامن لاله را که در خاک روییده بود به آتش کشید. شاعر با اغراق، شدت سوز و غم درونش را نشان می‌دهد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "اشکم دامان لاله در خاک بسوخت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "سر زد ز دلم آهی کز گرمی آن",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از دلم آهی برخاست که از شدت گرمایش، حتی خاصیت و نشئهٔ شراب در رگ درخت انگور سوخت و از میان رفت؛ یعنی سوز آهم چنان است که شراب را پیش از پدید آمدن در تاک نابود می‌کند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "کیفیت باده در رگ تاک بسوخت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

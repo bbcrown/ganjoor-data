@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh200",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: عاشق در این رباعی، گویی پس از مرگ، از معشوق گله می‌کند که در زندگی هرگز لحظه‌ای او را شاد نکرد و او با غمی بزرگ از دنیا رفت. سپس با لحنی حسرت‌آمیز از او می‌خواهد که اگر سر جبران گذشته دارد، دست‌کم بر سر تربتش بیاید.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "در زندگیم نساختی شاد دمی\r\nبردم ز جهان ز دست تو طرفه غمی\r\nگر هست سر تلافی ما فاتت\r\nبر تربت من رنجه بفرما قدمی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر زندگیم نساختی شاد دمی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبردم ز جهان ز دست تو طرفه غمی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر هست سر تلافی ما فاتت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر تربت من رنجه بفرما قدمی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "در زندگیم نساختی شاد دمی",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق، در تمام عمرم حتی یک لحظه مرا شاد نکردی و من از دست تو غمی عجیب و بزرگ را با خود از این جهان بردم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "گر هست سر تلافی ما فاتت",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر قصد جبران کوتاهی‌هایی را داری که از دست رفته است، زحمت بکش و قدمی بر سر گور من بگذار؛ یعنی دست‌کم پس از مرگم به دیدارم بیا."
     },
     {
       "VOrder": 4,

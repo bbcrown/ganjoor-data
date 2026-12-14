@@ -6,7 +6,7 @@
   "FullUrl": "/moulavi/masnavi/daftar3/sh135",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: قوم می‌گویند که رنج و درد ما درمانی ندارد و این رنجی نیست که دوا بتواند آن را تسکین دهد. سال‌ها به ما نصیحت کردند و هر لحظه بار رنج ما سنگین‌تر شد. اگر درمانی برای این بیماری وجود داشت، حداقل کمی از آن کم می‌شد. همچنین، وقتی که سده (یا سال جدید) می‌رسد، آب در دل نخواهد بود و حتی اگر دریا را هم بنوشیم، دیگر جایی برای تسکین نخواهد بود. در نهایت، این درد و تشنگی هیچگونه تسکینی نمی‌یابد.",
+  "PoemSummary": "هوش مصنوعی: در این بخش، کافران دوباره به استدلال جبری در برابر پیامبران روی می‌آورند و می‌گویند بیماری گمراهی‌شان درمان‌ناپذیر است. دلیلشان این است که سال‌ها پند شنیده‌اند و نه‌تنها بهتر نشده‌اند، بلکه بندشان سخت‌تر شده است. آنان حال خود را به بیمار استسقا تشبیه می‌کنند که راه آب در بدنش بسته است و هرچه بنوشد سیراب نمی‌شود و تنها ورم می‌کند؛ پند پیامبران نیز به همین شکل در آنان اثر نمی‌کند.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "قوم گفتند ای گروه این رنج ما\r\nنیست زان رنجی که بپذیرد دوا\r\nسالها گفتید زین افسون و پند\r\nسخت تر می گشت زان هر لحظه بند\r\nگر دوا را این مرض قابل بدی\r\nآخر از وی ذره ای زایل شدی\r\nسده چون شد آب ناید در جگر\r\nگر خورد دریا رود جایی دگر\r\nلاجرم آماس گیرد دست و پا\r\nتشنگی را نشکند آن استقا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقوم گفتند ای گروه این رنج ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیست زان رنجی که بپذیرد دوا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسالها گفتید زین افسون و پند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسخت‌تر می‌گشت زان هر لحظه بند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر دوا را این مرض قابل بدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآخر از وی ذره‌ای زایل شدی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسُدّه چون شد آب ناید در جگر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر خورد دریا رود جایی دگر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلاجرم آماس گیرد دست و پا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتشنگی را نشکند آن استقا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ا",
       "PlainText": "قوم گفتند ای گروه این رنج ما\r\nنیست زان رنجی که بپذیرد دوا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقوم گفتند ای گروه این رنج ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیست زان رنجی که بپذیرد دوا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "پند",
       "PlainText": "سالها گفتید زین افسون و پند\r\nسخت تر می گشت زان هر لحظه بند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسالها گفتید زین افسون و پند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسخت‌تر می‌گشت زان هر لحظه بند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "دی",
       "PlainText": "گر دوا را این مرض قابل بدی\r\nآخر از وی ذره ای زایل شدی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر دوا را این مرض قابل بدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآخر از وی ذره‌ای زایل شدی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "گر",
       "PlainText": "سده چون شد آب ناید در جگر\r\nگر خورد دریا رود جایی دگر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسُدّه چون شد آب ناید در جگر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر خورد دریا رود جایی دگر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ا",
       "PlainText": "لاجرم آماس گیرد دست و پا\r\nتشنگی را نشکند آن استقا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلاجرم آماس گیرد دست و پا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتشنگی را نشکند آن استقا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: قوم گفتند که ای جمع، این درد و رنجی که ما می‌کشیم، از آن دردی نیست که درمانش پذیرفته شود."
+      "CoupletSummary": "هوش مصنوعی: قوم کافر به پیامبران گفتند: ای گروه پیامبران، این درد ما از آن دردهایی نیست که درمان بپذیرد."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: سال‌ها درباره‌ی این جادو و افسون صحبت کردید و هر بار که حرف می‌زدید، ما بیشتر در زنجیر و بند آن گرفتار می‌شدیم."
+      "CoupletSummary": "هوش مصنوعی: سال‌ها این افسون‌ها و پندها را بر ما خواندید، اما از آن‌ها هر لحظه بند و گرفتاری ما سخت‌تر شد."
     },
     {
       "VOrder": 4,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: وقتی سدی خراب شود، آب به جگر نمی‌رسد، حتی اگر دریا هم باشد، آب به مکانی دیگر می‌رود."
+      "CoupletSummary": "هوش مصنوعی: وقتی راه آب در بدن بسته شود، آب به جگر نمی‌رسد؛ چنین بیماری اگر دریایی هم بنوشد، آب به جای دیگری می‌رود و سودی نمی‌دهد."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: برخلاف تصور، تشنگی نمی‌تواند باعث شود که دست و پای انسان متورم نشود و این وضعیت اجتناب‌ناپذیر است."
+      "CoupletSummary": "هوش مصنوعی: به همین سبب دست و پای بیمار ورم می‌کند و آن آب‌خوردنِ بیمار استسقا تشنگی‌اش را فرو نمی‌نشاند؛ یعنی پند شما نیز به جان ما نمی‌رسد و تنها بر گرفتاری‌مان می‌افزاید."
     },
     {
       "VOrder": 10,

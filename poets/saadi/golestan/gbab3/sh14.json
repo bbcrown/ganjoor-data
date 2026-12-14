@@ -6,7 +6,7 @@
   "FullUrl": "/saadi/golestan/gbab3/sh14",
   "SourceName": "ویکی‌نبشته",
   "SourceUrlSlug": "wikisource",
-  "PoemSummary": "هوش مصنوعی: موسی علیه السلام درویشی را دید که برهنه و به شدت نگران بود و از او خواست تا برایش دعا کند تا خدا کفایتی به او بدهد. موسی دعا کرد و رفت. چند روز بعد، وقتی بازگشت، درویش را دید که به خاطر نوشیدن خمر و ارتکاب جرم در میان مردم گرفتار شده و در عذاب است. داستان به شکل لطیف بیان می‌کند که افرادی که توانگری و نعمت دارند ممکن است به دلیل ندانم‌کاری و بی‌احتیاطی به ورطه هلاکت بیفتند. موسی با مشاهده سرنوشت درویش، به حکمت خداوند اقرار کرد و از افکار ناسنجیده خود پشیمان شد، در حالی که می‌داند هر کسی باید درک کند که خداوند بهتر از او برایش مصلحت می‌داند.",
+  "PoemSummary": "هوش مصنوعی: درویشی برهنه از موسی می‌خواهد دعا کند تا خدا به او روزی کافی بدهد؛ چند روز بعد موسی او را می‌بیند که با رسیدن به مال، شراب خورده و کسی را کشته و به قصاص محکوم شده است. سعدی با مثل گربه و گنجشک، آیه‌ای از قرآن و مثل مورِ بال‌دار نشان می‌دهد که ناتوانِ به قدرت‌رسیده چه بسا سرکش شود. موسی به حکمت خدا اقرار می‌کند و حکایت با این نتیجه پایان می‌یابد که تنگدستی گاهی به صلاح بنده است و خدا مصلحت او را بهتر می‌داند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "گربه مسکین اگر پر داشتی\r\nتخم گنجشک از جهان برداشتی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگربهٔ مسکین اگر پر داشتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتخمِ گنجشک از جهان برداشتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6
     },
     {
       "Index": 1,
@@ -28,7 +29,8 @@
       "PlainText": "مٰاذا اخاضک یا مغرور فی الخطر\r\nحتیٰ هلکت فلیت النمل لم یطر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمٰاذا اَخاضَکَ یا مَغْرُورُ فِی الْخَطَرِ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحَتّیٰ هَلَکْتَ فَلَیْتَ النَّمْلَ لَمْ یَطِرِ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19
     },
     {
       "Index": 2,
@@ -39,7 +41,8 @@
       "PlainText": "آن  کس که توانگرت نمی گرداند\r\nاو مصلحت تو از تو بهتر داند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن‌ کس‌که توانگرت نمی‌گرداند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاو مصلحتِ تو از تو بهتر داند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24
     },
     {
       "Index": 3,
@@ -49,7 +52,9 @@
       "RhymeLetters": "طر",
       "PlainText": "مٰاذا اخاضک یا مغرور فی الخطر\r\nحتیٰ هلکت فلیت النمل لم یطر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمٰاذا اَخاضَکَ یا مَغْرُورُ فِی الْخَطَرِ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحَتّیٰ هَلَکْتَ فَلَیْتَ النَّمْلَ لَمْ یَطِرِ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 4,
@@ -59,7 +64,9 @@
       "RhymeLetters": "رش",
       "PlainText": "بنده چو جاه آمد و سیم و زرش\r\nسیلی خواهد به ضرورت سرش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبنده چو جاه آمد و سیم و زرش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسیلی خواهد به ضرورت سَرَش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 9
     },
     {
       "Index": 5,
@@ -69,7 +76,9 @@
       "RhymeLetters": "مورهمانبهکهنباشدپرش",
       "PlainText": "آن نشنیدی که فلاطون چه گفت\r\nمور همان به که نباشد پرش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن نشنیدی که فلاطون چه گفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمور همان به که نباشد پَرَش؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 9
     },
     {
       "Index": 6,
@@ -80,7 +89,8 @@
       "PlainText": "عاجز باشد که دست قوت یابد\r\nبرخیزد و دست عاجزان برتابد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاجز، باشد که دستِ قوَّت یابد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرخیزد و دستِ عاجزان برتابد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24
     },
     {
       "Index": 7,
@@ -90,7 +100,9 @@
       "RhymeLetters": "ابد",
       "PlainText": "عاجز باشد که دست قوت یابد\r\nبرخیزد و دست عاجزان برتابد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاجز، باشد که دستِ قوَّت یابد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرخیزد و دستِ عاجزان برتابد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 6
     },
     {
       "Index": 8,
@@ -100,7 +112,9 @@
       "RhymeLetters": "پرداشتی",
       "PlainText": "گربه مسکین اگر پر داشتی\r\nتخم گنجشک از جهان برداشتی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگربهٔ مسکین اگر پر داشتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتخمِ گنجشک از جهان برداشتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -111,7 +125,8 @@
       "PlainText": "بنده چو جاه آمد و سیم و زرش\r\nسیلی خواهد به ضرورت سرش\r\nآن نشنیدی که فلاطون چه گفت\r\nمور همان به که نباشد پرش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبنده چو جاه آمد و سیم و زرش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسیلی خواهد به ضرورت سَرَش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن نشنیدی که فلاطون چه گفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمور همان به که نباشد پَرَش؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 19
     }
   ],
   "Verses": [
@@ -120,7 +135,7 @@
       "Position": "Paragraph",
       "Text": "موسی، عَلَیْه‌ِالسَّلامُ، درویشی را دید از برهنگی به ریگ اندر شده.",
       "CoupletIndex": 0,
-      "CoupletSummary": "هوش مصنوعی: موسی، پیامبر بزرگ، مرد درویشی را مشاهده کرد که به خاطر برهنگی‌اش بر روی زمین سنگی نشسته بود."
+      "CoupletSummary": "هوش مصنوعی: حضرت موسی درویشی را دید که چون لباسی نداشت، برای پوشاندن تن خود را در ریگ فرو برده بود."
     },
     {
       "VOrder": 2,
@@ -134,35 +149,35 @@
       "Position": "Paragraph",
       "Text": "موسی دعا کرد و برفت.",
       "CoupletIndex": 2,
-      "CoupletSummary": "هوش مصنوعی: موسی دعا کرد و سپس رفت."
+      "CoupletSummary": "هوش مصنوعی: موسی برای او دعا کرد و رفت."
     },
     {
       "VOrder": 4,
       "Position": "Paragraph",
       "Text": "پس از چند روز که باز‌آمد از مناجات، مرد را دید گرفتار و خَلقی انبوه بر او گرد آمده.",
       "CoupletIndex": 3,
-      "CoupletSummary": "هوش مصنوعی: پس از چند روز که به عبادت و مناجات پرداخته بود، مرد را دید که در محاصره گروهی از مردم قرار گرفته و به نوعی گرفتار شده است."
+      "CoupletSummary": "هوش مصنوعی: چند روز بعد که موسی از راز و نیاز با خدا بازگشت، همان مرد را دید که گرفتار و دستگیر شده و جمعیت زیادی دورش جمع شده‌اند."
     },
     {
       "VOrder": 5,
       "Position": "Paragraph",
       "Text": "گفت: این چه حالت است؟",
       "CoupletIndex": 4,
-      "CoupletSummary": "هوش مصنوعی: سؤال کرد: این وضعیت چیست؟"
+      "CoupletSummary": "هوش مصنوعی: موسی پرسید: این چه وضعی است؟"
     },
     {
       "VOrder": 6,
       "Position": "Paragraph",
       "Text": "گفتند: خَمْر خورده و عربده کرده و کسی را کُشته، اکنون به قِصاص فرموده‌اند.",
       "CoupletIndex": 5,
-      "CoupletSummary": "هوش مصنوعی: گفتند: او شراب نوشیده و سر و صدا کرده و کسی را کشته است، حالا به مجازات او حکم داده‌اند."
+      "CoupletSummary": "هوش مصنوعی: گفتند: شراب خورده، مستی و دعوا کرده و کسی را کشته است و اکنون حکم قصاص او را داده‌اند."
     },
     {
       "VOrder": 7,
       "Position": "Paragraph",
       "Text": "و لطیفان گفته‌اند:",
       "CoupletIndex": 6,
-      "CoupletSummary": "هوش مصنوعی: برخی افراد با لطافت و ظرافت بیان کرده‌اند که..."
+      "CoupletSummary": "هوش مصنوعی: و نکته‌سنجان و خوش‌سخنان در این باره گفته‌اند:"
     },
     {
       "VOrder": 8,
@@ -171,7 +186,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: اگر گربهٔ بیچاره‌ای بال داشت، می‌توانست تخم گنجشک را از دنیا بردارد."
+      "CoupletSummary": "هوش مصنوعی: اگر گربهٔ بیچاره بال داشت، نسل گنجشک را از جهان برمی‌انداخت؛ یعنی ناتوانی گاهی مانع ستمگری است."
     },
     {
       "VOrder": 9,
@@ -268,7 +283,7 @@
       "Position": "Paragraph",
       "Text": "پدر را عسل بسیار است ولی پسر گرمی‌دار است.",
       "CoupletIndex": 14,
-      "CoupletSummary": "پدر انگبینِ (عسل) فراوان دارد ولی عسل با پسر که گرم‌مزاج (گرمی‌دار) است سازگار نیست."
+      "CoupletSummary": "پدر عسل فراوان دارد ولی به پسرش نمی‌دهد چرا که او گرم‌مزاج است و با او سازگار نیست."
     },
     {
       "VOrder": 21,

@@ -6,6 +6,7 @@
   "FullUrl": "/nowras/robaee/sh52",
   "SourceName": "حسین آقایی",
   "SourceUrlSlug": "aghaei",
+  "PoemSummary": "هوش مصنوعی: این رباعی نکوهشی تند از گروهی ریاکار است. شاعر آنان را به نقش بر آب در بی‌پایگی و به سگان در ناپاکی تشبیه می‌کند. سپس فاصلهٔ ادعا و حقیقتشان را نشان می‌دهد و آنان را از سراب فریبنده‌تر می‌خواند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "بی اصل تر از نقش بر آب اند این قوم\r\nناپاک تر از خیل کلاب اند این قوم\r\nگویند چنینیم و نباشند چنان\r\nکذاب تر از موج سرابند این قوم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی اصل تر از نقش بر آب اند این قوم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eناپاک تر از خیل کلاب اند این قوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگویند چنینیم و نباشند چنان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکذاب تر از موج سرابند این قوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "بی اصل تر از نقش بر آب اند این قوم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: این گروه از نقشی که بر آب کشیده شود بی‌بنیادتر و بی‌اعتبارترند و از گلهٔ سگان ناپاک‌ترند."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "گویند چنینیم و نباشند چنان",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ادعا می‌کنند که چنین و چنان‌اند ولی در واقع آن‌گونه نیستند؛ این گروه از موج سراب که تشنه را می‌فریبد دروغگوترند."
     },
     {
       "VOrder": 4,

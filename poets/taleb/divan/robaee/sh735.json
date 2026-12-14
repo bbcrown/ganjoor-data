@@ -1,0 +1,56 @@
+{
+  "Id": 154358,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۷۳۵",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۷۳۵",
+  "FullUrl": "/taleb/divan/robaee/sh735",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر از پر بودن سر خود از عقل شکایت می‌کند و آرزو دارد از دایرهٔ خرد بیرون رود. او کاسهٔ سرش را حقه‌ای می‌داند که بیهوده از عقل انباشته شده و آرزو می‌کند نمکدان جنون باشد. این رباعی ترجیح دیوانگی عاشقانه بر خرد را بیان می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ونبایستی",
+      "PlainText": "سیرم سوی عقل واژگون بایستی\r\nزین دایره مرکزم برون بایستی\r\nبیهوده پرست از خردم ظرف دماغ\r\nاین حقه نمکدان جنون بایستی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسیرم سوی عقل واژگون بایستی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزین دایره مرکزم برون بایستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبیهوده پرست از خردم ظرف دماغ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین حقه نمکدان جنون بایستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "سیرم سوی عقل واژگون بایستی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: کاش حرکت و سیر من به سوی عقل وارونه بود، یعنی به جای رفتن به سوی خرد از آن دور می‌شدم. کاش نقطهٔ مرکز وجودم از این دایرهٔ عقل بیرون می‌افتاد و از بند آن رها می‌شدم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "زین دایره مرکزم برون بایستی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بیهوده پرست از خردم ظرف دماغ",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ظرف مغزم بیهوده از خرد پر شده است. کاش این حقه (کاسهٔ سر) به جای عقل، نمکدان جنون بود و شوریدگی و شور عشق در آن جای داشت."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "این حقه نمکدان جنون بایستی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

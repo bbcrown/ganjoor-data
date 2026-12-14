@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh73",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این متن اشاره به مفهوم \u0022حجت الحق\u0022 یا دلیل حق دارد که بر اساس آن انسان کامل معرفی می‌شود. وجود این انسان کامل به عنوان سندی برای حق است که به همه افراد، خاص و عام، دعوت می‌کند. همچنین، آدم به عنوان اولین انسان و حجت خدا بر ملایکه قرار گرفت و به انبیاء نیز از طریق او اجازه و رخصت داده شد.",
+  "PoemSummary": "هوش مصنوعی: این بخش از بحرالحقایق اصطلاح صوفیانهٔ «حجة‌الحق» را تعریف می‌کند و آن را انسان کامل می‌داند که حجت خدا بر خلق به‌وسیلهٔ او تمام می‌شود و وجودش همه را به حق می‌خواند. شاهد این معنا داستان قرآنی آدم است که با آموختن اسماء به فرشتگان، حجت خدا بر آنان شد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "شود از حجت الحق هر که سایل\r\nباو میگو بود انسان کامل\r\nچو حجت زو بخلق از حق تمامست\r\nوجودش دعوتی بر خاص و عامست\r\nخود آدم بر ملایک گشت حجت\r\nبه انبیهم از آن ره یافت رخصت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشود از حجت الحق هر که سایل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباو میگو: بود انسان کامل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو حجت زو بخلق از حق تمامست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوجودش دعوتی بر خاص و عامست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخود آدم بر ملایک گشت حجت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه «انبئهم» از آن ره یافت رخصت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ل",
       "PlainText": "شود از حجت الحق هر که سایل\r\nباو میگو بود انسان کامل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشود از حجت الحق هر که سایل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباو میگو: بود انسان کامل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "امست",
       "PlainText": "چو حجت زو بخلق از حق تمامست\r\nوجودش دعوتی بر خاص و عامست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو حجت زو بخلق از حق تمامست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوجودش دعوتی بر خاص و عامست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ت",
       "PlainText": "خود آدم بر ملایک گشت حجت\r\nبه انبیهم از آن ره یافت رخصت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخود آدم بر ملایک گشت حجت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه «انبئهم» از آن ره یافت رخصت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -58,7 +65,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: هر کسی که از حجت حق سؤال کند، به او گفته می‌شود که انسان کامل وجود دارد."
+      "CoupletSummary": "هوش مصنوعی: اگر کسی بپرسد «حجة‌الحق» (دلیل و برهان خدا) چیست، به او بگو که آن انسان کامل است."
     },
     {
       "VOrder": 2,
@@ -75,7 +82,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: وجود او دلیلی بر حق است و دعوتی برای همه مردم، خاص و عام."
+      "CoupletSummary": "هوش مصنوعی: چون حجت و برهان خداوند بر مردم به‌واسطهٔ انسان کامل تمام و کامل می‌شود، وجود او برای خاص و عام دعوتی به سوی حق است."
     },
     {
       "VOrder": 4,
@@ -92,7 +99,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: انسان با استفاده از کلمه «انبئهم» بر فرشتگان دلیل آورد و از این راه اجازه و رخصتی پیدا کرد."
+      "CoupletSummary": "هوش مصنوعی: خودِ آدم بر فرشتگان حجت خدا شد و به فرمان «انبئهم» (آنان را از نام‌ها آگاه کن) اجازه یافت که فرشتگان را از اسماء آگاه کند و برتری خود را نشان دهد."
     },
     {
       "VOrder": 6,

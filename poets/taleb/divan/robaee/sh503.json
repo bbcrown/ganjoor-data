@@ -1,0 +1,56 @@
+{
+  "Id": 154126,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۰۳ - ۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۰۳ - ۳",
+  "FullUrl": "/taleb/divan/robaee/sh503",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش شراب و سرمستی است. شاعر می‌گوید با باده اندیشه‌اش را صاف می‌کند و از سرمستی آن، به خرد مانند فرهاد تیشه و نیرو می‌دهد. سپس ته‌جرعهٔ جام را بر گلشن زندگی می‌افشاند تا درخت عمرش ریشه‌دار شود؛ یعنی شراب را مایهٔ نیروی خرد و پایداری عمر می‌داند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یشهدهم",
+      "PlainText": "آنم که بمی صفای اندیشه دهم\r\nزآن نشاء بفرهاد خرد تیشه دهم\r\nته جرعه بگلشن حیات افشانم\r\nتا گلبن عمر خویش را ریشه دهم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که بمی صفای اندیشه دهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآن نشاء بفرهاد خرد تیشه دهم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eته جرعه بگلشن حیات افشانم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا گلبن عمر خویش را ریشه دهم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنم که بمی صفای اندیشه دهم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که با شراب به اندیشه‌ام صفا و روشنی می‌بخشم. از آن سرمستیِ شراب، به خرد که چون فرهاد کوهکن است تیشه می‌دهم تا کوه دشواری‌ها را بکند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "زآن نشاء بفرهاد خرد تیشه دهم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "ته جرعه بگلشن حیات افشانم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ته‌ماندهٔ جام شراب را بر گلزار زندگی می‌پاشم تا بوتهٔ گلِ عمرم ریشه بگیرد و پایدار شود. شراب برای او مایهٔ آبیاری و دوام زندگی است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تا گلبن عمر خویش را ریشه دهم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

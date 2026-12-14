@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/natmam/sh254",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این غزل ناتمام از سفری پرخطر سخن می‌گوید که در هر گامش صد خطر بود. شاعر می‌گوید صبر در برابر فراق بی‌آنکه بجنگد گریخت و بزدل از کار درآمد. در پایان، طواف حاجی به دور کعبه را با طواف خود به گرد یار مقایسه می‌کند و نشان می‌دهد که کعبهٔ عاشق معشوق است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "من چه گویم چه زین سفر دیدم\r\nکه به هر گام صد خطر دیدم\r\nجنگ ناکرده از فراق گریخت\r\nصبر طان بی جگر دیدم\r\nحاجی از طوف کعبه آمد باز\r\nرفتم و گرد یار گردیدم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن چه گویم چه زین سفر دیدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه به هر گام صد خطر دیدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجنگ ناکرده از فراق گریخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصبر طان بی‌جگر دیدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحاجی از طوف کعبه آمد باز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرفتم و گرد یار گردیدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 31
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "من چه گویم چه زین سفر دیدم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چه بگویم که در این سفر چه دیدم؛ در هر قدمی صد خطر دیدم. این سفر می‌تواند سفر عشق یا دوری از یار باشد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "جنگ ناکرده از فراق گریخت",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: صبر هنوز نجنگیده از برابر فراق گریخت؛ صبر را بسیار ترسو و بی‌دل یافتم. یعنی در برابر سختی جدایی، شکیبایی هیچ پایداری نکرد. متن مصراع دوم ظاهراً افتادگی یا تحریف دارد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "حاجی از طوف کعبه آمد باز",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: حاجی از طواف کعبه بازگشت و من هم رفتم و گرد یار گشتم. یعنی طواف عاشق، گردیدن به دور معشوق است و کعبهٔ او یار است."
     },
     {
       "VOrder": 6,

@@ -6,6 +6,7 @@
   "FullUrl": "/majzoob/divan/robaee/sh55",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی خطاب به معشوق که قبلهٔ عاشقان است، از ستم او و از انتظار خون‌بار عاشق شکایت می‌کند. در پایان او را میان دو راه مخیّر می‌کند: یا اصلاً دم از وفا نزند، یا دست‌کم به وفاداران وعده‌های بی‌فرجام ندهد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ای قبله عاشقان جفا کمتر کن\r\nخون در دل انتظار ما کمتر کن\r\nیا طرز وفا ز عاشقان یاد مگیر\r\nیا وعده به ارباب وفا کمتر کن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای قبله عاشقان جفا کمتر کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخون در دل انتظار ما کمتر کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا طرز وفا ز عاشقان یاد مگیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا وعده به ارباب وفا کمتر کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ای قبله عاشقان جفا کمتر کن",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که قبله و رو به سوی عاشقانی، کمتر ستم کن و دل ما را که در انتظار تو مانده‌ایم این‌قدر خون مکن و رنج نده."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "یا طرز وفا ز عاشقان یاد مگیر",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: یا رسم وفاداری را از عاشقان نیاموز و ادعای وفا نکن، یا اگر وفا نمی‌کنی، کمتر به اهل وفا وعده بده؛ زیرا وعدهٔ بی‌وفا انتظار آنان را دردناک‌تر می‌کند."
     },
     {
       "VOrder": 4,

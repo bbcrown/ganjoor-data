@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh110",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: شاعر از دیداری سحرگاهی با معشوق می‌گوید که به گفت‌وگوی گرم عاشقانه انجامید. در پایان حسرت می‌خورد که روز وصال زود گذشت و آرزو می‌کند کاش به درازای شب‌های هجران بود. نکتهٔ رباعی در تقابل کوتاهی وصل و درازی فراق است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "آمد سحری از درم آن بنده نواز\r\nشد گرم هم معرکه راز و نیاز\r\nکوتاهی کرد روز وصلش ای کاش\r\nمانند شب فراق می بود دراز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآمد سحری از درم آن بنده‌نواز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشد گرم هم معرکه راز و نیاز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکوتاهی کرد روز وصلش ای کاش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمانند شب فراق می‌بود دراز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "آمد سحری از درم آن بنده‌نواز",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سحرگاهی آن معشوقِ مهربان که بر بندگان و عاشقان لطف می‌کند، از در خانه‌ام وارد شد و میان ما گفت‌وگوی عاشقانه و ناز و نیاز گرم شد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "کوتاهی کرد روز وصلش ای کاش",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: روزِ وصال او بسیار کوتاه بود و زود گذشت؛ ای کاش این روزِ وصل هم مانند شب‌های جدایی دراز و طولانی بود."
     },
     {
       "VOrder": 4,

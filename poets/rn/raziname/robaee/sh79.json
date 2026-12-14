@@ -1,0 +1,56 @@
+{
+  "Id": 155208,
+  "CatId": 3534,
+  "Title": "شماره ۷۹",
+  "FullTitle": "رضی‌الدین نیشابوری » رضی نامه (اشعار نویافته) » رباعیات » شماره ۷۹",
+  "FullUrl": "/rn/raziname/robaee/sh79",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی خطاب به کسی است که از یک مصیبت سخت می‌نالد. شاعر می‌گوید اگر او تنها یکی از دردهای سوزان شاعر را ببیند، چنان بزرگ است که هزار مصیبتِ خودش را ناچیز می‌شمارد و خدا را برای آن‌ها شکر می‌کند. بدین‌سان شاعر از بزرگی و بی‌مانندیِ اندوه خود سخن می‌گوید.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یشکند",
+      "PlainText": "آن کس که به ماتمی دل ریش کند\r\nهر دم زدنی ناله ز غم بیش کند\r\nیک سوز منش نظاره باید کردن\r\nتا شکر هزار ماتم خویش کند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن کس که به ماتمی دل ریش کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر دم زدنی ناله ز غم بیش کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیک سوز منش نظاره باید کردن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا شکر هزار ماتم خویش کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آن کس که به ماتمی دل ریش کند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: کسی که به خاطر یک سوگ و مصیبت دلش را زخمی و پریشان می‌کند و با هر نفس ناله و زاری‌اش از اندوه بیشتر می‌شود."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "هر دم زدنی ناله ز غم بیش کند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "یک سوز منش نظاره باید کردن",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چنین کسی باید فقط یک سوز و دردِ مرا ببیند، تا بفهمد اندوهش در برابر غم من چیزی نیست و حتی برای هزار ماتمِ خودش هم شکر کند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تا شکر هزار ماتم خویش کند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

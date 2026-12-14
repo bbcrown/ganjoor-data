@@ -1,0 +1,56 @@
+{
+  "Id": 154202,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۷۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۷۹",
+  "FullUrl": "/taleb/divan/robaee/sh579",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: گوینده در این رباعی می‌گوید راه وصال یار را با آسودگی و آرامش نمی‌رود، بلکه با شوریدگی و رنج می‌پیماید. سپس به داستان زنی از بصره، که گفته‌اند با پهلو تا کعبه رفت، اشاره می‌کند و نتیجه می‌گیرد که اگر خودش راه دوست را با مژگان نپیماید، از جوانمردی بی‌بهره است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اننروم",
+      "PlainText": "من راه وصال دوست آسان نروم\r\nآشفتگی بود بسامان نروم\r\nاز بصره زنی بکعبه با پهلو رفت\r\nمن نامردم اگر بمژگان نروم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن راه وصال دوست آسان نروم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآشفتگی بود بسامان نروم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز «بصره» زنی بکعبه با پهلو رفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن نامردم اگر بمژگان نروم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "من راه وصال دوست آسان نروم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من راه رسیدن به دوست را آسان و راحت نمی‌پیمایم؛ شیوهٔ من در این راه پریشانی و شوریدگی است و آرام و منظم گام برنمی‌دارم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "آشفتگی بود بسامان نروم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "از «بصره» زنی بکعبه با پهلو رفت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: زنی از بصره (اشاره به رابعهٔ عدویه) راه کعبه را بر پهلو و غلتان پیمود؛ اگر من راه کوی دوست را با مژگان خود نپیمایم، از آن زن کمترم و مرد نیستم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "من نامردم اگر بمژگان نروم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

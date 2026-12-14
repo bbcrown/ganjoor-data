@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal2/sh63",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل عاشقانه در ستایش زیبایی معشوق است. شاعر لب او را برتر از آب حیات خضر و مایهٔ شرمندگی لعل می‌داند و از اسارت دل‌ها در چشم مست، چاه زنخدان و زلف او سخن می‌گوید. سپس زیبایی معشوق را وصف‌ناپذیر می‌خواند و در بیت پایانی پریشانی خود را جزئی از پریشانی جهانی می‌داند که زلف یار به آن دچار کرده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "آن چه با خضر آب حیوان کرد\r\nلب لعلت هزار چندان کرد\r\nروزگار از خجالت لب تو\r\nلعل را زیر سنگ پنهان کرد\r\nچشم مستت گرفت دل ها را\r\nقید را در چه زنخدان کرد\r\nآتشی عشق در دلم افروخت\r\nکه مرا سینه زآن گلستان کرد\r\nدل زارم به تار زلف آویخت\r\nوآن که از غمزه تیرباران کرد\r\nکی توان شرح وصف حسن تو کرد\r\nوصف حسن تو شرح نتوان کرد\r\nحال خاقان دل شکسته مپرس\r\nعالمی زلف تو پریشان کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن چه با خضر آب حیوان کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلب لعلت هزار چندان کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروزگار از خجالت لب تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلعل را زیر سنگ پنهان کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچشم مستت گرفت دل‌ها را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقید را در چه زنخدان کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآتشی عشق در دلم افروخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه مرا سینه زآن گلستان کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل زارم به تار زلف آویخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوآن که از غمزه تیرباران کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکی توان شرح وصف حسن تو کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوصف حسن تو شرح نتوان کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحال خاقان دل شکسته مپرس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعالمی زلف تو پریشان کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "آن چه با خضر آب حیوان کرد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن کاری که آب حیات برای خضر کرد و به او عمر جاودان بخشید، لب سرخ تو هزار برابر آن را انجام داد؛ یعنی لب تو بیش از آب حیات زندگی‌بخش است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "روزگار از خجالت لب تو",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: روزگار از شرمندگی در برابر سرخی و زیبایی لب تو، لعل را در دل سنگ پنهان کرد. شاعر برای پیدایش لعل در دل کوه و سنگ علتی شاعرانه می‌آورد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "چشم مستت گرفت دل‌ها را",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چشم مست تو دل‌ها را اسیر کرد و آن‌ها را در چاه زنخدانت به بند انداخت."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "آتشی عشق در دلم افروخت",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عشق چنان آتشی در دلم برافروخت که سینه‌ام از آن مانند گلستان شد. این بیت به آتش ابراهیم اشاره دارد که بر او گلستان شد."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "دل زارم به تار زلف آویخت",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن یاری که با غمزه‌اش دلم را تیرباران کرد، دل نالانم را به تار زلف خود آویخت."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "کی توان شرح وصف حسن تو کرد",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چگونه می‌توان زیبایی تو را وصف و شرح کرد؟ زیبایی تو را نمی‌توان در وصف گنجاند."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "حال خاقان دل شکسته مپرس",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خاقان، یعنی خود شاعر، به خود می‌گوید: از حال این دل‌شکسته نپرس؛ زلف تو جهانی را پریشان کرده است و حال من نیز چنین است."
     },
     {
       "VOrder": 14,

@@ -1,0 +1,56 @@
+{
+  "Id": 154139,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۱۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۱۶",
+  "FullUrl": "/taleb/divan/robaee/sh516",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر خود و همدلانش را به بلبلانی غم‌زده و رازدار مانند می‌کند که آوازشان از سوز جگر برمی‌خیزد. در بیت دوم میان آسودگی پرندگان دیگر در چمن و گرفتاری خود تقابل می‌گذارد: آنان آرام زندگی می‌کنند و او و همدلانش با دلی سوخته در قفس بال می‌زنند. نکتهٔ رباعی این است که هنر و نغمهٔ عاشق از رنج و اسارت او زاده می‌شود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ازیم",
+      "PlainText": "ما نغمه فروشان جگر پردازیم\r\nما تمزده بلبلان صاحب رازیم\r\nمرغان همگی در چمن آرام زیند\r\nما سوختگان در قفس پروازیم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما نغمه فروشان جگر پردازیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eما تمزده بلبلان صاحب رازیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرغان همگی در چمن آرام زیند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eما سوختگان در قفس پروازیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ما نغمه فروشان جگر پردازیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ما نغمه‌خوانانی هستیم که آوازمان را از خونِ دل و جگرِ سوخته می‌سازیم و عرضه می‌کنیم؛ ما بلبلانی غم‌زده‌ایم که رازی در سینه داریم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "ما تمزده بلبلان صاحب رازیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "مرغان همگی در چمن آرام زیند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همهٔ پرندگان دیگر در باغ و چمن آسوده زندگی می‌کنند، اما ما دل‌سوختگان حتی پروازمان هم درون قفس است و آزادی و آرامش نداریم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "ما سوختگان در قفس پروازیم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

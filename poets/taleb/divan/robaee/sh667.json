@@ -1,0 +1,56 @@
+{
+  "Id": 154290,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۶۷",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۶۷",
+  "FullUrl": "/taleb/divan/robaee/sh667",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی عاشق را به تسلیم در برابر جفای معشوق و فنا در او فرا می‌خواند تا از این راه زندگی تازه بیابد. سپس هشدار می‌دهد که اگر تاب آشوبی قیامت‌گونه را ندارد، به لبخند پرنمک و دلربای معشوق نزدیک نشود. شاعر در مصراع آخر با دو معنای «شور» و «نمک» بازی کرده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ندهاو",
+      "PlainText": "با تاب جفا و جورشو بنده او\r\nدر مرگ گریز تا شوی زنده او\r\nبی طاقت شورشی قیامت زنهار\r\nانگشت مزن بر نمک خنده او",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا تاب جفا و جورشو بندهٔ او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر مرگ گریز تا شوی زندهٔ او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی‌طاقت شورشی قیامت زنهار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eانگشت مزن بر نمک خندهٔ او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "با تاب جفا و جورشو بندهٔ او",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با تحمل و تاب آوردن ستم و بی‌وفایی معشوق، بندهٔ او شو؛ و به سوی مرگ بگریز (از خود بمیر) تا با او و به‌واسطهٔ او زندگی تازه بیابی."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در مرگ گریز تا شوی زندهٔ او",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بی‌طاقت شورشی قیامت زنهار",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو تاب شور و آشوبی قیامت‌گونه را نداری؛ پس زنهار به نمکِ خندهٔ او (ملاحت و دلربایی لبخندش) دست مزن، که شور آن تو را از پا درمی‌آورد. «شور» هم به معنای آشوب است و هم به معنای شوری نمک."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "انگشت مزن بر نمک خندهٔ او",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

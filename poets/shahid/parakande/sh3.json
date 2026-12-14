@@ -6,6 +6,7 @@
   "FullUrl": "/shahid/parakande/sh3",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت پراکنده هجوی تند و نیش‌دار است. شاعر ظاهر کسی را چنان پلید و چندش‌آور وصف می‌کند که آب بینی و آب دهان بر سر و رویش روان است. به گفتهٔ او بیننده از دیدن سر و ریش آن شخص به استفراغ می‌افتد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "قی اوفتد آن را که سر و ریش تو بیند\r\nزآن خلم و زآن بفچ چکان بر سر و رویت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقی اوفتد آن را که سر و ریش تو بیند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآن خلم و زآن بفچ چکان بر سر و رویت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 10
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "قی اوفتد آن را که سر و ریش تو بیند",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر کس سر و ریش تو را ببیند حالش به هم می‌خورد و به استفراغ می‌افتد، از بس که آب بینی و آب دهان از سر و رویت می‌چکد. این بیت هجوی است در نکوهش پلیدی و زشتی ظاهر کسی."
     },
     {
       "VOrder": 2,

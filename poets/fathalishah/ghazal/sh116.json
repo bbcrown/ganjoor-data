@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh116",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل در ستایش زیبایی معشوق است.‌شاعر اندام او را به گوهری مانند می‌کند که در دل سنگ پنهان است و می‌گوید همهٔ موجودات از وصف او ناتوان‌اند. سپس از سرزنش مردم در راه عشق و از بی‌وفایی معشوق که یار دیگران است گله می‌کند. در پایان، خاقان خود را در سایهٔ قامت این معشوق جوان، از درد هجران آسوده می‌بیند.‌",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "هستی تو به زیر چرخ اطلس\r\nبر خلعت دلبری ملبس\r\nباشد چو گهر نهان بخارا\r\nاندام تو در قبای اطلس\r\nوصف تو چه سان کنم که باشند\r\nدر وصف تو کاینات اخرس\r\nتو یار کسان و من شنیده\r\nدر عشق تو طعن ناکس و کس\r\nآن جان جهان روان شد از پیش\r\nجان دو جهان فتادش از پس\r\nکی گل به رخت شود مقابل\r\nبا گل نکند برابری خس\r\nآسوده ز درد هجر خاقان\r\nدر سایه آن نهال نورس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهستی تو به زیر چرخ اطلس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر خلعت دلبری ملبس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباشد چو گهر نهان بخارا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاندام تو در قبای اطلس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوصف تو چه سان کنم که باشند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر وصف تو کائنات اخرس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو یار کسان و من شنیده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر عشق تو طعن ناکس و کس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن جان جهان روان شد از پیش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجان دو جهان فتادش از پس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکی گل به رخت شود مقابل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا گل نکند برابری خس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآسوده ز درد هجر خاقان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر سایه آن نهال نورس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "هستی تو به زیر چرخ اطلس",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو در زیر این آسمان، جامهٔ دلبری و زیبایی بر تن داری؛ یعنی در جهان، دلبری و معشوقی برازندهٔ توست."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "باشد چو گهر نهان بخارا",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اندام تو در قبای اطلس پنهان است، همان‌گونه که گوهر در دل سنگ خارا پنهان می‌ماند؛ لباس گران‌بها زیبایی تنت را پوشانده است."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "وصف تو چه سان کنم که باشند",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چگونه می‌توانم تو را وصف کنم، وقتی همهٔ موجودات جهان از وصف تو لال و ناتوان‌اند؟"
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "تو یار کسان و من شنیده",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو یار دیگرانی و با آنان همراهی، ولی من در راه عشق تو سرزنش همه را، از فرومایه و بزرگ، شنیده‌ام."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "آن جان جهان روان شد از پیش",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن معشوق که جان جهان است از برابر ما رفت و جانِ همهٔ عالم از پی او روان شد؛ یعنی با رفتن او دل و جان همه به دنبالش رفت."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "کی گل به رخت شود مقابل",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گل هرگز نمی‌تواند با چهرهٔ تو برابری کند، همان‌گونه که خار و خاشاک با گل برابر نمی‌شود."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "آسوده ز درد هجر خاقان",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خاقان (شاعر) در سایهٔ آن نهال تازه‌رسته، یعنی قامت معشوق جوان، از رنج دوری و جدایی آسوده است."
     },
     {
       "VOrder": 14,

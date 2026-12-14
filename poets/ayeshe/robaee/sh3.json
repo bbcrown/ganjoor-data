@@ -1,0 +1,56 @@
+{
+  "Id": 154822,
+  "CatId": 3519,
+  "Title": "شمارهٔ  ۳",
+  "FullTitle": "عایشهٔ مقریه » رباعیات » شمارهٔ  ۳",
+  "FullUrl": "/ayeshe/robaee/sh3",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی گفت‌وگویی کوتاه میان عاشق و معشوق است. عاشق بوسه‌ای می‌خواهد و معشوق بهای آن را جان تعیین می‌کند. در پایان، دل با سقلمه‌ای به جان می‌فهماند که این معامله را بپذیرد، زیرا بوسهٔ معشوق حتی به بهای جان ارزان است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اناست",
+      "PlainText": "گفتم دلم از تو بوسه ای خواهان است\r\nگفتا که بهای بوسه من جان است\r\nدل آمد و در پهلوی جان زد انگشت\r\nیعنی که بخر بیع بکن ارزان است",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفتم دلم از تو بوسه‌ای خواهان است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفتا که بهای بوسه من جان است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل آمد و در پهلوی جان زد انگشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیعنی که بخر بیع بکن ارزان است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گفتم دلم از تو بوسه‌ای خواهان است",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: به معشوق گفتم دلم از تو یک بوسه می‌خواهد. او پاسخ داد که بهای بوسهٔ من جان است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "گفتا که بهای بوسه من جان است",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "دل آمد و در پهلوی جان زد انگشت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دل پیش آمد و انگشت به پهلوی جان زد و به او اشاره کرد که این بوسه را بخر و معامله را تمام کن، چون به این بها ارزان است. یعنی بوسهٔ معشوق از جان گران‌بهاتر است و دادن جان در برابر آن سود است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "یعنی که بخر بیع بکن ارزان است",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

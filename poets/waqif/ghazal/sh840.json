@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghazal/sh840",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: عاشق از دست رفتن دل و جانش در پی زیبارویان می‌نالد و از گریهٔ حسرت، سیه‌روزی و آزار نصیحت‌گران شکایت می‌کند. در پایان، ناکام و دلسوخته، با چشم گریان از کوی معشوق دل می‌کند و مانند شمعی سوخته از این بزم بیرون می‌رود.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "دل رفت ز من پی نکویان\r\nجان نیز پی سراغ جویان\r\nدر دیده سیاهم نماند است\r\nاز حسرت این سپیدرویان\r\nای کاش دو گوش من شود کر\r\nیا گنگ شوند پندگویان\r\nفریاد که روز ما سیه شد\r\nاز دولت این سیاه مویان\r\nخوش باش که می روم ز کویت\r\nدست از تو به آب دیده شویان\r\nزین باغ گلی نداد دستم\r\nرفتم دل پاره پاره بویان\r\nواقف چو شمع رفتم آخر\r\nزین بزم به داغ شعله خویان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل رفت ز من پی نکویان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجان نیز پی سراغ‌جویان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر دیده سیاهم نماند است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز حسرت این سپیدرویان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای کاش دو گوش من شود کر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا گنگ شوند پندگویان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفریاد که روز ما سیه شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز دولت این سیاه مویان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخوش باش که می‌روم ز کویت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدست از تو به آب دیده شویان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزین باغ گلی نداد دستم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرفتم دل پاره پاره بویان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eواقف چو شمع رفتم آخر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزین بزم به داغ شعله خویان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "دل رفت ز من پی نکویان",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلم از دستم رفت و به دنبال زیبارویان روان شد، و جانم نیز به جست‌وجوی او از پی‌اش رفت."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "در دیده سیاهم نماند است",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از حسرت و آرزوی این سپیدرویان چندان گریسته‌ام که در چشمم سیاهی نمانده و چشمم سفید و نابینا شده است."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "ای کاش دو گوش من شود کر",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کاش گوش‌هایم کر می‌شد یا نصیحت‌گران لال می‌شدند تا دیگر پندشان را نشنوم."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "فریاد که روز ما سیه شد",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: فریاد که روزگار ما سیاه و تیره شد، آن هم از اقبال و چیرگی این سیه‌مویان؛ میان سیاهی موی آنان و سیه‌روزی عاشق تناسب ساخته است."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "خوش باش که می‌روم ز کویت",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق، شاد باش که از کوی تو می‌روم و با اشک چشم دست از تو می‌شویم و از تو دل می‌کنم."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "زین باغ گلی نداد دستم",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از این باغ (دنیا یا کوی معشوق) هیچ گلی به دستم نیامد و تنها دل پاره‌پاره‌ام را بوییدم و رفتم."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "واقف چو شمع رفتم آخر",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: واقف می‌گوید سرانجام مانند شمع از این بزم رفتم، در حالی که داغ آن شعله‌خویان آتشین‌طبع بر دلم مانده بود."
     },
     {
       "VOrder": 14,

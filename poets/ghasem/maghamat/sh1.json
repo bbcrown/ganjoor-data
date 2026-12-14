@@ -6,7 +6,7 @@
   "FullUrl": "/ghasem/maghamat/sh1",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این متن، به ستایش خداوند یکتا و بی‌نظیر، که نه فرزندی دارد و نه خود زاده شده، پرداخته شده است. او دلیل وجود و منبع کلّ قدرت‌هاست و هیچ‌کس جز او در سلطنت وجود ندارد. همچنین از کرم و بخشش‌های او یاد شده و اسلام را به عنوان نعمت او معرفی کرده‌اند. در ادامه، بر پیامبر اسلام، احمد، صلوات و درود فرستاده شده و عشق به او به عنوان منبع دائمی سعادت شناخته شده است.",
+  "PoemSummary": "هوش مصنوعی: این ابیات آغاز رسالهٔ «مقامات العارفین» است که در آن شاعر پیش از برشمردن مقام‌های صوفیه، به رسم دیباچه‌نویسی، خدا را می‌ستاید. او خداوند را یگانه، بی‌نیاز و بخشندهٔ هستی و دین می‌خواند و با آوردن جمله‌ای عربی، جز او را در هستی موجود حقیقی نمی‌داند. سپس بر پیامبر درود می‌فرستد و محبت او را مایهٔ سعادت جاودان می‌شمارد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "حمد بر حضرت غنی احد\r\nالذی لم یلد ولم یولد\r\nواهب ملک بود و اصل وجود\r\nلیس فی الملک غیره موجود\r\nآن کریمی که جود او عامست\r\nواهب دینولی اسلامست\r\nصلوات و درود بر احمد\r\nاز کریم ودود و فرد احد\r\nآنکه عالم رهین منت اوست\r\nدولت جاودان محبت اوست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحمد بر حضرت غنی احد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E«الذی لم یلد ولم یولد»\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eواهب ملک بود و اصل وجود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E«لیس فی الملک غیره موجود»\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن کریمی که جود او عامست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eواهب دین،ولی اسلامست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصلوات و درود بر احمد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز کریم ودود و فرد احد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنکه عالم رهین منت اوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدولت جاودان محبت اوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "د",
       "PlainText": "حمد بر حضرت غنی احد\r\nالذی لم یلد ولم یولد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحمد بر حضرت غنی احد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E«الذی لم یلد ولم یولد»\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "وجود",
       "PlainText": "واهب ملک بود و اصل وجود\r\nلیس فی الملک غیره موجود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eواهب ملک بود و اصل وجود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003E«لیس فی الملک غیره موجود»\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "امست",
       "PlainText": "آن کریمی که جود او عامست\r\nواهب دینولی اسلامست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن کریمی که جود او عامست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eواهب دین،ولی اسلامست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "د",
       "PlainText": "صلوات و درود بر احمد\r\nاز کریم ودود و فرد احد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصلوات و درود بر احمد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز کریم ودود و فرد احد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -67,7 +76,9 @@
       "RhymeLetters": "تاوست",
       "PlainText": "آنکه عالم رهین منت اوست\r\nدولت جاودان محبت اوست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنکه عالم رهین منت اوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدولت جاودان محبت اوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -78,7 +89,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ستایش مخصوص خداوند بی‌نیاز و یکتاست؛ خدایی که نه زاییده و نه زاده شده است."
+      "CoupletSummary": "هوش مصنوعی: ستایش از آنِ خداوند بی‌نیاز و یگانه است؛ همان که به تعبیر قرآن نه فرزندی زاده و نه خود از کسی زاده شده است."
     },
     {
       "VOrder": 2,
@@ -95,7 +106,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: خالق، مالک و منبع وجود است و هیچ چیز دیگری در ملک او وجود ندارد."
+      "CoupletSummary": "هوش مصنوعی: او بخشندهٔ هستی و فرمانروایی و سرچشمهٔ همهٔ وجود است و در سراسر هستی جز او هیچ موجودِ حقیقی نیست؛ اشاره‌ای است به اندیشهٔ وحدت وجود."
     },
     {
       "VOrder": 4,
@@ -112,7 +123,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: این بیت به توصیف ویژگی‌های یک شخص سخاوتمند و بخشنده اشاره دارد که نعمت‌های او همه‌جا و برای همه در دسترس است. او کسی است که دین و ایمان را به دیگران می‌بخشد و در اصل، خود اسلام و آراستگی به اصول آن است."
+      "CoupletSummary": "هوش مصنوعی: او بخشنده‌ای است که بخششش همه را دربرمی‌گیرد؛ دین را او به مردمان بخشیده و سرپرست و یاور اسلام است."
     },
     {
       "VOrder": 6,
@@ -129,7 +140,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: درود و سلام بر احمد، که از جانب خداوند بخشنده و مهربان و یگانه فرستاده شده است."
+      "CoupletSummary": "هوش مصنوعی: صلوات و درود از سوی خداوند کریم و مهربان و یگانه بر حضرت محمد (احمد) باد."
     },
     {
       "VOrder": 8,
@@ -146,7 +157,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: کسی که دانشمند و اهل علم به خاطر همراهی و راهنمایی او باید سپاسگزار باشند، در واقع محبت او برای همیشه ثمره‌ای پایدار و ارزشمند است."
+      "CoupletSummary": "هوش مصنوعی: پیامبر کسی است که همهٔ جهان وام‌دار لطف و احسان اوست و دوستی او سعادت و دولتی جاودانه است."
     },
     {
       "VOrder": 10,

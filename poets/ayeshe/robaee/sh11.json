@@ -1,0 +1,56 @@
+{
+  "Id": 154830,
+  "CatId": 3519,
+  "Title": "شمارهٔ  ۱۱",
+  "FullTitle": "عایشهٔ مقریه » رباعیات » شمارهٔ  ۱۱",
+  "FullUrl": "/ayeshe/robaee/sh11",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش چهره و نگاه معشوق است. دلِ عاشق از آتش روی معشوق مانند سمندر در آتش جای گرفته است. نگاه شاهین‌وار معشوق چنان نیرومند است که حتی عنقای آتشین‌بال فلک، یعنی خورشید، از آن می‌لرزد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ردارد",
+      "PlainText": "شب ها ز رخت طبع سمند دارد\r\nزآن است که آشیان در آذر دارد\r\nاز غمزه شاهین صفتت می لرزد\r\nعنقای فلک که آتشین پر دارد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشب‌ها ز رخت طبع سمند دارد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآن است که آشیان در آذر دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز غمزه شاهین صفتت می‌لرزد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعنقای فلک که آتشین پر دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "شب‌ها ز رخت طبع سمند دارد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گویا «سمند» در اصل «سمندر» است. دلِ عاشق شب‌ها از شوق چهرهٔ آتشین تو مانند سمندر شده است و به همین سبب در آتش لانه دارد و از سوختن نمی‌هراسد. به‌احتمال، فاعلِ ناگفتهٔ جمله دلِ شاعر است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "زآن است که آشیان در آذر دارد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "از غمزه شاهین صفتت می‌لرزد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عنقای آسمان که بال‌هایی آتشین دارد، یعنی خورشید، از نگاه و کرشمهٔ تو که مانند شاهین شکارگر است به لرزه می‌افتد. پس حتی خورشید در برابر قدرت نگاه معشوق ناتوان است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "عنقای فلک که آتشین پر دارد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

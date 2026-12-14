@@ -1,0 +1,56 @@
+{
+  "Id": 153950,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۲۷",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۲۷",
+  "FullUrl": "/taleb/divan/robaee/sh327",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در مدح ممدوحی است. شاعر می‌گوید تقدیر چنین خواسته که ستایش او بنیاد نهاده شود و همین ستایش، رشتهٔ گسستهٔ معانی را دوباره به هم پیوسته است. در پایان با مبالغه می‌گوید که حتی فرشتگان عرش نیز همچون شاعران، مدح او را با صدای بلند می‌خوانند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ند",
+      "PlainText": "چون دست قضا طرح ثنای تو فکند\r\nشد تار گسسته معانی پیوند\r\nاکنون صف عرشیان چوخیل شعرا\r\nخوانند مدیح تو بآواز بلند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون دست‌قضا طرح ثنای تو فکند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشد تار گسستهٔ معانی پیوند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاکنون صف عرشیان چوخیل‌شعرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخوانند مدیح تو بآواز بلند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "چون دست‌قضا طرح ثنای تو فکند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی دست تقدیر بنای ستایش تو را پی افکند، رشتهٔ گسسته و پراکندهٔ معانی دوباره به هم پیوست. یعنی ستایش تو به سخن و معنا نظم و پیوستگی تازه بخشید."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "شد تار گسستهٔ معانی پیوند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "اکنون صف عرشیان چوخیل‌شعرا",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اکنون صف فرشتگان و ساکنان عرش نیز مانند گروه شاعران، ستایش تو را با صدای بلند می‌خوانند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "خوانند مدیح تو بآواز بلند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

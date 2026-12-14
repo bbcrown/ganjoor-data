@@ -6,6 +6,7 @@
   "FullUrl": "/bolmasal/parakande/sh15",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت پراکنده از ابوالمثل بخارایی است. گوینده به مخاطب اطمینان می‌دهد که خودش با جدیت تربیت و ادب کردنِ کسی را بر عهده گرفته است و از او می‌خواهد بیش از این از آن شخص دلگیر نباشد. بیت شاهدی است برای واژهٔ کهن «فرهنجیدن» به معنای ادب آموختن و تربیت کردن.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "به فرهنجیدنش بستم کمر تنگ\r\nتو دل را زو مکن زین بیشتر تنگ",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه فرهنجیدنش بستم کمر تنگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو دل را زو مکن زین بیشتر تنگ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "به فرهنجیدنش بستم کمر تنگ",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: برای تربیت و ادب کردنِ او کمر همت را محکم بسته‌ام (یعنی جدی به این کار پرداخته‌ام). پس تو بیش از این از دست او دلتنگ و آزرده مباش."
     },
     {
       "VOrder": 2,

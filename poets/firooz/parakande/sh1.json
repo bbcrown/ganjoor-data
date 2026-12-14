@@ -6,6 +6,7 @@
   "FullUrl": "/firooz/parakande/sh1",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این بیت پراکنده در وصف زیبایی معشوق است. شاعر قامت سپید و بلند او را به سروی از نقره، و زلف مجعد و سیاهش را به مشک تر مانند می‌کند. به گفتهٔ او این زلف چنان بلند است که معشوق را از سر تا پا پوشانده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "سرو سیمین تو را در مشک تر\r\nزلف فرخالت ز سر تا پا گرفت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرو سیمین تو را در مشک تر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزلف فرخالت ز سر تا پا گرفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "سرو سیمین تو را در مشک تر",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: زلف پرپیچ و تابِ تو، قامت سفید و بلند تو را که مانند سروی سیمین است، از سر تا پا در مشکِ تازه و خوشبو پوشانده است. یعنی گیسوی سیاه و خوشبوی تو آن‌قدر بلند است که سراسر اندام سپیدت را فراگرفته است."
     },
     {
       "VOrder": 2,

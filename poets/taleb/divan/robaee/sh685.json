@@ -1,0 +1,56 @@
+{
+  "Id": 154308,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۸۵",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۸۵",
+  "FullUrl": "/taleb/divan/robaee/sh685",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در مدح فرمانروایی است. شاعر جایگاه او را چنان بلند می‌داند که به ثریا می‌رسد و می‌گوید در روزگار او هر پریشانی و اضطرابی آرام گرفته است. سپس با اغراق می‌گوید راستیِ عدل او چنان است که حتی راهنمای خواب‌آلود در تاریکی شب هم راه را گم نمی‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وده",
+      "PlainText": "ای گوشه مسند به ثریا سوده\r\nدرعهد تو نبض اضطراب آسوده\r\nبا راستی عدل تو شب در ظلمات\r\nره چپ نکنند رهبر خواب آلوده",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای گوشهٔ مسند به ثریا سوده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدرعهد تو نبض اضطراب آسوده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا راستی عدل تو شب در ظلمات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eره چپ نکنند رهبر خواب آلوده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای گوشهٔ مسند به ثریا سوده",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای ممدوحی که گوشهٔ تخت و جایگاهت چنان بلند است که به ستارهٔ ثریا ساییده می‌شود، در روزگار تو حتی نبضِ پریشانی و بی‌قراری هم آرام گرفته است؛ یعنی در دوران تو هیچ اضطرابی نمانده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "درعهد تو نبض اضطراب آسوده",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "با راستی عدل تو شب در ظلمات",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از برکت راستی و درستیِ عدالت تو، حتی راهنمای خواب‌آلوده هم در شب و در تاریکی راه را کج نمی‌کند و به بیراهه نمی‌رود؛ یعنی عدل تو چنان فراگیر است که همه‌چیز خودبه‌خود به راه راست می‌رود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "ره چپ نکنند رهبر خواب آلوده",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

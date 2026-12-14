@@ -1,0 +1,56 @@
+{
+  "Id": 153778,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۵۵",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۵۵",
+  "FullUrl": "/taleb/divan/robaee/sh155",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی اعترافی است به گناهکاری بی‌پایان. شاعر شب گناه خود را بی‌سحر می‌داند و می‌گوید حتی طاعتش هم گناهی تازه می‌زاید. در پایان با تشبیهی شاعرانه، اشتیاق نامهٔ اعمالش به سیاهی گناه را از اشتیاق چشم خوبان به سرمه بیشتر می‌شمارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "رست",
+      "PlainText": "آنم که زعصیان شب من بی سحرست\r\nهر طاعتم آبستن جرمی دگرست\r\nآن روسیهم که نامه من بگناه\r\nاز چشم بتان بسرمه مشتاق ترست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که زعصیان شب من بی‌سحرست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر طاعتم آبستن جرمی دگرست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن روسیهم که نامهٔ من بگناه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز چشم بتان بسرمه مشتاق ترست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنم که زعصیان شب من بی‌سحرست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که از فراوانی گناه، شب تاریک گناهکاری‌ام هرگز به صبح توبه و رستگاری نمی‌رسد. حتی هر عبادتی که می‌کنم خود زایندهٔ گناهی تازه است، مثلاً ریا یا خودبینی."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "هر طاعتم آبستن جرمی دگرست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "آن روسیهم که نامهٔ من بگناه",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من چنان روسیاه و گناهکارم که نامهٔ اعمالم برای سیاه‌شدن با گناه، از چشم زیبارویان برای سرمه‌کشیدن مشتاق‌تر است. یعنی نامهٔ عملم پیوسته در پی سیاهی گناه است، همان‌گونه که چشم خوبان خواهان سیاهی سرمه است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "از چشم بتان بسرمه مشتاق ترست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "Id": 152020,
+  "CatId": 3496,
+  "Title": "شمارهٔ  ۹۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » غزلیات » شمارهٔ  ۹۱",
+  "FullUrl": "/taleb/divan/ghazal/sh91",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: عاشق از دوری یار می‌گوید که باغ و شراب بی او لذتی ندارد و گل‌ها با او بیگانه‌اند. سپس از پریشانی ذهن خود که از زلف یار آشفته‌تر است و از سوختن دل و جان در آتش عشق سخن می‌گوید. در پایان، خود را آوارهٔ راه دل می‌داند که نمی‌خواهد کسی از او نشانی بجوید.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اغرا",
+      "PlainText": "در باغ بیتو نشاء ندیدم ایاغ را\r\nبیگانه یافتم همه گلهای باغ را\r\nهرگه شدم به پرسش حال دماغ خویش\r\nآشفته تر ز زلف تو دیدم دماغ را\r\nچون جلوه کرد بر دل و جان سوز عشق دوست\r\nجان داغ را فتیله شد و دل چراغ را\r\nچون گم شود براه دل از من نشان مجو\r\nکآواره کرده عشق نخواهد سراغ را",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر باغ بیتو نشاء ندیدم ایاغ را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیگانه یافتم همه گلهای باغ را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرگه شدم به پرسش حال دماغ خویش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآشفته‌تر ز زلف تو دیدم دماغ را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون جلوه کرد بر دل و جان سوز عشق دوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجان داغ را فتیله شد و دل چراغ را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون گم شود براه دل از من نشان مجو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکآواره کرده عشق نخواهد سراغ را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghazal",
+      "CoupletsCount": 4,
+      "MetreId": 1
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "در باغ بیتو نشاء ندیدم ایاغ را",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در باغ، بی حضور تو، جام شراب برایم سرخوشی و نشئه‌ای نداشت و همهٔ گل‌های باغ را با خود بیگانه دیدم. بی یار، باغ و شراب هیچ لذتی نمی‌بخشد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بیگانه یافتم همه گلهای باغ را",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "هرگه شدم به پرسش حال دماغ خویش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر بار که حال مغز و اندیشه‌ام را جویا شدم، آن را از زلف پریشان تو آشفته‌تر یافتم. یعنی عشق تو فکر و خیالم را سخت پریشان کرده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "آشفته‌تر ز زلف تو دیدم دماغ را",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 5,
+      "Position": "Right",
+      "Text": "چون جلوه کرد بر دل و جان سوز عشق دوست",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی سوز عشق دوست بر دل و جانم آشکار شد، جان فتیلهٔ داغ شد و دل فتیلهٔ چراغ. یعنی جان و دل هر دو در آتش عشق سوختند و به سوز آمدند."
+    },
+    {
+      "VOrder": 6,
+      "Position": "Left",
+      "Text": "جان داغ را فتیله شد و دل چراغ را",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 7,
+      "Position": "Right",
+      "Text": "چون گم شود براه دل از من نشان مجو",
+      "CoupletIndex": 3,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر در راه دل گم شدم، از من نشانی مجوی؛ زیرا کسی که عشق او را آواره کرده، نمی‌خواهد کسی ردش را بگیرد و پیدایش کند."
+    },
+    {
+      "VOrder": 8,
+      "Position": "Left",
+      "Text": "کآواره کرده عشق نخواهد سراغ را",
+      "CoupletIndex": 3,
+      "SectionIndex1": 0
+    }
+  ]
+}

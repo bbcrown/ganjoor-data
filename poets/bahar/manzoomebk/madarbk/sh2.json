@@ -6,7 +6,7 @@
   "FullUrl": "/bahar/manzoomebk/madarbk/sh2",
   "SourceName": "پروژهٔ بازبینی OCR",
   "SourceUrlSlug": "ocr",
-  "PoemSummary": "هوش مصنوعی: در این بیت‌ها داستان یک خواستگاری و ازدواج روایت می‌شود. خواستگار به سختی خطبه عقد را خوانده و عروسی برگزار می‌شود. مادر عروس در این شادی سرشار از خوشحالی است، اما عروس خود فردی بدخلق و سخت‌گیر است که با قهر و ترشرویی برخورد می‌کند. زال، که به تماشای عروس نشسته، متوجه رفتار عروس می‌شود و به او می‌گوید که اگر در زندگی زحمت کشیده و کار کرده باشد، عروس با قهر و بی‌احترامی به او پاسخ می‌دهد. این وضعیت به وضوح نشان‌دهنده مشکلات و تنش‌ها در زندگی زناشویی تازه‌کاران است.",
+  "PoemSummary": "هوش مصنوعی: این بخش از منظومهٔ «دل مادر» عروسیِ پسرِ پیرزنی را در فضای زندگی خیمه‌نشینی روایت می‌کند: خواستگاری، عقد و جشن با کشتن شتر، و شادی فراوان مادر. اما عروس از همان آغاز با مادرشوهر دشمنی می‌ورزد و هر خدمت او را، از شیر و آب و نان تا پختن شکار، با تحقیر پس می‌زند. تضاد میان مهربانیِ خندان مادر و بدخویی عروس زمینهٔ ماجرای بعدی را فراهم می‌کند.",
   "Metre": {
     "Id": 30,
     "Rhythm": "فعلاتن فعلاتن فعلن (رمل مسدس مخبون محذوف)"
@@ -21,7 +21,8 @@
       "PlainText": "خواستگار آمد و با رنج دراز\r\nخوانده  شد خطبه  و شد عقد فراز\r\nخیمه کشت ازگل روبش گلشن\r\nناقه کشتند و شد آتش روشن\r\nزان عروسی و از آن دامادی\r\nمادرش کرد فراوان شادی\r\nلیک از آغاز عروس بدخوی\r\nسر گران داشت بدان مادرشوی\r\nزال خندان به تماشای عروس\r\nآن جفاپیشه رخ از قهر عبوس\r\nزال اگر رفتی و شیر آوردی\r\nدختر از قهر بر آن تف کردی\r\nزال اگر آب کشیدی ز غدیر\r\nدختر آن آب فشاندی به کوبر\r\nزال نان پختی و خوان بنهادی\r\nدختر آن نان به ستوران دادی\r\nپسر آوردی اگر صید ز راه\r\nمتعفن شدی اندر خرگاه\r\nزان که گر زال زدی دست بر او\r\nدختر آن لقمه نبردی به گلو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخواستگار آمد و با رنج دراز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخوانده‌ شد خطبه ‌و شد عقد فراز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخیمه کشت ازگل روبش گلشن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eناقه کشتند و شد آتش روشن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزان عروسی و از آن دامادی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمادرش کرد فراوان شادی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلیک از آغاز، عروس بدخوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسر گران داشت بدان مادرشوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزال خندان به تماشای عروس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن جفاپیشه رخ از قهر عبوس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزال اگر رفتی و شیر آوردی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدختر از قهر بر آن تف کردی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزال اگر آب کشیدی ز غدیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدختر آن آب فشاندی به کوبر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn8\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزال نان پختی و خوان بنهادی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدختر آن نان به ستوران دادی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn9\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپسر آوردی اگر صید ز راه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمتعفن شدی اندر خرگاه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn10\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزان که گر زال زدی دست بر او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدختر آن لقمه نبردی به گلو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 10
+      "CoupletsCount": 10,
+      "MetreId": 30
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "راز",
       "PlainText": "خواستگار آمد و با رنج دراز\r\nخوانده  شد خطبه  و شد عقد فراز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخواستگار آمد و با رنج دراز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخوانده‌ شد خطبه ‌و شد عقد فراز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 30,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "شن",
       "PlainText": "خیمه کشت ازگل روبش گلشن\r\nناقه کشتند و شد آتش روشن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخیمه کشت ازگل روبش گلشن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eناقه کشتند و شد آتش روشن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 30,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ادی",
       "PlainText": "زان عروسی و از آن دامادی\r\nمادرش کرد فراوان شادی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزان عروسی و از آن دامادی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمادرش کرد فراوان شادی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 30,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "وی",
       "PlainText": "لیک از آغاز عروس بدخوی\r\nسر گران داشت بدان مادرشوی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلیک از آغاز، عروس بدخوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسر گران داشت بدان مادرشوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 30,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "وس",
       "PlainText": "زال خندان به تماشای عروس\r\nآن جفاپیشه رخ از قهر عبوس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزال خندان به تماشای عروس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن جفاپیشه رخ از قهر عبوس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 30,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -81,7 +92,9 @@
       "RhymeLetters": "ردی",
       "PlainText": "زال اگر رفتی و شیر آوردی\r\nدختر از قهر بر آن تف کردی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزال اگر رفتی و شیر آوردی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدختر از قهر بر آن تف کردی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 30,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -91,7 +104,9 @@
       "RhymeLetters": "ر",
       "PlainText": "زال اگر آب کشیدی ز غدیر\r\nدختر آن آب فشاندی به کوبر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزال اگر آب کشیدی ز غدیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدختر آن آب فشاندی به کوبر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 30,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -101,7 +116,9 @@
       "RhymeLetters": "ادی",
       "PlainText": "زال نان پختی و خوان بنهادی\r\nدختر آن نان به ستوران دادی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزال نان پختی و خوان بنهادی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدختر آن نان به ستوران دادی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 30,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 10,
@@ -111,7 +128,9 @@
       "RhymeLetters": "اه",
       "PlainText": "پسر آوردی اگر صید ز راه\r\nمتعفن شدی اندر خرگاه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپسر آوردی اگر صید ز راه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمتعفن شدی اندر خرگاه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 30,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 11,
@@ -121,7 +140,9 @@
       "RhymeLetters": "و",
       "PlainText": "زان که گر زال زدی دست بر او\r\nدختر آن لقمه نبردی به گلو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزان که گر زال زدی دست بر او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدختر آن لقمه نبردی به گلو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 30,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -132,7 +153,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: خواستگاری آمد و با زحمت و تلاش زیاد، مراسم خواندن خطبه انجام شد و عقد نکاح به پایان رسید."
+      "CoupletSummary": "هوش مصنوعی: خواستگاری آمد و پس از گفت‌وگو و زحمت بسیار، خطبهٔ عقد خوانده شد و پیوند زناشویی بسته شد."
     },
     {
       "VOrder": 2,
@@ -149,7 +170,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: در این شعر اشاره به زیبایی و لطافت گل‌ها و طبیعت شده است. در واقع، شاعر به تصویر کشیدن کشت و زرع و زیبایی‌های طبیعی پرداخته و نشان می‌دهد که در این کشت، زیبایی و روشنی‌ای نهفته است که می‌تواند دلی شاد کند و زندگی را پر از نور و رنگ کند."
+      "CoupletSummary": "هوش مصنوعی: خیمه از گلِ روی عروس مانند گلستان شد؛ به شادی عروسی شتر کشتند و آتش برای پختن غذا روشن شد."
     },
     {
       "VOrder": 4,
@@ -166,7 +187,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: از شادی عروسی و دامادی، مادرش خیلی خوشحال شد و جشن بزرگ برپا کرد."
+      "CoupletSummary": "هوش مصنوعی: مادرِ داماد از این عروسی و داماد شدن پسرش بسیار شاد شد."
     },
     {
       "VOrder": 6,
@@ -183,7 +204,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اما از همان ابتدا، عروس بدخلق، نسبت به مادر شوهرش احترام و محبت نداشت."
+      "CoupletSummary": "هوش مصنوعی: اما عروسِ بدخلق از همان آغاز با مادرشوهر سرِ ناسازگاری داشت و با او سرد و بی‌اعتنا بود."
     },
     {
       "VOrder": 8,
@@ -200,7 +221,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: زال با لبخند به تماشای عروس زیبایی می‌نگرد که چهره‌اش به خاطر دلتنگی و ناراحتی گرفته و عبوس است."
+      "CoupletSummary": "هوش مصنوعی: پیرزن با لبخند به عروس نگاه می‌کرد، ولی آن عروسِ ستمگر از خشم چهره درهم کشیده بود."
     },
     {
       "VOrder": 10,
@@ -217,7 +238,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: اگر زال بروی و شیر بیاوری، دختر از روی خشم بر آن تف خواهد کرد."
+      "CoupletSummary": "هوش مصنوعی: اگر پیرزن می‌رفت و شیر می‌آورد، عروس از سرِ کینه بر آن شیر تف می‌انداخت."
     },
     {
       "VOrder": 12,
@@ -234,7 +255,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: اگر زال (پدر رستم) از غدیر آب بکشید، دختر آن آب را به سوی کوبر (مکان دیگر) می‌ریزد."
+      "CoupletSummary": "هوش مصنوعی: اگر پیرزن از برکه آب می‌کشید و می‌آورد، عروس آن آب را بر زمینِ خشک و بیابان می‌ریخت."
     },
     {
       "VOrder": 14,
@@ -251,7 +272,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: زال نان را پخته و سفره‌ای آماده کرده است و دختر آن نان را به اسبان داده است."
+      "CoupletSummary": "هوش مصنوعی: اگر پیرزن نان می‌پخت و سفره می‌گسترد، عروس آن نان را جلوی چارپایان می‌انداخت."
     },
     {
       "VOrder": 16,
@@ -268,7 +289,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: اگر پسری آوردی و او به راهی نادرست رفت، خودت هم در جایگاه تو دچار آلودگی و فساد می‌شوی."
+      "CoupletSummary": "هوش مصنوعی: اگر پسر از بیرون شکاری می‌آورد، آن گوشت در خیمه می‌ماند و می‌گندید."
     },
     {
       "VOrder": 18,
@@ -285,7 +306,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: از آنجا که اگر رفتار ناپسند کسی را نادیده بگیری، در آینده مشکلاتی برایت پیش خواهد آمد و ممکن است نتوانی با آن فرد ارتباط بهتری برقرار کنی."
+      "CoupletSummary": "هوش مصنوعی: زیرا اگر پیرزن دست به آن گوشت زده بود، عروس لقمه‌ای از آن نمی‌خورد."
     },
     {
       "VOrder": 20,

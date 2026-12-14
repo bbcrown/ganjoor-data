@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/natmam/sh258",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این غزل ناتمام، شکوهٔ عاشق از جفای معشوق است. عاشق به‌جای سرزنش یار، گناه را به گردن بخت بد و طالع نارسای خود می‌اندازد. در پایان گلهٔ خود را به درازای زلف معشوق مانند می‌کند و آن را ناگفتنی می‌داند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "کردی بر من جفا چه گویم\r\nبدبخت منم تو را چه گویم\r\nآن ماه نمی رسد به دادم\r\nاز طالع نارسا چه گویم\r\nدارم گله دراز زان زلف\r\nالقصه به طول ها چه گویم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکردی بر من جفا چه گویم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدبخت منم تو را چه گویم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن ماه نمی‌رسد به دادم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز طالع نارسا چه گویم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدارم گلهٔ دراز زان زلف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالقصه به طول‌ها چه گویم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "کردی بر من جفا چه گویم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو بر من ستم کردی، اما چه بگویم؟ گناه از بخت بد خود من است و تو را سرزنش نمی‌کنم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "آن ماه نمی‌رسد به دادم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن معشوق ماه‌رو به فریاد و دادخواهی من نمی‌رسد. از بخت نارسا و ناکام خود چه شکایتی بکنم؟"
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "دارم گلهٔ دراز زان زلف",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از زلف دراز معشوق گله‌ای به درازای همان زلف دارم. خلاصه آنکه این گلهٔ طولانی را چگونه و تا کجا بگویم. «دراز» و «طول» با درازی زلف ایهام دارد."
     },
     {
       "VOrder": 6,

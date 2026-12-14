@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh73",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی عشق را خطاب می‌کند و از او سپاس می‌گوید که او را از بند ریا و فریبکاری رها کرده است. نکتهٔ اصلی در این است که بندگی عشق خود مایهٔ آزادی است، چون عاشق دیگر زیر منت مردمان نمی‌ماند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ای عشق مرا ز قید کردی آزاد\r\nیعنی از زرق و شید کردی آزاد\r\nممنون توام بنده خویشم خواندی\r\nاز منت عمرو و زید کردی آزاد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای عشق مرا ز قید کردی آزاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیعنی از زرق و شید کردی آزاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eممنون توام بندهٔ خویشم خواندی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز منت عمرو و زید کردی آزاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ای عشق مرا ز قید کردی آزاد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای عشق، تو مرا از بند و گرفتاری رها کردی؛ یعنی از ریاکاری و نیرنگ و خودنمایی آزادم ساختی."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "ممنون توام بندهٔ خویشم خواندی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از تو سپاسگزارم که مرا بندهٔ خود خواندی و با همین بندگی، مرا از زیر بار منت این و آن (مردم عادی) آزاد کردی."
     },
     {
       "VOrder": 4,

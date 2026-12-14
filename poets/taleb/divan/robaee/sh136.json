@@ -1,0 +1,56 @@
+{
+  "Id": 153759,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۳۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۳۶",
+  "FullUrl": "/taleb/divan/robaee/sh136",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش قلم و نویسندگی ممدوح است. شاعر می‌گوید قلم تقدیر شاگرد قلم اوست و کوثر از جوهر آن شرمسار است. سپس شیرین‌سخنی خود را، که طوطی را بر لبش نثار می‌کند، به بهره‌گرفتن از زبان قلم ممدوح نسبت می‌دهد، گویی در خواب آن را مکیده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انقلمت",
+      "PlainText": "ای کلک قضا دست نشان قلمت\r\nکوثر خجل از آب دهان قلمت\r\nطوطی بلبم نثار باشد گویی\r\nدر خواب مکیده ام زبان قلمت",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای کلک قضا دست نشان قلمت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکوثر خجل از آب دهان قلمت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطوطی بلبم نثار باشد گوئی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر خواب مکیده‌ام زبان قلمت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای کلک قضا دست نشان قلمت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای ممدوحی که قلم تقدیر الهی نیز دست‌پروردهٔ قلم توست و از آن نشان گرفته است، و چشمهٔ کوثر از جوهر و آب دهان قلم تو شرمسار است. شاعر قلم و نویسندگی ممدوح را بسیار والا می‌ستاید."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "کوثر خجل از آب دهان قلمت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "طوطی بلبم نثار باشد گوئی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گویی سخنانم چنان شیرین است که طوطی را بر لبم نثار می‌کنند. انگار در خواب زبان قلم تو را مکیده‌ام و شیرین‌سخنی‌ام را از قلم تو گرفته‌ام."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "در خواب مکیده‌ام زبان قلمت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

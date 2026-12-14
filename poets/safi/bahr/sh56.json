@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh56",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به توصیف صدای جرس می‌پردازد که با قدرت و صلابت خود در خطابش به گوش می‌رسد. این صدا به گونه‌ای است که از دور به‌خوبی شنیده می‌شود و به نظر می‌رسد که با آشنایان ارتباط دارد. نام شخصی نیز در پی این صدا برده می‌شود، اما دیگر کلمه‌ای از او به گوش نمی‌رسد.",
+  "PoemSummary": "هوش مصنوعی: این بخش از بحرالحقایق اصطلاح صوفیانهٔ «جرس» را تعریف می‌کند: خطابی کلی و مجمل که با قهر و شدت از جانب حق به دل سالک می‌رسد. شاعر آن را به صدای آشنایی از دور مانند می‌کند که نام آدمی را تند می‌خواند و سپس خاموش می‌شود و سخن دیگری در پی ندارد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "جرس صوتیست مجمل کز جنابش\r\nبضرب و قهر آید در خطابش\r\nچنان کز دور پنداری صدایی\r\nتو را بر گوش آید ز آشنای\r\nبرد نامت بتندی لبک از پی\r\nنیاید هیچ دیگر حرفی از وی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجرس صوتیست مجمل کز جنابش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبضرب و قهر آید در خطابش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنان کز دور پنداری صدایی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو را بر گوش آید ز آشنای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرد نامت بتندی لبک از پی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیاید هیچ دیگر حرفی از وی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ابش",
       "PlainText": "جرس صوتیست مجمل کز جنابش\r\nبضرب و قهر آید در خطابش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجرس صوتیست مجمل کز جنابش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبضرب و قهر آید در خطابش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "یی",
       "PlainText": "چنان کز دور پنداری صدایی\r\nتو را بر گوش آید ز آشنای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنان کز دور پنداری صدایی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو را بر گوش آید ز آشنای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ی",
       "PlainText": "برد نامت بتندی لبک از پی\r\nنیاید هیچ دیگر حرفی از وی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرد نامت بتندی لبک از پی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیاید هیچ دیگر حرفی از وی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -58,7 +65,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: جرس صدایی است ساده که با ضرب و شدت از جانب او در پیامی به گوش می‌رسد."
+      "CoupletSummary": "هوش مصنوعی: «جرس» در اصطلاح صوفیان بانگی کلی و مبهم است که از جانب حق با تندی و قهر به سالک خطاب می‌شود، بی‌آنکه جزئیات و تفصیلش روشن باشد."
     },
     {
       "VOrder": 2,
@@ -75,7 +82,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: در دوردست، صدایی را می‌شنوی که بر حکایتی از آشنایی دلالت می‌کند."
+      "CoupletSummary": "هوش مصنوعی: این خطاب چنان است که گویی از دور صدایی از سوی آشنایی به گوشت می‌رسد."
     },
     {
       "VOrder": 4,
@@ -92,7 +99,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: نام تو مانند طوفانی است که هرگز دگر هیچ سخنی از او برنمی‌خیزد."
+      "CoupletSummary": "هوش مصنوعی: آن صدا نامت را با تندی می‌خواند، اما پس از آن هیچ سخن دیگری از او نمی‌آید؛ یعنی جرس تنها هشدار و فراخوانی کوتاه و بی‌تفصیل است."
     },
     {
       "VOrder": 6,

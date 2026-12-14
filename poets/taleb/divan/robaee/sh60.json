@@ -1,0 +1,56 @@
+{
+  "Id": 153683,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۰",
+  "FullUrl": "/taleb/divan/robaee/sh60",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی حال عاشقی را وصف می‌کند که عشق رگ جانش را گرفته است. شاعر رنج عشق را به زخم صد نیشتر بر رگ همانند می‌کند. در پایان می‌گوید از شدت اشک شوق، دلش از جا کنده شده و تا گریبان و گلو بالا آمده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انبگرفت",
+      "PlainText": "تا دست محبتم رگ جان بگرفت\r\nصد نیشترم گاوی شریان بگرفت\r\nتا گریه شوقم ره مژگان بگرفت\r\nدل منصب تکمه گریبان بگرفت",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا دست محبتم رگ جان بگرفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصد نیشترم گاوی شریان بگرفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا گریهٔ شوقم ره مژگان بگرفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل منصب تکمهٔ گریبان بگرفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "تا دست محبتم رگ جان بگرفت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از آن هنگام که دست عشق و محبت رگ جانم را در چنگ گرفت، گویی صد نیشتر به کاویدن و زخم زدن رگ‌هایم افتاد. یعنی عشق مرا سراسر زخم و خون‌ریز کرده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "صد نیشترم گاوی شریان بگرفت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "تا گریهٔ شوقم ره مژگان بگرفت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از وقتی اشک شوق راه مژگانم را گرفت و جاری شد، دل از جای خود برآمد و تا گلو رسید و در جای دکمهٔ گریبان نشست. یعنی از شدت گریه و بی‌تابی دلم به گلویم رسیده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "دل منصب تکمهٔ گریبان بگرفت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

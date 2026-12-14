@@ -6,6 +6,7 @@
   "FullUrl": "/mahsati/dehghan/sh144",
   "SourceName": "مهدی دهقان",
   "SourceUrlSlug": "mdehghan",
+  "PoemSummary": "هوش مصنوعی: گوینده در این رباعی از معشوق می‌خواهد بر سر پیمان خود بماند و با دشمن او نزدیک نشود. او نگران است که معشوق به سبب ثروت و مقام یاران تازه، دوستان قدیم را از یاد ببرد، و از او می‌خواهد که وفادار بماند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "زنهار بتا عهد فراموش مکن\r\nبا دشمن من دست در آغوش مکن\r\nهر چند حریفان نوت محتشمند\r\nیاران قدیم را فراموش مکن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزنهار بتا عهد فراموش مکن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا دشمن من دست در آغوش مکن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر چند حریفان نُوَت محتشمند!\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیاران قدیم را فراموش مکن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "زنهار بتا عهد فراموش مکن",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق زیبارو، زنهار پیمانی را که با من بسته‌ای از یاد نبر و با دشمن من هم‌آغوش و همنشین نشو."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "هر چند حریفان نُوَت محتشمند!",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرچند همنشینان تازه‌ات صاحب جاه و ثروت‌اند، دوستان قدیمی خود را فراموش نکن."
     },
     {
       "VOrder": 4,

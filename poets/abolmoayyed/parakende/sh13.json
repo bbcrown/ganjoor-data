@@ -6,6 +6,7 @@
   "FullUrl": "/abolmoayyed/parakende/sh13",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت پراکنده از ابوالمؤید بلخی اندرزی اخلاقی است. شاعر مخاطب را به پاک کردن درون از کژی و نادرستی و به راستی و انصاف در رفتار فرا می‌خواند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "رو ز کجی های درون صاف باش\r\nراست گرای ره انصاف باش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرو ز کجی‌های درون صاف باش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eراست‌گرای ره انصاف باش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "رو ز کجی‌های درون صاف باش",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: برو و دل خود را از کژی‌ها و ناراستی‌های درونی پاک و صاف کن، و در راه انصاف و عدالت، راست‌رو و درستکار باش."
     },
     {
       "VOrder": 2,

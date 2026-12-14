@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh148",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: عاشق از بی‌بهرگی خود در مجلس معشوق و گرفتاری‌اش در درد شکایت می‌کند. گره رباعی در پایان آن است: تنها گناهش عشق بوده، اما ناچار شده برای رسیدن به معشوق به میانجی‌گری رقیبانش نیازمند شود.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "در بزم تو من ز بی نصیبان شده ام\r\nبا درد عجب دست و گریبان شده ام\r\nبا آنکه نکرده ام گناهی جز عشق\r\nمحتاج شفاعت رقیبان شده ام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر بزم تو من ز بی‌نصیبان شده‌ام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا درد عجب دست و گریبان شده‌ام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا آنکه نکرده‌ام گناهی جز عشق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمحتاج شفاعت رقیبان شده‌ام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "در بزم تو من ز بی‌نصیبان شده‌ام",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در مجلس تو من از کسانی شده‌ام که هیچ بهره‌ای ندارند و سخت گرفتار درد و رنج شده‌ام و با آن درگیرم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "با آنکه نکرده‌ام گناهی جز عشق",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با اینکه گناهی جز عاشق بودن نکرده‌ام، کارم به جایی رسیده که برای رسیدن به تو باید دست به دامن رقیبان شوم تا نزد تو میانجی‌ام شوند؛ و این برای عاشق تلخ‌ترین خواری است."
     },
     {
       "VOrder": 4,

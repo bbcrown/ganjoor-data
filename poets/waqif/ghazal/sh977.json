@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghazal/sh977",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: عاشق از رفتار معشوق گله می‌کند: معشوق او را از درگاهش رانده، با لبان شیرین سخنان تلخ گفته و از روی شوخی تیغ کشیده و به عاشقِ ناتوان گفته بگریز. در پایان، شاعر به خود می‌گوید که انکار عشقش نزد معشوق تنها دروغی مصلحتی بوده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "فتادم بر درت برخیز گفتی\r\nدگر ناگفتنی ها نیز گفتی\r\nحدیث تلخ کز وی زهر می ریخت\r\nازان لب های شکرریز گفتی\r\nکشیدی تیغ از شوخی و آن گاه\r\nبه این بی دست و پا بگریز گفتی\r\nمرا گفتی ز من چیزی طلب کن\r\nعجب چیزی بدین ناچیز گفتی\r\nبرش انکار کردی واقف از عشق\r\nدروغ مصلحت آمیز گفتی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفتادم بر درت برخیز گفتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدگر ناگفتنی‌ها نیز گفتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحدیث تلخ کز وی زهر می‌ریخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eازان لب‌های شکرریز گفتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکشیدی تیغ از شوخی و آن‌گاه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه این بی‌دست و پا بگریز گفتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرا گفتی ز من چیزی طلب کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعجب چیزی بدین ناچیز گفتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرش انکار کردی واقف از عشق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدروغ مصلحت‌آمیز گفتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "فتادم بر درت برخیز گفتی",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بر آستانهٔ تو افتادم و تو گفتی برخیز و برو؛ و افزون بر آن، سخنانی هم گفتی که گفتنی نبود."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "حدیث تلخ کز وی زهر می‌ریخت",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سخنی تلخ که گویی از آن زهر می‌چکید، از آن لب‌های شیرین و شکرافشانت بر زبان آوردی."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "کشیدی تیغ از شوخی و آن‌گاه",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از سر شوخی و بازیگوشی شمشیر کشیدی و آن‌گاه به من که دست و پایی برای گریختن ندارم، گفتی فرار کن."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "مرا گفتی ز من چیزی طلب کن",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: به من گفتی چیزی از من بخواه؛ عجب سخنی به منِ ناچیز گفتی، چون من جز خودت چیزی نمی‌خواهم و شایستهٔ خواستن هم نیستم."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "برش انکار کردی واقف از عشق",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای واقف، نزد او عشقت را انکار کردی؛ این دروغی بود که از روی مصلحت گفتی."
     },
     {
       "VOrder": 10,

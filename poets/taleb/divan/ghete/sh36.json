@@ -1,0 +1,56 @@
+{
+  "Id": 151900,
+  "CatId": 3493,
+  "Title": "شمارهٔ  ۳۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » قطعات » شمارهٔ  ۳۶",
+  "FullUrl": "/taleb/divan/ghete/sh36",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این قطعهٔ دوبیتی خود را به شمشیری کهنه مانند می‌کند که زنگار حوادث روزگار چهره‌اش را تیره کرده است. این شمشیر دو غلاف دارد: یکی پوستِ تن خاکی و دیگری زنگار رنج‌ها. حاصل سخن این است که گوهر و توانایی شاعر زیر پوشش جسم و سختی‌های زمانه پنهان مانده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اردارم",
+      "PlainText": "من آن دیرینه شمشیرم که رخسار\r\nز زنگار حوادث تار دارم\r\nبتن خاکی نیامی دارم از پوست\r\nنیام دیگر از زنگار دارم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن آن دیرینه شمشیرم که رخسار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز زنگار حوادث تار دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبتن خاکی نیامی دارم از پوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیام دیگر از زنگار دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghete",
+      "CoupletsCount": 2,
+      "MetreId": 12
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "من آن دیرینه شمشیرم که رخسار",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من همان شمشیر کهنه‌ای هستم که چهره‌ام از زنگار رویدادهای روزگار تیره و کدر شده است. شاعر خود را به شمشیری قدیمی مانند می‌کند که سختی‌های زمانه درخشش او را گرفته است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "ز زنگار حوادث تار دارم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بتن خاکی نیامی دارم از پوست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بر تن خاکی‌ام غلافی از پوست دارم و غلاف دیگری هم از زنگار دارم. یعنی جانِ من یک بار در قالب تن پوشیده است و بار دیگر زیر غبار و زنگار گرفتاری‌ها پنهان مانده و جوهرش آشکار نمی‌شود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "نیام دیگر از زنگار دارم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

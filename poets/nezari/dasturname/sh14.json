@@ -6,7 +6,7 @@
   "FullUrl": "/nezari/dasturname/sh14",
   "SourceName": "مصطفی علیزاده و دوستان",
   "SourceUrlSlug": "nezarisrc",
-  "PoemSummary": "هوش مصنوعی: شاعر به معروفیت خود در باده‌نوشی اشاره می‌کند و می‌گوید که از محافل عمومی و خصوصی چاره‌ای ندارد. سپس می‌گوید که دوباره احساس نفرت به سوی او آمد و اوضاع برعکس خواسته‌هایش پیش می‌رود. او تحت تأثیر غم و نگرانی‌هایش قرار گرفته و احساس خستگی و کسالت می‌کند.",
+  "PoemSummary": "هوش مصنوعی: شاعر می‌گوید چون به باده‌نوشیِ دائمی مشهور شد، ناگزیر به مجلس‌های گوناگونِ خاص و عام کشیده شد. اما این وضع با خواست دلش سازگار نبود و دوباره بیزاری در او پدید آمد. در پایان، اندوه و نگرانی‌های گوناگون و ملالی سنگین بر جانش چیره شد.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "چو مشهور گشتم به شرب مدام\r\nنبد چاره از محفل خاص و عام\r\nدگر باره نفرت بزد راه من\r\nشد آن کار بر عکس دلخواه من\r\nغم این و تیمار آنم گرفت\r\nملالت گریبان جانم گرفت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو مشهور گشتم به شرب مدام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنبد چاره از محفل خاص و عام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگر باره نفرت بِزد راه من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشد آن کار بر عکسِ دلخواه من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغم این و تیمار آنم گرفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eملالت گریبان جانم گرفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ام",
       "PlainText": "چو مشهور گشتم به شرب مدام\r\nنبد چاره از محفل خاص و عام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو مشهور گشتم به شرب مدام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنبد چاره از محفل خاص و عام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "اهمن",
       "PlainText": "دگر باره نفرت بزد راه من\r\nشد آن کار بر عکس دلخواه من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگر باره نفرت بِزد راه من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشد آن کار بر عکسِ دلخواه من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "انمگرفت",
       "PlainText": "غم این و تیمار آنم گرفت\r\nملالت گریبان جانم گرفت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغم این و تیمار آنم گرفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eملالت گریبان جانم گرفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -62,7 +69,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: وقتی که در مجالس عمومی و خصوصی شناخته شدم و محبوب گشتم، دیگر راهی جز نوشیدن مداوم نداشتم."
+      "CoupletSummary": "هوش مصنوعی: وقتی به باده‌نوشیِ همیشگی شهره شدم، دیگر چاره‌ای نداشتم جز آنکه در مجلس‌های خاص و عام، یعنی بزرگان و مردم عادی، حاضر شوم."
     },
     {
       "VOrder": 2,
@@ -79,7 +86,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: یک بار دیگر، نفرت به راه من وارد شد و آنچه اتفاق افتاد به‌طور کامل برخلاف خواسته‌ام بود."
+      "CoupletSummary": "هوش مصنوعی: اما بار دیگر بیزاری و دل‌زدگی سدِ راهم شد و آن کار برخلاف خواستِ دلم پیش رفت."
     },
     {
       "VOrder": 4,
@@ -96,7 +103,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: غم و نگرانی این و آن مرا به شدت دلگیر کرده است و این ناراحتی گریبانگیر جانم شده است."
+      "CoupletSummary": "هوش مصنوعی: اندوه این و نگرانی آن مرا فراگرفت و ملال و دل‌تنگی گریبانِ جانم را گرفت."
     },
     {
       "VOrder": 6,

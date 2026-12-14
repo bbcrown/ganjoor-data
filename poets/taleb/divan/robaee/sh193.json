@@ -1,0 +1,56 @@
+{
+  "Id": 153816,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۹۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۹۳",
+  "FullUrl": "/taleb/divan/robaee/sh193",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: عاشق در این رباعی از شب‌زنده‌داری در انتظار معشوق می‌گوید. تمام شب چشم به راه او بوده و چون معشوق نیامده، ناامید شده است. پس تا صبح اشک‌هایی چون ستاره ریخته است. در پایان، سپیده‌دم صبح با سفید شدن چشم از گریهٔ بسیار یکی دانسته شده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "مید",
+      "PlainText": "امشب بره تو داشتم چشم امید\r\nآخر تو نیامدی و گشتم نومید\r\nبنشستم و ریختم برخ کوکب اشک\r\nتا از چشمم سفیده صبح دمید",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eامشب بره تو داشتم چشم امید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآخر تو نیامدی و گشتم نومید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبنشستم و ریختم برخ کوکب اشک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا از چشمم سفیدهٔ صبح دمید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "امشب بره تو داشتم چشم امید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: امشب چشم امید به راه تو دوخته بودم و منتظر آمدنت بودم، اما سرانجام نیامدی و ناامید شدم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "آخر تو نیامدی و گشتم نومید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بنشستم و ریختم برخ کوکب اشک",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نشستم و اشک‌هایی مانند ستاره بر چهره‌ام ریختم تا آنکه سپیدهٔ صبح از چشمم سر زد؛ یعنی تمام شب را تا صبح گریستم. «سفیدهٔ صبح دمیدن از چشم» ایهام دارد: هم به رسیدن صبح اشاره می‌کند و هم به سفید شدن چشم از گریهٔ بسیار، یعنی کور شدن در انتظار."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تا از چشمم سفیدهٔ صبح دمید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

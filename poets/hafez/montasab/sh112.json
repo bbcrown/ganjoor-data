@@ -6,6 +6,7 @@
   "FullUrl": "/hafez/montasab/sh112",
   "SourceName": "حمیدرضا محمدی",
   "SourceUrlSlug": "hrm",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی منسوب به حافظ خود را خطاب می‌کند و از او می‌خواهد سخن‌گویی و نوشتنِ آمیخته به ریا را رها کند. در پایان، سکوت و پرداختن به عشق را به جای گفتار سفارش می‌کند، گویی عشق را با گفتن نمی‌توان به دست آورد و باید آن را در خاموشی چشید.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "حافظ ورق سخن گذاری طی کن\r\nوین خامه تزویر و ریا را پی کن\r\nخاموش نشین که وقت خاموشی توست\r\nدم در کش و جام عشق را پر می کن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحافظ ورق سخن‌گذاری طی کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین خامهٔ تزویر و ریا را پی کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخاموش نشین که وقت خاموشی توست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدم در کش و جام عشق را پر می کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "حافظ ورق سخن‌گذاری طی کن",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای حافظ، دفتر سخن‌پردازی را ببند و کنار بگذار و این قلمی را که به فریب و ریا آلوده است از کار بینداز و نابود کن."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "خاموش نشین که وقت خاموشی توست",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آرام و خاموش بنشین، زیرا اکنون هنگام سکوت توست. نفس را فروبند و سخن مگو و به جای گفتن، پیالهٔ عشق را پر کن و بنوش."
     },
     {
       "VOrder": 4,

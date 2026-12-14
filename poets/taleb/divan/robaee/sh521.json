@@ -1,0 +1,56 @@
+{
+  "Id": 154144,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۲۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۲۱",
+  "FullUrl": "/taleb/divan/robaee/sh521",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: معشوق از سر لطف به عاشق وعده می‌دهد که اجازهٔ بوسیدن پایش را به او ببخشد. عاشق لب خود را لایق آن پای نازک نمی‌داند و می‌گوید باید لبی از برگ گل وام بگیرد تا با آن پای معشوق را ببوسد. نکتهٔ رباعی در این است که پاداش را با فروتنی و ستایش لطافت معشوق پاسخ می‌دهد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "امکنم",
+      "PlainText": "گفتی می لطف همه در جام کنم\r\nیکبوسه زپای خویشت انعام کنم\r\nبوسیدن آن پای بدین لب ستم است\r\nبنشین که لبی ز برگ گل وام کنم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفتی می لطف همه در جام کنم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیکبوسه زپای خویشت انعام کنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبوسیدن آن پای بدین لب ستم است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبنشین که لبی ز برگ گل وام کنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گفتی می لطف همه در جام کنم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق، تو گفتی که همهٔ شراب لطف و مهربانی‌ام را در جام تو می‌ریزم و بوسه‌ای بر پای خودم را به تو پاداش می‌دهم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "یکبوسه زپای خویشت انعام کنم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بوسیدن آن پای بدین لب ستم است",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عاشق پاسخ می‌دهد که بوسیدن آن پای لطیف با این لب من ستم و بی‌ادبی است. پس صبر کن و بنشین تا لبی از برگ گل قرض بگیرم و با آن پایت را ببوسم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بنشین که لبی ز برگ گل وام کنم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

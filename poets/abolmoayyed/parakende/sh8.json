@@ -6,6 +6,7 @@
   "FullUrl": "/abolmoayyed/parakende/sh8",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت پراکنده در ستایش مردی بزرگ یا پهلوانی است که نامش در متن نیامده است. او را در دو صفت ستوده‌اند: در بزم، بخشندگی‌اش به ابر باران‌زا ماننده شده و در رزم، دلیری‌اش به شیر غرّان. این پیوند بخشش و دلاوری از مضمون‌های رایج ستایش در شعر حماسی و مدحی است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "به بزم اندرون ابر بخشنده بود\r\nبه رزم اندرون شیر غرنده بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه بزم اندرون ابر بخشنده بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه رزم اندرون شیر غرنده بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "به بزم اندرون ابر بخشنده بود",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: او در مجلس بزم و شادی مانند ابر بارنده بخشش می‌کرد و در میدان جنگ مانند شیری غرّان دلیر و ترسناک بود."
     },
     {
       "VOrder": 2,

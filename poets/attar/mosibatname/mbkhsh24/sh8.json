@@ -6,7 +6,7 @@
   "FullUrl": "/attar/mosibatname/mbkhsh24/sh8",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: در این شعر، کودک از تنهایی خود و بازی مداوم با جوز (گردو) صحبت می‌کند. وقتی از او درباره دلیل این تنهایی می‌پرسند، او می‌گوید که دوستش را بسیار می‌خواهد و به همین دلیل فراموش کرده که با دیگران باشد و فقط با جوز بازی می‌کند. در واقع او در تلاش است تا با این رمز و راز، ارتباطی عمیق با دوستش برقرار کند.",
+  "PoemSummary": "هوش مصنوعی: عطار حکایت کودکی را می‌آورد که همیشه تنها و با خودش گردوبازی می‌کرد. وقتی علت را از او پرسیدند، گفت سروری را دوست دارد و می‌خواهد در بازی فقط خودش سرور باشد، نه کسی دیگر. این تمثیل کوتاه به ریاست‌طلبی و خودخواهی آدمی اشاره دارد که حتی در بازی کودکانه نیز شریک برنمی‌تابد.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "کودکی با خویش تنها ساختی\r\nجوز با خود جمله تنها باختی\r\nآن یکی پرسید از وی کای غلام\r\nاز چه تنها جوز میبازی مدام\r\nگفت میری دوست میدارم بسی\r\nتا همه من میر باشم نه کسی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکودکی با خویش تنها ساختی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجوز با خود جمله تنها باختی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن یکی پرسید از وی کای غلام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز چه تنها جوز میبازی مدام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت میری دوست میدارم بسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا همه من میر باشم نه کسی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "اختی",
       "PlainText": "کودکی با خویش تنها ساختی\r\nجوز با خود جمله تنها باختی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکودکی با خویش تنها ساختی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجوز با خود جمله تنها باختی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ام",
       "PlainText": "آن یکی پرسید از وی کای غلام\r\nاز چه تنها جوز میبازی مدام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن یکی پرسید از وی کای غلام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز چه تنها جوز میبازی مدام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "سی",
       "PlainText": "گفت میری دوست میدارم بسی\r\nتا همه من میر باشم نه کسی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت میری دوست میدارم بسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا همه من میر باشم نه کسی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -62,7 +69,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: تو در دوران کودکی، با خودت تنها بودی و در این تنهایی احساس کردی که همه چیز را از دست داده‌ای."
+      "CoupletSummary": "هوش مصنوعی: کودکی بود که با خودش تنها سرگرم بود و همیشه گردوبازی را به‌تنهایی و با خودش انجام می‌داد."
     },
     {
       "VOrder": 2,
@@ -79,7 +86,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: یک نفر از او سوال کرد که ای بنده، چرا همیشه تنها با جوز بازی می‌کنی؟"
+      "CoupletSummary": "هوش مصنوعی: کسی از او پرسید: ای پسر، چرا همیشه تنها گردوبازی می‌کنی؟"
     },
     {
       "VOrder": 4,
@@ -96,7 +103,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: می‌گوید: دوست من، می‌خواهم به تو محبت زیادی کنم، تا جایی که فراموش کنم که کیستم و فقط به تو فکر کنم."
+      "CoupletSummary": "هوش مصنوعی: کودک پاسخ داد: من فرمانروایی و سروری را بسیار دوست دارم و می‌خواهم در بازی تنها خودم سرور و برنده باشم و هیچ‌کس دیگر چنین نباشد."
     },
     {
       "VOrder": 6,

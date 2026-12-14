@@ -1,0 +1,56 @@
+{
+  "Id": 154850,
+  "CatId": 3519,
+  "Title": "شمارهٔ  ۳۱",
+  "FullTitle": "عایشهٔ مقریه » رباعیات » شمارهٔ  ۳۱",
+  "FullUrl": "/ayeshe/robaee/sh31",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: رباعی دربارهٔ شب وصال با معشوق است که از شدت خوشی چنان زود می‌گذرد که گویی صبح از سر شب آغاز می‌شود. در پایان، شاعر می‌گوید همین شب کوتاه را با صد عمر دراز هم عوض نمی‌کند و ارزش لحظهٔ وصال را بر درازی عمر برتر می‌نهد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "از",
+      "PlainText": "هر تیره شبی که با توام باشد راز\r\nگویی که هم از شام کند صبح آغاز\r\nبا این همه گر عوض دهندم ندهم\r\nکوتاه چنان شبی به صد عمر دراز",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر تیره شبی که با توام باشد راز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگویی که هم از شام کند صبح آغاز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا این همه گر عوض دهندم ندهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکوتاه چنان شبی به صد عمر دراز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "هر تیره شبی که با توام باشد راز",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر شب تاریکی که با تو خلوت و راز و نیاز دارم، چنان زود می‌گذرد که گویی صبح از همان آغاز شب سر می‌زند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "گویی که هم از شام کند صبح آغاز",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "با این همه گر عوض دهندم ندهم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با وجود کوتاهی چنین شبی، اگر صد عمر طولانی را به جای آن به من بدهند، آن شب کوتاه را با آن عوض نمی‌کنم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "کوتاه چنان شبی به صد عمر دراز",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

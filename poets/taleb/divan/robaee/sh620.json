@@ -1,0 +1,56 @@
+{
+  "Id": 154243,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۲۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۲۰",
+  "FullUrl": "/taleb/divan/robaee/sh620",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی شیرینیِ وصال دیشب را با تلخ‌کامیِ امروز می‌سنجد. شاعر می‌گوید بوسهٔ لب یار دیشب خونش را چون عسل شیرین کرده بود. امروز که روزگارش تلخ است، تنها مزهٔ باقی‌ماندهٔ آن بوسه در دهانش این تلخی را جبران می‌کند، و اگر آن نبود حالش بسیار بدتر بود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "نم",
+      "PlainText": "دوشینه ز لعل یار شیرین سخنم\r\nشیرینی شهد داشت خون در بدنم\r\nامروز بدین تلخی کامی که مراست\r\nآه ار مزه بوسه ندادی دهنم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدوشینه ز لعل یار شیرین سخنم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشیرینی شهد داشت خون در بدنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eامروز بدین تلخی‌کامی که مراست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآه ار مزهٔ بوسه ندادی دهنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دوشینه ز لعل یار شیرین سخنم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دیشب از لب سرخ و شیرین‌گفتار یار (از بوسهٔ او) چنان کام گرفتم که خون در تنم شیرینیِ عسل پیدا کرده بود."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "شیرینی شهد داشت خون در بدنم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "امروز بدین تلخی‌کامی که مراست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: امروز با این همه تلخ‌کامی و ناکامی که دارم، وای بر من اگر دهانم هنوز طعم آن بوسه را نمی‌داد؛ یعنی تنها یاد و مزهٔ بوسهٔ دیشب است که این تلخی را تحمل‌پذیر می‌کند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "آه ار مزهٔ بوسه ندادی دهنم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

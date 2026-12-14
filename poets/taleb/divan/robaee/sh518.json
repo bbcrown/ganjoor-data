@@ -1,0 +1,56 @@
+{
+  "Id": 154141,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۱۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۱۸",
+  "FullUrl": "/taleb/divan/robaee/sh518",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی شکوه‌ای است از درماندگی و ناکامی. شاعر می‌گوید در بیابان حسرت ماند و حتی گام نخست راه رنج را نتوانست بپیماید. در پایان خود را به قطرهٔ خونی مانند می‌کند که در دهانهٔ زخم مانده و نمی‌تواند بیرون بغلتد؛ یعنی در درد گرفتار است و راه رهایی ندارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "تماندیم",
+      "PlainText": "فریاد که در وادی حسرت ماندیم\r\nدرطی نخست گام محنت ماندیم\r\nچون قطره خونی که نیارد غلطید\r\nزندانی آغوش جراحت ماندیم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفریاد که در وادی حسرت ماندیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدرطی نخست گام محنت ماندیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون قطره خونی که نیارد غلطید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزندانی آغوش جراحت ماندیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "فریاد که در وادی حسرت ماندیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: افسوس و فریاد که در بیابان حسرت و ناکامی گرفتار شدیم و در همان نخستین قدمِ راهِ رنج و سختی از رفتن بازماندیم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "درطی نخست گام محنت ماندیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چون قطره خونی که نیارد غلطید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مانند قطرهٔ خونی که نمی‌تواند از زخم بیرون بغلتد و روان شود، ما نیز در آغوش زخم زندانی ماندیم و از درد رهایی نیافتیم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "زندانی آغوش جراحت ماندیم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "Id": 151865,
+  "CatId": 3493,
+  "Title": "شمارهٔ  ۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » قطعات » شمارهٔ  ۱",
+  "FullUrl": "/taleb/divan/ghete/sh1",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این قطعه عذرخواهی شاعر از ممدوح است. شاعر نخست صفات او را می‌ستاید و می‌گوید وصف او اندیشه و قلمش را شکوفا کرده و مهرش در سینه‌اش تابیده است. سپس توضیح می‌دهد که نیامدنِ امروزش از تنبلی نبوده است. علت آن بوده که باران مانع رفتنش شده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ناستمرا",
+      "PlainText": "ایا ستوده صفاتی که ازگل وصفت\r\nکلاه گوشه اندیشه گلشن است مرا\r\nز شوق مدح تو بر منطق بیان گویی\r\nزبان خامه یکی شاخ سوسن است مرا\r\nهجوم پرتو مهرت بسینه صد چاک\r\nظهور معنی خورشید روزن است مرا\r\nبپای دیده گر امروز نامدم سویت\r\nمگو که کاهلی طبع رهزن است مرا\r\nتمام عزم ره خدمتم ولیک سحاب\r\nبدست گریه عنانگیر دامن است مرا",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eایا ستوده صفاتی که ازگل وصفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکلاه گوشهٔ اندیشه گلشن است مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز شوق مدح تو بر منطق بیان گوئی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزبان خامه یکی شاخ سوسن است مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهجوم پرتو مهرت بسینهٔ صد چاک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eظهور معنی خورشید روزن است مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبپای دیده گر امروز نامدم سویت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمگو که کاهلی طبع رهزن است مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتمام عزم ره خدمتم ولیک سحاب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدست گریه عنانگیر دامن است مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghete",
+      "CoupletsCount": 5,
+      "MetreId": 3
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ایا ستوده صفاتی که ازگل وصفت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که صفاتت ستوده است، از گلِ وصف تو گوشهٔ کلاهِ اندیشه‌ام مانند گلشن آراسته شده است؛ یعنی ستایش تو فکر مرا شکوفا و آراسته کرده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "کلاه گوشهٔ اندیشه گلشن است مرا",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "ز شوق مدح تو بر منطق بیان گوئی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از شوق ستایش تو، گویی زبان قلمم در سخن‌گفتن شاخهٔ سوسن است. سوسن به داشتن ده زبان و در عین حال خاموشی معروف است و شاعر قلم خود را به آن مانند می‌کند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "زبان خامه یکی شاخ سوسن است مرا",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 5,
+      "Position": "Right",
+      "Text": "هجوم پرتو مهرت بسینهٔ صد چاک",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هجوم پرتو مهر و محبت تو بر سینهٔ صدپاره‌ام چنان است که هر شکاف آن همچون روزنی است که خورشید از آن آشکار می‌شود. مهر در این بیت هم به معنای محبت است و هم به معنای خورشید."
+    },
+    {
+      "VOrder": 6,
+      "Position": "Left",
+      "Text": "ظهور معنی خورشید روزن است مرا",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 7,
+      "Position": "Right",
+      "Text": "بپای دیده گر امروز نامدم سویت",
+      "CoupletIndex": 3,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر امروز با پای چشم، یعنی با نهایت ادب و اشتیاق، به نزد تو نیامدم، گمان مبر که تنبلیِ طبع راهم را زده و مانعم شده است."
+    },
+    {
+      "VOrder": 8,
+      "Position": "Left",
+      "Text": "مگو که کاهلی طبع رهزن است مرا",
+      "CoupletIndex": 3,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 9,
+      "Position": "Right",
+      "Text": "تمام عزم ره خدمتم ولیک سحاب",
+      "CoupletIndex": 4,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من به‌تمامی آهنگِ خدمت تو را داشتم، اما ابر با دست گریه‌اش، یعنی باران، دامنم را گرفت و مانع رفتنم شد. بیت هم به بارش واقعی باران اشاره دارد و هم به گریهٔ شاعر."
+    },
+    {
+      "VOrder": 10,
+      "Position": "Left",
+      "Text": "بدست گریه عنانگیر دامن است مرا",
+      "CoupletIndex": 4,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,6 +6,7 @@
   "FullUrl": "/ashtari/divan/ghazal/sh78",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
+  "PoemSummary": "هوش مصنوعی: عاشق از روزگاری می‌گوید که در یاد معشوق و موی سیاه او گذرانده است. سپس زلف معشوق را دامی می‌شمارد که دل‌های بسیاری را گرفتار کرده و مژه‌اش را تیری که عاشقان را شکار می‌کند. در پایان می‌گوید اگر آتش عشق عقل و دینش را بسوزاند، آن را می‌پذیرد، زیرا دلش پر از شراره‌های عشق است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "مرا بیاد تو بگذشت روزگاری چند\r\nبیاد موی توام بود روز تاری چند\r\nبیاد زلف پریشانت ای پریرخسار\r\nبه بین فتاده پریشان بهر کناری چند\r\nخبر ز زلف نداری که در شکستگیش\r\nنشسته اند بامید بیقرار چند\r\nبدام هر سر زلفت فتاده مرغ دلی\r\nبه تیر هر مژه افکنده ای شکاری چند\r\nشرار عشق اگر عقل و دین بسوزاند\r\nبگو بسوز که باشد مرا شراری چند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرا بیاد تو بگذشت، روزگاری چند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیاد موی توام بود، روز تاری چند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبیاد زلف پریشانت، ای پریرخسار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه بین! فتاده پریشان، بهر کناری چند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخبر ز زلف نداری، که در شکستگیش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنشسته اند بامید، بیقرار چند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبدام، هر سر زلفت فتاده مرغ دلی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه تیر، هر مژه افکنده ای شکاری چند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشرار عشق، اگر عقل و دین بسوزاند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبگو: بسوز، که باشد مرا شراری چند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 3
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "مرا بیاد تو بگذشت، روزگاری چند",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: روزگاری از عمرم در یاد تو گذشت و به یاد موی سیاهت روزهایی تیره و سیاه داشتم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "بیاد زلف پریشانت، ای پریرخسار",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای پری‌روی، ببین که به یاد زلف آشفته‌ات چند عاشق آشفته‌حال در هر گوشه‌ای افتاده‌اند."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "خبر ز زلف نداری، که در شکستگیش",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو خبر نداری که در پیچ و خم و شکنِ زلفت چند عاشق بی‌قرار به امید وصال نشسته‌اند."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "بدام، هر سر زلفت فتاده مرغ دلی",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در دام هر تار زلفت دلی چون پرنده گرفتار شده و با تیر هر مژه‌ات چند شکار را از پا انداخته‌ای."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "شرار عشق، اگر عقل و دین بسوزاند",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر آتش عشق عقل و دین را بسوزاند، بگو بسوزاند؛ زیرا در دل من شراره‌های فراوانی از عشق هست و از این سوختن باکی ندارم."
     },
     {
       "VOrder": 10,

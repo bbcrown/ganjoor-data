@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal2/sh69",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: شاعر نخست می‌گوید ماه روشنایی‌اش را از چهرهٔ معشوق وام گرفته است. سپس از رقیبانی گله می‌کند که به سببِ عشقش او را آزردند، او و معشوق را مانند مجنون و لیلی رسوا و بدنام کردند و از سرِ خودخواهی او را از کامش محروم ساختند. در بیتِ پایانی، خاقان ستایشِ خود از معشوق را الهامی از سروشِ غیبی و دانشِ الهی می‌داند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ضیا از مهر رویت دام کردند\r\nپس آن گه ماه تابان نام کردند\r\nبه جرم عشق تو امشب رقیبان\r\nمرا از هر جفا در جام کردند\r\nمرا مجنون تو را لیلی شمردند\r\nمرا رسوا تو را بدنام کردند\r\nبرای کام خود آخر رقیبان\r\nز خودکامی مرا ناکام کردند\r\nسروش غیبی و علم لدنی\r\nبه خاقان مدح تو الهام کردند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eضیا از مهر رویت دام کردند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپس آن گه ماه تابان نام کردند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه جرم عشق تو امشب رقیبان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرا از هر جفا در جام کردند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرا مجنون تو را لیلی شمردند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرا رسوا تو را بدنام کردند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرای کام خود آخر رقیبان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز خودکامی مرا ناکام کردند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسروش غیبی و علم لدنی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه خاقان مدح تو الهام کردند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ضیا از مهر رویت دام کردند",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: روشنایی را از خورشیدِ چهرهٔ تو وام گرفتند و سپس آن را «ماه تابان» نامیدند؛ یعنی نورِ ماه از چهرهٔ تو گرفته شده است. («دام» به احتمال زیاد همان «وام» است.)"
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "به جرم عشق تو امشب رقیبان",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: امشب رقیبان به گناهِ عاشقی‌ام بر تو، هر گونه ستم را در جامم ریختند و به من نوشاندند؛ یعنی از هیچ آزاری دریغ نکردند."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "مرا مجنون تو را لیلی شمردند",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مرا مجنون و تو را لیلی خواندند؛ مرا رسوا کردند و تو را بدنام."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "برای کام خود آخر رقیبان",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: رقیبان سرانجام برای رسیدن به خواستهٔ خود و از روی خودخواهی، مرا از رسیدن به آرزویم محروم کردند."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "سروش غیبی و علم لدنی",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سروشِ غیبی و دانشِ الهی، ستایشِ تو را به خاقان (خودِ شاعر) الهام کردند؛ یعنی شعرِ او در وصفِ تو از سرچشمه‌ای آسمانی است."
     },
     {
       "VOrder": 10,

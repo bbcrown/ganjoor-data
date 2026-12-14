@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghazal/sh898",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این غزل با ردیف «خوش آمده‌ای» خوشامدگویی عاشق به یار سروقامت و به باد صبا است که بوی یار را می‌آورد. شاعر از اینکه یارِ بلاآفرین و دشمن جان باز هم برای دل و جان خوشایند است شگفت‌زده است و چشم و دل را به استقبال او می‌فرستد. در بیت پایانی با بازی میان «خوش» و «ناخوش» از خود می‌پرسد که در مجلس یار چه دیده که امروز اندوهگین بازگشته است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "سرو قامت چه ها خوش آمده ای\r\nای قیامت بلا خوش  آمده ای\r\nبوی یار من از تو می آید\r\nمرحبا این صبا خوش  آمده ای\r\nتو بلای دلی و دشمن جان\r\nدل و جان را چرا خوش  آمده ای\r\nدیده و دل تو را خوشامد گو\r\nاز کجا تا کجا خوش  آمده ای\r\nتا چه دیدی به بزم او واقف\r\nکه تو امروز ناخوش آمده ای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرو قامت چه‌ها خوش آمده‌ای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای قیامت بلا خوش‌ آمده‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبوی یار من از تو می‌آید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرحبا این صبا خوش‌ آمده‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو بلای دلی و دشمن جان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل و جان را چرا خوش‌ آمده‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدیده و دل تو را خوشامد گو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز کجا تا کجا خوش‌ آمده‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا چه دیدی به بزم او واقف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه تو امروز ناخوش آمده‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "سرو قامت چه‌ها خوش آمده‌ای",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای یار سروقامت، چه زیبا و دلپسند آمده‌ای (یا: با چه قامت و جلوه‌ای خوش آمدی)؛ ای فتنهٔ قیامت‌برانگیز و بلای جان، خوش آمدی."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "بوی یار من از تو می‌آید",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر به باد صبا می‌گوید: بوی یار من از تو به مشام می‌رسد؛ آفرین ای صبا، خوش آمدی."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "تو بلای دلی و دشمن جان",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو مایهٔ رنج و بلای دل و دشمن جان هستی؛ پس چرا دل و جان این‌قدر تو را دوست دارند و به نظرشان خوش می‌آیی؟"
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "دیده و دل تو را خوشامد گو",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چشم و دل هر دو به تو خوشامد می‌گویند؛ از راهی چه دور به اینجا آمده‌ای، خوش آمدی (حیرت از اینکه چنین یاری به سراغ عاشق آمده است)."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "تا چه دیدی به بزم او واقف",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر خطاب به خود می‌گوید: ای واقف، در مجلس یار چه دیدی که امروز چنین دل‌گرفته و ناخوش بازگشته‌ای؟"
     },
     {
       "VOrder": 10,

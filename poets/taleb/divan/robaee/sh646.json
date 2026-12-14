@@ -1,0 +1,56 @@
+{
+  "Id": 154269,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۴۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۴۶",
+  "FullUrl": "/taleb/divan/robaee/sh646",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی خود را خطاب می‌کند و به سرودن و نوشتن فرامی‌خواند. قلم را به بلبل و خطِ روی کاغذ را به زلفِ سنبل مانند می‌کند. سپس می‌گوید سخنِ او رازِ دلِ بلبل است و نباید پنهان بماند، بلکه باید چون گل بشکفد و آشکار شود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "لکن",
+      "PlainText": "طالب دوزبان خامه یکی بلبل\r\nرخسار ورق مزلف از سنبل کن\r\nآبرخ گل نه که باشی خس پوش\r\nراز دل بلبلی تو گل کن گل کن",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«طالب» دوزبان خامه یکی بلبل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرخسار ورق مزلف از سنبل کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآبرخ گل نهٔ که باشی خس‌پوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eراز دل بلبلی تو گل‌کن گل کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "«طالب» دوزبان خامه یکی بلبل",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای طالب، قلم دوزبان (نوکِ دوشاخه) را مانند بلبلی نغمه‌سرا کن و چهرهٔ کاغذ را با خطِ سیاه که چون سنبل است، گویی زلفدار و آراسته کن؛ یعنی بنویس و شعر بسرای."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "رخسار ورق مزلف از سنبل کن",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "آبرخ گل نهٔ که باشی خس‌پوش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو آبرو و طراوتِ چهرهٔ گل نیستی که زیر خس و خاشاک پنهان بمانی؛ تو رازِ دلِ بلبلی، پس آشکار شو و بشکف. یعنی هنر و سخنت را پنهان مکن و آن را آشکار کن."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "راز دل بلبلی تو گل‌کن گل کن",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

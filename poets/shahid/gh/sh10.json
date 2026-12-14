@@ -6,6 +6,7 @@
   "FullUrl": "/shahid/gh/sh10",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه اندرزی است خطاب به دوست. شاعر می‌گوید در کار نیک نباید درنگ کرد، هرچند شتاب در کارها معمولاً نکوهیده است. سپس توصیه می‌کند که انسان از آغاز هر کار به سرانجام آن بیندیشد تا از روی غفلت گرفتار دام نشود.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "عیب باشد به کار نیک درنگ\r\nگر شتاب آمد ای رفیق ملام\r\nعاقبت را هم از نخستین بین\r\nتا به غفلت گلو نگیرد دام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعیب باشد به کار نیک درنگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر شتاب آمد ای رفیق ملام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاقبت را هم از نخستین بین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا به غفلت گلو نگیرد دام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "عیب باشد به کار نیک درنگ",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دوست، درنگ کردن در انجام کار نیک عیب است؛ هرچند شتاب‌زدگی (در کارهای دیگر) سرزنش‌آمیز است، در کار خیر نباید تأخیر کرد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "عاقبت را هم از نخستین بین",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از همان آغاز کار، پایان آن را در نظر بگیر و بسنج تا از سر غفلت در دام گرفتار نشوی و گلویت در بند نیفتد."
     },
     {
       "VOrder": 4,

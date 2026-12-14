@@ -6,6 +6,7 @@
   "FullUrl": "/nowras/robaee/sh59",
   "SourceName": "حسین آقایی",
   "SourceUrlSlug": "aghaei",
+  "PoemSummary": "هوش مصنوعی: این رباعی شکرگزاری عارفانه است. گوینده از پاک شدن دلش از شرک و برخاستنش به جهاد با نفس سپاس می‌گوید. سپس با ذکر «لاحول و لاقوة الا بالله» این پیروزی را از خود نمی‌داند و آن را تنها حاصل عنایت خدا می‌شمارد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "صد شکر که دل زشرک پرداخته شد\r\nتیغم به جهاد نفس دون آخته شد\r\nلاحول و لاقوه الا بالله\r\nکارم به عنایت خدا ساخته شد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصد شکر که دل زشرک پرداخته شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتیغم به جهاد نفس دون آخته شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلاحول و لاقوه الا بالله\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکارم به عنایت خدا ساخته شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "صد شکر که دل زشرک پرداخته شد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: صد بار خدا را شکر که دلم از شرک و توجه به غیر خدا پاک و خالی شد و شمشیرم برای جنگ با نفس پست و فرومایه از نیام بیرون کشیده شد؛ یعنی به جهاد اکبر، یعنی مبارزه با نفس، برخاستم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "لاحول و لاقوه الا بالله",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هیچ نیرو و توانی جز به یاری خدا نیست. کار من نیز تنها با لطف و عنایت خدا سامان یافت و درست شد، نه با توان خودم."
     },
     {
       "VOrder": 4,

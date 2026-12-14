@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh100",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: عاشق از معشوق گله می‌کند که صبر و تحملش دل او را نرم نکرد و کسی هم حال او را نزد معشوق نگفت. در پایان با افسوس می‌گوید که همهٔ کوشش و تدبیرش در برابر تقدیر بی‌اثر ماند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "صبرم به دل تو هیچ تأثیر نکرد\r\nکس حال مرا پیش تو تقریر نکرد\r\nکردم بسیار جهد افسوس افسوس\r\nتدبیر موافقت به تقدیر نکرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصبرم به دل تو هیچ تأثیر نکرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکس حال مرا پیش تو تقریر نکرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکردم بسیار جهد افسوس افسوس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتدبیر موافقت به تقدیر نکرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "صبرم به دل تو هیچ تأثیر نکرد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شکیبایی و تحمل من هیچ اثری بر دل تو نگذاشت و دلت را نرم نکرد؛ و هیچ‌کس هم حال و روز مرا نزد تو بازگو نکرد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "کردم بسیار جهد افسوس افسوس",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بسیار کوشیدم، اما افسوس که چاره‌اندیشی و تلاش من با سرنوشت و تقدیر هماهنگ نشد و سودی نبخشید."
     },
     {
       "VOrder": 4,

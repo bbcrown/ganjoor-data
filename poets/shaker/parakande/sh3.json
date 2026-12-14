@@ -6,6 +6,7 @@
   "FullUrl": "/shaker/parakande/sh3",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این بیت پراکنده اندرزی کوتاه است دربارهٔ پرهیز از ستیزه با نادان. شاعر می‌گوید کسی که با فرد بی‌دانش جدل و لجبازی کند، خود مایهٔ ابلهی و نادانی را نشان داده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "به آن کس که جانش ز دانش تهی است\r\nستیهیدنت مایه ابلهی است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه آن کس که جانش ز دانش تهی است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eستیهیدنت مایهٔ ابلهی است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "به آن کس که جانش ز دانش تهی است",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: لجبازی و جدل کردن با کسی که جانش از دانش خالی است، نشانهٔ نادانی خود توست. یعنی با نادان بحث و ستیزه مکن، چون این کار از بی‌خردی است."
     },
     {
       "VOrder": 2,

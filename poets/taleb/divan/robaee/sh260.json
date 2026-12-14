@@ -1,0 +1,56 @@
+{
+  "Id": 153883,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۶۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۶۰",
+  "FullUrl": "/taleb/divan/robaee/sh260",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: رباعی دربارهٔ دگرگونی حال عاشق است. شاعر می‌گوید دل‌باختگی چهره را دگرگون می‌کند و به آن نمک و جاذبه می‌دهد. سپس این دگرگونی را به شرم بی‌گناهی مانند می‌کند که به او تهمت زده‌اند و با آنکه پاک‌دامن است، باز خجالت می‌کشد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "التیمیباشد",
+      "PlainText": "دل باخته را ملاحتی می باشد\r\nیعنی تغییر حالتی می باشد\r\nهرچند بود دامنش از عصیان پاک\r\nتهمت زده را خجالتی می باشد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل باخته را ملاحتی می‌باشد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیعنی تغییر حالتی می‌باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرچند بود دامنش از عصیان پاک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتهمت زده را خجالتی می‌باشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دل باخته را ملاحتی می‌باشد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: کسی که دل باخته و عاشق شده، نمکی و جاذبه‌ای در چهره دارد؛ یعنی حال و رنگ رخسارش دگرگون می‌شود و این دگرگونی به او ملاحت می‌بخشد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "یعنی تغییر حالتی می‌باشد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "هرچند بود دامنش از عصیان پاک",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرچند دامن عاشق از گناه پاک باشد، کسی که به او تهمت زده‌اند باز هم شرمسار است. شرمی که از تهمت عشق بر چهرهٔ عاشق می‌نشیند همان دگرگونی حال است که در بیت پیش آمد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تهمت زده را خجالتی می‌باشد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

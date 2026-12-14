@@ -6,7 +6,7 @@
   "FullUrl": "/nashenas/faramarz/sh58",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این شعر، دانای هندوستان به فردی که نماد خرد و دانایی است، می‌گوید که همت و اراده‌ی انسان می‌تواند او را به بالاترین موفقیت‌ها برساند. او به درختی اشاره می‌کند که همچون درختان بلند و برتر از دیگران است و این نمادی از دستاوردهای بزرگ است. او می‌افزاید که همت و اراده، کلید موفقیت است و بدون آن، فرد نمی‌تواند به جایی برسد. در نهایت، تأکید می‌کند که با همت بلند، کارها آسان‌تر و سریع‌تر انجام می‌شود و انسان از راهنمایی خداوند بهره‌مند می‌شود.",
+  "PoemSummary": "هوش مصنوعی: در این بخش پیر برهمن به یکی از پرسش‌های فرامرز پاسخ می‌دهد. او می‌گوید درختی که از ثریا بلندتر و از همه چیز برتر است همان همت بلند است. سپس فرامرز را پند می‌دهد که پیروزی، گشایش کار و رونق زندگی از همت است و هر کس، حتی اگر کوچک و ناتوان باشد، با همت بلند به جایگاه والا می‌رسد.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "بدو گفت دانای هندوستان\r\nکه ای شمع جمع همه سیستان\r\nدرختی که فوق ثریا بود\r\nزهر چیز برتر به بالا بود\r\nنباشد بجز همت ای هوشمند\r\nکه فیروزگر هست همت بلند\r\nگشاده به همت شود کار تو\r\nز همت شود تیز بازار تو\r\nچو یزدان به همت شود رهنمای\r\nتو بی همت اندر زمانه مپای\r\nتو گر کوتهی دار همت بلند\r\nزهمت به جایی رسد هوشمند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبدو گفت دانای هندوستان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه ای شمع جمع همه سیستان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرختی که فوق ثریا بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزهر چیز برتر به بالا بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنباشد بجز همت ای هوشمند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه فیروزگر هست همت بلند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگشاده به همت شود کار تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز همت شود تیز بازار تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو یزدان به همت شود رهنمای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو بی همت اندر زمانه مپای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو گر کوتهی دار همت بلند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزهمت به جایی رسد هوشمند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ستان",
       "PlainText": "بدو گفت دانای هندوستان\r\nکه ای شمع جمع همه سیستان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبدو گفت دانای هندوستان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه ای شمع جمع همه سیستان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ابود",
       "PlainText": "درختی که فوق ثریا بود\r\nزهر چیز برتر به بالا بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرختی که فوق ثریا بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزهر چیز برتر به بالا بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ند",
       "PlainText": "نباشد بجز همت ای هوشمند\r\nکه فیروزگر هست همت بلند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنباشد بجز همت ای هوشمند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه فیروزگر هست همت بلند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ارتو",
       "PlainText": "گشاده به همت شود کار تو\r\nز همت شود تیز بازار تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگشاده به همت شود کار تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز همت شود تیز بازار تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ای",
       "PlainText": "چو یزدان به همت شود رهنمای\r\nتو بی همت اندر زمانه مپای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو یزدان به همت شود رهنمای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو بی همت اندر زمانه مپای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -81,7 +92,9 @@
       "RhymeLetters": "ند",
       "PlainText": "تو گر کوتهی دار همت بلند\r\nزهمت به جایی رسد هوشمند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو گر کوتهی دار همت بلند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزهمت به جایی رسد هوشمند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -92,7 +105,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: یک حکیم هندی به او گفت: ای منبع نور و روشنایی، تو مرکز جمعیت و خوشی‌های سیستان هستی."
+      "CoupletSummary": "هوش مصنوعی: دانای هندی (پیر برهمن) به فرامرز گفت: ای کسی که چراغ و روشنی‌بخش جمع همهٔ مردم سیستانی."
     },
     {
       "VOrder": 2,
@@ -109,7 +122,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: درختی که در اوج آسمان قرار دارد، از هر چیز دیگری بالاتر و برتر است."
+      "CoupletSummary": "هوش مصنوعی: آن درختی که از ستارهٔ ثریا بالاتر است و از همه چیز بلندتر و برتر است (که در پرسش از آن یاد کردی)،"
     },
     {
       "VOrder": 4,
@@ -126,7 +139,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: تنها چیزی که اهمیت دارد، اراده و تلاش است، زیرا موفقیت و پیروزی در گرو همتی بلند است."
+      "CoupletSummary": "هوش مصنوعی: ای خردمند، چیزی جز همت نیست؛ زیرا همت بلند است که آدمی را پیروز می‌کند."
     },
     {
       "VOrder": 6,
@@ -143,7 +156,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: با تلاش و اراده‌ات، کارهایت به خوبی پیش خواهد رفت و بازار کارت رونق می‌گیرد."
+      "CoupletSummary": "هوش مصنوعی: کار تو با همت گشوده و آسان می‌شود و با همت است که بازار و کار و بار تو رونق می‌گیرد."
     },
     {
       "VOrder": 8,
@@ -160,7 +173,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: وقتی خداوند با اراده‌اش تو را هدایت کند، هرگز در دنیای بی‌همتی بر پای خود نایست."
+      "CoupletSummary": "هوش مصنوعی: چون خداوند از راه همت آدمی را راهنمایی می‌کند، تو در این جهان بی‌همت درنگ مکن و بی‌همت زندگی مکن."
     },
     {
       "VOrder": 10,
@@ -177,7 +190,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: اگر عزم و اراده‌ات کوتاه باشد، هرگز به جایی نخواهی رسید، اما اگر همت بلندی داشته باشی، تو را به موفقیت و پیروزی خواهد رساند."
+      "CoupletSummary": "هوش مصنوعی: اگر هم کوتاه‌قامت یا ناتوان باشی، همت خود را بلند نگه دار؛ زیرا انسان خردمند با همت به جایگاه بلند می‌رسد."
     },
     {
       "VOrder": 12,

@@ -6,7 +6,7 @@
   "FullUrl": "/jami/7ourang/7-1/sd2/sh39",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این اشعار درباره عشق و دلبستگی به معشوق هستند. شاعر بیان می‌کند که زمانی که عاشق به صدق و راستی می‌رسد، از ظلمت و کج‌راهی‌های وجود خود رها می‌شود. او گریزی به سوی معشوق دارد و دیگر نمی‌تواند خود را از او پنهان کند. عاشق هر چه می‌گوید و هر چه می‌جوید، تنها برای معشوق است. مانند پروانه‌ای که در مجلس عشق به دور شمع می‌چرخد و خود را فدای نور آن می‌کند، عشق نیز انسان را به فدای معشوق خود وا می‌دارد.",
+  "PoemSummary": "هوش مصنوعی: جامی در این بخش کوتاه می‌گوید عاشق راستین چون تاریکی نفس خود را بشناسد، از خود روی می‌گرداند و تنها به معشوق رو می‌کند. پس از آن گفتار و خواسته‌اش همه برای دوست است و به ظاهر سرگرم نمی‌شود. او این حال را به پروانه‌ای مانند می‌کند که در شمع می‌سوزد؛ عاشق نیز هستی خود را در راه جانان فانی و فدا می‌کند.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "عاشق صدق جو چو دریابد\r\nظلمت خود ز خود عنان تابد\r\nروی جان آورد به قبله دوست\r\nنشود محتجب ز مغز به پوست\r\nهر چه گوید برای او گوید\r\nهر چه جوید برای او جوید\r\nهمچو پروانه کو به مجلس جمع\r\nهستی خود فنا کند در شمع\r\nبهر جانان فنا کند خود را\r\nپیش رویش فدا کند خود را",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشق صدق جو چو دریابد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eظلمت خود ز خود عنان تابد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروی جان آورد به قبله دوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنشود محتجب ز مغز به پوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر چه گوید برای او گوید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر چه جوید برای او جوید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمچو پروانه کو به مجلس جمع\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهستی خود فنا کند در شمع\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبهر جانان فنا کند خود را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیش رویش فدا کند خود را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ابد",
       "PlainText": "عاشق صدق جو چو دریابد\r\nظلمت خود ز خود عنان تابد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشق صدق جو چو دریابد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eظلمت خود ز خود عنان تابد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "وست",
       "PlainText": "روی جان آورد به قبله دوست\r\nنشود محتجب ز مغز به پوست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروی جان آورد به قبله دوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنشود محتجب ز مغز به پوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "وید",
       "PlainText": "هر چه گوید برای او گوید\r\nهر چه جوید برای او جوید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر چه گوید برای او گوید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر چه جوید برای او جوید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "مع",
       "PlainText": "همچو پروانه کو به مجلس جمع\r\nهستی خود فنا کند در شمع",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمچو پروانه کو به مجلس جمع\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهستی خود فنا کند در شمع\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "اکندخودرا",
       "PlainText": "بهر جانان فنا کند خود را\r\nپیش رویش فدا کند خود را",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبهر جانان فنا کند خود را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیش رویش فدا کند خود را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: عاشق وقتی به حقیقت و صداقت دست پیدا کند، از تاریکی ها و مشکلات خودش رها می‌شود و به آزادی و روشنی می‌رسد."
+      "CoupletSummary": "هوش مصنوعی: عاشقی که در پی صدق و راستی است، هنگامی که تاریکی و پلیدی نفس خود را بشناسد، از خود روی برمی‌گرداند و افسار دل را از خودخواهی می‌پیچد."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: اگر کسی به سمت محبوبش توجه کند و به او نزدیک شود، دیگر خجالت یا کم‌روئی از خود نشان نمی‌دهد. چیزی که از دل و جان او سرچشمه می‌گیرد، به ظاهرش هم نمایان می‌شود."
+      "CoupletSummary": "هوش مصنوعی: چنین عاشقی روی جان خود را به سوی قبلهٔ دوست، یعنی معشوق، می‌گرداند و به ظاهر و پوست مشغول نمی‌شود تا از حقیقت و مغز محجوب بماند."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: هر چیزی که بگوید، برای او می‌گوید و هر چیزی که بخواهد، برای او می‌خواهد."
+      "CoupletSummary": "هوش مصنوعی: هر سخنی که می‌گوید برای معشوق است و هر چیزی که می‌طلبد نیز برای او می‌طلبد؛ یعنی خواست خود را کنار گذاشته است."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: شبیه پروانه‌ای که در کنار شمع می‌چرخد و در آتش آن به فنا می‌رسد، کسی که با عشق و شور به جمع و محفل هستی نزدیک می‌شود و همه چیزش را فدای آن می‌کند."
+      "CoupletSummary": "هوش مصنوعی: او مانند پروانه‌ای است که در محفل جمع، هستی خود را در شعلهٔ شمع نابود می‌کند."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: انسان برای محبوبش خود را فدای او می‌کند و به خاطرش از همه چیزش می‌گذرد."
+      "CoupletSummary": "هوش مصنوعی: عاشق نیز برای خاطر محبوب خود را فانی می‌کند و جانش را در برابر روی او فدا می‌سازد."
     },
     {
       "VOrder": 10,

@@ -1,0 +1,56 @@
+{
+  "Id": 153926,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۰۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۰۳",
+  "FullUrl": "/taleb/divan/robaee/sh303",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی می‌گوید در جهان هیچ خوشی‌ای بی‌رنج نیست: صبح در پی خود شب دارد و مستی خمار به دنبال می‌آورد. شاعر نخست اشک را تنها گل بی‌خار عالم می‌داند، اما در پایان همین را هم نقض می‌کند، زیرا اشک با مژگانِ خارمانند سروکار دارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اریدارد",
+      "PlainText": "هر صبحدم از پی شب تاری دارد\r\nهر نشاء در آستین خماری دارد\r\nجز اشک بعالم گل بیخاری نیست\r\nوآن نیز پمژگان سرو کاری دارد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر صبحدم از پی شب تاری دارد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر نشاء در آستین خماری دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجز اشک بعالم گل بیخاری نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوآن نیز پمژگان سرو کاری دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "هر صبحدم از پی شب تاری دارد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر بامدادی در پی خود شبی تاریک دارد و هر سرخوشی و مستی‌ای، خماری و سردرد پس از مستی را در آستین پنهان کرده است؛ یعنی هیچ شادی و روشنی‌ای در جهان بی‌رنج و تیرگی نیست."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "هر نشاء در آستین خماری دارد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "جز اشک بعالم گل بیخاری نیست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در جهان جز اشک، گلی بی‌خار یافت نمی‌شود؛ اما آن هم با مژگان که مانند خار است سروکار دارد. پس حتی اشک نیز از همنشینی با خار خالی نیست و در عالم هیچ گل بی‌خاری وجود ندارد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "وآن نیز پمژگان سرو کاری دارد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

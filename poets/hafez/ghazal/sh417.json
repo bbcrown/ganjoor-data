@@ -7,7 +7,7 @@
   "RhymeLetters": "ه",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر دربارهٔ لذت و سرخوشی از عشق و زیبایی است. شاعر در میان شادی ناشی از زندگی و عشق، به خوشحالی و شکرگزاری اشاره می‌کند. او همچنین از نقش ناپسند زاهدان و پیشوایان در تحریف هویت رندی و عشق صحبت می‌کند و می‌گوید که از دست زهد و عابد بودن توبه کرده است. احساس دلتنگی برای معشوق خود را نیز با بیانی شاعرانه بیان می‌کند و به زیبایی‌های معشوق و تاثیر آنها بر خودش می‌پردازد. در پایان، عشق و اشتیاقش برای معشوقش را به زبان شاعرانه‌ای وصف می‌کند و از یادآوری‌های شبانه و دل‌مشغولی‌هایش به عشق یاد می‌کند.",
+  "PoemSummary": "هوش مصنوعی: حافظ در این غزل از شادی و کامروایی خود در کنار معشوق و شراب سخن می‌گوید و خدا را برای آن شکر می‌کند. سپس بر شیخان و زاهدانی می‌تازد که او را به رندی بدنام کرده‌اند و طعنه می‌زند که از دست آنان از زهد توبه کرده است. در ادامه از رنج دوری معشوق و زیبایی قامت و چهرهٔ او می‌گوید که سرو و ماه را به رشک انداخته است، و در پایان اعتراف می‌کند که شوق لب یار درس و ورد او را از یادش برده است.",
   "Metre": {
     "Id": 20,
     "Rhythm": "مستفعلن فع مستفعلن فع (متقارب مثمن اثلم)"
@@ -19,10 +19,11 @@
       "SectionType": "WholePoem",
       "VerseType": "First",
       "RhymeLetters": "اه",
-      "PlainText": "عیشم مدام است از لعل دل خواه\r\nکارم به کام است الحمدلله\r\nای بخت سرکش تنگش به بر کش\r\nگه جام زرکش گه لعل دل خواه\r\nما را به رندی افسانه کردند\r\nپیران جاهل شیخان گمراه\r\nاز دست زاهد کردیم توبه\r\nو از فعل عابد استغفرالله\r\nجانا چه گویم شرح فراقت\r\nچشمی و صد نم جانی و صد آه\r\nکافر مبیناد این غم که دیده ست\r\nاز قامتت سرو از عارضت ماه\r\nشوق لبت برد از یاد حافظ\r\nدرس شبانه ورد سحرگاه",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعیشم مدام است، از لعل دل‌خواه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکارم به کام است، الحمدلله\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای بخت سرکش! تنگش به بَر کش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگه جام زرکش، گه لعل دل‌خواه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما را به رندی، افسانه کردند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیران جاهل، شیخان گمراه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز دست زاهد، کردیم توبه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو از فعل عابد، استغفرالله\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجانا چه گویم؟ شرح فراقت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچشمی و صد نم، جانی و صد آه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکافر مبیناد، این غم که دیده‌ست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز قامتت سرو، از عارضت ماه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشوق لبت برد، از یاد حافظ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدرس شبانه، ورد سحرگاه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PlainText": "عیشم مدام است از لعل دل خواه\r\nکارم به کام است الحمدلله\r\nای بخت سرکش تنگش به بر کش\r\nگه جام زرکش گه لعل دل خواه\r\nما را به رندی افسانه کردند\r\nپیران جاهل شیخان گمراه\r\nاز دست زاهد کردیم توبه\r\nوز فعل عابد استغفرالله\r\nجانا چه گویم شرح فراقت\r\nچشمی و صد نم جانی و صد آه\r\nکافر مبیناد این غم که دیده ست\r\nاز قامتت سرو از عارضت ماه\r\nشوق لبت برد از یاد حافظ\r\nدرس شبانه ورد سحرگاه",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعیشم مدام است، از لعل دل‌خواه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکارم به کام است، الحمدلله\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای بخت سرکش! تنگش به بَر کش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگه جام زرکش، گه لعل دل‌خواه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما را به رندی، افسانه کردند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیران جاهل، شیخان گمراه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز دست زاهد، کردیم توبه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز فعل عابد، استغفرالله\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجانا چه گویم شرح فراقت؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچشمی و صد نم، جانی و صد آه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکافر مبیناد، این غم که دیده‌ست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز قامتت سرو، از عارضت ماه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشوق لبت برد، از یاد حافظ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدرس شبانه، ورد سحرگاه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 20
     }
   ],
   "Verses": [
@@ -32,7 +33,7 @@
       "Text": "عیشم مدام است، از لعل دل‌خواه",
       "CoupletIndex": 0,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: زندگی‌ام همواره شادی‌بخش است و از عشق محبوبم، کارهایم همیشه به خیر و خوشی پیش می‌رود. شکر خدا."
+      "CoupletSummary": "هوش مصنوعی: شادی و کامرانی‌ام همیشگی است، از لب سرخ و یاقوت‌گون معشوقی که دلم می‌خواهد (یا از شراب لعل‌رنگ دلخواه). کارم به مراد است، خدا را شکر."
     },
     {
       "VOrder": 2,
@@ -47,7 +48,7 @@
       "Text": "ای بخت سرکش! تنگش به بَر کش",
       "CoupletIndex": 1,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: ای شانس سرکش! گاهی به انسان خوشی و ثروت می‌رسی و گاهی هم نعمت‌هایی زیبا و دلربا."
+      "CoupletSummary": "هوش مصنوعی: ای بخت نافرمان من، معشوق را تنگ در آغوش بکش؛ گاهی جام زرین شراب را سر بکش و گاهی لب لعل دلخواه او را ببوس."
     },
     {
       "VOrder": 4,
@@ -62,7 +63,7 @@
       "Text": "ما را به رندی، افسانه کردند",
       "CoupletIndex": 2,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: ما را به دلیل رفتار خاص و غیرمعمول‌مان، به داستان‌سرایی مشغول کردند، کسانی که سن و سال زیادی دارند اما دانش کافی ندارند و پیشوایانی که مسیر درست را گم کرده‌اند."
+      "CoupletSummary": "هوش مصنوعی: پیران نادان و شیخان گمراه ما را به رندی و بی‌پروایی بدنام و انگشت‌نمای مردم کردند."
     },
     {
       "VOrder": 6,
@@ -77,22 +78,22 @@
       "Text": "از دست زاهد، کردیم توبه",
       "CoupletIndex": 3,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: از رفتار ریاضت‌کش‌ها توبه کردیم و از اعمال عبادت‌ کنندگان استغفار می‌طلبیم."
+      "CoupletSummary": "هوش مصنوعی: به‌خاطر رفتار زاهد از زهد و پارسایی توبه کردیم، و از کار و کردار عابد ریاکار به خدا پناه می‌بریم و آمرزش می‌خواهیم."
     },
     {
       "VOrder": 8,
       "Position": "Left",
-      "Text": "و از فعل عابد، استغفرالله",
+      "Text": "وز فعل عابد، استغفرالله",
       "CoupletIndex": 3,
       "SectionIndex1": 0
     },
     {
       "VOrder": 9,
       "Position": "Right",
-      "Text": "جانا چه گویم؟ شرح فراقت",
+      "Text": "جانا چه گویم شرح فراقت؟",
       "CoupletIndex": 4,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: عزیزم، چگونه احساسات خود را درباره دوری‌ات بیان کنم؟ چشمانم پر از اشک است و از دل آزرده‌ام، آه‌های زیادی از دل برمی‌آید."
+      "CoupletSummary": "هوش مصنوعی: ای عزیز چون جان، شرح دوری‌ات را چگونه بگویم؟ حال من چشمی است با صد اشک و جانی است با صد آه."
     },
     {
       "VOrder": 10,
@@ -107,7 +108,7 @@
       "Text": "کافر مبیناد، این غم که دیده‌ست",
       "CoupletIndex": 5,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: کافر نباش، این اندوهی که به خاطر قامت زیبا و چهره دلربای تو دارم، از شدت زیبایی‌ات است."
+      "CoupletSummary": "هوش مصنوعی: حتی کافر هم مبادا این غمی را ببیند که سرو از دیدن قامت تو و ماه از دیدن چهرهٔ تو کشیده‌اند؛ یعنی سرو و ماه از رشک زیبایی تو غمگین و شرمنده‌اند."
     },
     {
       "VOrder": 12,
@@ -130,6 +131,129 @@
       "Text": "درس شبانه، ورد سحرگاه",
       "CoupletIndex": 6,
       "SectionIndex1": 0
+    }
+  ],
+  "LiteraryTags": [
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 2,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 5,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 5,
+          "WordEnd": 5,
+          "ConceptId": 13
+        },
+        {
+          "SlotId": 6,
+          "CoupletIndex": 0,
+          "Misra": 0,
+          "ConceptId": 83
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 3,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 7,
+          "CoupletIndex": 0,
+          "Misra": 0,
+          "Text": "به کام بودن کار"
+        },
+        {
+          "SlotId": 8,
+          "CoupletIndex": 0,
+          "Misra": 0,
+          "Text": "مطابق دل خواه و میل بودن"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 5,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 11,
+          "CoupletIndex": 0,
+          "Misra": 1,
+          "WordStart": 2,
+          "WordEnd": 2
+        },
+        {
+          "SlotId": 12,
+          "CoupletIndex": 0,
+          "Misra": 0,
+          "Text": "پیوسته"
+        },
+        {
+          "SlotId": 12,
+          "CoupletIndex": 0,
+          "Misra": 0,
+          "Text": "شراب"
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 0,
+      "DeviceId": 6,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 13,
+          "CoupletIndex": 0,
+          "Misra": 2,
+          "WordStart": 1,
+          "WordEnd": 1
+        },
+        {
+          "SlotId": 14,
+          "CoupletIndex": 0,
+          "Misra": 2,
+          "WordStart": 3,
+          "WordEnd": 3
+        }
+      ]
+    },
+    {
+      "CoupletIndex": 1,
+      "DeviceId": 6,
+      "Uncertain": false,
+      "Origin": "AcademicCorpus",
+      "SourceKey": "persian-literary-corpus-1.0.0 (MIT)",
+      "MachineGenerated": false,
+      "Parts": [
+        {
+          "SlotId": 13,
+          "CoupletIndex": 1,
+          "Misra": 0
+        },
+        {
+          "SlotId": 14,
+          "CoupletIndex": 1,
+          "Misra": 2,
+          "WordStart": 3,
+          "WordEnd": 3
+        }
+      ]
     }
   ]
 }

@@ -6,7 +6,7 @@
   "FullUrl": "/saadi/golestan/gbab1/sh25",
   "SourceName": "ویکی‌نبشته",
   "SourceUrlSlug": "wikisource",
-  "PoemSummary": "هوش مصنوعی: یکی از ملوک عرب دستور داد تا تعلقاتش را بیشتر کنند زیرا بسیاری از خدمتگزاران در حال خوش‌گذران هستند و در انجام وظایفشان سستی می‌کنند. فرد صاحب دلی که این موضوع را شنید، اظهار کرد که مراتب بندگان در درگاه خداوند نیز همین گونه است. او مثالی زد که اگر کسی در صبح زود به خدمت شاه بیاید، باید مورد لطف و توجه قرار گیرد، اما اگر کسی از فرمان دوری کند، به محرومیت دچار می‌شود. او نتیجه‌گیری کرد که هر کس که به راه راست پایبند باشد، در درگاه خداوند نیز مورد احترام است.",
+  "PoemSummary": "هوش مصنوعی: پادشاهی عرب دستور می‌دهد مقرری خدمتکاری را که همیشه در درگاه حاضر و آمادهٔ فرمان است دو برابر کنند، چون دیگران سرگرم بازی‌اند و در خدمت کوتاهی می‌کنند. مردی اهل دل با شنیدن این سخن به خروش می‌آید و می‌گوید درجهٔ بندگان در پیشگاه خدا هم بر همین پایه است. شعرهای پایانی نتیجه می‌گیرند که پایداری در خدمت لطف می‌آورد، فرمان‌پذیری مایهٔ بزرگی است و سرپیچی مایهٔ محرومیت.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "دو بامداد اگر آید کسی به خدمت شاه\r\nسیم هرآینه در وی کند به لطف نگاه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو بامداد اگر آید کسی به خدمتِ شاه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسِیُم، هرآینه در وی کند به لطف نگاه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "اه",
       "PlainText": "دو بامداد اگر آید کسی به خدمت شاه\r\nسیم هرآینه در وی کند به لطف نگاه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو بامداد اگر آید کسی به خدمتِ شاه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسِیُم، هرآینه در وی کند به لطف نگاه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "رماناست",
       "PlainText": "مهتری در قبول فرمان است \r\nترک فرمان دلیل حرمان است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمهتری در قبولِ فرمان است \u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eترکِ فرمان دلیلِ حِرمان است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 5
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "راستاندارد",
       "PlainText": "هر که سیمای راستان دارد\r\nسر خدمت بر آستان دارد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که سیمایِ راستان دارد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسَرِ خدمت بر آستان دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 5
     },
     {
       "Index": 5,
@@ -58,7 +65,8 @@
       "PlainText": "مهتری در قبول فرمان است \r\nترک فرمان دلیل حرمان است\r\nهر که سیمای راستان دارد\r\nسر خدمت بر آستان دارد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمهتری در قبولِ فرمان است \u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eترکِ فرمان دلیلِ حِرمان است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که سیمایِ راستان دارد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسَرِ خدمت بر آستان دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -83,7 +91,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: اگر کسی در بامداد برای خدمت به شاه سِیُم بیاید، بدون شک با لطف و محبت به او توجه خواهد شد."
+      "CoupletSummary": "هوش مصنوعی: اگر کسی دو صبح پیاپی به خدمت پادشاه بیاید، صبح سوم بی‌گمان شاه با مهربانی به او نگاه می‌کند. یعنی پایداری در خدمت سرانجام لطف و توجه به همراه دارد."
     },
     {
       "VOrder": 4,

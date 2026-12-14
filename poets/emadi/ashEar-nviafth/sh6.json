@@ -6,6 +6,7 @@
   "FullUrl": "/emadi/ashEar-nviafth/sh6",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این قطعه چند بیت پراکنده از قصیده‌ای در ستایش ابوالفضل فرزند ابوالقاسم است. شاعر بخشندگی او را برتر از دریا و معدن می‌داند و درگاهش را جای نام و نان مردم می‌شمارد. هواداران او را مانند فرزندانی آسوده در خانهٔ پدر وصف می‌کند و دست و قلمش را هم شمشیر و هم سپر بخت می‌خواند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "راد ابوالفضل بن ابوالقاسم\r\nکه ملک خلق و آدمی گهرند\r\nنام و نان بر در تو مقصورند\r\nبحر و کان با کف تو مختصرند\r\nپسرانی که در هوای تواند\r\nشادمانه به خانه پدرند\r\nدست و کلک تو بخت را تیغند\r\nچون نکوتر نگه کنی سپرند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eراد ابوالفضل بن ابوالقاسم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه ملک خلق و آدمی گهرند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنام و نان بر در تو مقصورند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبحر و کان با کف تو مختصرند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپسرانی که در هوای تواند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشادمانه به خانه پدرند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدست و کلک تو بخت را تیغند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون نکوتر نگه کنی سپرند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "راد ابوالفضل بن ابوالقاسم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ممدوح، ابوالفضل جوانمرد فرزند ابوالقاسم است؛ او و پدرش در رفتار مانند فرشته‌اند و در گوهر و نژاد آدمی‌اند."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "نام و نان بر در تو مقصورند",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نام نیک و روزی مردم فقط بر درگاه تو یافت می‌شود. دریا و معدن در برابر دست بخشندهٔ تو کوچک و ناچیزند."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "پسرانی که در هوای تواند",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: کسانی که هوادار و دوستدار تو هستند، مانند فرزندانی که در خانهٔ پدر آسوده‌اند، شاد و در امان زندگی می‌کنند."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "دست و کلک تو بخت را تیغند",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دست و قلم تو برای بخت و دولت مانند شمشیرند، و اگر دقیق‌تر بنگری سپر نگهدارندهٔ آن نیز هستند؛ یعنی هم دشمن را می‌رانند و هم بخت را پاس می‌دارند."
     },
     {
       "VOrder": 8,
@@ -80,7 +86,8 @@
       "VOrder": 9,
       "Position": "Paragraph",
       "Text": "ابیات دیگر این شعر در قصیده شماره 12 ذیل در گنجور قرار دارند.",
-      "CoupletIndex": 4
+      "CoupletIndex": 4,
+      "CoupletSummary": "هوش مصنوعی: یادداشت ویراستار است: بیت‌های دیگر این شعر در قصیدهٔ شمارهٔ ۱۲ آمده است."
     }
   ]
 }

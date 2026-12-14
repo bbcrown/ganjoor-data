@@ -6,7 +6,7 @@
   "FullUrl": "/saadi/boostan/bab1/sh24",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر بیان می‌کند که دنیا با وفاداری و ثبات همراه نیست و همه چیز در نهایت از بین می‌رود. اشاره به سرنوشت سلیمان و اینکه تمام قدرت‌ها و ثروت‌ها به زودی از میان می‌روند دارد. انسانی که با دانش و عدالت زندگی کرده، ارزشمندتر از دیگران است. در نهایت، موفقیت و دولت نصیب کسانی می‌شود که به آسایش مردم اهمیت می‌دهند، نه کسانی که تنها به جمع‌آوری ثروت پرداخته‌اند.",
+  "PoemSummary": "هوش مصنوعی: سعدی در این بخش از بوستان، با خطاب به «پسر»، بی‌وفایی و ناپایداری دنیا را یادآوری می‌کند. او تخت سلیمان را مثال می‌زند که بر باد روان بود و سرانجام بر باد رفت. نتیجه می‌گیرد که سعادت از آنِ کسی است که با دانش و عدالت زیست و به آسایش مردم اندیشید، و تنها آنچه در راه نیکی بخشیده شود سودمند است، نه مالی که انباشته و رها می‌شود.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "جهان ای پسر ملک جاوید نیست\r\nز دنیا وفاداری امید نیست\r\nنه بر باد رفتی سحرگاه و شام\r\nسریر سلیمان علیه السلام\r\nبه آخر ندیدی که بر باد رفت\r\nخنک آن که با دانش و داد رفت\r\nکسی زین میان گوی دولت ربود\r\nکه در بند آسایش خلق بود\r\nبه کار آمد آنها که برداشتند\r\nنه گرد آوریدند و بگذاشتند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجهان ای پسر ملک جاوید نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز دنیا وفاداری امید نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنه بر باد رفتی سحرگاه و شام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسریر سلیمان علیه‌السلام؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه آخر ندیدی که بر باد رفت؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخنک آن که با دانش و داد رفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکسی زین میان گوی دولت ربود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در بند آسایش خلق بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه کار آمد آنها که برداشتند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه گرد آوریدند و بگذاشتند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "یدنیست",
       "PlainText": "جهان ای پسر ملک جاوید نیست\r\nز دنیا وفاداری امید نیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجهان ای پسر ملک جاوید نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز دنیا وفاداری امید نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ام",
       "PlainText": "نه بر باد رفتی سحرگاه و شام\r\nسریر سلیمان علیه السلام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنه بر باد رفتی سحرگاه و شام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسریر سلیمان علیه‌السلام؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ادرفت",
       "PlainText": "به آخر ندیدی که بر باد رفت\r\nخنک آن که با دانش و داد رفت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه آخر ندیدی که بر باد رفت؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخنک آن که با دانش و داد رفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "بود",
       "PlainText": "کسی زین میان گوی دولت ربود\r\nکه در بند آسایش خلق بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکسی زین میان گوی دولت ربود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در بند آسایش خلق بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "داشتند",
       "PlainText": "به کار آمد آنها که برداشتند\r\nنه گرد آوریدند و بگذاشتند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه کار آمد آنها که برداشتند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه گرد آوریدند و بگذاشتند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: دنیا و این جهان، پسر جانشینِ جاویدان نیست و از دنیا نمی‌توان به وفاداری و امیدی رسیده انتظار داشت."
+      "CoupletSummary": "ای پسر اگاه باش که این دنیا جاودانی نیست و از این جهان نباید امید وفاداری داشت"
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: آیا تو در سحرگاه و شامگاه، مانند تخت سلیمان، از بین نرفتی و نابود نشدی؟"
+      "CoupletSummary": "ایا ندیدی که تخت حضرت سلیمان که بر روی باد حرکت میکرد ...."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: آیا به پایان کار توجه کردی که همه چیز از بین رفت؟ خوشا به حال کسی که با علم و انصاف رفته است."
+      "CoupletSummary": ".... در اخر نابود شد و گذرا بود و بر باد رفت .\u00A0 خوشا به حال کسی که با عقل و عدالت زندگی کرد و از دنیا رفت\u00A0"
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: کسی در این میان موفق به دستیابی به مقام و ثروت شد که به فکر راحتی و آسایش دیگران بود."
+      "CoupletSummary": "کسی در زندگی خود خوشبخت و موفق شد که به فکر راحتی و اسایش مردم بود"
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: افرادی که از فرصت‌ها بهره‌برداری کردند و تنها به جمع‌آوری و نگهداری آن‌ها بسنده نکردند، به نتیجه رسیدند."
+      "CoupletSummary": "کسی که از دنیا به صورت صحیح بهره میبرد در نهایت از ان استفاده میکند و کسانی که مال جمع کردند و ان را گذاشتند سودی نبردند"
     },
     {
       "VOrder": 10,

@@ -1,0 +1,56 @@
+{
+  "Id": 155058,
+  "CatId": 3528,
+  "Title": "شماره ۳۳",
+  "FullTitle": "رضی‌الدین نیشابوری » دیوان اشعار » رباعیات » شماره ۳۳",
+  "FullUrl": "/rn/divan/robaee/sh33",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: شاعر می‌گوید کسی را توان ایستادگی در برابر ستم روزگار نیست و هیچ دستاویز استواری هم در دنیا وجود ندارد. پس به دل خود سفارش می‌کند که پیش از آنکه مرگ او را به‌اجبار از این سرای امانتی و گذرا بیرون ببرد، خودش برخیزد و از آن دل بکَند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یز",
+      "PlainText": "چون با ستم زمانه شورانگیز\r\nکس پای نمی آرد یک دست آویز\r\nزاین عاریتی سرای آویز گریز\r\nزآن پیش که برکشدنت ای دل خیز",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون با ستم زمانه شورانگیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکس پای نمی‌آرد یک دست‌آویز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزاین عاریتی سرای آویز گریز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآن پیش که برکشدنت ای دل خیز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "چون با ستم زمانه شورانگیز",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چون هیچ‌کس در برابر ستم روزگارِ آشوب‌گر تاب ایستادگی ندارد و هیچ دستاویز و پناهی هم در کار نیست که بتوان به آن چنگ زد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "کس پای نمی‌آرد یک دست‌آویز",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "زاین عاریتی سرای آویز گریز",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دل، برخیز و پیش از آنکه به‌زور تو را از این جهان بیرون بکشند، خودت از این سرای عاریتی که جای کشمکش و دل‌بستگی است بگریز. یعنی پیش از رسیدن مرگ، دل از دنیای ناپایدار بِکَن."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "زآن پیش که برکشدنت ای دل خیز",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

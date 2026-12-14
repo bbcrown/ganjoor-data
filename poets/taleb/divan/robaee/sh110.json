@@ -1,0 +1,56 @@
+{
+  "Id": 153733,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۱۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۱۰",
+  "FullUrl": "/taleb/divan/robaee/sh110",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: عاشق یک هفته از کوی معشوق دور مانده است و می‌گوید این دوری فقط ظاهری است و دلش همچنان نزد معشوق است. اما در بیت دوم کار برمی‌گردد: همین دوریِ ظاهری چنان بر او سنگین است که هر دمش به اندازهٔ صد سال هجران، و حتی بیش از ابد، می‌نماید.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وریست",
+      "PlainText": "از کوی تو هفته نصیبم دوریست\r\nوین دوری هم نه معنوی بل صوریست\r\nاما داغم که هر دمی زین دوری\r\nصد ساله از آن سوی ابد مهجوریست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز کوی تو هفتهٔ نصیبم دوریست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین دوری هم نه معنوی بل صوریست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاما داغم که هر دمی زین دوری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصد ساله از آن سوی ابد مهجوریست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "از کوی تو هفتهٔ نصیبم دوریست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: یک هفته است که بخت من دوری از کوی تو بوده است، و این دوری هم دوریِ دل و جان نیست، بلکه فقط دوریِ ظاهری و جسمانی است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وین دوری هم نه معنوی بل صوریست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "اما داغم که هر دمی زین دوری",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با این همه، دلم داغدار است، زیرا هر لحظه از این دوریِ کوتاه برایم مانند صد سال جدایی است، آن هم جدایی‌ای فراتر از ابد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "صد ساله از آن سوی ابد مهجوریست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh44",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این رباعی شکوه‌ای از حال جان است. جان در زندان تنِ تاریک اسیر است و از دست دل همیشه در ناله است. شاعر در پایان دل را بلایی از بلاهای خدا می‌نامد. بدین‌گونه هم تن و هم دل مایهٔ گرفتاری و رنج جان شمرده می‌شوند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "جانم که گرفتار تن ظلمت زاست\r\nاز پهلوی دل همیشه در واویلاست\r\nجان نیست اسیریست به زندان بدن\r\nدل چیست بلای ز بلاهای خداست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجانم که گرفتار تن ظلمت‌زاست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز پهلوی دل همیشه در واویلاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجان نیست اسیریست به زندان بدن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل چیست بلای ز بلاهای خداست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "جانم که گرفتار تن ظلمت‌زاست",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: جان من که در بند تنِ تاریکی‌زا گرفتار است، به سبب دل همواره در فریاد و ناله و «وای‌وای» است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "جان نیست اسیریست به زندان بدن",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: جان در حقیقت جان نیست، بلکه اسیری است در زندان تن. و دل چیست؟ بلایی است از بلاهایی که خدا می‌فرستد. یعنی دلِ عاشق و دردمند مایهٔ رنج جان است."
     },
     {
       "VOrder": 4,

@@ -6,6 +6,7 @@
   "FullUrl": "/mahsati/dehghan/sh114",
   "SourceName": "مهدی دهقان",
   "SourceUrlSlug": "mdehghan",
+  "PoemSummary": "هوش مصنوعی: گوینده دیشب وصال یار را در خواب دیده و اکنون آرزو می‌کند همیشه خواب باشد. در پایان با حسرت از حال خود می‌گوید که از ناکامی در بیداری، برای دیدن خیال یار بندهٔ خواب شده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "من دوش به خواب دیدم ایام وصال\r\nخواهم که به خواب خفته باشم همه سال\r\nبنگر که چگونه باشد احوال کسی\r\nکو بنده خواب باشد از بهر خیال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن دوش به خواب دیدم ایام وصال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخواهم که به خواب خفته باشم همه سال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبنگر که چگونه باشد احوال کسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکو بندهٔ خواب باشد از بهر خیال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "من دوش به خواب دیدم ایام وصال",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دیشب روزگار وصال و دیدار یار را در خواب دیدم؛ از این رو آرزو دارم که همهٔ سال در خواب باشم تا آن وصال را باز ببینم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "بنگر که چگونه باشد احوال کسی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ببین حال کسی چقدر پریشان و رقت‌انگیز است که تنها برای دیدن خیال و تصویر یار، اسیر و بندهٔ خواب شده است؛ یعنی چون در بیداری به وصال نمی‌رسد، به خیالِ خواب دل خوش کرده است."
     },
     {
       "VOrder": 4,

@@ -1,0 +1,56 @@
+{
+  "Id": 154044,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۲۱ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۲۱ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh421",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش بخشندگی ممدوح است و از رویدادی ظاهراً بدشگون، یعنی آمدن ماری بر سر راه او، تعبیری نیکو می‌سازد. شاعر می‌گوید این پیشامد را به فال بد نگیر، زیرا مار که در باور قدیم همنشین و نگهبان گنج است، گنج‌افشانی دست تو را دیده و مانند گدایی به امید بخشش به راهت آمده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ار",
+      "PlainText": "گر بر سر راهت ای بکف ابر بهار\r\nآمد ز قضا مار مبر بد زنهار\r\nزآن روی که چون دست تو گنج افشان دید\r\nآمد چو گدایان بسر راهت مار",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر بر سر راهت ای بکف ابر بهار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآمد ز قضا مار مبر، بد زنهار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزآن روی که چون دست تو گنج افشان دید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآمد چو گدایان بسر راهت مار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گر بر سر راهت ای بکف ابر بهار",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که دستت در بخشندگی مانند ابر بهار است، اگر از روی تقدیر ماری بر سر راهت آمد، زنهار دربارهٔ آن گمان بد مبر و آن را به فال بد مگیر."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "آمد ز قضا مار مبر، بد زنهار",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "زآن روی که چون دست تو گنج افشان دید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: زیرا مار وقتی دید دست تو گنج می‌بخشد، مانند گدایان برای گرفتن بخشش بر سر راهت آمد. مار در باور قدیم نگهبان گنج بوده است و شاعر می‌گوید حتی او هم به طمع گنج‌بخشی تو آمده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "آمد چو گدایان بسر راهت مار",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

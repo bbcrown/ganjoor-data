@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh197",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل عاشقانه وصف گرفتاری شاعر در دام معشوقی زیبا و ستمگر است. عاشق از چشم نیمه‌باز و مست، قامت، نگاه آهووار، زلف دراز و کاکل یار سخن می‌گوید و خود را شکار او می‌داند. می‌گوید برخلاف دیگر عاشقان، تنها دیدار جلوهٔ قامت یار را می‌خواهد. در بیت پایان، خاقان (تخلص شاعر) حال خود را از تاخت‌وتاز آن ترکِ زیبارو ویران می‌خواند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "منم کشته نرگس نیم نازی\r\nز خود رفته از غمزه مست نازی\r\nز هر یار هر عاشقی خواست چیزی\r\nمن و جلوه قامت جلوه سازی\r\nتنی خسته دارم ز آهونگاهی\r\nدلی بسته دارم به زلف درازی\r\nپریشانم از کاکل صیدبندی\r\nخروشانم از چنگل شاه بازی\r\nچه پرسی ز خاقان که چون است حالت\r\nخراب است حال وی از ترک تازی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمنم کشته نرگس نیم نازی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز خود رفته از غمزه مست نازی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز هر یار هر عاشقی خواست چیزی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن و جلوه قامت جلوه‌سازی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتنی خسته دارم ز آهونگاهی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدلی بسته دارم به زلف درازی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپریشانم از کاکل صیدبندی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخروشانم از چنگل شاه‌بازی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه پرسی ز خاقان که چون است حالت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخراب است حال وی از ترک‌تازی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 23
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "منم کشته نرگس نیم نازی",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کشتهٔ چشم نیمه‌باز و پرناز یاری هستم و از کرشمهٔ چشم مست و نازنینش از خود بی‌خود شده‌ام."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "ز هر یار هر عاشقی خواست چیزی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر عاشقی از یار خود چیزی خواست، اما خواستهٔ من تنها تماشای جلوهٔ قامت آن محبوبِ جلوه‌گر است."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "تنی خسته دارم ز آهونگاهی",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تنم از نگاه یاری با چشمانی چون آهو خسته و رنجور است و دلم در بند زلف بلند او گرفتار است."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "پریشانم از کاکل صیدبندی",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از کاکل یاری که چون دام شکار دل‌هاست پریشان‌حالم و از چنگال آن یار که چون شاهباز شکار می‌کند، فریاد و ناله سر می‌دهم."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "چه پرسی ز خاقان که چون است حالت",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر خطاب به پرسنده می‌گوید: چرا از حال خاقان می‌پرسی؟ حال او از تاخت‌وتاز و یغماگری معشوقی ترک‌نژاد ویران و پریشان است."
     },
     {
       "VOrder": 10,

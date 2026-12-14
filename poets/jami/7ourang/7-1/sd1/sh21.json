@@ -6,7 +6,7 @@
   "FullUrl": "/jami/7ourang/7-1/sd1/sh21",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: بیت‌های فوق به توضیح معنای \u0022لااله الاالله\u0022 می‌پردازند. شاعر بیان می‌کند که در حقیقت، آنچه مشرکان به عنوان خدا می‌خوانند، در واقع تنها یک حقیقت است که همان هستی مطلق یا حق است. این دو در واقع یکی هستند و درک این موضوع به نوعی شناخت و آگاهی نیاز دارد. همچنین، فارق بین تقید و اطلاق وجود ندارد و در نهایت همه چیز به یک حقیقت واحد برمی‌گردد.",
+  "PoemSummary": "هوش مصنوعی: جامی در این بخش سخن یکی از عارفان بزرگ را به نظم درمی‌آورد که معنای «لا اله الا الله» این است که هیچ چیزی که خدا خوانده می‌شود غیر از خدا نیست. به بیان او، حتی معبودی که مشرکان از روی نادانی می‌پرستند، در حقیقت جلوه‌ای از حق است که هستیِ مطلق است. تفاوت آن معبود با حق تنها در مقید بودن و مطلق بودن است. این تفسیر بر پایهٔ اندیشهٔ وحدت وجود استوار است.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "معنی لااله الاالله\r\nآن بود پیش عارف آگاه\r\nکانچه خوانند مشرکانش خدا\r\nگرچه باشد ز فرط جهل و عما\r\nنیست آن در حقیقت الا حق\r\nکه بود عین هستی مطلق\r\nهر دو هستند فی الحقیقه یکی\r\nنیست قطعا درین دقیقه شکی\r\nدر میان نسیت از کمال وفاق\r\nفارقی جز تقید و اطلاق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمعنی لااله الاالله\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن بود پیش عارف آگاه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکانچه خوانند مشرکانش خدا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرچه باشد ز فرط جهل و عما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیست آن در حقیقت الا حق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه بود عین هستی مطلق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر دو هستند فی الحقیقه یکی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیست قطعا درین دقیقه شکی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر میان نسیت از کمال وفاق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفارقی جز تقید و اطلاق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "اه",
       "PlainText": "معنی لااله الاالله\r\nآن بود پیش عارف آگاه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمعنی لااله الاالله\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن بود پیش عارف آگاه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ا",
       "PlainText": "کانچه خوانند مشرکانش خدا\r\nگرچه باشد ز فرط جهل و عما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکانچه خوانند مشرکانش خدا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرچه باشد ز فرط جهل و عما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ق",
       "PlainText": "نیست آن در حقیقت الا حق\r\nکه بود عین هستی مطلق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیست آن در حقیقت الا حق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه بود عین هستی مطلق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "کی",
       "PlainText": "هر دو هستند فی الحقیقه یکی\r\nنیست قطعا درین دقیقه شکی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر دو هستند فی الحقیقه یکی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیست قطعا درین دقیقه شکی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "اق",
       "PlainText": "در میان نسیت از کمال وفاق\r\nفارقی جز تقید و اطلاق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر میان نسیت از کمال وفاق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفارقی جز تقید و اطلاق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: این جمله به این معناست که مفهوم \u0022لا اله الا الله\u0022 (یعنی هیچ معبودی جز خدا وجود ندارد) برای عارفان آگاه و دانا، به گونه‌ای عمیق و خاص درک می‌شود. آنها به واقعیت این عبارت و تأثیرات آن در زندگی معنوی و وجودی پی می‌برند."
+      "CoupletSummary": "هوش مصنوعی: عارفِ آگاه معنای «لا اله الا الله» را چنین می‌داند که در بیت‌های بعد می‌آید."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: هر چیزی که مشرکان به عنوان خدا می‌خوانند، هرچند که بر اثر نادانی و جهل باشد، باز هم وجودش معتبر نیست."
+      "CoupletSummary": "هوش مصنوعی: آنچه مشرکان آن را خدا می‌نامند، هرچند این نام‌گذاری از شدت نادانی و کوردلی آنان باشد،"
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: در واقع چیزی جز حقیقت وجود ندارد و حقیقت همان وجود مطلق است."
+      "CoupletSummary": "هوش مصنوعی: در حقیقت چیزی جز حق نیست؛ زیرا حق عینِ هستیِ مطلق است و هر چه هست از وجود او بهره دارد."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: در واقع، هر دو به یک حقیقت اشاره دارند و به هیچ وجه در این لحظه تردیدی وجود ندارد."
+      "CoupletSummary": "هوش مصنوعی: آن معبودِ مشرکان و حق در حقیقتِ وجود یکی هستند و در این نکتهٔ باریک هیچ تردیدی نیست."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: در میان واقعیت، از کمال توافق هیچ تفاوتی جز محدودیت و آزادی وجود ندارد."
+      "CoupletSummary": "هوش مصنوعی: میان آن دو، از شدت یگانگی، هیچ جدایی‌ای نیست جز اینکه یکی وجودِ مقید و محدود است و دیگری وجودِ مطلق و بی‌قید."
     },
     {
       "VOrder": 10,

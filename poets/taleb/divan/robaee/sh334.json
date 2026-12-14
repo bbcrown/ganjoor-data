@@ -1,0 +1,56 @@
+{
+  "Id": 153957,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۳۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۳۴",
+  "FullUrl": "/taleb/divan/robaee/sh334",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: طالب در این رباعی می‌گوید لطف و شیرینی سخن او چیزی معنوی است که با لب و دهان درک نمی‌شود. او سخن را به روح و لب را به بدن مانند می‌کند و نتیجه می‌گیرد که تنها دل می‌تواند حلاوت سخن را بفهمد، همان‌گونه که کام و دهان شیرینی جان را نمی‌شناسند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ننشناسد",
+      "PlainText": "لب چاشنی کلام من نشناسد\r\nآری مزه روح بدن نشناسد\r\nادراک حلاوت سخن کار دل است\r\nشیرینی جان کام و دهن نشناسد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلب چاشنی کلام من نشناسد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآری مزهٔ روح بدن نشناسد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eادراک حلاوت سخن کار دل است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشیرینی جان کام و دهن نشناسد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "لب چاشنی کلام من نشناسد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: لب، که سخن را بر زبان می‌آورد، طعم و چاشنی واقعی سخن مرا درک نمی‌کند؛ همان‌گونه که تن مزهٔ روح را نمی‌شناسد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "آری مزهٔ روح بدن نشناسد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "ادراک حلاوت سخن کار دل است",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دریافتن شیرینی سخن کار دل است، نه کار دهان؛ چنان‌که کام و دهان شیرینی جان را نمی‌چشند و نمی‌شناسند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "شیرینی جان کام و دهن نشناسد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

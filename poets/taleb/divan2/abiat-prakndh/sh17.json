@@ -1,0 +1,40 @@
+{
+  "Id": 154581,
+  "CatId": 3502,
+  "Title": "شمارهٔ  ۱۷",
+  "FullTitle": "طالب آملی » افزوده‌ها از نسخ دیگر » ابیات پراکنده » شمارهٔ  ۱۷",
+  "FullUrl": "/taleb/divan2/abiat-prakndh/sh17",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت از ژرفای غمی می‌گوید که شراب نیز چاره‌اش نیست. شاعر با تقابل «خالی شدن شیشه» و «خالی نشدن دل از غم» نشان می‌دهد که حتی نوشیدن صد سبو می ذره‌ای شادی به او نداده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "الینشد",
+      "PlainText": "شیشه خالی گشت و ما را غم ز دل خالی نشد\r\nصد سبو می باعث یک ذره خوشحالی نشد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشیشه خالی گشت و ما را غم ز دل خالی نشد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصد سبو می باعث یک ذره خوشحالی نشد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Takbeyt",
+      "CoupletsCount": 1
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "شیشه خالی گشت و ما را غم ز دل خالی نشد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شیشهٔ شراب تمام و خالی شد، اما غم از دل ما بیرون نرفت. حتی صد کوزه شراب هم ذره‌ای شادی برای ما نیاورد؛ یعنی غم ما چنان سنگین است که شراب، که چارهٔ همیشگی غم است، بر آن اثری ندارد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "صد سبو می باعث یک ذره خوشحالی نشد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    }
+  ]
+}

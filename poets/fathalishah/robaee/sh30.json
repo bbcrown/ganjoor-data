@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/robaee/sh30",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی با تصویر جلوه‌کردن گل از شاخه و آواز بلبل در کنار آن آغاز می‌شود. سپس حمامی را وصف می‌کند که از زیبارویان گل‌اندام مانند باغی پر از گل شده است. تکرار واژهٔ «گل» و ایهام آن میان گلِ باغ، زیبارویان و گلِ سرشوی حمام، هنر اصلی این رباعی است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "از حجله شاخ جلوه  کرد بر گل\r\nبلبل به نوای جان فزا در بر گل\r\nحمام چو صحن چمن از گل بدنان\r\nگل بر سر گل ریخته گل بر سر گل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز حجله شاخ جلوه‌ کرد بر گل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبلبل به نوای جان‌فزا در بر گل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحمام چو صحن چمن از گل‌بدنان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگل بر سر گل ریخته گل بر سر گل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "از حجله شاخ جلوه‌ کرد بر گل",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گل از حجله و پردهٔ شاخه بیرون آمد و جلوه‌گری کرد، و بلبل با آوازی جان‌افزا در کنار گل نغمه می‌خواند."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "حمام چو صحن چمن از گل‌بدنان",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گرمابه از زیبارویانِ گل‌اندام مانند صحن باغ پر از گل شده است. گل‌اندامان بر سر هم گل (یا گلِ سرشوی) می‌ریزند و گویی گل بر سر گل ریخته شده است."
     },
     {
       "VOrder": 4,

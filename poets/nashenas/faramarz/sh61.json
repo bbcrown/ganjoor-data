@@ -6,7 +6,7 @@
   "FullUrl": "/nashenas/faramarz/sh61",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این شعر، گفتگویی بین دو نفر در مورد روشنی و زیبایی وجود دارد. یک نفر از دیگری می‌خواهد توضیح دهد که چه چیزی می‌تواند روشن‌تر از خورشید باشد. پاسخ داده می‌شود که دل پاک و صافی، از خورشید نیز درخشان‌تر است و می‌توان بر آن امید بست. در مقابل، دل تیره و ناپاک، حتی اگر مملو از چیزهای ارزشمند باشد، ارزش زیادی ندارد. این بیان بر اهمیت پاکی و روشنی درون انسان‌ها تأکید دارد.",
+  "PoemSummary": "هوش مصنوعی: در این بخش، فرامرز از برهمنِ پیر می‌پرسد چه چیزی از خورشید روشن‌تر است. برهمن نخست با پرسشی او را به اندیشه وامی‌دارد و سپس پاسخ می‌دهد که دلِ پاک و صاف از خورشید روشن‌تر و امیدبخش‌تر است. در برابر، دلِ تیره و نادان را بی‌ارزش می‌شمارد، هرچند فراوان باشد.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "دگر گفت کای مهتر پاک زیست\r\nبگویی که روشن تر از شید چیست\r\nبه پاسخ بدو گفت تا بنده ای\r\nز خورشید رخشنده تر دیده ای\r\nبه پاسخ بدو گفت پس هوشمند\r\nز خورشید روشن تر و دل پسند\r\nدل پاک و صافی ز خورشید به\r\nبدو در توان بستن امید به\r\nدل تیره و زشت و ناهوشیار\r\nنیرزد به چیز ار بود صدهزار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگر گفت کای مهتر پاک زیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبگویی که روشن تر از شید چیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه پاسخ بدو گفت تا بنده ای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز خورشید رخشنده تر دیده ای؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه پاسخ بدو گفت پس هوشمند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز خورشید روشن تر و دل پسند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل پاک و صافی ز خورشید به\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدو در توان بستن امید به\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل تیره و زشت و ناهوشیار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیرزد به چیز ار بود صدهزار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "یست",
       "PlainText": "دگر گفت کای مهتر پاک زیست\r\nبگویی که روشن تر از شید چیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگر گفت کای مهتر پاک زیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبگویی که روشن تر از شید چیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "دهای",
       "PlainText": "به پاسخ بدو گفت تا بنده ای\r\nز خورشید رخشنده تر دیده ای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه پاسخ بدو گفت تا بنده ای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز خورشید رخشنده تر دیده ای؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ند",
       "PlainText": "به پاسخ بدو گفت پس هوشمند\r\nز خورشید روشن تر و دل پسند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه پاسخ بدو گفت پس هوشمند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز خورشید روشن تر و دل پسند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "یدبه",
       "PlainText": "دل پاک و صافی ز خورشید به\r\nبدو در توان بستن امید به",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل پاک و صافی ز خورشید به\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبدو در توان بستن امید به\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ار",
       "PlainText": "دل تیره و زشت و ناهوشیار\r\nنیرزد به چیز ار بود صدهزار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل تیره و زشت و ناهوشیار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیرزد به چیز ار بود صدهزار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: دیگری گفت: ای بزرگوار، تو که زندگی پاک و بی‌عیبی داری، آیا می‌توانی بگویی که چه چیزی از نور ماه روشن‌تر است؟"
+      "CoupletSummary": "هوش مصنوعی: فرامرز باز پرسید: ای بزرگِ پاک‌زندگی، بگو چه چیزی از خورشید روشن‌تر است؟"
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: به او پاسخ داد: آیا تا به حال بنده‌ای را دیده‌ای که از تابش نور خورشید زیباتر باشد؟"
+      "CoupletSummary": "هوش مصنوعی: برهمن در پاسخ، پرسشی برگرداند: تا زمانی که زنده‌ای (یا بنده‌ای)، آیا چیزی درخشان‌تر از خورشید دیده‌ای؟"
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: او به او پاسخ داد که من از خورشید هم باهوش‌تر و دلنشین‌تر هستم."
+      "CoupletSummary": "هوش مصنوعی: سپس آن مرد خردمند پاسخ داد که چیزی هست که از خورشید روشن‌تر و پسندیده‌تر است."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اگر دل انسان پاک و صاف باشد، می‌تواند به نور خورشید امید بندد."
+      "CoupletSummary": "هوش مصنوعی: دلِ پاک و بی‌آلایش از خورشید برتر است، و بهتر می‌توان به آن امید بست."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: دل سیاه و ناپاک، هرچقدر هم که چیزهای باارزشی داشته باشد، ارزش ندارد."
+      "CoupletSummary": "هوش مصنوعی: اما دلِ تاریک و زشت و بی‌خرد هیچ ارزشی ندارد، حتی اگر صدهزار از آن باشد."
     },
     {
       "VOrder": 10,

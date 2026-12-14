@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghazal/sh937",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این غزل از رنج و فداکاری عاشق سخن می‌گوید: شرط عبادت در عشق، شستن دست به خون دل است و عاشق بهای خود را به معشوق وامی‌گذارد. خود را شهید عشق می‌داند که نباید بر او گریست، دل گم‌شده‌اش را از خوبرویان می‌طلبد و حتی پیش از کشته شدن، بوسه‌ای از معشوق می‌خواهد. در پایان، با بازی با واژهٔ «ساده»، سادگی سخن خود را به دیدن روی سادهٔ معشوق نسبت می‌دهد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "تا دست به خون دل نشویی\r\nدر معبد عشق بی وضویی\r\nپرسی از من که قیمتت چیست\r\nای صاحب بنده هرچه گویی\r\nای دیده به حال من مریز اشک\r\nیعنی که شهید را نشویی\r\nای خوش پسران به راه مردم\r\nگم گشته دل مرا بجویی\r\nگر یابی زنده آن حزین را\r\nآهسته سلام من بگویی\r\nبگزار که یک دو بوسه گیرم\r\nدر قتلم اگر بهانه جویی\r\nواقف آن روی ساده دیده است\r\nعیبش نکنی به ساده گویی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا دست به خون دل نشویی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر معبد عشق بی‌وضویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپرسی از من که قیمتت چیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای صاحب بنده هرچه گویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای دیده به حال من مریز اشک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیعنی که شهید را نشویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای خوش‌پسران به راه مردم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگم گشته دل مرا بجویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر یابی زنده آن حزین را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآهسته سلام من بگویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبگزار که یک دو بوسه گیرم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر قتلم اگر بهانه جویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eواقف آن روی ساده دیده است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعیبش نکنی به ساده‌گویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "تا دست به خون دل نشویی",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا وقتی دستت را با خون دل نشسته‌ای، در پرستشگاه عشق مانند کسی هستی که وضو ندارد و عبادتش درست نیست. یعنی شرط ورود به عشق، رنج و خون دل خوردن است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "پرسی از من که قیمتت چیست",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از من می‌پرسی که بهای تو چیست؛ ای صاحب و خداوندگار این بنده، هر چه تو بگویی همان است. عاشق اختیار ارزش خود را به معشوق می‌سپارد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "ای دیده به حال من مریز اشک",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای چشم، بر حال من اشک مریز؛ زیرا من شهید عشقم و شهید را غسل نمی‌دهند. گریستن بر من مانند شستن شهید است که روا نیست."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "ای خوش‌پسران به راه مردم",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای زیبارویان، دل گم‌شدهٔ مرا در راه و میان مردم جست‌وجو کنید. دل عاشق در کوی خوبان گم شده است."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "گر یابی زنده آن حزین را",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر آن دل غمگین را زنده یافتید، آهسته سلام مرا به او برسانید."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "بگزار که یک دو بوسه گیرم",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر برای کشتن من بهانه می‌جویی، بگذار پیش از آن یکی دو بوسه از تو بگیرم تا بهانه‌ات کامل شود."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "واقف آن روی ساده دیده است",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: واقف آن چهرهٔ سادهٔ بی‌موی معشوق را دیده است؛ پس اگر ساده و بی‌پیرایه سخن می‌گوید، بر او خرده مگیر. «ساده» در دو معنا بازی شده است."
     },
     {
       "VOrder": 14,

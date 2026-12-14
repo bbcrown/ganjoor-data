@@ -1,0 +1,56 @@
+{
+  "Id": 153995,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۷۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۷۲",
+  "FullUrl": "/taleb/divan/robaee/sh372",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی از یگانگی عاشق با معشوق سخن می‌گوید. عاشق چنان از آنِ معشوق شده که خوی او را در درون خود یافته است. در پایان می‌گوید که هنگام سرزنشِ معشوق، نیمی از رنجش او از معشوق است و نیمی از خودش، زیرا میان آن دو جدایی نمانده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یمازخود",
+      "PlainText": "من زآن توأم زآن بودم بیم از خود\r\nخوی تو دل گرفت تعلیم از خود\r\nیکرنگ توأم چنانکه هنگام عتاب\r\nنیمی ز تو آزرده شوم نیم از خود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن زآن توأم زآن بودم بیم از خود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخوی تو دل گرفت تعلیم از خود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکرنگ توأم چنانکه هنگام عتاب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیمی ز تو آزرده شوم نیم از خود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "من زآن توأم زآن بودم بیم از خود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چون من از آنِ تو و یکی با تو هستم، از خودم نیز همان‌گونه می‌ترسم که از تو؛ دلِ من خوی و رفتار تو را از درون خودش آموخته است، یعنی چنان با تو یکی شده که خوی تو را در خود دارد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "خوی تو دل گرفت تعلیم از خود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "یکرنگ توأم چنانکه هنگام عتاب",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن‌قدر با تو یکرنگ و یگانه‌ام که وقتی بر من خشم می‌گیری و سرزنشم می‌کنی، نیمی از رنجشم از توست و نیمی از خودم؛ چون من و تو یکی هستیم و خشم تو خشم من نیز هست."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "نیمی ز تو آزرده شوم نیم از خود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

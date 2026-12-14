@@ -1,0 +1,56 @@
+{
+  "Id": 153932,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۰۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۰۹",
+  "FullUrl": "/taleb/divan/robaee/sh309",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف شبی جشن و شادمانی و در ستایش پادشاه است. شاعر می‌گوید امشب شادی از دل‌های اندوهگین و گل نشاط از زمین می‌روید. سپس روییدن گل آتشین از خاک در زمستان را، که احتمالاً اشاره به آتش‌بازی جشن است، نشانهٔ کوچکی از عدل پادشاه می‌شمارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ینمیروید",
+      "PlainText": "امشب طرب از دل حزین می روید\r\nگلهای نشاط از زمین می روید\r\nیک شمه ز عدل خسروست اینکه ز خاک\r\nدر موسم دی گل آتشین می روید",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eامشب طرب، از دل حزین می‌روید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگلهای نشاط، از زمین می‌روید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیک شمه ز عدل خسروست اینکه ز خاک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر موسم دی گل آتشین می‌روید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "امشب طرب، از دل حزین می‌روید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: امشب شادی حتی از دل غمگین می‌جوشد و گل‌های شادمانی از زمین سر برمی‌آورند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "گلهای نشاط، از زمین می‌روید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "یک شمه ز عدل خسروست اینکه ز خاک",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اینکه در فصل دی (زمستان) از خاک گل آتشین می‌روید، تنها اندکی از نشانه‌های عدالت پادشاه است. «گل آتشین» احتمالاً به آتش‌بازی یا آتش‌های جشن آن شب اشاره دارد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "در موسم دی گل آتشین می‌روید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

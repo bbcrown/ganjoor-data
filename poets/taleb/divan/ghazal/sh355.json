@@ -1,0 +1,56 @@
+{
+  "Id": 152284,
+  "CatId": 3496,
+  "Title": "شمارهٔ  ۳۵۵",
+  "FullTitle": "طالب آملی » دیوان اشعار » غزلیات » شمارهٔ  ۳۵۵",
+  "FullUrl": "/taleb/divan/ghazal/sh355",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این دو بیت دربارهٔ رفتن یاری است که به سفر رفته است. عاشق می‌گوید یار قرار دلش را برد و به جایش هزار غم برایش گذاشت. او امید داشت مانند سایه همراه یار برود، اما یار او را مثل نقش پایش بر خاک جا گذاشت و رفت.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "مسپردورفت",
+      "PlainText": "آن نو سفر قرار دلم جمله برد و رفت\r\nنقد هزار غم بکنارم سپرد و رفت\r\nگفتم که همچو سایه برد دوست همرهم\r\nچون نقش پای خویش بخاکم سپرد و رفت",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن نو سفر قرار دلم جمله برد و رفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنقد هزار غم بکنارم سپرد و رفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفتم که همچو سایه برد دوست همرهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون نقش پای خویش بخاکم سپرد و رفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghazal",
+      "CoupletsCount": 2,
+      "MetreId": 1
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آن نو سفر قرار دلم جمله برد و رفت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن یار تازه‌سفر همهٔ آرام و قرار دلم را با خود برد و رفت، و به جای آن هزار غم نقد و آماده را در آغوشم گذاشت و رفت."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "نقد هزار غم بکنارم سپرد و رفت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گفتم که همچو سایه برد دوست همرهم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گمان می‌کردم یار مرا مانند سایه همراه خود خواهد برد، اما مرا همچون جای پای خودش به خاک سپرد و رها کرد و رفت؛ یعنی مرا خوار و افتاده بر زمین واگذاشت."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چون نقش پای خویش بخاکم سپرد و رفت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

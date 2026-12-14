@@ -1,0 +1,56 @@
+{
+  "Id": 153686,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۳",
+  "FullUrl": "/taleb/divan/robaee/sh63",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر خود را با تخلصش، طالب، خطاب می‌کند و می‌گوید که امروز دلش غمگین‌تر و گریه‌اش پرسوزتر از همیشه است. سپس از خود می‌خواهد که سکوت را بشکند و بسراید، زیرا امروز آواز او با شیون آمیخته است و شعرش از همین درد اثر بیشتری دارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یزترست",
+      "PlainText": "طالب دلت امروز غم انگیز ترست\r\nشادابی گریه ات نمک ریز ترست\r\nبا دست و زبان قفل ترنم بگشای\r\nامروز که نغمه شیون آمیز ترست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E(طالب) دلت امروز غم انگیز ترست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشادابی گریه‌ات نمک ریز ترست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا دست و زبان قفل ترنم بگشای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eامروز که نغمه شیون آمیز ترست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "(طالب) دلت امروز غم انگیز ترست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای طالب، دل تو امروز بیش از همیشه غمگین و غم‌آفرین است و گریه‌ات تازه‌تر و پرسوزتر شده است؛ چنان‌که اشکت گویی بر زخم دل نمک می‌پاشد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "شادابی گریه‌ات نمک ریز ترست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "با دست و زبان قفل ترنم بگشای",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: حالا که نغمه و آوازت امروز بیش از همیشه با ناله و شیون آمیخته است، با دست و زبان قفل سکوت را باز کن و سرودن و نغمه‌سرایی را آغاز کن."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "امروز که نغمه شیون آمیز ترست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

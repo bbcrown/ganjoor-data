@@ -1,0 +1,56 @@
+{
+  "Id": 155294,
+  "CatId": 3534,
+  "Title": "شماره ۱۶۵",
+  "FullTitle": "رضی‌الدین نیشابوری » رضی نامه (اشعار نویافته) » رباعیات » شماره ۱۶۵",
+  "FullUrl": "/rn/raziname/robaee/sh165",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: شاعر به معشوق می‌گوید که سینه‌ها و دل‌های بسیاری را با فراق و اشتیاق خود می‌سوزاند. سپس با نکته‌ای ظریف می‌افزاید که دل او جایگاه و منزل معشوق شده است، پس معشوق با سوزاندن این دل، خانهٔ خودش را به آتش می‌کشد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اقخودمیسوزی",
+      "PlainText": "بس سینه که در فراق خود می سوزی\r\nبس دل که در اشتیاق خود می سوزی\r\nواین دل که به اتفاق خود می سوزی\r\nمن بیزارم وثاق خود می سوزی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبس سینه که در فراق خود می‌سوزی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبس دل که در اشتیاق خود می‌سوزی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eواین دل که به اتفاق خود می‌سوزی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن بیزارم وثاق خود می‌سوزی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "بس سینه که در فراق خود می‌سوزی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق، سینه‌های بسیاری را با دوری از خودت می‌سوزانی و دل‌های بسیاری را در آتش شوق دیدار خودت می‌سوزانی."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بس دل که در اشتیاق خود می‌سوزی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "واین دل که به اتفاق خود می‌سوزی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: و این دل مرا که به خواست و ارادهٔ خودت می‌سوزانی، دیگر از آنِ من نیست و من از آن بیزار و بی‌خبرم؛ این دل خانه و جایگاه توست و تو در واقع خانهٔ خودت را می‌سوزانی."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "من بیزارم وثاق خود می‌سوزی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

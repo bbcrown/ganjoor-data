@@ -6,7 +6,7 @@
   "FullUrl": "/safa/divan/masnavi/sh17",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر روایت‌گر سیر و سفر سالکان و انسان‌هاست. شاعر به این نکته اشاره دارد که هیچ‌گاه پایان یا انتهایی برای روند سیر و تکامل انسان وجود ندارد. هرچند در این بحث ممکن است که شخصی درست و قابل اعتماد باشد، اما در نهایت به تحقیق و دقت بیشتری نیاز داریم.",
+  "PoemSummary": "هوش مصنوعی: این بخش پرسش هفتم از رشته‌ای پرسش و پاسخ عرفانی است. پرسنده دو قول ناسازگار را پیش می‌نهد: گروهی می‌گویند سیر سالک نهایت دارد و صاحب‌نظری راستگو می‌گوید سیر آدمی بی‌پایان است. سپس می‌پرسد که آیا این دو سخن را می‌توان با هم سازگار کرد یا یکی از آن‌ها نادرست است؛ پاسخ در بخش بعد می‌آید.",
   "Metre": {
     "Id": 12,
     "Rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)"
@@ -21,7 +21,8 @@
       "PlainText": "چنین کردند از قومی روایت\r\nکه سیر سالکان دارد نهایت\r\nو گوید آنکه در گفتش خطا نیست\r\nکه سیر آدمی را انتهی نیست\r\nتوان دادن درین گفتار توفیق\r\nو یا باشد یکی بیرون ز تحقیق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنین کردند از قومی روایت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه سیر سالکان دارد نهایت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو گوید آنکه در گفتش خطا نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه سیر آدمی را انتهی نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتوان دادن درین گفتار توفیق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو یا باشد یکی بیرون ز تحقیق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ایت",
       "PlainText": "چنین کردند از قومی روایت\r\nکه سیر سالکان دارد نهایت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچنین کردند از قومی روایت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه سیر سالکان دارد نهایت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "انیست",
       "PlainText": "و گوید آنکه در گفتش خطا نیست\r\nکه سیر آدمی را انتهی نیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eو گوید آنکه در گفتش خطا نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه سیر آدمی را انتهی نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "یق",
       "PlainText": "توان دادن درین گفتار توفیق\r\nو یا باشد یکی بیرون ز تحقیق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتوان دادن درین گفتار توفیق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو یا باشد یکی بیرون ز تحقیق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -62,7 +69,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: یک گروهی داستانی را روایت کرده‌اند که نشان می‌دهد سفر سالکان به کجا ختم می‌شود."
+      "CoupletSummary": "هوش مصنوعی: از گروهی چنین نقل کرده‌اند که سیر و سفر روحانی سالکان راه حق پایانی دارد و به جایی ختم می‌شود."
     },
     {
       "VOrder": 2,
@@ -79,7 +86,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: می‌گوید کسی که در کلامش اشتباهی نیست، سفر و تلاش انسان هیچ‌گاه پایان نمی‌یابد."
+      "CoupletSummary": "هوش مصنوعی: اما کسی که سخنش خطا ندارد (عارف یا حکیم معتبر) می‌گوید که سیر و کمال‌یابی انسان پایانی ندارد."
     },
     {
       "VOrder": 4,
@@ -96,7 +103,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: در این سخن، ممکن است توفیق و موفقیت به دست آید، یا ممکن است چیزی فراتر از جستجو و تحقیق وجود داشته باشد."
+      "CoupletSummary": "هوش مصنوعی: پرسش این است که آیا می‌توان میان این دو سخن سازگاری و جمع برقرار کرد، یا یکی از آن دو از حقیقت بیرون و نادرست است؟"
     },
     {
       "VOrder": 6,

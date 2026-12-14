@@ -1,0 +1,86 @@
+{
+  "Id": 154693,
+  "CatId": 3508,
+  "Title": "شمارهٔ  ۶",
+  "FullTitle": "افضل‌الدین کرمانی » اشعار نویافته » شمارهٔ  ۶",
+  "FullUrl": "/afzal/no/sh6",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزلی کوتاه و عاشقانه است که شاعر در آن از معشوق می‌خواهد با زلف فریبنده و غمزهٔ خونریزش بر عاشق ستم نکند. سپس از انتظار چشمش برای دیدار وعده‌داده‌شده و از نوشیدن پیوستهٔ غم عشق در بزم هوای او سخن می‌گوید. در پایان، با فداکاری عاشقانه، برای ماندگاری زیبایی معشوق دعا می‌کند و مرگ دل خود در شب غم را ناچیز می‌شمارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ارخویشتن",
+      "PlainText": "بگشای بند طره طرار خویشتن\r\nبربند دست غمزه خونخوار خویشتن\r\nچشم من است معتکف کوی انتظار\r\nتا داده ای تو وعده دیدار خویشتن\r\nدر مجلس هوای تو هر دم همی کشم\r\nبر مستی غم از دل هشیار خویشتن\r\nروز بقای حسن تو باد ایمن از زوال\r\nدل گو بمیر در شب تیمار خویشتن",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبگشای بند طره طرار خویشتن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبربند دست غمزه خونخوار خویشتن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچشم من است معتکف کوی انتظار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا داده‌ای تو وعده دیدار خویشتن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر مجلس هوای تو هر دم همی کشم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر مستی غم از دل هشیار خویشتن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروز بقای حسن تو باد ایمن از زوال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل گو بمیر در شب تیمار خویشتن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Generic",
+      "CoupletsCount": 4,
+      "MetreId": 1
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "بگشای بند طره طرار خویشتن",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق، گره زلف دلربا و فریبنده‌ات را باز کن و دست نگاه و کرشمهٔ خونریزت را ببند؛ یعنی با زلف دل‌ببر و با غمزه عاشقان را نکش."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بربند دست غمزه خونخوار خویشتن",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چشم من است معتکف کوی انتظار",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از وقتی که وعدهٔ دیدار خود را به من داده‌ای، چشم من مانند معتکفی در کوی انتظار نشسته و از آن‌جا بیرون نمی‌رود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تا داده‌ای تو وعده دیدار خویشتن",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 5,
+      "Position": "Right",
+      "Text": "در مجلس هوای تو هر دم همی کشم",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در بزم عشق تو، هر لحظه از دل هشیار خود بر مستیِ غم می‌نوشم؛ یعنی با آن‌که دلم هشیار است، پیوسته جام غم عشق تو را سر می‌کشم و از آن مست می‌شوم."
+    },
+    {
+      "VOrder": 6,
+      "Position": "Left",
+      "Text": "بر مستی غم از دل هشیار خویشتن",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 7,
+      "Position": "Right",
+      "Text": "روز بقای حسن تو باد ایمن از زوال",
+      "CoupletIndex": 3,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دعا می‌کنم روزگار زیبایی تو همیشه پایدار و از نابودی در امان باشد؛ دل من اگر می‌خواهد در شب غم و رنج خود بمیرد، بگذار بمیرد."
+    },
+    {
+      "VOrder": 8,
+      "Position": "Left",
+      "Text": "دل گو بمیر در شب تیمار خویشتن",
+      "CoupletIndex": 3,
+      "SectionIndex1": 0
+    }
+  ]
+}

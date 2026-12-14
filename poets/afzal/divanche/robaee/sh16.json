@@ -1,0 +1,56 @@
+{
+  "Id": 154682,
+  "CatId": 3507,
+  "Title": "شمارهٔ  ۱۶",
+  "FullTitle": "افضل‌الدین کرمانی » دیوانچهٔ اشعار » رباعیات » شمارهٔ  ۱۶",
+  "FullUrl": "/afzal/divanche/robaee/sh16",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی با بازی با چهار عنصر خاک، باد، آب و آتش اندرز می‌دهد. شاعر می‌گوید خاکسارِ دلی باش که دنیا را هیچ می‌داند، با خرد آتش هوس را کم کن، بازیچهٔ هر بادی مشو و آتش غم را با آبِ شادی فرو بنشان.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "م",
+      "PlainText": "شو خاک دلی که باد دارد عالم\r\nوز آب خرد کن آتش سودا کم\r\nچون خاک مشو سغبه بادی هر دم\r\nوز آب طرف فرونشان آتش غم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشو خاک دلی که باد دارد عالم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز آب خرد کن آتش سودا کم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون خاک مشو سغبه بادی هر دم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز آب طرف فرونشان آتش غم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "شو خاک دلی که باد دارد عالم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در برابر دلی فروتن و خاکسار باش که جهان را باد و بی‌ارزش می‌شمارد. با آب عقل و خرد، آتش هوس و خیال‌های سودایی را فرو بنشان."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وز آب خرد کن آتش سودا کم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چون خاک مشو سغبه بادی هر دم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مانند خاک نباش که هر لحظه اسیر و بازیچهٔ هر بادی شود؛ یعنی با هر هوس و سخن بی‌پایه‌ای از جا کنده مشو. با آبِ شادی و خرسندی (یا آبی از کناری) آتش اندوه را خاموش کن."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "وز آب طرف فرونشان آتش غم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

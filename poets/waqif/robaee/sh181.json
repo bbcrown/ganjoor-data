@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh181",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف زیبایی معشوق است. نخست چهرهٔ او را برتر از ماه می‌داند و خورشید را در برابرش شرمنده می‌خواند. سپس به نکته‌ای می‌رسد: معشوق چنان زیباست که وقتی در آینه می‌نگرد، خودش هم حیران خود می‌شود و آینه برایش گرداب حیرت می‌گردد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "آن ماه که نیست ماه را صورت او\r\nخورشید خجل می شود از طلعت او\r\nآیینه به کف گرفته حیران خود است\r\nآیینه شده است ورطه حیرت او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن ماه که نیست ماه را صورت او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخورشید خجل می‌شود از طلعت او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآیینه به کف گرفته حیران خود است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآیینه شده است ورطهٔ حیرت او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "آن ماه که نیست ماه را صورت او",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن معشوق ماه‌رو چنان زیباست که ماه آسمان چنین چهره‌ای ندارد و خورشید از دیدن روی تابان او شرمنده می‌شود."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "آیینه به کف گرفته حیران خود است",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: معشوق آینه به دست گرفته و از تماشای زیبایی خود حیران مانده است؛ آینه برای او گردابی شده که در آن غرق حیرت است."
     },
     {
       "VOrder": 4,

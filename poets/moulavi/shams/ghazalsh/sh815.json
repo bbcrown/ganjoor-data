@@ -7,7 +7,7 @@
   "RhymeLetters": "د",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به توصیف اوضاع نابسامان جامعه‌ای می‌پردازد که پر از افرادی است که عقل و خرد را می‌دزدند و به دنبال منفعت شخصی خود هستند. شاعر در مبارزه با این دزدی عقل و خرد، خود را ناتوان می‌بیند و به تجربه تلخی اشاره دارد که به دست \u0022لولی\u0022 (نوعی بی‌مسئولیت و هرج و مرج) می‌افتد. او درد و رنج‌های ناشی از این ناپایداری را بیان می‌کند و در نهایت به این نتیجه می‌رسد که این جهان مانند چشم و شعاعی از حقیقت است که در آن انسان‌ها به دنبال یافتن خرد و درک واقعی هستند. در پایان، شاعر قفل شدن دهانش به دلیل حسادت خدا را توصیف می‌کند که به نوعی مانع از بیان حقایق می‌شود.",
+  "PoemSummary": "هوش مصنوعی: مولانا معشوق را به کولی و کردِ دزدی مانند می‌کند که عقل و دل و جان او را ربوده است. اما این دزد شگفت است: کشتگانش جاودانه می‌شوند، در برابر هر چه می‌برد بخت و زر می‌دهد و دردها را صاف می‌کند. در پایان شاعر می‌گوید غیرت حق دهانش را بسته و نمی‌تواند بیش از این بگوید.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -22,7 +22,8 @@
       "PlainText": "شهر پر شد لولیان عقل دزد\r\nهم بدزدد هم بخواهد دستمزد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشهر پر شد لولیان عقل دزد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهم بدزدد هم بخواهد دستمزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6
     },
     {
       "Index": 1,
@@ -33,7 +34,8 @@
       "PlainText": "هر که بتواند نگه دارد خرد\r\nمن نتانستم مرا باری ببرد\r\nگرد من می گشت یک لولی پریر\r\nهمچنینم برد کلی کرد و مرد\r\nکرد لولی دست خود در خون من\r\nخون من در دست آن لولی فسرد\r\nتا که می شد خون من انگوروار\r\nسال ها انگور دل را می فشرد\r\nکرد دیدم کو کند دزدی ولیک\r\nکرد ما را بین که او دزدید کرد\r\nکی گمان دارد که او دزدی کند\r\nخاصه شه صوفی شد آمد مو سترد\r\nدزد خونی بین که هر کس را که کشت\r\nخضر و الیاسی شد و هرگز نمرد\r\nرخت برد و بخت داد آنگه چه بخت\r\nسیم برد و دامن پرزر شمرد\r\nدردها و دردها را صاف کرد\r\nپیش او آرید هر جا هست درد\r\nاین جهان چشمست و او چون مردمک\r\nتنگ می آید جهان زین مرد خرد\r\nباز رشک حق دهانم قفل کرد\r\nشد کلید و قفل را جایی سپرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که بتواند نگه دارد خرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن نتانستم مرا باری ببرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرد من می‌گشت یک لولی پریر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمچنینم برد کلی کرد و مرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکرد لولی دست خود در خون من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخون من در دست آن لولی فسرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا که می‌شد خون من انگوروار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسال‌ها انگور دل را می‌فشرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکرد دیدم کو کند دزدی ولیک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرد ما را بین که او دزدید کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکی گمان دارد که او دزدی کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخاصه شه صوفی شد آمد مو سترد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدزد خونی بین که هر کس را که کشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخضر و الیاسی شد و هرگز نمرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn8\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرخت برد و بخت داد آنگه چه بخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسیم برد و دامن پرزر شمرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn9\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدردها و دردها را صاف کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیش او آرید هر جا هست درد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn10\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین جهان چشمست و او چون مردمک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتنگ می‌آید جهان زین مرد خرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn11\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباز رشک حق دهانم قفل کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشد کلید و قفل را جایی سپرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 11
+      "CoupletsCount": 11,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -43,7 +45,9 @@
       "RhymeLetters": "رد",
       "PlainText": "هر که بتواند نگه دارد خرد\r\nمن نتانستم مرا باری ببرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که بتواند نگه دارد خرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن نتانستم مرا باری ببرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 3,
@@ -53,7 +57,9 @@
       "RhymeLetters": "همچنینمبردکلیکردومرد",
       "PlainText": "گرد من می گشت یک لولی پریر\r\nهمچنینم برد کلی کرد و مرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرد من می‌گشت یک لولی پریر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمچنینم برد کلی کرد و مرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 4,
@@ -63,7 +69,9 @@
       "RhymeLetters": "خونمندردستانلولیفسرد",
       "PlainText": "کرد لولی دست خود در خون من\r\nخون من در دست آن لولی فسرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکرد لولی دست خود در خون من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخون من در دست آن لولی فسرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 5,
@@ -73,7 +81,9 @@
       "RhymeLetters": "سالهاانگوردلرامیفشرد",
       "PlainText": "تا که می شد خون من انگوروار\r\nسال ها انگور دل را می فشرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا که می‌شد خون من انگوروار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسال‌ها انگور دل را می‌فشرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 6,
@@ -83,7 +93,9 @@
       "RhymeLetters": "کردمارابینکهاودزدیدکرد",
       "PlainText": "کرد دیدم کو کند دزدی ولیک\r\nکرد ما را بین که او دزدید کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکرد دیدم کو کند دزدی ولیک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرد ما را بین که او دزدید کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 7,
@@ -93,7 +105,9 @@
       "RhymeLetters": "د",
       "PlainText": "کی گمان دارد که او دزدی کند\r\nخاصه شه صوفی شد آمد مو سترد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکی گمان دارد که او دزدی کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخاصه شه صوفی شد آمد مو سترد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 8,
@@ -103,7 +117,9 @@
       "RhymeLetters": "خضروالیاسیشدوهرگزنمرد",
       "PlainText": "دزد خونی بین که هر کس را که کشت\r\nخضر و الیاسی شد و هرگز نمرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدزد خونی بین که هر کس را که کشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخضر و الیاسی شد و هرگز نمرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 9,
@@ -113,7 +129,9 @@
       "RhymeLetters": "سیمبردودامنپرزرشمرد",
       "PlainText": "رخت برد و بخت داد آنگه چه بخت\r\nسیم برد و دامن پرزر شمرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرخت برد و بخت داد آنگه چه بخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسیم برد و دامن پرزر شمرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 10,
@@ -123,7 +141,9 @@
       "RhymeLetters": "رد",
       "PlainText": "دردها و دردها را صاف کرد\r\nپیش او آرید هر جا هست درد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدردها و دردها را صاف کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیش او آرید هر جا هست درد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 11,
@@ -133,7 +153,9 @@
       "RhymeLetters": "تنگمیایدجهانزینمردخرد",
       "PlainText": "این جهان چشمست و او چون مردمک\r\nتنگ می آید جهان زین مرد خرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین جهان چشمست و او چون مردمک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتنگ می‌آید جهان زین مرد خرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 12,
@@ -143,7 +165,9 @@
       "RhymeLetters": "رد",
       "PlainText": "باز رشک حق دهانم قفل کرد\r\nشد کلید و قفل را جایی سپرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباز رشک حق دهانم قفل کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشد کلید و قفل را جایی سپرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 13,
@@ -153,7 +177,9 @@
       "RhymeLetters": "زد",
       "PlainText": "شهر پر شد لولیان عقل دزد\r\nهم بدزدد هم بخواهد دستمزد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشهر پر شد لولیان عقل دزد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهم بدزدد هم بخواهد دستمزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -164,7 +190,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: شهر پر از افرادی شده که عقل را به سرقت می‌برند؛ آنها هم دست به دزدی می‌زنند و هم انتظار پاداش و مزد را دارند."
+      "CoupletSummary": "هوش مصنوعی: شهر پر از کولیانی شده که عقل را می‌دزدند؛ هم عقل را می‌ربایند و هم بابت این کار مزد می‌خواهند. مقصود زیبارویان و مستان عشق‌اند که عقل را از عاشق می‌گیرند."
     },
     {
       "VOrder": 2,
@@ -181,7 +207,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 1,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: هر کسی که بتواند عقل و فکر من را حفظ کند، من نتوانستم او را به جایی برسانم."
+      "CoupletSummary": "هوش مصنوعی: هر کس می‌تواند عقلش را نگه دارد؛ من که نتوانستم و دست‌کم مرا با خود برد."
     },
     {
       "VOrder": 4,
@@ -198,7 +224,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 1,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: یک مرد سرگردان و بی‌خانمان به دور من می‌چرخید و در نهایت باعث شد روح و انرژی‌ام را از دست بدهم و تضعیف شوم."
+      "CoupletSummary": "هوش مصنوعی: پریروز کولی‌ای گرد من می‌چرخید و همین‌طور مرا یکسره با خود برد، چنان‌که از خود رفتم و گویی مردم."
     },
     {
       "VOrder": 6,
@@ -215,7 +241,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 1,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: یک جوان کولی در دستانش، خون من را می‌فشارد و در واقع، خون من به دست او سرد و بی‌جان شده است."
+      "CoupletSummary": "هوش مصنوعی: آن کولی دستش را به خون من آغشت و خون من در دست او بسته شد؛ یعنی جان و هستی من به دست او افتاد."
     },
     {
       "VOrder": 8,
@@ -232,7 +258,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 1,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: تا زمانی که می‌توانستم، خون من مانند انگور سال‌ها در دل‌ها فشرده می‌شد و تبدیل به شراب عشق می‌گردید."
+      "CoupletSummary": "هوش مصنوعی: سال‌ها دلِ مرا مانند انگور می‌فشرد تا خونم مانند شیرهٔ انگور، شراب شود؛ یعنی رنج عشق دل را پخته و مست کرد."
     },
     {
       "VOrder": 10,
@@ -249,7 +275,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 1,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: این بیت به نوعی اشاره به این دارد که شخصی را دیدیم که به دزدی مشغول بود، اما در عین حال خودش ما را می‌دید و متوجه می‌شد که ما هم به او نگاه می‌کنیم. به این معناست که او از کار ناپسند خود آگاه است و ما را در حال نظارت بر خود احساس می‌کند."
+      "CoupletSummary": "هوش مصنوعی: کردهایی دیده‌ام که دزدی می‌کنند، اما کرد ما را ببین که خودِ کرد را دزدید؛ یعنی معشوق دزدِ دزدان است و از رباینده هم می‌رباید."
     },
     {
       "VOrder": 12,
@@ -266,7 +292,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 1,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: کیست که تصور کند او دزدی کند، به ویژه وقتی که خود پادشاهی از صوفیان شده و پرده‌ها را برداشت."
+      "CoupletSummary": "هوش مصنوعی: چه کسی گمان می‌برد که او دزدی کند، به‌ویژه که آن شاه صوفی شده و سر و موی تراشیده و ظاهری پارسا دارد."
     },
     {
       "VOrder": 14,
@@ -283,7 +309,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 1,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: دزد خونی را مشاهده کن که هر کسی را که به قتل می‌رساند، مانند خضر و الیاس جاودانه می‌شود و هرگز نمی‌میرد."
+      "CoupletSummary": "هوش مصنوعی: این دزد خونریز را ببین که هر کس را کشت، مانند خضر و الیاس جاودانه شد و هرگز نمرد؛ کشتهٔ عشق زندگی جاوید می‌یابد."
     },
     {
       "VOrder": 16,
@@ -300,7 +326,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 1,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: او لباسش را برد و بختش هم به او داد، حالا چه بختی که مثل سیم می‌درخشد و دامنی پر از زر و زیور دارد."
+      "CoupletSummary": "هوش مصنوعی: اسباب و دارایی را برد و در عوض بخت و اقبال داد، آن هم چه بختی؛ نقره را برد و دامنی پر از طلا به حساب داد."
     },
     {
       "VOrder": 18,
@@ -317,7 +343,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 1,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: همه دردها و مشکلات را در هر جایی که هست، به او نشان دهید و در کنار او، آنها را تسکین دهید."
+      "CoupletSummary": "هوش مصنوعی: دردها و ته‌نشین‌های تیره را صاف و پاک کرد؛ پس هر جا دردی هست، آن را نزد او بیاورید."
     },
     {
       "VOrder": 20,
@@ -334,7 +360,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 1,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: این دنیا مانند یک چشم است و او مانند مردمکی فراخ در می‌آید که با خرد یک انسان آگاه، دنیا به تنگی می‌افتد."
+      "CoupletSummary": "هوش مصنوعی: این جهان مانند چشم است و او مانند مردمک چشم؛ با آنکه مردمک کوچک است، جهان برای این مرد کوچک‌نما تنگ است."
     },
     {
       "VOrder": 22,
@@ -351,7 +377,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 1,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: عشق و محبت الهی باعث شد تا من نتوانم به راحتی حرف بزنم و درواقع زبانم بسته شد، طوری که راز و کلید فهم این حالت نیز در جایی محفوظ مانده است."
+      "CoupletSummary": "هوش مصنوعی: باز غیرت حق بر دهان من قفل زد و خود کلید شد و قفل را جایی سپرد؛ یعنی اجازهٔ گفتن بیشتر از این راز را ندارم."
     },
     {
       "VOrder": 24,

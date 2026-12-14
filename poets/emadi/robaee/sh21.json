@@ -6,6 +6,7 @@
   "FullUrl": "/emadi/robaee/sh21",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی عاشقانه است. شاعر نخست می‌گوید روی معشوق شب او را روز کرده و پاسخ او اندوهش را شیرین ساخته است. سپس با مضمون غیرت عاشقانه به اوج می‌رسد: عشقش چنان شده که دیدن روی معشوق را حتی بر چشم خودش هم روا نمی‌داند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "شب گشت چو روزم از رخ فرخ تو\r\nزهر غم من شکر شد از پاسخ تو\r\nدر عشق تو کار من به آنجا برسید\r\nکز دیده خود دریغم آید رخ تو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشب گشت چو روزم از رخ فرخ تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزهر غم من شکر شد از پاسخ تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر عشق تو کار من به آنجا برسید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز دیده خود دریغم آید رخ تو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "شب گشت چو روزم از رخ فرخ تو",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شب تاریک من از دیدن چهرهٔ مبارک و خجستهٔ تو مانند روز روشن شد، و پاسخ تو تلخیِ زهرگونهٔ اندوهم را به شیرینیِ شکر بدل کرد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "در عشق تو کار من به آنجا برسید",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عشق من به تو به جایی رسیده که دیدن روی تو را حتی برای چشم خودم هم دریغ می‌کنم. یعنی از شدت غیرت عاشقانه نمی‌خواهم حتی چشم خودم نیز چهرهٔ تو را ببیند."
     },
     {
       "VOrder": 4,

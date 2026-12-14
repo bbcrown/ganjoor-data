@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/natmam/sh8",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: عاشقی دردمند در این غزل ناتمام خواسته‌های خود را برمی‌شمارد: به جای دل شاد، جانی غم‌فرسوده می‌خواهد و برای رهایی از مرگ بوسه‌ای از معشوق طلب می‌کند. او برای نرم کردن دل آهنین معشوق معجزهٔ داوود و برای بوسیدن ساعد او بختی خجسته را لازم می‌داند. در پایان، چهرهٔ اشک‌آلود را شرط شناخته شدن در مجلس غم می‌شمارد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "کی دل خشنود می باید مرا\r\nجان غم فرسود می باید مرا\r\nدردمندم لاعلاجم جان به لب\r\nبوسه ای ده زود می باید مرا\r\nپاره ای زان دل که از من برده ای\r\nهست اگر موجود می باید مرا\r\nتا کنم موم آن دل آهن پرست\r\nمعجز داود می باید مرا\r\nتا ستانم بوسه ای از ساعدش\r\nطالع مسعود می باید مرا\r\nتا شوم در مجلس غم روشناس\r\nروی اشک  آلود می باید مرا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکی دلِ خشنود می‌باید مرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجان غم‌فرسود می‌باید مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدردمندم لاعلاجم جان به لب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبوسه‌ای ده زود می‌باید مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپاره‌ای زان دل که از من برده‌ای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهست اگر موجود می‌باید مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا کنم موم آن دل آهن‌پرست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمعجز داود می‌باید مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا ستانم بوسه‌ای از ساعدش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطالع مسعود می‌باید مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا شوم در مجلس غم روشناس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروی اشک ‌آلود می‌باید مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 8
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "کی دلِ خشنود می‌باید مرا",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کی دلی شاد و خرسند می‌خواهم؟ آنچه من می‌خواهم جانی است که غم آن را فرسوده باشد. یعنی عاشق غم را بر شادی ترجیح می‌دهد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "دردمندم لاعلاجم جان به لب",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دردمندم و دردم درمان ندارد و جانم به لب رسیده است. بوسه‌ای به من بده که باید زود به من برسد، پیش از آنکه بمیرم."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "پاره‌ای زان دل که از من برده‌ای",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از دلی که از من ربوده‌ای، اگر تکه‌ای از آن هنوز باقی مانده، آن را می‌خواهم."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "تا کنم موم آن دل آهن‌پرست",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: برای آنکه دل سخت و آهنین معشوق را مانند موم نرم کنم، به معجزهٔ داوود پیامبر نیاز دارم؛ اشاره به اینکه آهن در دست داوود نرم می‌شد."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "تا ستانم بوسه‌ای از ساعدش",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: برای آنکه بتوانم از ساعد معشوق بوسه‌ای بگیرم، بخت و طالعی خجسته لازم دارم."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "تا شوم در مجلس غم روشناس",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: برای آنکه در مجلس غم شناخته و آبرومند شوم، باید چهره‌ای اشک‌آلود داشته باشم؛ اشک نشانهٔ آشنایی و اعتبار در میان غمگینان است."
     },
     {
       "VOrder": 12,

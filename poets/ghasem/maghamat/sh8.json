@@ -6,7 +6,7 @@
   "FullUrl": "/ghasem/maghamat/sh8",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به تلاش و عزم انسان برای رسیدن به هدف و خواسته‌هایش اشاره دارد. با بیان اینکه ادب، یقین، و انس به خداوند مهم هستند، به اهمیت ذکر و تفکر در مسیر رسیدن به مقامات والا تاکید می‌کند. در نهایت، شاعر از مجموعه این صفات تمجید می‌کند و آرزو می‌کند که این ویژگی‌ها در وجود مخاطب باقی بماند.",
+  "PoemSummary": "هوش مصنوعی: این بخش کوتاه، فهرست منزل‌های بخش «وصول» یا «اصول» را در سلوک عرفانی می‌آورد. این منزل‌ها عبارت‌اند از قصد، عزم، ارادت، ادب، یقین، انس، ذکر، فکر یا فقر، غنا و مقام مراد. شاعر همهٔ آن‌ها را نشانهٔ پذیرفته شدن سالک نزد حق می‌داند و در پایان دعا می‌کند که این صفت‌ها از آنِ خواننده شود.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "بعد ازان شد مغازلات وصول\r\nکه بود جملگی نشان قبول\r\nقصد و عزم و ارادت نیکوست\r\nپس ادب پس یقین و انس بدوست\r\nذکر و فکر و غنامقام مراد\r\nشد تماماین همه صفات تو باد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبعد ازان شد مغازلات وصول\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه بود جملگی نشان قبول\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقصد و عزم و ارادت نیکوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپس ادب، پس یقین و انس بدوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eذکر و فکر و غنا،مقام مراد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشد تمام،این همه صفات تو باد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ول",
       "PlainText": "بعد ازان شد مغازلات وصول\r\nکه بود جملگی نشان قبول",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبعد ازان شد مغازلات وصول\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه بود جملگی نشان قبول\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "وست",
       "PlainText": "قصد و عزم و ارادت نیکوست\r\nپس ادب پس یقین و انس بدوست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقصد و عزم و ارادت نیکوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپس ادب، پس یقین و انس بدوست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "اد",
       "PlainText": "ذکر و فکر و غنامقام مراد\r\nشد تماماین همه صفات تو باد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eذکر و فکر و غنا،مقام مراد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشد تمام،این همه صفات تو باد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -58,7 +65,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: پس از آن، جدال‌ها و تلاش‌ها به پیروزی رسیدند که همگی نشانه‌ی پذیرش و قبول بودند."
+      "CoupletSummary": "هوش مصنوعی: پس از بخش اخلاق، نوبت منزل‌های «وصول» (یا «اصول») سلوک است؛ منزل‌هایی که همه نشانهٔ پذیرفته شدن سالک از سوی حق‌اند."
     },
     {
       "VOrder": 2,
@@ -75,7 +82,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: نیت و اراده خوب است، اما باید آداب را رعایت کرد و به یقین و نزدیکی به آن شخصیت توجه داشت."
+      "CoupletSummary": "هوش مصنوعی: نخستین منزل‌های این بخش «قصد»، «عزم» و «ارادت» است که همه پسندیده‌اند. پس از آن‌ها «ادب»، سپس «یقین» و «انس» با خدا می‌آید."
     },
     {
       "VOrder": 4,
@@ -92,7 +99,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: یادآوری و اندیشه و نشاط، به نهایت آرزو و هدف من رسید. امید که همه این ویژگی‌ها از آن تو باشد."
+      "CoupletSummary": "هوش مصنوعی: پس از آن «ذکر»، «فکر» (شاید در اصل «فقر») و «غنا» و سرانجام «مقام مراد» است و با آن این بخش کامل می‌شود. شاعر دعا می‌کند که همهٔ این صفت‌ها در خواننده پدید آید."
     },
     {
       "VOrder": 6,

@@ -6,6 +6,7 @@
   "FullUrl": "/emadi/ghazal/sh21",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: گویندهٔ غزل از زبان عاشقان خراباتی سخن می‌گوید که از هستی دست کشیده و به نیستی و فنا پناه برده‌اند. آنان ناز معشوق را با نیاز تحمل می‌کنند، یاد لب زیبارویان را برتر از نگین جمشید می‌دانند و فقر و گرسنگی را بی‌آرزوی روزی پذیرفته‌اند. غزل در پایان امید رستگاری را به درگاه پیامبر پیوند می‌زند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "عاشقان غریب و غم زده ایم\r\nدر خرابات تا قدم زده ایم\r\nباز مالیده آستین وجود\r\nدست در دامن عدم زده ایم\r\nتا بدانسته ایم هستی خود\r\nبر دل نیستی رقم زده ایم\r\nدر صبوح نیاز پرده ناز\r\nهمه بر پرده ستم زده ایم\r\nبا خیال لب بتان طراز\r\nطعنه اندر نگین جم زده ایم\r\nبی تمنای روز همچون کوس\r\nرقم فاقه بر شکم زده ایم\r\nبه همه روزگار لاف نجات\r\nاز در سید امم زده ایم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعاشقان غریب و غم‌زده‌ایم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر خرابات تا قدم زده‌ایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباز مالیده آستین وجود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدست در دامن عدم زده‌ایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا بدانسته‌ایم هستی خود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر دل نیستی رقم زده‌ایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر صبوح نیاز پرده ناز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه بر پرده ستم زده‌ایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا خیال لب بتان طراز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطعنه اندر نگین جم زده‌ایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی‌تمنای روز همچون کوس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرقم فاقه بر شکم زده‌ایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه همه روزگار لاف نجات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز در سید امم زده‌ایم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "عاشقان غریب و غم‌زده‌ایم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از وقتی که پا به خرابات گذاشته‌ایم، عاشقانی غریب و غمگین شده‌ایم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "باز مالیده آستین وجود",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آستین هستی را بالا زده و از آن دست کشیده‌ایم و به دامن نیستی و فنا چنگ زده‌ایم."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "تا بدانسته‌ایم هستی خود",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از وقتی هستی خود را شناختیم، نقش نیستی و فنا را بر دل نگاشته‌ایم. یعنی دریافتیم که هستی ما چیزی جز نیستی نیست."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "در صبوح نیاز پرده ناز",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در بادهٔ صبحگاهیِ نیاز، هرچه نغمهٔ ناز بود همه را در آهنگ ستم نواخته‌ایم. یعنی ناز معشوق را با نیاز خود به جان پذیرفته و تحمل کرده‌ایم."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "با خیال لب بتان طراز",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با خیال لب زیبارویان طراز، نگین جمشید را به چیزی نشمرده و آن را طعنه زده‌ایم. یعنی یاد لب معشوق نزد ما از ملک سلیمانی و جمشیدی ارزشمندتر است."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "بی‌تمنای روز همچون کوس",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بی آنکه آرزوی روزی و خوراک داشته باشیم، مانند طبل که شکمی تهی دارد، نشان گرسنگی و فقر را بر شکم خود نهاده‌ایم."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "به همه روزگار لاف نجات",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در همهٔ عمر، امید و ادعای رستگاری را تنها از درگاه پیامبر، سرور امت‌ها، داشته‌ایم."
     },
     {
       "VOrder": 14,

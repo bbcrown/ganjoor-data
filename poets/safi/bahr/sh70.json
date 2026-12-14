@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh70",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به دو جنبه طلب اشاره می‌کند: یکی وجوب و دیگری امکان. اسماء ربوبی به طور طبیعی طلب ظهور خود را دارند و در این ظهور، عیانی ثابت وجود دارد. همچنین، اعیان نیز خواستار ظهور خود هستند. این ظهور در عالم مادی و با اسماء مکرم محقق می‌شود. به طور کلی، دو جنبه وجود دارد که در پاسخ به سوالات مرتبط با این موضوع مطرح می‌شود و بیان می‌کند که صوفی به دو حضرت اشاره دارد که در این زمینه اهمیت دارند.",
+  "PoemSummary": "هوش مصنوعی: این بخش از بحرالحقایق به بیان عرفانی دو جهت «طلب» می‌پردازد: جهت وجوبی و جهت امکانی. نام‌های الهی خواهان ظهور خود در اعیان ثابته‌اند و اعیان ثابته نیز ظهور خود را به واسطهٔ نام‌ها می‌جویند، و این دو حضرت درخواست یکدیگر را پاسخ می‌دهند. در پایان، تعین اول از این دوگانگی جدا شمرده می‌شود، زیرا عین ذات است و صوفیان آن را جامع هر دو حضرت دانسته‌اند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "طلب را دو جهت باشد هم اینسان\r\nوجوبیت پس امکانیت است آن\r\nکه اسماء ربوبی بر مناسب\r\nظهور خویش را باشند طالب\r\nظهور خود طلب دارند بالتام\r\nبا عیانی که باشد ثابتش نام\r\nهم اعیان را طلب باشد مسلم\r\nظهور خود با سماء مکرم\r\nظهورش در شیوم اوست بالعین\r\nدو حضرت را اجابت بر سوالین\r\nمگر اول تعین کان بعین است\r\nتو را فرموده صوفی حضرتین است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطلب را دو جهت باشد هم اینسان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوجوبیت پس امکانیت است آن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه اسماء ربوبی بر مناسب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eظهور خویش را باشند طالب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eظهور خود طلب دارند بالتام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا عیانی که باشد ثابتش نام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهم اعیان را طلب باشد مسلم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eظهور خود با سماء مکرم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eظهورش در شئوم اوست بالعین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدو حضرت را اجابت بر سوالین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمگر اول تعین کان بعین است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو را فرموده صوفی حضرتین است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ان",
       "PlainText": "طلب را دو جهت باشد هم اینسان\r\nوجوبیت پس امکانیت است آن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطلب را دو جهت باشد هم اینسان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوجوبیت پس امکانیت است آن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ب",
       "PlainText": "که اسماء ربوبی بر مناسب\r\nظهور خویش را باشند طالب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه اسماء ربوبی بر مناسب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eظهور خویش را باشند طالب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ام",
       "PlainText": "ظهور خود طلب دارند بالتام\r\nبا عیانی که باشد ثابتش نام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eظهور خود طلب دارند بالتام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا عیانی که باشد ثابتش نام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "م",
       "PlainText": "هم اعیان را طلب باشد مسلم\r\nظهور خود با سماء مکرم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهم اعیان را طلب باشد مسلم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eظهور خود با سماء مکرم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -67,7 +76,9 @@
       "RhymeLetters": "ین",
       "PlainText": "ظهورش در شیوم اوست بالعین\r\nدو حضرت را اجابت بر سوالین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eظهورش در شئوم اوست بالعین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدو حضرت را اجابت بر سوالین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -77,7 +88,9 @@
       "RhymeLetters": "یناست",
       "PlainText": "مگر اول تعین کان بعین است\r\nتو را فرموده صوفی حضرتین است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمگر اول تعین کان بعین است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو را فرموده صوفی حضرتین است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -88,7 +101,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: درخواست یا طلب دارای دو جنبه است: یکی اینکه وجود آن لازم و ضروری است و دیگر اینکه امکان وقوع آن وجود دارد."
+      "CoupletSummary": "هوش مصنوعی: طلب و خواستن نیز دو جهت دارد: یکی جهت وجوب (سوی حق) و دیگری جهت امکان (سوی آفریدگان)."
     },
     {
       "VOrder": 2,
@@ -105,7 +118,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: افرادی که در جستجوی تجلیات الهی هستند، نام‌های خداوند را با توجه به تناسبات خاصی می‌شناسند و به دنبال درک و تجربه آن‌ها هستند."
+      "CoupletSummary": "هوش مصنوعی: جهت وجوبی آن است که نام‌های ربوبی خداوند، هر یک در جایگاه مناسب خود، خواهان آشکار شدن خویش‌اند."
     },
     {
       "VOrder": 4,
@@ -122,7 +135,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: آنها به ظهور خود مشتاق‌اند و با وجودی که ثابت و پایدار است، نامش را نیز می‌دانند."
+      "CoupletSummary": "هوش مصنوعی: این نام‌ها ظهور کامل خود را می‌جویند، آن هم به واسطهٔ حقایقی که «اعیان ثابته» نام دارند."
     },
     {
       "VOrder": 6,
@@ -139,7 +152,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: همه موجودات خواهان این هستند که ظهور واقعی خود را در آسمانی محترم نشان دهند."
+      "CoupletSummary": "هوش مصنوعی: اعیان ثابته نیز بی‌گمان طلبی دارند و ظهور خود را به واسطهٔ نام‌های گرامی الهی می‌خواهند. پس طلب از دو سو است: نام‌ها اعیان را می‌جویند و اعیان نام‌ها را."
     },
     {
       "VOrder": 8,
@@ -156,7 +169,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: به ظهور او در شرایط سخت و تاریک، به وضوح می‌توان پاسخ دو شخصیت را به سوالات دریافت کرد."
+      "CoupletSummary": "هوش مصنوعی: ظهور حق در شأن‌ها و جلوه‌هایش در حقیقت همان ذات اوست، و هر یک از دو حضرت (حضرت وجوب و حضرت امکان) درخواست دیگری را پاسخ می‌دهد."
     },
     {
       "VOrder": 10,
@@ -173,7 +186,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: اگر در آغاز همه چیز به وضوح مشخص شده باشد، تو را به وضوح در عالم حقیقت، به عنوان یک صوفی می‌شناسند."
+      "CoupletSummary": "هوش مصنوعی: جز تعین اول که عین ذات است و دوگانگی در آن نیست؛ صوفیان آن را جامع دو حضرت (حضرتین) نامیده‌اند."
     },
     {
       "VOrder": 12,

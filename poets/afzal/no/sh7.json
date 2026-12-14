@@ -1,0 +1,56 @@
+{
+  "Id": 154694,
+  "CatId": 3508,
+  "Title": "شمارهٔ  ۷ - و له",
+  "FullTitle": "افضل‌الدین کرمانی » اشعار نویافته » شمارهٔ  ۷ - و له",
+  "FullUrl": "/afzal/no/sh7",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این دوبیتی دربارهٔ نقش صبر در عشق است. شاعر می‌گوید اگر صبر یاری کند، دل از همهٔ رنج‌های عشق رها می‌شود. سپس با تمثیل گل و خار نتیجه می‌گیرد که تنها کسی از زیبایی یار بهره می‌برد که جفای او را تاب بیاورد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اتواندکرد",
+      "PlainText": "گرم عنایت صبر است هم عنان در عشق\r\nدلم مفارقت هر عنا تواند کرد\r\nگل جمال رخ یار دیده ای چیند\r\nکز او تحمل خار جفا تواند کرد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرم عنایت صبر است هم‌عنان در عشق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدلم مفارقت هر عنا تواند کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگل جمال رخ یار دیده‌ای چیند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز او تحمل خار جفا تواند کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Generic",
+      "CoupletsCount": 2,
+      "MetreId": 3
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گرم عنایت صبر است هم‌عنان در عشق",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر عنایتِ صبر در راه عشق همراه و هم‌رکاب من باشد، دلم می‌تواند از هر رنج و سختی جدا شود و از آن رهایی یابد. یعنی با صبر می‌توان همهٔ رنج‌های عشق را پشت سر گذاشت."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "دلم مفارقت هر عنا تواند کرد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گل جمال رخ یار دیده‌ای چیند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تنها چشمی می‌تواند گلِ زیبایی چهرهٔ یار را بچیند که بتواند خارِ ستم و بی‌وفایی او را هم تحمل کند. یعنی رسیدن به وصال یار بدون تحمل جفای او ممکن نیست."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "کز او تحمل خار جفا تواند کرد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

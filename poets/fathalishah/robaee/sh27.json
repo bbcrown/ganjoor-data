@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/robaee/sh27",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی عاشقانه از گرفتاری عاشق به قامت و چهرهٔ معشوق سخن می‌گوید که دل و توانش را از او گرفته است. سپس عاشق خوابی را بازمی‌گوید که در آن چشم معشوق را می‌بوسیده است. نکتهٔ پایانی حسرت او از بیدار شدن و نرسیدن به وصال در بیداری است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "تا بر قد و عارضت گرفتار شدم\r\nدل رفت ز دست و دیگر از کار شدم\r\nدیدم که به خواب چشم تو می بوسم\r\nافسوس که خواب بود بیدار شدم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا بر قد و عارضت گرفتار شدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل رفت ز دست و دیگر از کار شدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدیدم که به خواب چشم تو می‌بوسم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eافسوس که خواب بود بیدار شدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "تا بر قد و عارضت گرفتار شدم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از وقتی که گرفتار قامت و چهرهٔ زیبای تو شدم، دلم را از دست دادم و دیگر توان و حال هیچ کاری برایم نماند."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "دیدم که به خواب چشم تو می‌بوسم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در خواب دیدم که چشم تو را می‌بوسم؛ اما افسوس که همه‌اش خواب بود و از خواب بیدار شدم."
     },
     {
       "VOrder": 4,

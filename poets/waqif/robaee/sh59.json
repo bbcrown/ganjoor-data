@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh59",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: عاشق پس از تنها دو روز دوری از محبوب، از دل‌ریشی و نزدیکی مرگ خود می‌گوید و او را به بازگشت می‌خواند. سپس بی‌اعتنایی محبوب را با درد خود مقایسه می‌کند: آنچه برای معشوق کوچک و آسان است، برای عاشق زهری است که حتی اندکش کشنده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "جانا ز دوروزه دوریت دل ریش است\r\nباز آی که جان سپردنم در پیش است\r\nتو سهل گرفته ای ولیکن بر ما\r\nزهرست جدای که کم آن بیش است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجانا ز دوروزه دوریت دل ریش است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباز آی که جان سپردنم در پیش است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو سهل گرفته‌ای ولیکن بر ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزهرست جدای که کم آن بیش است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "جانا ز دوروزه دوریت دل ریش است",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای محبوب، از اینکه تنها دو روز از تو دور مانده‌ام دلم زخمی و آزرده است؛ بازگرد، چون نزدیک است که جان بدهم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "تو سهل گرفته‌ای ولیکن بر ما",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو این دوری را آسان گرفته‌ای، اما برای ما جدایی زهری است که اندکش هم بسیار و کشنده است."
     },
     {
       "VOrder": 4,

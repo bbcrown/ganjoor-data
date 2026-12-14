@@ -1,0 +1,56 @@
+{
+  "Id": 153945,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۲۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۲۲",
+  "FullUrl": "/taleb/divan/robaee/sh322",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی حال عاشقی دردمند را در یک شب وصف می‌کند که دلش از ضعف چنان ناتوان است که دود آهش حتی یک شعله هم بالا نمی‌رود. در بیت دوم آه به افعی تشبیه شده است که از شکافِ تنگِ جگر می‌گذرد و تا به روزن دل برسد صد بار پوست آتشین می‌اندازد. شاعر با این تصویر سختیِ برآمدنِ آه و شدتِ سوز درون را نشان می‌دهد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ند",
+      "PlainText": "دوش از اثر ضعف دل درد پسند\r\nدود نفسم نگشت یک شعله بلند\r\nاز تنگی چاک جگرم افعی آه\r\nتا روزن دل صد آتشین پوست فکند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدوش از اثر ضعف دل درد پسند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدود نفسم نگشت یک شعله بلند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز تنگی چاک جگرم افعی آه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا روزن دل صد آتشین‌پوست فکند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دوش از اثر ضعف دل درد پسند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دیشب از شدت ناتوانیِ دلِ دردپسندم، دودِ نفسم حتی به اندازهٔ یک شعله هم بالا نرفت؛ یعنی چنان ضعیف بودم که آه سوزانم هم توان برخاستن نداشت."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "دود نفسم نگشت یک شعله بلند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "از تنگی چاک جگرم افعی آه",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آهِ من که مانند افعی بود، به سبب تنگیِ شکافِ جگرم با سختی بیرون آمد و تا به روزنِ دل برسد صد بار پوستِ آتشین انداخت؛ یعنی آه در راهِ تنگِ سینه بارها سوخت و فرسوده شد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تا روزن دل صد آتشین‌پوست فکند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

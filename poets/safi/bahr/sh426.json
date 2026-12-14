@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh426",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به مفهوم مقام ربانی و رحمت الهی می‌پردازد. شاعر اشاره دارد که رحمت خداوند به صورت ناگهانی و بدون تأمل نازل می‌شود، و وجودی که محوریت آن حقایق است، از تجلیات الهی به شمار می‌رود. این ظهور خداوند در تمام مراتب هستی و در تعین‌های مناسب و گسترده‌ای تجلی می‌یابد.",
+  "PoemSummary": "هوش مصنوعی: این بخش از بحرالحقایق اصطلاح صوفیانهٔ «تنزل ربانی» را تعریف می‌کند. شاعر آن را همان «نفس رحمانی» می‌داند، یعنی ظهور وجود حق که همهٔ حقایق از آن پدید می‌آیند. این ظهور در همهٔ مراتب هستی، به شکل تعیّن‌های گسترده و متناسب با هر مرتبه، جلوه می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "مقامی کوست ربانی تنزل\r\nدم رحمانی آمد بی تأمل\r\nبود اعنی ظور آنوجودی\r\nکه می باشد حقایق ز او نمودی\r\nظهور او کرد در کل مراتب\r\nتعینهای مبسوط مناسب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمقامی کوست ربانی تنزل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدم رحمانی آمد بی‌تأمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود اعنی ظور آنوجودی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه می‌باشد حقایق ز او نمودی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eظهور او کرد در کل مراتب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتعینهای مبسوط مناسب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ل",
       "PlainText": "مقامی کوست ربانی تنزل\r\nدم رحمانی آمد بی تأمل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمقامی کوست ربانی تنزل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدم رحمانی آمد بی‌تأمل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ودی",
       "PlainText": "بود اعنی ظور آنوجودی\r\nکه می باشد حقایق ز او نمودی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود اعنی ظور آنوجودی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه می‌باشد حقایق ز او نمودی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ب",
       "PlainText": "ظهور او کرد در کل مراتب\r\nتعینهای مبسوط مناسب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eظهور او کرد در کل مراتب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتعینهای مبسوط مناسب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -58,7 +65,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: مکانی که در آن روح الهی حضور دارد و دم پر نعمت رحمانی بدون تأمل به آنجا می‌رسد."
+      "CoupletSummary": "هوش مصنوعی: مقامی که «تنزل ربانی» نامیده می‌شود، همان «نَفَس رحمانی» است و بی‌درنگ چنین تعریف می‌شود."
     },
     {
       "VOrder": 2,
@@ -75,7 +82,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: وجودی که تمامی حقایق از او نشأت می‌گیرد، در حقیقت وجود و حقیقت خود را نشان می‌دهد."
+      "CoupletSummary": "هوش مصنوعی: یعنی این تنزل، آشکار شدن آن وجود حق است که همهٔ حقیقت‌ها جلوه و نمودی از او هستند."
     },
     {
       "VOrder": 4,
@@ -92,7 +99,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: ظهور او در تمام مراحل و جنبه‌های مختلف هستی به صورت کامل و شایسته‌ای در حال انجام است."
+      "CoupletSummary": "هوش مصنوعی: آن وجود در همهٔ مراتب هستی آشکار شد و این ظهور به صورت تعیّن‌های گسترده‌ای پدید آمد که هر کدام با مرتبهٔ خود متناسب است."
     },
     {
       "VOrder": 6,

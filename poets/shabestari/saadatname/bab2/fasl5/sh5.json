@@ -6,7 +6,7 @@
   "FullUrl": "/shabestari/saadatname/bab2/fasl5/sh5",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: این متن دربارهٔ انکار برخی صفات الهی توسط منکران است. آنان علم، شنید، دید و زندگی را نفی کردند و این در حالی است که این صفات عین کمال هستند و شایستهٔ خداوند متعال می‌باشند. برعکس، انکار این صفات نشانهٔ نقص و عدم صلاحیت برای خداوند است. پیامبر خداوند گفت که صفات او همان شخصیت اوست و هرگونه انکار یا بی‌اهمیتی به آن، بی‌ارزش است. در نهایت، متن به اهمیت صفات الهی و ضرورت شناخت آن‌ها اشاره دارد.",
+  "PoemSummary": "هوش مصنوعی: شاعر در این بخش با عنوان «گمراهی آشکار» بر کسانی می‌تازد که صفاتی چون علم، سمع، بصر، کلام و حیات را از خدا نفی می‌کنند و آنان را با تعبیرهای قرآنی کر و لال و کور می‌خواند. استدلال او این است که این صفات کمال‌اند و ضدشان نقص است، پس شایستهٔ خداوند همین صفات است. در پایان تأکید می‌کند که وصف خدا را باید از زبان خود او، یعنی آیات قرآن، گرفت نه از جدل بیهوده.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "علم و سمع و بصر کلام و حیات\r\nنفی کردند منکران صفات\r\nصم و بکماند و عمی و شردواب\r\nزان نبردند هیچ ره به صواب\r\nاین صفتها چو هست عین کمال\r\nلایق آمد به حضرت متعال\r\nضد این باز محض نقصان است\r\nوان نه لایق به ذات یزدان است\r\nصفت او خود او تواند کرد\r\nهرزه زین پس مکوب آهن سرد\r\nچه گشاید ز هرزۀ بسیار\r\nآیت باهر از کلام بیار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعلم و سمع و بصر، کلام و حیات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنفی کردند منکران صفات\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«صم و بکم»اند و «عمی» و «شردواب»\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزان نبردند هیچ ره به صواب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین صفتها چو هست عین کمال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلایق آمد به حضرت متعال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eضد این باز محض نقصان است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوان نه لایق به ذات یزدان است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصفت او خود او تواند کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهرزه زین پس مکوب آهن سرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه گشاید ز هرزۀ بسیار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآیت باهر از کلام بیار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ات",
       "PlainText": "علم و سمع و بصر کلام و حیات\r\nنفی کردند منکران صفات",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعلم و سمع و بصر، کلام و حیات\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنفی کردند منکران صفات\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "واب",
       "PlainText": "صم و بکماند و عمی و شردواب\r\nزان نبردند هیچ ره به صواب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«صم و بکم»اند و «عمی» و «شردواب»\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزان نبردند هیچ ره به صواب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ال",
       "PlainText": "این صفتها چو هست عین کمال\r\nلایق آمد به حضرت متعال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین صفتها چو هست عین کمال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلایق آمد به حضرت متعال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "اناست",
       "PlainText": "ضد این باز محض نقصان است\r\nوان نه لایق به ذات یزدان است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eضد این باز محض نقصان است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوان نه لایق به ذات یزدان است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "رد",
       "PlainText": "صفت او خود او تواند کرد\r\nهرزه زین پس مکوب آهن سرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصفت او خود او تواند کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهرزه زین پس مکوب آهن سرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -81,7 +92,9 @@
       "RhymeLetters": "یار",
       "PlainText": "چه گشاید ز هرزۀ بسیار\r\nآیت باهر از کلام بیار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه گشاید ز هرزۀ بسیار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآیت باهر از کلام بیار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -92,7 +105,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: دانش، شنیدن و دیدن، گفتار و زندگی، همگی از سوی کسانی که صفات خدا را انکار کردند، مورد انکار قرار گرفتند."
+      "CoupletSummary": "هوش مصنوعی: منکرانِ صفات خدا (گروهی از متکلمان)، صفت‌هایی چون علم، شنیدن، دیدن، سخن گفتن و زندگی را از خداوند نفی کردند."
     },
     {
       "VOrder": 2,
@@ -109,7 +122,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: آن‌ها ناشنوا و لال هستند و نمی‌توانند بینایی داشته باشند و در فهم حقایق ناتوان‌اند. از این رو، هیچ راهی به درستی نمی‌یابند."
+      "CoupletSummary": "هوش مصنوعی: آنان به تعبیر قرآن کر و لال و کورند و بدترین جنبندگان‌اند؛ از همین رو هیچ راهی به حقیقت نبردند."
     },
     {
       "VOrder": 4,
@@ -126,7 +139,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: این ویژگی‌ها به‌طور کامل نشان‌دهنده کمال هستند و به مقام والای خداوند شایسته می‌باشند."
+      "CoupletSummary": "هوش مصنوعی: چون این صفت‌ها عینِ کمال‌اند، شایستهٔ پیشگاه خداوند بلندمرتبه‌اند."
     },
     {
       "VOrder": 6,
@@ -143,7 +156,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: این جمله بیانگر این است که هر چیزی که به عنوان ضد یا مخالف در نظر گرفته می‌شود، در واقع تنها بخشی از نقصان و کاستی‌هاست و به همین دلیل نمی‌تواند به عظمت و کمال الهی نسبت داده شود. در واقع، هر نوع تضاد یا مخالفت نمی‌تواند به ذات مقدس الهی راه یابد."
+      "CoupletSummary": "هوش مصنوعی: و ضدِ این صفت‌ها، یعنی نادانی و کری و کوری و گنگی و مرگ، نقصِ محض است و سزاوار ذات خداوند نیست."
     },
     {
       "VOrder": 8,
@@ -160,7 +173,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: خصوصیات او خود او را نشان می‌دهد، دیگر نباید به چیزهای بیهوده و سرد مانند آهن دل ببندید."
+      "CoupletSummary": "هوش مصنوعی: وصف خدا را تنها خود او می‌تواند چنان‌که باید بگوید؛ پس از این بیهوده آهن سرد مکوب و جدلِ بی‌حاصل مکن."
     },
     {
       "VOrder": 10,
@@ -177,7 +190,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: از هر چیز بی‌فایده، نشانه‌های روشن و روشنی‌بخش از سخن پرخطر می‌شتابد."
+      "CoupletSummary": "هوش مصنوعی: از یاوه‌گویی فراوان چه گرهی گشوده می‌شود؟ به جای آن، آیه‌ای روشن از کلام خدا دلیل بیاور."
     },
     {
       "VOrder": 12,

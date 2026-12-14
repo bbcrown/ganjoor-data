@@ -6,7 +6,7 @@
   "FullUrl": "/aghakhan/bastan/sh75",
   "SourceName": "چکامه",
   "SourceUrlSlug": "chekameh",
-  "PoemSummary": "هوش مصنوعی: این شعر اشاره به حکومتی در ایران دارد که برادر شاه، با وجود ویژگی‌های نیکو و تلاش برای حفظ عدالت و نظم، به دلیل نداشتن قدرت و تأثیر در برابر ترک‌ها، هر سال به آن‌ها مالیات می‌داد. این وضعیت به شاه که از این ظلم و ناتوانی برادرش رنج می‌برد، فشار می‌آورد و او در اثر این اندوه می‌میرد. در نهایت، شعر به فقدان قدرت و اهمیت برادر در برابر دشمنان اشاره می‌کند.",
+  "PoemSummary": "هوش مصنوعی: این بخش کوتاه از «نامهٔ باستان» پادشاهی پلاش را پس از کشته شدن برادرش پیروز در جنگ با هپتالیان روایت می‌کند. پلاش با داد و آیین فرمان راند، اما چون توان جنگ با ترکان را نداشت، هر سال به آنان باج می‌داد. سرانجام از اندوه ناتوانی در گرفتن انتقام خون برادر درگذشت.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "نشاندند بر گاه زرین پلاش\r\nکه ایدون به ایران زمین شاه باش\r\nکه کهتر برادر بد از شاه راد\r\nنگه داشت گیتی به آیین و داد\r\nولی چون به ترکان نبودیش تاو\r\nهمی داد هر سالشان باژوساو\r\nازین غم بمرد آن شه پاک رای\r\nکه کین برادر نیاورد جای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنشاندند بر گاه زرین پلاش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه ایدون به ایران زمین شاه باش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه کهتر برادر بد از شاه راد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنگه داشت گیتی به آیین و داد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eولی چون به ترکان نبودیش تاو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمی داد هر سالشان باژوساو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eازین غم بمرد آن شه پاک رای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه کین برادر نیاورد جای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "اش",
       "PlainText": "نشاندند بر گاه زرین پلاش\r\nکه ایدون به ایران زمین شاه باش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنشاندند بر گاه زرین پلاش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه ایدون به ایران زمین شاه باش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "اد",
       "PlainText": "که کهتر برادر بد از شاه راد\r\nنگه داشت گیتی به آیین و داد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه کهتر برادر بد از شاه راد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنگه داشت گیتی به آیین و داد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "او",
       "PlainText": "ولی چون به ترکان نبودیش تاو\r\nهمی داد هر سالشان باژوساو",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eولی چون به ترکان نبودیش تاو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمی داد هر سالشان باژوساو\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ای",
       "PlainText": "ازین غم بمرد آن شه پاک رای\r\nکه کین برادر نیاورد جای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eازین غم بمرد آن شه پاک رای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه کین برادر نیاورد جای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: او را بر تختی طلایی نشاندند تا این‌گونه پادشاه ایران زمین باشد."
+      "CoupletSummary": "هوش مصنوعی: بزرگان پلاش را بر تخت زرین شاهی نشاندند و به او گفتند که اکنون پادشاه سرزمین ایران باش."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: کوچک‌تر از برادر بد، پادشاهی رادمرد را نادیده نمی‌گیرد و به همین دلیل، دنیا را به شیوه و عدالت اداره می‌کند."
+      "CoupletSummary": "هوش مصنوعی: پلاش برادر کوچک‌تر آن شاه بزرگوار (پیروز) بود و جهان را با آیین درست و دادگری نگاه داشت و اداره کرد."
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اما چون به ترک‌ها نرسید، هر سال به آنها باج می‌داد."
+      "CoupletSummary": "هوش مصنوعی: اما چون توان رویارویی با ترکان (هپتالیان) را نداشت، هر سال به آنان باج و خراج می‌پرداخت."
     },
     {
       "VOrder": 6,
@@ -123,7 +132,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: از این غم، آن پادشاه خوب‌فطرت درگذشت، زیرا نتوانست جایگاه برادرش را با کینه‌جویی پر کند."
+      "CoupletSummary": "هوش مصنوعی: آن شاه پاک‌اندیش از این اندوه درگذشت که نتوانسته بود انتقام خون برادرش را بگیرد."
     },
     {
       "VOrder": 8,

@@ -6,6 +6,7 @@
   "FullUrl": "/mahsati/dehghan/sh80",
   "SourceName": "مهدی دهقان",
   "SourceUrlSlug": "mdehghan",
+  "PoemSummary": "هوش مصنوعی: این رباعی عاشقانه دربارهٔ اثر معشوق بر دل عاشق است. مستی‌ای که از لب معشوق می‌آید، تلخی طعنه‌های او را برای عاشق شیرین می‌کند. دیدار معشوق نیز چنان دل را از خود بی‌خود می‌کند که آسایش و رنج هر دو از یادش می‌رود.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "دل را چو می  لب تو مدهوش کند\r\nگر طعنه تو زهر بود نوش کند\r\nدل خود چو تو را ببیند ای بینایی\r\nهم راحت و هم رنج فراموش کند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل را چو می ِ لب تو مدهوش کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر طعنهٔ تو زهر بُود، نوش کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل خود چو تو را ببیند ای بینایی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهم راحت و هم رنج فراموش کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "دل را چو می ِ لب تو مدهوش کند",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی شراب لب تو دل را مست و بی‌خود کند، دل حتی اگر طعنه و سرزنش تو مانند زهر تلخ باشد، آن را مانند نوش و شهد شیرین می‌پذیرد و می‌نوشد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "دل خود چو تو را ببیند ای بینایی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که مانند روشنی چشم منی، دل همین که تو را ببیند، هم آسایش و هم رنج خود را از یاد می‌برد و جز تو به چیزی نمی‌اندیشد."
     },
     {
       "VOrder": 4,

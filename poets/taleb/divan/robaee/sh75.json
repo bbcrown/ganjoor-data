@@ -1,0 +1,56 @@
+{
+  "Id": 153698,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۷۵",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۷۵",
+  "FullUrl": "/taleb/divan/robaee/sh75",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی بر عمر بیش از بیست‌ساله‌اش که در نادانی گذشته افسوس می‌خورد و خود را سزاوار آن می‌داند که بر حالش گریه کنند. سپس می‌گوید هیچ کار ماندگاری نکرده که پس از مرگ نامی از او بماند و بر گورش بنویسند که آرامگاه کیست.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یست",
+      "PlainText": "در جهل گذشت سال عمرم از بیست\r\nباید همه دیده گشت و برمن نگریست\r\nآن تخم نکشتم که پس از مرگ توان\r\nبر تربت من نوشت کین مشهد کیست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر جهل گذشت سال عمرم از بیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباید همه دیده گشت و برمن نگریست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن تخم نکشتم که پس از مرگ توان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر تربت من نوشت کین مشهد کیست؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "در جهل گذشت سال عمرم از بیست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بیش از بیست سال از عمرم در نادانی گذشت. سزاوار است که سراپا چشم شد و بر حال من گریست."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "باید همه دیده گشت و برمن نگریست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "آن تخم نکشتم که پس از مرگ توان",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در زندگی کاری نکردم و نامی نکاشتم که پس از مرگم بتوان بر گورم نوشت این آرامگاه از آنِ کیست. یعنی چنان گمنام و بی‌ثمر زیسته‌ام که حتی گورم نشانی از من نخواهد داشت."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بر تربت من نوشت کین مشهد کیست؟",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

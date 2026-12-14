@@ -1,0 +1,56 @@
+{
+  "Id": 153646,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۳",
+  "FullUrl": "/taleb/divan/robaee/sh23",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی منظرهٔ چراغان یا شمع‌افروزی بر روی رودی را که «دجله» خوانده شده وصف می‌کند. شاعر نخست بازتاب شمع‌های بی‌شمار در آب را به شهاب‌های آسمان مانند می‌کند. سپس با حسن تعلیل، این منظره را نتیجهٔ عدل شاه می‌داند که چنان فراگیر است که نخلی از آتش توانسته در آب ریشه بدواند و آتش و آب با هم آشتی کرده‌اند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اب",
+      "PlainText": "بر روی سپهر دجله بیرون ز حساب\r\nشمعیست فکنده عکس بر شکل شهاب\r\nیا از اثر عدل شه نصرت یاب\r\nنخل آتش ریشه دوانید در آب",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر روی سپهر دجله بیرون ز حساب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشمعیست فکنده عکس بر شکل شهاب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیا از اثر عدل شه نصرت یاب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنخل آتش ریشهٔ دوانید در آب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "بر روی سپهر دجله بیرون ز حساب",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بر سطح رود که مانند آسمانی گسترده است، شمع‌هایی بی‌شمار افروخته‌اند که بازتابشان در آب همچون شهاب‌هایی درخشان به نظر می‌آید."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "شمعیست فکنده عکس بر شکل شهاب",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "یا از اثر عدل شه نصرت یاب",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: یا شاید از برکت دادگری شاه پیروز، درختِ خرمایی از آتش در آب ریشه دوانده است؛ یعنی عدل شاه آتش و آب را که دشمن یکدیگرند با هم سازگار کرده و شعله‌ها در آب بازتاب و پایداری یافته‌اند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "نخل آتش ریشهٔ دوانید در آب",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

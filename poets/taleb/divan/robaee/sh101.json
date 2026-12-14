@@ -1,0 +1,56 @@
+{
+  "Id": 153724,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۰۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۰۱",
+  "FullUrl": "/taleb/divan/robaee/sh101",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از ملالی سخن می‌گوید که سراسر وجودش را گرفته است: زبانش از گفتن خسته است و جان و تنش از یکدیگر بیزارند. در پایان این دلتنگی را به اوج می‌رساند و می‌گوید حتی بلبل آرزویش، با آنکه در کنار باغ است، دلگیر است؛ یعنی هیچ مایهٔ شادی‌ای اندوه او را درمان نمی‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اندلگیرست",
+      "PlainText": "آنم که زبانم از بیان دلگیرست\r\nجانم ز تن و تنم ز جان دلگیرست\r\nآن غمزده ام که عندلیب هوسم\r\nاز قرب جوار بوستان دلگیرست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که زبانم از بیان دلگیرست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجانم ز تن و تنم ز جان دلگیرست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن غمزده‌ام که عندلیب هوسم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز قرب جوار بوستان دلگیرست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنم که زبانم از بیان دلگیرست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که زبانم از سخن گفتن ملول و بیزار شده است؛ جانم از تن و تنم از جان به ستوه آمده و هیچ‌کدام با دیگری آرام نمی‌گیرد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "جانم ز تن و تنم ز جان دلگیرست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "آن غمزده‌ام که عندلیب هوسم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چنان اندوهگینم که حتی بلبل هوس و آرزویم از نزدیکی و همسایگی با باغ دلتنگ است؛ یعنی دیگر هیچ خوشی و زیبایی‌ای دلم را شاد نمی‌کند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "از قرب جوار بوستان دلگیرست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "Id": 153765,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۴۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۴۲",
+  "FullUrl": "/taleb/divan/robaee/sh142",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی خطاب به کسی است که غم، غذای جسم و جان اوست. شاعر با لحنی طنزآمیز و تلخ به او می‌گوید در پیری از بی‌دندانی گله نکند، چون «غم خوردن» دندان نمی‌خواهد. نکتهٔ رباعی بر بازی میان معنای حقیقی خوردن و تعبیر غم خوردن بنا شده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انست",
+      "PlainText": "ای آنکه غمت غذای جسم و جانست\r\nدر پیری نیز بر تو کار آسانست\r\nزنهار مکن شکوه ز بی دندانی\r\nغم خوردن را چه حاجت دندانست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای آنکه غمت غذای جسم و جانست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر پیری نیز بر تو کار آسانست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزنهار مکن شکوه ز بی‌دندانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغم خوردن را چه حاجت دندانست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای آنکه غمت غذای جسم و جانست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که غم خوراکِ تن و جان توست، در روزگار پیری هم کار بر تو دشوار نیست."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در پیری نیز بر تو کار آسانست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "زنهار مکن شکوه ز بی‌دندانی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مبادا از بی‌دندانی گله کنی؛ برای «غم خوردن» به دندان نیازی نیست. شاعر با بازی لفظی میان «خوردن» غذا و «غم خوردن» به طنز می‌گوید کسی که خوراکش غم است، از نداشتن دندان زیانی نمی‌بیند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "غم خوردن را چه حاجت دندانست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

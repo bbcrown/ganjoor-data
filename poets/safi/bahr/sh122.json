@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh122",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: زیتون نشانه‌ای از نور الهی است که در آیه نور به طور مفصل به آن اشاره شده است. این نور همواره آمادگی برای شعله‌ور شدن دارد و نماد کمال است. از این نور، توانایی فکر کردن به بهترین نحو ناشی می‌شود و اطلاعات به آسانی به دست می‌آید.",
+  "PoemSummary": "هوش مصنوعی: این بخش از بحرالحقایق اصطلاح صوفیانهٔ «زیتون» را شرح می‌دهد. صفی‌علی‌شاه با اشاره به درخت زیتون در آیهٔ نور، زیتون را نفسی می‌داند که همواره آمادهٔ افروخته شدن به نور قدسی است. سپس می‌گوید نیروی فکر کامل از این نور است و دریافت معانی به یاری آن آسان می‌شود.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "بود زیتون همان نفسی که مذکور\r\nبتفصیل آمد اندر آیه نور\r\nهماره مستعد اشتعال است\r\nبنور قدس کان جمع کمال است\r\nاز آن نور است قوه فکر کامل\r\nمطالب با سهولت زوست حاصل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود زیتون همان نفسی که مذکور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبتفصیل آمد اندر آیه نور\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهماره مستعد اشتعال است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبنور قدس کان جمع کمال است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز آن نور است قوه فکر کامل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمطالب با سهولت زوست حاصل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ور",
       "PlainText": "بود زیتون همان نفسی که مذکور\r\nبتفصیل آمد اندر آیه نور",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود زیتون همان نفسی که مذکور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبتفصیل آمد اندر آیه نور\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "الاست",
       "PlainText": "هماره مستعد اشتعال است\r\nبنور قدس کان جمع کمال است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهماره مستعد اشتعال است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبنور قدس کان جمع کمال است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ل",
       "PlainText": "از آن نور است قوه فکر کامل\r\nمطالب با سهولت زوست حاصل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز آن نور است قوه فکر کامل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمطالب با سهولت زوست حاصل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -58,7 +65,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: زیتون نمایانگر روح و نوری است که در آیه نور به تفصیل درباره‌اش صحبت شده است."
+      "CoupletSummary": "هوش مصنوعی: در اصطلاح عارفان، «زیتون» همان نفس آدمی است که در آیهٔ نور قرآن («یوقد من شجرة مبارکة زیتونة») به‌تفصیل از آن یاد شده است."
     },
     {
       "VOrder": 2,
@@ -75,7 +82,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: این متن به این معناست که همواره آمادگی و قابلیت بروز حالت‌های خاص و درخشان روحانی وجود دارد، چرا که نور قدس، که سمبل کمال است، همواره جمع و حاضر است."
+      "CoupletSummary": "هوش مصنوعی: این نفس همیشه آمادهٔ برافروخته شدن به نور قدسی است؛ نوری که همهٔ کمالات را در خود جمع دارد."
     },
     {
       "VOrder": 4,
@@ -92,7 +99,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: از آن نور که به انسان کمک می‌کند، قدرت تفکر به خوبی و با سهولت به دست می‌آید."
+      "CoupletSummary": "هوش مصنوعی: نیروی اندیشهٔ کامل از همان نور پدید می‌آید و مقصودها و معانی به‌واسطهٔ آن به‌آسانی به دست می‌آید."
     },
     {
       "VOrder": 6,

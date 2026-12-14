@@ -1,0 +1,56 @@
+{
+  "Id": 154234,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۱۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۱۱",
+  "FullUrl": "/taleb/divan/robaee/sh611",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: گوینده می‌گوید شادی و لذت را رها کرده و به غم و درد عشق پیوسته است. سپس با تشبیهی از دوزندگی، پیوند خود و عشق را مانند رویه و آستر جامه می‌داند که بی‌سوزن و نخ به هم چسبیده‌اند. نکتهٔ رباعی در همین است که این یگانگی بی‌واسطهٔ تن و جان پدید آمده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "مچسبیدیم",
+      "PlainText": "ما عیش ز کف داده بغم چسبیدیم\r\nدر باخته لذت بالم چسبیدیم\r\nبی سوزن جسم ورشته جان من و عشق\r\nچون ابره و آستر بهم چسبیدیم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما عیش ز کف داده بغم چسبیدیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر باخته لذت بالم چسبیدیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی‌سوزن جسم ورشته جان من و عشق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون ابره و آستر بهم چسبیدیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ما عیش ز کف داده بغم چسبیدیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ما شادی و خوشی را از دست دادیم و به غم دل بستیم. لذت را باختیم و به درد و رنج چسبیدیم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در باخته لذت بالم چسبیدیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بی‌سوزن جسم ورشته جان من و عشق",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من و عشق بی‌آنکه سوزنِ تن یا رشتهٔ جان در کار باشد، مانند رویه و آستر جامه به هم دوخته و یکی شدیم. یعنی پیوند من و عشق پیوندی ذاتی است و به وسیله‌ای نیاز ندارد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چون ابره و آستر بهم چسبیدیم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

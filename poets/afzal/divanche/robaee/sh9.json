@@ -1,0 +1,56 @@
+{
+  "Id": 154675,
+  "CatId": 3507,
+  "Title": "شمارهٔ  ۹",
+  "FullTitle": "افضل‌الدین کرمانی » دیوانچهٔ اشعار » رباعیات » شمارهٔ  ۹",
+  "FullUrl": "/afzal/divanche/robaee/sh9",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش پادشاهی است. شاعر می‌گوید مانند او شاهی به دنیا نیامده و آسمان در برابر درگاهش سجده می‌کند. سپس با تعبیرهایی از بازی شطرنج و نرد، یعنی امتیاز دادن به حریف، او را در عدل برتر از انوشیروان و در بخشش برتر از حاتم می‌شمارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "جود",
+      "PlainText": "شاهی چو تو از عدم نیامد به وجود\r\nمحراب در تو را بزد چرخ سجود\r\nنوشروان را دو رخ نهادی در عدل\r\nمر حاتم را سه ضربه دادی در جود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاهی چو تو از عدم نیامد به وجود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمحراب در تو را بزد چرخ سجود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنوشروان را دو رخ نهادی در عدل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمر حاتم را سه ضربه دادی در جود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "شاهی چو تو از عدم نیامد به وجود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هیچ پادشاهی مانند تو از نیستی به هستی نیامده است. آستانهٔ درگاه تو چنان محراب است که آسمان در برابر آن سجده کرده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "محراب در تو را بزد چرخ سجود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "نوشروان را دو رخ نهادی در عدل",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در عدالت چنان برتری که به انوشیروان دو رخ (مهرهٔ شطرنج) امتیاز داده‌ای، و در بخشندگی به حاتم سه ضربه امتیاز داده‌ای. یعنی حتی با این امتیازها باز هم در عدل از انوشیروان و در جود از حاتم پیش هستی."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "مر حاتم را سه ضربه دادی در جود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

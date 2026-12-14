@@ -6,7 +6,7 @@
   "FullUrl": "/saghir/divan/masnavi/sh71",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این متن به توصیف زبانی می‌پردازد که به نوعی در زندان است و بیان می‌کند که این زندان با دندان‌ها مقفل شده است. وقتی قفل این زندان باز شود، زندانی از آن رها خواهد شد. با آزاد شدن، این زندانی به سوی اعمال ناروای مختلف گرایش پیدا می‌کند و هر کاری که از دستش بربیاید، انجام می‌دهد.",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه زبان را به زندانی، دهان را به زندان و دندان‌ها را به قفل آن تشبیه می‌کند. شاعر هشدار می‌دهد که اگر دهان بی‌پروا گشوده شود، زبانِ رهاشده به سوی ناروایی می‌رود و هر بدی که بتواند می‌کند. پیام آن پند به خاموشی و نگه‌داشتن زبان است.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "زبان زندانی و کام تو زندان\r\nمقفل گشته این زندان به دندان\r\nچو باز این قفل زان زندان نمایی\r\nبزندانی در زندان گشایی\r\nبسوی نارواییها گراید\r\nکند هر کار از دستش برآید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزبان زندانی و کام تو زندان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمقفل گشته این زندان به دندان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو باز این قفل زان زندان نمائی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبزندانی در زندان گشائی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبسوی ناروائیها گراید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکند هر کار از دستش برآید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ندان",
       "PlainText": "زبان زندانی و کام تو زندان\r\nمقفل گشته این زندان به دندان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزبان زندانی و کام تو زندان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمقفل گشته این زندان به دندان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ایی",
       "PlainText": "چو باز این قفل زان زندان نمایی\r\nبزندانی در زندان گشایی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو باز این قفل زان زندان نمائی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبزندانی در زندان گشائی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "راید",
       "PlainText": "بسوی نارواییها گراید\r\nکند هر کار از دستش برآید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبسوی ناروائیها گراید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکند هر کار از دستش برآید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -58,7 +65,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: زبان من در این زنجیر است و تو هم که کامت در چنگال سختی قرار دارد. این زندان به قدری محکم است که نمی‌توانم آن را بشکنم."
+      "CoupletSummary": "هوش مصنوعی: زبان مانند زندانی است و دهان تو زندان آن است، و دندان‌ها چون قفلی در این زندان را بسته‌اند."
     },
     {
       "VOrder": 2,
@@ -75,7 +82,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: وقتی که این قفل را بشکنی و زندان را باز کنی، این کار به زندانی این امکان را می‌دهد که از قید و بند رهایی یابد."
+      "CoupletSummary": "هوش مصنوعی: هرگاه این قفل را باز کنی، یعنی دهان بگشایی، در زندان را به روی زبانِ زندانی گشوده‌ای و آن را آزاد کرده‌ای."
     },
     {
       "VOrder": 4,
@@ -92,7 +99,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: هرکس که توانایی انجام کاری را داشته باشد، ممکن است به سمت کارهای نادرست و ناپسند سوق پیدا کند."
+      "CoupletSummary": "هوش مصنوعی: زبانِ آزادشده به سوی سخنان ناروا و ناشایست می‌رود و هر کاری از دستش برآید، از بدگویی و آزار، انجام می‌دهد."
     },
     {
       "VOrder": 6,

@@ -6,6 +6,7 @@
   "FullUrl": "/nowras/mot/sh42",
   "SourceName": "حسین آقایی",
   "SourceUrlSlug": "aghaei",
+  "PoemSummary": "هوش مصنوعی: این رباعی مناجاتی کوتاه با خداوند است. شاعر نخست خدا را نگهدارندهٔ همه چیز و آفرینندهٔ جان در تن می‌خواند و سپس از او می‌خواهد که از روی کرم حاجت‌هایش را برآورد، چون برآورندهٔ حاجت همهٔ خلق اوست.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "ای آنکه به حفظ خویش دارنده تویی\r\nبر صفحه جسم جان نگارنده تویی\r\nحاجات مرا برآوری از محض کرم\r\nچون حاجت خلق را بر آرنده تویی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای آنکه به حفظ خویش دارنده تویی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر صفحه جسم جان نگارنده تویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحاجات مرا برآوری از محض کرم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون حاجت خلق را بر آرنده تویی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "ای آنکه به حفظ خویش دارنده تویی",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای خدایی که همه چیز را در پناه و نگهداری خود نگه می‌داری و تویی که جان را در کالبد و تن نقش می‌زنی و می‌آفرینی."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "حاجات مرا برآوری از محض کرم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از سر لطف و بخشش محض، خواسته‌های مرا برآورده کن؛ زیرا تنها تو هستی که نیازهای همهٔ مردم را برآورده می‌سازی."
     },
     {
       "VOrder": 4,

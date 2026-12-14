@@ -1,0 +1,56 @@
+{
+  "Id": 155212,
+  "CatId": 3534,
+  "Title": "شماره ۸۳",
+  "FullTitle": "رضی‌الدین نیشابوری » رضی نامه (اشعار نویافته) » رباعیات » شماره ۸۳",
+  "FullUrl": "/rn/raziname/robaee/sh83",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی ستایش زیبایی معشوق است و با پرسش‌هایی که پاسخشان منفی است ساخته شده. ماه در برابر روی معشوق یارای جلوه‌گری ندارد و گل تازه نیز با او برابر نیست. شکر هم از شرمِ شیرینی لب لعل او بارها آب شده و جرئت شیرینی‌فروشی در برابر او را ندارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "رییاردکرد",
+      "PlainText": "مه پیش رخت جلوه گری یارد کردی\r\nمشاطگی گل طری یارد کرد\r\nشکر که هزار بار شد آب از شرم\r\nپیش لب لعلت شکری یارد کرد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمه پیش رخت جلوه‌گری یارد کردی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمشاطگی گل طری یارد کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشکر که هزار بار شد آب از شرم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیش لب لعلت شکری یارد کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "مه پیش رخت جلوه‌گری یارد کردی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آیا ماه جرئت دارد در برابر روی تو خودنمایی و جلوه کند؟ آیا می‌تواند گل تازه را آرایش کند (یا در زیبایی با رخسار گل‌گون تو برابری کند)؟ یعنی هرگز چنین جرئتی ندارد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "مشاطگی گل طری یارد کرد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "شکر که هزار بار شد آب از شرم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شکر که از شرمِ شیرینی لب تو هزار بار آب شده است، آیا جرئت دارد در برابر لب سرخ چون لعل تو ادعای شیرینی کند؟ یعنی نمی‌تواند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "پیش لب لعلت شکری یارد کرد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

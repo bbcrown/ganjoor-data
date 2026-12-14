@@ -6,7 +6,7 @@
   "FullUrl": "/moulavi/masnavi/daftar6/sh123",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: دو نفر، یکی درویش و دیگری خسی (فقرای مال) در حال صحبت هستند. خسی به درویش می‌گوید که کسی او را نمی‌شناسد و بنابراین از او نمی‌داند. درویش اما به خودآگاهی‌اش اشاره می‌کند و می‌گوید که حتی اگر دیگران او را نشناسند، خودش خود را به خوبی می‌شناسد. او تأکید می‌کند که اگر شرایط برعکس بود، خسی احساس درد و نابرابری می‌کرد. درویش می‌گوید که اگرچه به نظر احمق می‌آید، اما خوشبخت است و از لجاجت و سخت‌گیری دور است. او به عقل خود اعتماد دارد و معتقد است که این مسأله به بخت او مربوط می‌شود.",
+  "PoemSummary": "هوش مصنوعی: در این تمثیل کوتاه، فرومایه‌ای درویشی را سرزنش می‌کند که در این شهر کسی او را نمی‌شناسد. درویش پاسخ می‌دهد که مهم خودشناسی است نه شناخته شدن نزد عوام، و بدبختی آن است که دیگران انسان را بشناسند و خودش از خود بی‌خبر باشد. سپس می‌گوید اگر هم به گمان تو احمق باشم، احمقی نیک‌بختم و بخت از لجاجت بهتر است؛ و آن که بخت داده، عقل هم خواهد داد.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "گفت با درویش روزی یک خسی\r\nکه ترا این جا نمی داند کسی\r\nگفت او گر می نداند عامیم\r\nخویش را من نیک می دانم کیم\r\nوای اگر برعکس بودی درد و ریش\r\nاو بدی بینای من من کور خویش\r\nاحمقم گیر احمقم من نیک بخت\r\nبخت بهتر از لجاج و روی سخت\r\nاین سخن بر وفق ظنت می جهد\r\nورنه بختم داد عقلم هم دهد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت با درویش روزی یک خَسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه تُرا این‌جا نمی‌داند کسی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت او گر می‌نداند عامیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخویش را من نیک می‌دانم کیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوای اگر برعکس بودی درد و ریش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاو بُدی بینای من، من کور خویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاحمقم گیر احمقم من نیک‌بخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبخت بهتر از لجاج و روی سخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین سخن بر وفق ظَنَّت می‌جهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eورنه بختم داد عقلم هم دهد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "سی",
       "PlainText": "گفت با درویش روزی یک خسی\r\nکه ترا این جا نمی داند کسی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت با درویش روزی یک خَسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه تُرا این‌جا نمی‌داند کسی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "یم",
       "PlainText": "گفت او گر می نداند عامیم\r\nخویش را من نیک می دانم کیم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت او گر می‌نداند عامیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخویش را من نیک می‌دانم کیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "یش",
       "PlainText": "وای اگر برعکس بودی درد و ریش\r\nاو بدی بینای من من کور خویش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوای اگر برعکس بودی درد و ریش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاو بُدی بینای من، من کور خویش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "خت",
       "PlainText": "احمقم گیر احمقم من نیک بخت\r\nبخت بهتر از لجاج و روی سخت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاحمقم گیر احمقم من نیک‌بخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبخت بهتر از لجاج و روی سخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "هد",
       "PlainText": "این سخن بر وفق ظنت می جهد\r\nورنه بختم داد عقلم هم دهد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین سخن بر وفق ظَنَّت می‌جهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eورنه بختم داد عقلم هم دهد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: او گفت اگر نمی‌دانی که من چه کسی هستم، خودم به خوبی می‌دانم کیستم."
+      "CoupletSummary": "هوش مصنوعی: درویش پاسخ داد: اگر مردم عامی مرا نمی‌شناسند باکی نیست، من خودم به‌خوبی می‌دانم که کیستم."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اگر تو به جای این که من را به درد و رنج بیندازی، خودت این‌گونه باشی، من چشمانم را از دست می‌دهم و نمی‌توانم تو را ببینم."
+      "CoupletSummary": "هوش مصنوعی: وای اگر کار برعکس بود و دردِ واقعی آن بود که دیگری مرا بشناسد و من خودم را نشناسم و نسبت به خود کور باشم."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: من احمق هستم و نمی‌فهمم، اما به نظر می‌رسد که سرنوشت خوبی دارم؛ چرا که بخت بهتر از stubbornness و سرسختی من است."
+      "CoupletSummary": "هوش مصنوعی: گیرم که من احمق باشم، اما احمقی خوشبختم؛ و بخت و اقبال بهتر از لجاجت و گستاخی و پررویی است."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: این سخن مطابق با تصور تو بیان می‌شود، و گرنه سرنوشت من به عقل من نیز راه می‌دهد."
+      "CoupletSummary": "هوش مصنوعی: این که خود را احمق خواندم مطابق گمان تو گفتم؛ وگرنه خدایی که به من بخت داده است عقل هم به من می‌دهد."
     },
     {
       "VOrder": 10,

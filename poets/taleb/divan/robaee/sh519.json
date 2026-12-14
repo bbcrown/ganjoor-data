@@ -1,0 +1,56 @@
+{
+  "Id": 154142,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۱۹ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۱۹ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh519",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از گوشه‌گیری و بیزاری خود از عیش و هم‌نشینی سخن می‌گوید. سپس علت آن را بیان می‌کند: رنج‌هایی که مانند الماس دلش را خراشیده‌اند، رشتهٔ الفت را در او بریده‌اند. به همین سبب ناگزیر با دوستی و انس دشمن شده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "تنشوم",
+      "PlainText": "آنم که دمی همدم عشرت نشوم\r\nبا هیچکس آلوده صحبت نشوم\r\nالفت زدلم کاوش الماس برید\r\nخودگوی که چون دشمن الفت نشوم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که دمی همدم عشرت نشوم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا هیچکس آلودهٔ صحبت نشوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eالفت زدلم کاوش الماس برید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخودگوی که چون دشمن الفت نشوم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنم که دمی همدم عشرت نشوم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که حتی لحظه‌ای با خوشی و عیش همراه نمی‌شوم و با هیچ‌کس هم‌نشینی و آمیزش نمی‌کنم، گویی هم‌صحبتی را آلودگی می‌دانم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "با هیچکس آلودهٔ صحبت نشوم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "الفت زدلم کاوش الماس برید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خراشیدن و زخم الماس‌گونهٔ غم و جفا، پیوند و دلبستگی را از دلم بریده است. خودت بگو، با چنین دلی چگونه دشمن انس و دوستی نشوم؟"
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "خودگوی که چون دشمن الفت نشوم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

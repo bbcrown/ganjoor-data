@@ -6,7 +6,7 @@
   "FullUrl": "/jami/7ourang/7-1/sd1/sh98",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به تمثیل خس و خاشاک اشاره دارد که در تکاپو و حرکت‌اند. نشان می‌دهد که اگر کسی فقط به جنبش باد توجه کند و فراتر از آن نبیند، دچار غفلت شده است. همچنین، شاعر به مقام والای عارفان و افرادی که در مسیر حقیقت گام برداشته‌اند، اشاره می‌کند و به اهمیت مشاهده و شناخت عمیق‌تر از پدیده‌ها می‌پردازد. در واقع، این شعر به درک عمیق از معانی و نشانه‌ها در دنیا و تغییرات آن اشاره دارد.",
+  "PoemSummary": "هوش مصنوعی: جامی در این تمثیل، حرکت خاشاک بر اثر باد را نمونه‌ای برای نسبت فعل بنده با فعل خدا می‌آورد. کسی که حرکت را از خود خاشاک بداند، مشرک است. کسی که فقط باد را ببیند و خاشاک را از یاد ببرد، غرق توحید است. اما عارف کامل کسی است که فعل را از باد بداند و خاشاک را جای ظهور آن حرکت ببیند. این تمثیل دنبالهٔ بحث بخش پیشین دربارهٔ «مخلِص» و «مخلَص» است.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "خس و خاشاک بین که در تگ پا\r\nمی رود لحظه لحظه جای به جا\r\nجنبش خس اگر ز خس دانی\r\nرخش در کوی شرک می رانی\r\nور نبینی به غیر جنبش باد\r\nوز خس و جنبشی نیاری یاد\r\nغرقه موج بحر توحیدی\r\nخسرو بارگاه تفریدی\r\nور همی بینی اش ز باد اما\r\nدانی از جنبش خسش پیدا\r\nعارف کاملی ز اهل طریق\r\nکرده منزل به ذوره تحقیق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخس و خاشاک بین که در تگ پا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی رود لحظه لحظه جای به جا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجنبش خس اگر ز خس دانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرخش در کوی شرک می رانی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eور نبینی به غیر جنبش باد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز خس و جنبشی نیاری یاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغرقه موج بحر توحیدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخسرو بارگاه تفریدی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eور همی بینی اش ز باد اما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدانی از جنبش خسش پیدا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعارف کاملی ز اهل طریق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرده منزل به ذوره تحقیق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ا",
       "PlainText": "خس و خاشاک بین که در تگ پا\r\nمی رود لحظه لحظه جای به جا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخس و خاشاک بین که در تگ پا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی رود لحظه لحظه جای به جا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "انی",
       "PlainText": "جنبش خس اگر ز خس دانی\r\nرخش در کوی شرک می رانی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجنبش خس اگر ز خس دانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرخش در کوی شرک می رانی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "اد",
       "PlainText": "ور نبینی به غیر جنبش باد\r\nوز خس و جنبشی نیاری یاد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eور نبینی به غیر جنبش باد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز خس و جنبشی نیاری یاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "یدی",
       "PlainText": "غرقه موج بحر توحیدی\r\nخسرو بارگاه تفریدی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغرقه موج بحر توحیدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخسرو بارگاه تفریدی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ا",
       "PlainText": "ور همی بینی اش ز باد اما\r\nدانی از جنبش خسش پیدا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eور همی بینی اش ز باد اما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدانی از جنبش خسش پیدا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -81,7 +92,9 @@
       "RhymeLetters": "یق",
       "PlainText": "عارف کاملی ز اهل طریق\r\nکرده منزل به ذوره تحقیق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعارف کاملی ز اهل طریق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرده منزل به ذوره تحقیق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -92,7 +105,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: برگ و گونه‌های خشک را ببین که چگونه در تگ پا به آرامی جابه‌جا می‌شوند."
+      "CoupletSummary": "هوش مصنوعی: خار و خاشاک را ببین که زیر پا و در گذرگاه، هر لحظه از جایی به جای دیگر می‌رود."
     },
     {
       "VOrder": 2,
@@ -109,7 +122,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: اگر از خس (باد) بخواهی رخش (اسب) خود را در کوی شرک (کفر) برانی، این کار به خوبی انجام نمی‌شود. به این معنا که حرکات و رفتارهای اشتباه به نتیجه نمی‌رسند و از آن جایی که به درستی هدایت نمی‌شوند، به هدف نخواهند رسید."
+      "CoupletSummary": "هوش مصنوعی: اگر حرکت خاشاک را از خود خاشاک بدانی، اسب خود را در کوی شرک می‌تازی، یعنی در شرک افتاده‌ای."
     },
     {
       "VOrder": 4,
@@ -126,7 +139,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اگر غیر از حرکت باد چیزی نبیینی و از خز و حرکت نیز یاد نکنی، فهم تو از آنچه اطرافت می‌گذرد ناقص خواهد بود."
+      "CoupletSummary": "هوش مصنوعی: و اگر جز حرکت باد چیزی نبینی و از خاشاک و جنبش آن یادی نکنی،"
     },
     {
       "VOrder": 6,
@@ -143,7 +156,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: در دل امواج دریا، به عظمت و یگانگی خدایی همچون خسرو تخت نشینان دنیای یکتا غرق شده است."
+      "CoupletSummary": "هوش مصنوعی: غرق موج دریای توحیدی و پادشاه درگاه تفرید و یگانه‌دیدن هستی."
     },
     {
       "VOrder": 8,
@@ -160,7 +173,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: اگرچه ممکن است او را از حرکت باد ببینی، اما از جنبش برگ‌هایش متوجه حالت او خواهی شد."
+      "CoupletSummary": "هوش مصنوعی: و اگر حرکت را از باد ببینی، اما بدانی که این حرکت به‌واسطهٔ جنبش خاشاک آشکار شده است،"
     },
     {
       "VOrder": 10,
@@ -177,7 +190,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: انسانی عارف و دانا از اهل روش و سلوک، به مرحله‌ای از تحقیق و بررسی عمیق رسیده است."
+      "CoupletSummary": "هوش مصنوعی: عارفی کامل از اهل طریقتی که در بلندترین مرتبهٔ تحقیق جای گرفته است؛ یعنی هم فاعل حقیقی، یعنی خدا، را می‌بیند و هم مظهر بودن خلق را."
     },
     {
       "VOrder": 12,

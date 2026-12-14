@@ -1,0 +1,56 @@
+{
+  "Id": 151875,
+  "CatId": 3493,
+  "Title": "شمارهٔ  ۱۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » قطعات » شمارهٔ  ۱۱",
+  "FullUrl": "/taleb/divan/ghete/sh11",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ دوبیتی آرزوی شاعر برای شهادت در راه عشق است. او می‌گوید اگر قسمتش او را به میدان عشق ببرد، جانبازی‌ای چنان بزرگ برمی‌گزیند که در سوگش عرش و فلک عزادار شوند و عرش چون تابوتی بر گرد آسمان گردانده شود. اغراق در عظمت مرگ عاشق، نکتهٔ اصلی این قطعه است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ازهشود",
+      "PlainText": "نصیب گر کشدم رخت دل بمیدانی\r\nکه زخم های شهیدان عشق تازه شود\r\nشهادتی بگزینم که در مصیبت من\r\nسریر عرش بدور فلک جنازه شود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنصیب گر کشدم رخت دل بمیدانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه زخم‌های شهیدان عشق تازه شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشهادتی بگزینم که در مصیبت من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسریر عرش بدور فلک جنازه شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghete",
+      "CoupletsCount": 2,
+      "MetreId": 3
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "نصیب گر کشدم رخت دل بمیدانی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر بخت و قسمت، بار دلم را به میدانی بکشاند که در آن زخم‌های شهیدان عشق دوباره تازه و خونین شود (یعنی به میدان جانبازی عشق برسم)،"
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "که زخم‌های شهیدان عشق تازه شود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "شهادتی بگزینم که در مصیبت من",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چنان شهادتی برمی‌گزینم که در سوگ من، تخت عرش الهی برگرد آسمان چون تابوتی برای جنازه‌ام گردانده شود؛ یعنی مرگم در راه عشق چنان بزرگ باشد که حتی عرش و افلاک در عزایم شریک شوند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "سریر عرش بدور فلک جنازه شود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

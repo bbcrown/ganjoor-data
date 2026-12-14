@@ -1,0 +1,56 @@
+{
+  "Id": 155118,
+  "CatId": 3533,
+  "Title": "شمارهٔ  ۴",
+  "FullTitle": "رضی‌الدین نیشابوری » رضی نامه (اشعار نویافته) » قطعات » شمارهٔ  ۴",
+  "FullUrl": "/rn/raziname/ghete/sh4",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه با طنز و طعنه کسی ترش‌رو را خطاب می‌کند و می‌گوید ترش‌رویی‌اش چنان است که مانند سرکه آب به دهان می‌آورد. در بیت دوم شاعر توصیه می‌کند که سرکه، یعنی ترش‌رویی و تلخی او، را بپذیرند، چون ممکن است پس از آن عسل، یعنی شیرینی و بخشش، هم برسد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اید",
+      "PlainText": "شاد باش ای رخی که از ترشی\r\nاز دهان جوی آب بگشاید\r\nسرکه گر چاشنی دهند بگیر\r\nدور نبود که انگبین آید",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشاد باش ای رخی که از ترشی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز دهان جوی آب بگشاید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرکه گر چاشنی دهند بگیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدور نبود که انگبین آید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghete",
+      "CoupletsCount": 2,
+      "MetreId": 9
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "شاد باش ای رخی که از ترشی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آفرین بر آن چهرهٔ ترش‌رویی که از شدت ترشی‌اش، مانند سرکه، آب از دهان بیننده سرازیر می‌کند. لحن بیت ریشخندآمیز است و ترش‌رویی کسی را به طعنه می‌ستاید."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "از دهان جوی آب بگشاید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "سرکه گر چاشنی دهند بگیر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر از او سرکه (ترش‌رویی و تلخی) به تو چشاندند، بپذیر؛ بعید نیست که پس از آن عسل (شیرینی و بخشش) هم برسد. شاید طعنه به ممدوح یا بخشنده‌ای بخیل و ترش‌رو باشد که شاعر به امید لطف او تلخی‌اش را تحمل می‌کند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "دور نبود که انگبین آید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

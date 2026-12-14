@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal2/sh42",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: خاقان در این غزل معشوق را برتر از ماه و خورشید می‌داند و از دل گشاده و فرمانبرداری بی‌چون‌وچرای خود سخن می‌گوید. سپس با طعنه از ستم و بی‌وفایی یار شکایت می‌کند و او را به خدا و به انبوه دادخواهان بر درگاهش یادآور می‌شود. در پایان آرزو می‌کند آشنایی پیام وفا و مهر او را به این معشوق بیگانه‌خو برساند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "به من مانی که من گویم که ماهست\r\nتو را نسبت به خورشید از کجاهست\r\nدلی دارم که مهر عالمی را\r\nاگر در وی بگنجانند جاهست\r\nسر از حکمش نتابم تا قیامت\r\nکشد گر بنده وارم پادشاهست\r\nمحبت کاو ندارد جور دارد\r\nوفا گیرم ندارد بی وفاهست\r\nجفا تا کی به من ای بی وفا یار\r\nمکن جور ای خداوندم خداهست\r\nبیا از خانه بیرون و نگه کن\r\nبه درگاهت هزاران دادخواهست\r\nوفا و مهر خاقان را بگوید\r\nبه این ناآشنا کش آشناهست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه من مانی که من گویم که ماهست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو را نسبت به خورشید از کجاهست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدلی دارم که مهر عالمی را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاگر در وی بگنجانند جاهست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسر از حکمش نتابم تا قیامت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکشد گر بنده‌وارم پادشاهست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمحبت کاو ندارد جور دارد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوفا گیرم ندارد بی‌وفاهست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجفا تا کی به من ای بی‌وفا‌یار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمکن جور ای خداوندم خداهست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبیا از خانه بیرون و نگه کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه درگاهت هزاران دادخواهست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوفا و مهر خاقان را بگوید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه این ناَآشنا کش آشناهست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "به من مانی که من گویم که ماهست",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر من تو را به ماه مانند کنم، این گفتهٔ من است؛ اما مانند کردن تو به خورشید از کجا آمده است؟ یعنی تو از ماه و خورشید برتری و هیچ تشبیهی شایستهٔ تو نیست."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "دلی دارم که مهر عالمی را",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلی دارم چنان گشاده که اگر عشق همهٔ جهان را در آن جای دهند، باز هم جا دارد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "سر از حکمش نتابم تا قیامت",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا روز قیامت از فرمان معشوق سر نمی‌پیچم؛ اگر مرا مانند بنده‌ای بکشد، حق دارد، چون او پادشاه است."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "محبت کاو ندارد جور دارد",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: معشوق اگر محبت ندارد، ستم که دارد؛ گیرم وفا ندارد، بی‌وفایی که دارد. شاعر به طعنه می‌گوید که از او دست‌کم ستم و بی‌وفایی نصیب ما می‌شود."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "جفا تا کی به من ای بی‌وفا‌یار",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای یار بی‌وفا، تا کی به من جفا می‌کنی؟ ای سرور من، ستم مکن که خدایی هست و حساب می‌کشد."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "بیا از خانه بیرون و نگه کن",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از خانه بیرون بیا و ببین که هزاران دادخواه و شاکی از ستم تو بر درگاهت ایستاده‌اند."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "وفا و مهر خاقان را بگوید",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: کاش کسی که با این معشوق بیگانه‌خو آشناست، وفاداری و عشق خاقان را به او بگوید."
     },
     {
       "VOrder": 14,

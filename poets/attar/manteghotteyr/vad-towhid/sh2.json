@@ -6,7 +6,7 @@
   "FullUrl": "/attar/manteghotteyr/vad-towhid/sh2",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: مردی عزیز به دیوانه‌ای گفت که این جهان چیست. دیوانه جواب داد که این جهان پر از نام و ننگ است، مانند نخل‌هایی که رنگ‌های مختلفی دارند. اگر کسی به دست این نخل‌ها بمالد، همه چیز به یک موم تبدیل می‌شود و در واقع هیچ چیز واقعی نیست. چون در نهایت تمام رنگ‌ها یکی است و وجود دوگانگی (من و تو) در این میان بی‌معناست.",
+  "PoemSummary": "هوش مصنوعی: در این حکایت از وادی توحید، مردی از دیوانه‌ای می‌پرسد عالم چیست. دیوانه جهان را به نخلی مومی با رنگ‌های گوناگون مانند می‌کند که اگر در دست مالیده شود، همه به یک موم بازمی‌گردد. نتیجه آنکه کثرت ظاهری جهان در حقیقت یکی است و با دریافت این یگانگی، دوگانگیِ «من» و «تو» از میان می‌رود.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "گفت آن دیوانه را مردی عزیز\r\nچیست عالم شرح ده این مایه چیز\r\nگفت هست این عالم پر نام و ننگ\r\nهمچو نخلی بسته از صد گونه رنگ\r\nگر به دست این نخل می مالد یکی\r\nآن همه یک موم گردد بی شکی\r\nچون همه مومست و چیزی نیز نیست\r\nرو که چندان رنگ جز یک چیز نیست\r\nچون یکی باشد همه نبود دوی\r\nنه منی برخیزد اینجا نه توی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت آن دیوانه را مردی عزیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچیست عالم، شرح ده این مایه چیز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت هست این عالم پر نام و ننگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمچو نخلی بسته از صد گونه رنگ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر به دست این نخل می‌مالد یکی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن همه یک موم گردد بی‌شکی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون همه مومست و چیزی نیز نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرو که چندان رنگ جز یک چیز نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون یکی باشد همه، نبود دوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه منی برخیزد اینجا نه توی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "یز",
       "PlainText": "گفت آن دیوانه را مردی عزیز\r\nچیست عالم شرح ده این مایه چیز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت آن دیوانه را مردی عزیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچیست عالم، شرح ده این مایه چیز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "نگ",
       "PlainText": "گفت هست این عالم پر نام و ننگ\r\nهمچو نخلی بسته از صد گونه رنگ",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت هست این عالم پر نام و ننگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمچو نخلی بسته از صد گونه رنگ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "کی",
       "PlainText": "گر به دست این نخل می مالد یکی\r\nآن همه یک موم گردد بی شکی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر به دست این نخل می‌مالد یکی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن همه یک موم گردد بی‌شکی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "یزنیست",
       "PlainText": "چون همه مومست و چیزی نیز نیست\r\nرو که چندان رنگ جز یک چیز نیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون همه مومست و چیزی نیز نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرو که چندان رنگ جز یک چیز نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "وی",
       "PlainText": "چون یکی باشد همه نبود دوی\r\nنه منی برخیزد اینجا نه توی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون یکی باشد همه، نبود دوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه منی برخیزد اینجا نه توی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: مردی محترم از دیوانه پرسید: \u0022این دنیا چیست؟\u0022 و از او خواست که توضیح بدهد که این موجودات و مسائل چه هستند."
+      "CoupletSummary": "هوش مصنوعی: مردی گرامی از آن دیوانه پرسید: عالم چیست؟ همین اندازه را برایم شرح بده."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: این جهان پر از نام و سرزنش است، مانند درختی است که به صد رنگ مختلف آراسته شده."
+      "CoupletSummary": "هوش مصنوعی: دیوانه گفت: این جهانِ پر از نام و ننگ مانند نخلی است که از موم ساخته و به صدگونه رنگ آراسته‌اند."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اگر کسی به این نخل دست بزند، آنقدر نرم و منعطف می‌شود که می‌تواند به راحتی شکل بگیرد."
+      "CoupletSummary": "هوش مصنوعی: اگر کسی این نخلِ مومی را در دست بمالد، بی‌گمان آن همه رنگ و نقش به یک تکه موم تبدیل می‌شود."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: همه چیز در اصل از یک ماده و ذات واحد تشکیل شده و در واقع ماهیت واقعی آن‌ها یکی است، فقط ظاهر و رنگ‌ها متفاوت است."
+      "CoupletSummary": "هوش مصنوعی: چون همهٔ آن نقش‌ها موم است و چیز دیگری در کار نیست، بدان که آن‌همه رنگ‌ها در حقیقت جز یک چیز نیست."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: در اینجا اشاره به اتحاد و یگانگی وجود دارد. وقتی همه یکپارچه و یکسان شوند، هیچ جدایی و دوگانگی وجود نخواهد داشت. در چنین حالتی، نه من وجود دارد و نه تو، و همه به یکدیگر متصل هستند."
+      "CoupletSummary": "هوش مصنوعی: وقتی همه چیز یکی باشد، دوگانگی از میان می‌رود و در این مقام نه «من» باقی می‌ماند نه «تو»."
     },
     {
       "VOrder": 10,

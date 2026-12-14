@@ -1,0 +1,56 @@
+{
+  "Id": 154157,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۳۴ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۳۴ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh534",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از آزادی خود از بند نام‌وننگ و آراستگی ظاهری شادمانی می‌کند. او خود را از مردم زمانه جدا می‌داند که مانند فانوس، تنها پوسته‌ای برای جلوه دادن به آرایش‌اند و از حقیقت بی‌خبرند. تصویرهای پر طاووس و فانوس، دلبستگی به ظاهر را نکوهش می‌کنند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وسنیم",
+      "PlainText": "شادم که رهین نام و ناموس نیم\r\nدل در گرو حله طاوس نیم\r\nچون اهل زمانه شمع آرایش را\r\nاز بی خبری جامه فانوس نیم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشادم که رهین نام و ناموس نیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل در گرو حلهٔ طاوس نیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون اهل زمانه شمع آرایش را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز بی‌خبری جامه فانوس نیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "شادم که رهین نام و ناموس نیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شادمانم که گرفتار و وامدار نام‌وننگ و آبروی ظاهری نیستم و دلم در بند جامه‌های رنگارنگ و زیبا همچون پرهای طاووس نیست."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "دل در گرو حلهٔ طاوس نیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چون اهل زمانه شمع آرایش را",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مانند مردم روزگار نیستم که از سر نادانی، همچون فانوسی که شمع را در خود می‌پوشاند، تنها پوشش و لباسی برای آرایش و خودنمایی باشم. یعنی ارزش من در درون است، نه در ظاهر آراسته."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "از بی‌خبری جامه فانوس نیم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

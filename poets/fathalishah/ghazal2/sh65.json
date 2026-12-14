@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal2/sh65",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل شکوهٔ عاشق از معشوقی است که پاداش وفای او را با جفا داده و تنها در دم مرگ لحظه‌ای به بالینش آمده است. شاعر در میانهٔ گلایه، جاودانگی کسی را که جان در راه وفا بدهد و ارزش زلف یار را یادآور می‌شود و بر کسی که او را با این ستمگر آشنا کرد نفرین می‌فرستد. غزل با تکرار سه‌بارهٔ «جفا کرد» در بیت تخلص، شدت و پیوستگی ستم معشوق بر خاقان را نشان می‌دهد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "دلا دیدی به من آن مه چه ها کرد\r\nبه پاداش وفا آخر جفا کرد\r\nدم مردن به بالین من آمد\r\nپس از عمری جفا یک دم وفا کرد\r\nنمرده است و نمیرد هرگز آن کس\r\nکه در راه وفا جان را فدا کرد\r\nز کف سر رشته عمر ابد داد\r\nکسی کآن طره کاکل رها کرد\r\nنبیند خیر کاو در روز اول\r\nمرا با چون تو ظالم آشنا کرد\r\nدلم بگرفت و بشکست و بینداخت\r\nشکسته بال و پر مرغی رها کرد\r\nبه خاقان تا توانست آن جفاجو\r\nجفا کرد و جفا کرد و جفا کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدلا دیدی به من آن مه چه‌ها کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه پاداش وفا آخر جفا کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدم مردن به بالین من آمد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپس از عمری جفا یک دم وفا کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنمرده است و نمیرد هرگز آن کس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه در راه وفا جان را فدا کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز کف سر رشته عمر ابد داد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکسی کآن طره کاکل رها کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنبیند خیر کاو در روز اول\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرا با چون تو ظالم آشنا کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدلم بگرفت و بشکست و بینداخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشکسته بال و پر مرغی رها کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه خاقان تا توانست آن جفاجو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجفا کرد و جفا کرد و جفا کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "دلا دیدی به من آن مه چه‌ها کرد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دل، دیدی آن معشوقِ ماه‌رو با من چه کارها کرد؛ در برابر وفاداری‌ام سرانجام به من ستم کرد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "دم مردن به بالین من آمد",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هنگام مرگم بر بالینم آمد؛ پس از یک عمر ستمگری، تنها یک لحظه وفا نشان داد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "نمرده است و نمیرد هرگز آن کس",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: کسی که در راه وفاداری جانش را فدا کند، نمرده است و هرگز نمی‌میرد."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "ز کف سر رشته عمر ابد داد",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر کس آن زلف و کاکل را رها کند، رشتهٔ عمر جاودان را از دست داده است؛ یعنی چنگ زدن در زلف یار مایهٔ زندگی جاوید است."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "نبیند خیر کاو در روز اول",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خیر نبیند کسی که در روز نخست مرا با ستمگری مانند تو آشنا کرد. در این بیت شاعر مستقیم معشوق را خطاب می‌کند."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "دلم بگرفت و بشکست و بینداخت",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: معشوق دلم را گرفت، شکست و دور انداخت؛ گویی پرنده‌ای را با بال و پر شکسته رها کرد."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "به خاقان تا توانست آن جفاجو",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن ستم‌پیشه تا جایی که توانست بر خاقان (خود شاعر) پیوسته و بارها ستم کرد."
     },
     {
       "VOrder": 14,

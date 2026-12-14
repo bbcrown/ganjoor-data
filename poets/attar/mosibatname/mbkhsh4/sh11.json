@@ -6,7 +6,7 @@
   "FullUrl": "/attar/mosibatname/mbkhsh4/sh11",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: این شعر درباره عیسی مریم است و به احساسات او در مواجهه با مرگ اشاره می‌کند. او به یاد عیسی شاد است، اما همزمان با یادآوری مرگش، ترسی عمیق در دلش شکل می‌گیرد. در ادامه، شاعر به آغشته شدن او به عرق و خون اشاره می‌کند که نمادی از تپش و احساسات شدید اوست.",
+  "PoemSummary": "هوش مصنوعی: این حکایت کوتاه دربارهٔ عیسی مسیح است که با همهٔ شادی و گشاده‌دلی، با یاد مرگ چنان ترسی بر او چیره می‌شد که از سر تا پایش عرقِ خونین جاری می‌گشت. عطار با این تمثیل نشان می‌دهد که هیبت مرگ حتی بر پیامبران و نزدیکان درگاه نیز سنگین است، پس دیگران باید بیش از آنان از آن بترسند.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "عیسی مریم که بودی شاد او\r\nچون زمرگ خویش کردی یاد او\r\nبا چنان بسطی که بودی حاصلش\r\nآن چنان بیمی فتادی در دلش\r\nکز عرق آغشته گشتی جای او\r\nوان عرق خون بود سر تا پای او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعیسی مریم که بودی شاد او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون زمرگ خویش کردی یاد او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا چنان بسطی که بودی حاصلش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن چنان بیمی فتادی در دلش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکز عرق آغشته گشتی جای او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوان عرق خون بود سر تا پای او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "اداو",
       "PlainText": "عیسی مریم که بودی شاد او\r\nچون زمرگ خویش کردی یاد او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعیسی مریم که بودی شاد او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون زمرگ خویش کردی یاد او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "لش",
       "PlainText": "با چنان بسطی که بودی حاصلش\r\nآن چنان بیمی فتادی در دلش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا چنان بسطی که بودی حاصلش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن چنان بیمی فتادی در دلش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ایاو",
       "PlainText": "کز عرق آغشته گشتی جای او\r\nوان عرق خون بود سر تا پای او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکز عرق آغشته گشتی جای او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوان عرق خون بود سر تا پای او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -62,7 +69,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: عیسی مریم کی بود که وقتی یاد مرگ خودش را کرد، شاد بود."
+      "CoupletSummary": "هوش مصنوعی: عیسی پسر مریم با آنکه همیشه شادمان و گشاده‌دل بود، هرگاه مرگ خود را به یاد می‌آورد (حالش دگرگون می‌شد)."
     },
     {
       "VOrder": 2,
@@ -79,7 +86,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: به قدری موضوع گسترش یافته و بزرگ شده بود که نتیجه‌اش تنها ترسی عمیق در دل او ایجاد کرد."
+      "CoupletSummary": "هوش مصنوعی: با همهٔ گشادگی و انبساط خاطری که داشت، چنان ترسی از مرگ در دلش می‌افتاد که…"
     },
     {
       "VOrder": 4,
@@ -96,7 +103,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: از عرق بدن تو به حدی پوشیده شده‌ای که دیگر جایی برای آن باقی نمانده و این عرق، همانا خون است که از سر تا پای تو را در بر گرفته است."
+      "CoupletSummary": "هوش مصنوعی: …جایی که در آن بود از عرق او خیس می‌شد و آن عرق از سر تا پایش خون بود؛ یعنی از بیم مرگ خون عرق می‌کرد."
     },
     {
       "VOrder": 6,

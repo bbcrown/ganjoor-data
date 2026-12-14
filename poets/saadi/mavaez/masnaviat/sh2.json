@@ -6,7 +6,7 @@
   "FullUrl": "/saadi/mavaez/masnaviat/sh2",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این بیت‌ها به این موضوع اشاره دارند که وقتی چیزی به همه داده می‌شود، هیچ‌کس نمی‌تواند کاملاً راضی باشد و برخی از افراد ممکن است بی‌نصیب بمانند. بنابراین، باید فکری به حال همگان کرد تا در بین آن‌ها اختلافی ایجاد نشود. همچنین، اگر چیزی به یکی اضافه شود، لازم است که به دیگران هم به تناسب داده شود تا انصاف برقرار گردد.",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه اندرزی است دربارهٔ عدالت در بخشش. سعدی می‌گوید اگر عطا و مقرری می‌دهی، همه را یکسان بهره‌مند کن تا میان همگنان رنجش و دشمنی پدید نیاید. سپس با تمثیل ترازو توضیح می‌دهد که افزودن بر سهم یکی، به معنای کاستن از سهم دیگری است.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "همه را ده چو می دهی موسوم\r\nنه یکی راضی و دگر محروم\r\nخیر با همگنان بباید کرد\r\nتا نیفتد میان ایشان گرد\r\nکانچه در کفه ای بیفزاید\r\nبه دگر بیخلاف درباید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمه را ده چو می‌دهی موسوم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه یکی راضی و دگر محروم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخیر با همگنان بباید کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا نیفتد میان ایشان گرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکانچه در کفه‌ای بیفزاید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه دگر بیخلاف درباید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "وم",
       "PlainText": "همه را ده چو می دهی موسوم\r\nنه یکی راضی و دگر محروم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمه را ده چو می‌دهی موسوم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه یکی راضی و دگر محروم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "رد",
       "PlainText": "خیر با همگنان بباید کرد\r\nتا نیفتد میان ایشان گرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخیر با همگنان بباید کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا نیفتد میان ایشان گرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "اید",
       "PlainText": "کانچه در کفه ای بیفزاید\r\nبه دگر بیخلاف درباید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکانچه در کفه‌ای بیفزاید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه دگر بیخلاف درباید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -62,7 +69,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: زمانی که به همه چیزی را می‌دهی، نمی‌توانی انتظار داشته باشی که همه در برابر آن خوشنود باشند؛ همیشه یک نفر خوشحال و دیگری ناراضی خواهد بود."
+      "CoupletSummary": "هوش مصنوعی: اگر مقرری و عطای معین می‌دهی، به همه بده؛ نه این‌که یکی را خشنود کنی و دیگری را بی‌بهره بگذاری."
     },
     {
       "VOrder": 2,
@@ -79,7 +86,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: برای اینکه در میان دیگران دچار مشکل نشویم، باید به نیکی با آن‌ها رفتار کنیم."
+      "CoupletSummary": "هوش مصنوعی: باید به همهٔ همتایان و هم‌رتبه‌ها یکسان نیکی کرد تا میانشان کدورت و کینه و دشمنی پدید نیاید."
     },
     {
       "VOrder": 4,
@@ -96,7 +103,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: هر چیزی که به یک طرف اضافه شود، به طرف دیگر هم به طور مساوی نیاز می‌دهد."
+      "CoupletSummary": "هوش مصنوعی: زیرا مانند ترازو، آنچه به یک کفه افزوده شود، بی‌گمان از کفهٔ دیگر کم می‌گردد؛ یعنی بخشش بیشتر به یکی، دیگری را کم‌بهره و رنجیده می‌کند."
     },
     {
       "VOrder": 6,

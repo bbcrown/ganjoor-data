@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh364",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به وصف حالتی از عقل می‌پردازد که پاک و خالص از هرگونه کدورت و آلودگی است. این عقل، روشن و منور به نور قدس و معنویت است و به دور از ظواهر فریبنده و تصورات ناراست، آزاد و مجرد از قیود و تردیدها به نظر می‌رسد.",
+  "PoemSummary": "هوش مصنوعی: این بخش از بحرالحقایق اصطلاح صوفیانهٔ «لُب» را تعریف می‌کند. «لُب» یعنی مغز و حقیقت عقل که از کدورت، وهم، خیال، گمان و فریب نفس پاک شده و به نور قدسی الهی روشن است. شاعر لب را در برابر «قشر» یا پوسته قرار می‌دهد و آن را جوهر خالص عقل می‌داند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "بود لب عقل صافی از کدورت\r\nمنور او بنور قدس حضرت\r\nبود صاف از قشور و هم و تخییل\r\nمجرد وز قیود ظن و تسویل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود لب عقل صافی از کدورت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمنور او بنور قدس حضرت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود صاف از قشور و هم و تخییل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمجرد وز قیود ظن و تسویل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "رت",
       "PlainText": "بود لب عقل صافی از کدورت\r\nمنور او بنور قدس حضرت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود لب عقل صافی از کدورت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمنور او بنور قدس حضرت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "یل",
       "PlainText": "بود صاف از قشور و هم و تخییل\r\nمجرد وز قیود ظن و تسویل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود صاف از قشور و هم و تخییل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمجرد وز قیود ظن و تسویل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -48,7 +53,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: عقل انسان به قدری روشن و شفاف است که از هرگونه آلودگی و کدورت دور است و این روشنایی به سبب نور پاکی و مقدسیت یک وجود الهی به وجود آمده است."
+      "CoupletSummary": "هوش مصنوعی: «لُب» در اصطلاح عارفان، عقلی است که از هر تیرگی پاک شده و به نور قدسیِ حضرت حق روشن گشته است."
     },
     {
       "VOrder": 2,
@@ -65,7 +70,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: وجودی که از لایه‌ها و ظواهر پاک است و تنها با جوهر خالص و خیالات عالی سر و کار دارد، از محدودیت‌ها و وسوسه‌های نادرست آزاد است."
+      "CoupletSummary": "هوش مصنوعی: این عقل خالص از پوسته‌های وهم و خیال پاک است و از بندهای گمان و فریبِ نفس (تسویل) رها و برهنه شده است."
     },
     {
       "VOrder": 4,

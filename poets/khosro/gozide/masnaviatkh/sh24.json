@@ -6,7 +6,7 @@
   "FullUrl": "/khosro/gozide/masnaviatkh/sh24",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر دربارهٔ عشق و زیبایی است. شاعر با اشاره به مقام بلند عشق و محبوب، از معشوق می‌خواهد که چهره‌اش را نپوشاند و از خداوند بترسد. او به معشوق می‌گوید که با وجود اینکه می‌تواند از او فاصله بگیرد، اما همیشه در پی اوست و به خاطر خدا خواهان دیدن جمال اوست. شاعر همچنین به زیبایی و بی‌نظیری محبوبش اشاره دارد و می‌خواهد که معشوق غباری بر چهره‌اش نیاورد.",
+  "PoemSummary": "هوش مصنوعی: این بخش پیامی است از پدری پادشاه به پسرش که بر تخت نشسته است. پدر او را چشم خود می‌خواند و از او می‌خواهد کدورت به دل راه ندهد و گمان نکند که پدر به دنبال گرفتن پادشاهی از اوست؛ زیرا اگر ملک را از پسر بگیرد، کسی جز او نیست که آن را به وی بسپارد. در پایان پدر پسر را به خدا سوگند می‌دهد که روی از او برنگرداند و به دیدارش بیاید.",
   "Metre": {
     "Id": 19,
     "Rhythm": "مفتعلن مفتعلن فاعلن (سریع مطوی مکشوف)"
@@ -21,7 +21,8 @@
       "PlainText": "ای ز نسب گشته سزای سریر\r\nور پسری  همچو پدر بی نظیر\r\nچشم منی هیچ غباری میار\r\nدیده نشاید که بود پرغبار\r\nتاتو ندانی که درین جستجوی\r\nاز پی ملک ست مرا گفتگوی\r\nگر چه توانم ز تو این پا یه برد\r\nاز تو ستانم  بکه خواهم سپرد \r\nبهر خدا صورت خویشم نمای\r\nروی مگردان و بترس از خدای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای ز نسب گشته سزای سریر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eور پسری ، همچو پدر بی نظیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچشم منی !هیچ غباری میار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدیده نشاید که بود پرغبار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتاتو ندانی که درین جستجوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز پی ملک ست مرا گفتگوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر چه توانم ز تو این پا یه برد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز تو ستانم ، بکه خواهم سپرد ؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبهر خدا صورت خویشم نمای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروی مگردان و بترس از خدای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 19
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "یر",
       "PlainText": "ای ز نسب گشته سزای سریر\r\nور پسری  همچو پدر بی نظیر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای ز نسب گشته سزای سریر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eور پسری ، همچو پدر بی نظیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ار",
       "PlainText": "چشم منی هیچ غباری میار\r\nدیده نشاید که بود پرغبار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچشم منی !هیچ غباری میار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدیده نشاید که بود پرغبار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "وی",
       "PlainText": "تاتو ندانی که درین جستجوی\r\nاز پی ملک ست مرا گفتگوی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتاتو ندانی که درین جستجوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز پی ملک ست مرا گفتگوی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "برد",
       "PlainText": "گر چه توانم ز تو این پا یه برد\r\nاز تو ستانم  بکه خواهم سپرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر چه توانم ز تو این پا یه برد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز تو ستانم ، بکه خواهم سپرد ؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ای",
       "PlainText": "بهر خدا صورت خویشم نمای\r\nروی مگردان و بترس از خدای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبهر خدا صورت خویشم نمای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eروی مگردان و بترس از خدای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ای کسی که به خاطر نسب و خویشاوندت بر تخت قدرت نشسته‌ای، همانند پدرت بی‌نظیر و استثنایی هستی."
+      "CoupletSummary": "هوش مصنوعی: ای کسی که به سبب نژاد و تبار شایستهٔ تخت پادشاهی شده‌ای؛ و اگر پسر هستی، مانند پدرت بی‌همتایی."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: ای چشمی که باعث روشنی چشم من هستی! هیچ نوع غباری نباید در دیده‌ی تو باشد که باعث کدر شدنش شود."
+      "CoupletSummary": "هوش مصنوعی: تو برای من مانند چشمم عزیزی؛ پس هیچ کدورت و رنجشی به دل راه مده، زیرا شایسته نیست چشم پر از گرد و غبار باشد."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اگر نمی‌دانی که در این جستجو به دنبال چه چیز هستم، باید بدان که صحبت من درباره‌ یک مقام یا موقعیت ارزشمند است."
+      "CoupletSummary": "هوش مصنوعی: مبادا گمان کنی که در این خواستن و جستجو، سخن من برای به دست آوردن پادشاهی و مُلک است."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: هرچند می‌توانم از تو فاصله بگیرم و خواسته‌هایم را بگیرم، اما می‌خواهم به تو اعتماد کنم و همه‌چیز را به تو بسپارم."
+      "CoupletSummary": "هوش مصنوعی: هرچند می‌توانم این مقام را از تو بگیرم، اما اگر از تو بستانم آن را به چه کسی بسپارم؟ یعنی جز تو وارثی ندارم و ملک از آنِ توست."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: برای خدا، چهره‌ام را نشان بده و رویت را برمگردان و از خدا بترس."
+      "CoupletSummary": "هوش مصنوعی: تو را به خدا، چهرهٔ خود را به من نشان بده و به دیدارم بیا؛ از من روی برمگردان و از خدا بترس."
     },
     {
       "VOrder": 10,

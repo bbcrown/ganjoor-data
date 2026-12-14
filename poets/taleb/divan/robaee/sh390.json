@@ -1,0 +1,56 @@
+{
+  "Id": 154013,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۹۰ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۹۰ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh390",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر می‌گوید غم‌ها پیاپی بر دلش هجوم می‌آورند، چنان‌که باد سموم بر گلستان می‌تازد و آن را می‌پژمراند. در پایان شادی دل خود را به شکفتن غنچه‌ای نقاشی‌شده مشروط می‌کند تا بگوید دلش در این جهان هرگز شکفته نخواهد شد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "نگیرد",
+      "PlainText": "هر لحظ غمی راه دل من گیرد\r\nزآن سان که سومی ره گلشن گیرد\r\nدز باغ جهان شکفته گردد دل من\r\nکر غنچه تصویر شکفتن گیرد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر لحظ غمی راه دل من گیرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآن سان که سومی‌ره گلشن گیرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدز باغ جهان شکفته گردد دل من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکر غنچه تصویر شکفتن گیرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "هر لحظ غمی راه دل من گیرد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر لحظه غمی تازه راه دل مرا می‌بندد و بر آن هجوم می‌آورد، همان‌گونه که باد سوزان سموم راه گلستان را می‌گیرد و گل‌ها را می‌پژمراند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "زآن سان که سومی‌ره گلشن گیرد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "دز باغ جهان شکفته گردد دل من",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دل من در باغ جهان تنها هنگامی شکفته و شاد می‌شود که غنچهٔ نقاشی‌شده بشکفد؛ یعنی چون غنچهٔ تصویر هرگز باز نمی‌شود، دل من نیز هرگز شاد نخواهد شد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "کر غنچه تصویر شکفتن گیرد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

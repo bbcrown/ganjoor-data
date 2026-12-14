@@ -1,0 +1,56 @@
+{
+  "Id": 153624,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱",
+  "FullUrl": "/taleb/divan/robaee/sh1",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی دربارهٔ اندوه و گریهٔ فراوان شاعر است. غم دامن او را به موج اشک سپرده و گریبانش را از اشک‌های مرواریدگون پر کرده است. در بیت دوم، دل خونین به انگشتری لعل و مژگانِ سرخ از اشک خونین به انگشت حنابسته تشبیه شده است. تنگیِ این انگشتر، یعنی تنگی و فشار دل، انگشت مژگان را فرسوده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انمرا",
+      "PlainText": "غم داد بموج گریه دامان مرا\r\nگرداب گهر ساخت گریبان مرا\r\nانگشتر لعل دل به تنگی فرسود\r\nانگشت حنا بسته مژگان مرا",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغم داد بموج گریه دامان مرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرداب گهر ساخت گریبان مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eانگشتر لعل دل به تنگی فرسود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eانگشت حنا بستهٔ مژگان مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "غم داد بموج گریه دامان مرا",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: غم دامن مرا به دست موج گریه سپرد، یعنی چنان گریستم که دامنم غرق اشک شد. اشک‌های مانند مروارید چنان در گریبانم ریخت که گریبانم گردابی پر از گوهر شد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "گرداب گهر ساخت گریبان مرا",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "انگشتر لعل دل به تنگی فرسود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دل خونین من که مانند انگشتری از لعل است، از تنگی و فشردگی غم، انگشت مژگانم را فرسود. مژگانم از اشک خونین سرخ شده، مانند انگشتی که حنا بسته باشد. یعنی تنگی و اندوه دل، اشک خونین بر مژه‌ها روان کرده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "انگشت حنا بستهٔ مژگان مرا",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

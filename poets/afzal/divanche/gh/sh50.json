@@ -1,0 +1,41 @@
+{
+  "Id": 154661,
+  "CatId": 3506,
+  "Title": "شمارهٔ  ۵۰",
+  "FullTitle": "افضل‌الدین کرمانی » دیوانچهٔ اشعار » قصاید و قطعات » شمارهٔ  ۵۰",
+  "FullUrl": "/afzal/divanche/gh/sh50",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ تک‌بیتی دربارهٔ دور کردن غم با بادهٔ صبحگاهی است. شاعر به کسی که از پریشانی غم بی‌قرار است توصیه می‌کند با شراب بامدادی به شادی رونق دهد. زیبایی بیت در بازی با دو معنای «تاب» است: پیچ و خم زلف و بی‌قراری و رنج.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "گرزتشویشغماندرتابی",
+      "PlainText": "تاب ده زلف طرب را به صبوح\r\nگر ز تشویش غم اندر تابی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتاب ده زلف طرب را به صبوح\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر ز تشویش غم اندر تابی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghete",
+      "CoupletsCount": 1,
+      "MetreId": 30
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "تاب ده زلف طرب را به صبوح",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر از آشفتگی و پریشانی غم در رنج و بی‌قراری هستی، با بادهٔ صبحگاهی گیسوی شادی را بتاب و بیارای؛ یعنی با شراب بامدادی شادی را رونق ده و غم را از خود دور کن. «تاب» در هر دو مصراع با دو معنا آمده است: پیچ و خم دادن به زلف، و رنج و بی‌قراری."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "گر ز تشویش غم اندر تابی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    }
+  ]
+}

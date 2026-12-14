@@ -6,7 +6,7 @@
   "FullUrl": "/attar/mosibatname/mbkhsh14/sh4",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: در این شعر، شاعر به این موضوع اشاره می‌کند که بزرگی و عظمت به نام و مقام وابسته نیست. او با اشاره به داستان رستم و پسرش، می‌گوید که رستم به خاطر سستی و نقصان پسرش، نام \u0022حیز\u0022 به او داده است. همچنین، شاعر به این نکته می‌پردازد که اگر شخصی بخواهد به مقام و نام نیک برسد، باید خود را به کار و عمل درست مقید کند، چون نام و شناسنامه تنها در صورتی ارزشمند است که فرد شایستگی آن را داشته باشد. در نهایت، او بر این باور است که کار و عمل است که نام را به حقیقت می‌برد.",
+  "PoemSummary": "هوش مصنوعی: عطار حکایت کوتاهی می‌آورد از پدری که نام پسرش را رستم گذاشت، اما پسر سست و ترسو و نامرد شد. نتیجه این است که نام و لقبی که مردم بر کسی می‌نهند دام و فریب است و حقیقت و ارزش کسی را نمی‌سازد، وگرنه هر کاری تنها با نام به سامان می‌رسید.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "در وجود آمد بزرگی را پسر\r\nنام حالی روستم کردش پدر\r\nخود ز سستی سخت ناچیز آمد او\r\nنام بودش روستم حیز آمد او\r\nهرکه دون حق ترا نامی نهد\r\nتو یقین دان کان ترا دامی نهد\r\nگر مسلم می شدی کاری به نام\r\nمی شدی از نام هرکاری تمام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر وجود آمد بزرگی را پسر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنام حالی روستم کردش پدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخود ز سستی سخت ناچیز آمد او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنام بودش روستم؛ حیز آمد او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرکه دون حق ترا نامی نهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو یقین دان کان ترا دامی نهد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر مسلم می‌شدی کاری به نام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌شدی از نام هرکاری تمام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ر",
       "PlainText": "در وجود آمد بزرگی را پسر\r\nنام حالی روستم کردش پدر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر وجود آمد بزرگی را پسر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنام حالی روستم کردش پدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "یزامداو",
       "PlainText": "خود ز سستی سخت ناچیز آمد او\r\nنام بودش روستم حیز آمد او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخود ز سستی سخت ناچیز آمد او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنام بودش روستم؛ حیز آمد او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "امینهد",
       "PlainText": "هرکه دون حق ترا نامی نهد\r\nتو یقین دان کان ترا دامی نهد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرکه دون حق ترا نامی نهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو یقین دان کان ترا دامی نهد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ام",
       "PlainText": "گر مسلم می شدی کاری به نام\r\nمی شدی از نام هرکاری تمام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر مسلم می‌شدی کاری به نام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌شدی از نام هرکاری تمام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: پدرش در وجود او بزرگی را به وجود آورد و او را پسر نامدار خود روستم نامید."
+      "CoupletSummary": "هوش مصنوعی: برای بزرگی پسری به دنیا آمد و پدرش همان دم نام او را رستم گذاشت."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: این شخص به خاطر سستی و بی‌عرضگی خود به شدت کوچک و بی‌ارزش شده است، در حالی که نامش همچون رستم بزرگ و پرآوازه است."
+      "CoupletSummary": "هوش مصنوعی: اما آن پسر از سستی و ضعف بسیار بی‌ارزش و ناچیز از کار درآمد؛ نامش رستم بود ولی ترسو و نامرد شد."
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اگر کسی به تو لقب یا نامی نادرست بدهد، باید مطمئن باشی که او قصدی برای به دام انداختن تو دارد."
+      "CoupletSummary": "هوش مصنوعی: هر کس جز خداوند بر تو نامی و لقبی بگذارد، یقین بدان که با آن نام برایت دام و فریبی می‌گسترد."
     },
     {
       "VOrder": 6,
@@ -123,7 +132,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اگر مسلمان می‌شدی، دیگر نیازی به نام و عنوان نداشتی و همه چیز در کارهایت به خوبی انجام می‌شد."
+      "CoupletSummary": "هوش مصنوعی: اگر کارها تنها با نام درست می‌شد، هر کاری فقط با نام نهادن به انجام می‌رسید؛ پس حقیقت به نام نیست."
     },
     {
       "VOrder": 8,

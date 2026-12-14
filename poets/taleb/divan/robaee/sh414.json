@@ -1,0 +1,56 @@
+{
+  "Id": 154037,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۱۴ - ۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۱۴ - ۳",
+  "FullUrl": "/taleb/divan/robaee/sh414",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش ممدوحی است و بخشندگی و خوش‌خویی او را می‌ستاید. در بیت نخست، دریا آبروی خود را نثار گوهر او می‌کند و ابر نیسان با خیالِ دستِ بخشنده‌اش گوهر می‌بارد. در بیت دوم، بوی خوشِ اخلاق او باغ را از گل و بهار بی‌نیاز می‌سازد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ار",
+      "PlainText": "ای بر گهرت آب رخ بحر نثار\r\nنیسان بتصور کفت گوهر بار\r\nگلشن ز نسیم خلق عطر افشانت\r\nفارغ زکر شمه گل و ناز بهار",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای بر گهرت آب رخ بحر نثار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیسان بتصور کفت گوهر بار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگلشن ز نسیم خلق عطر افشانت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفارغ زکر شمهٔ گل و ناز بهار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای بر گهرت آب رخ بحر نثار",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که دریا آبروی خود را نثار گوهر وجود تو می‌کند؛ ابر بهاری (نیسان) تنها با خیال کردنِ دست بخشندهٔ تو گوهربار می‌شود. یعنی بخشش تو از دریا و ابر بهار برتر است و آن دو از تو مایه می‌گیرند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "نیسان بتصور کفت گوهر بار",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گلشن ز نسیم خلق عطر افشانت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: باغ از بوی خوش نسیمِ اخلاق عطرافشان تو چنان معطر است که به ناز و کرشمهٔ گل و جلوه‌گری بهار نیازی ندارد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "فارغ زکر شمهٔ گل و ناز بهار",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh179",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: رباعی شکایتی عاشقانه است. شاعر نخست از بدبختی و روی گرداندن روزگار می‌نالد که هر سال بدتر از سال پیش می‌شود. سپس می‌گوید ناسازگاری روزگار در برابر رنج اصلی آسان است و مصیبت راستین، بی‌وفایی و روی گرداندن یار است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "افسوس که روزگار برگشت ز من\r\nامسال بتر ز پار برگشت ز من\r\nبرگشتن روزگار سهل است اما\r\nاین است بلا که یار برگشت ز من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eافسوس که روزگار برگشت ز من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eامسال بتر ز پار برگشت ز من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرگشتن روزگار سهل است اما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین است بلا که یار برگشت ز من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "افسوس که روزگار برگشت ز من",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: افسوس که بخت و روزگار با من سر ناسازگاری گرفت و از من روی گرداند؛ امسال حالم از سال گذشته هم بدتر شد و روزگار بیشتر از من روی برتافت."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "برگشتن روزگار سهل است اما",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: روی گرداندن روزگار چیز کوچکی است و می‌توان تحملش کرد، اما بلای واقعی این است که معشوق هم از من روی برگرداند و با من بی‌وفایی کرد."
     },
     {
       "VOrder": 4,

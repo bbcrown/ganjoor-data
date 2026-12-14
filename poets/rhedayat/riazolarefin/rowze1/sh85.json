@@ -6,7 +6,7 @@
   "FullUrl": "/rhedayat/riazolarefin/rowze1/sh85",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: این متن درباره شخصی به نام شمس الدین طغان است که او را به عنوان عارف کامل و محقق و فصیح معرفی می‌کند. او شیخی با کمال، فاضلی ارزشمند و عالمی برجسته به شمار می‌آید. در ادامه، ابیاتی از شعرهای او ارائه شده است که به مضامین عشق، درک حقایق زندگی و ضرورت رهایی از گناهان و شرک می‌پردازد. در این اشعار، عشق و وصال الهی، بی‌خبری از روز حساب و روحانیت مطرح شده و همچنین به مفهوم وجود و هویت پرداخته می‌شود. در نهایت، او به انتقاد از وعظ و دین‌داری ظاهری می‌پردازد و بر این نکته تأکید می‌کند که باید از ظواهر و گناهان رهایی یابد.",
+  "PoemSummary": "هوش مصنوعی: این بخش از تذکره، شمس‌الدین طغان کرمانی را عارفی کامل و دانشمند معرفی می‌کند و نمونه‌هایی از شعرش را می‌آورد. نخست مناجاتی است که در آن درد عشق، رهایی از جدایی و نشانی از حق خواسته می‌شود. سپس رباعیاتی می‌آید دربارهٔ حساب جداگانهٔ مستانِ عشق، شرمساری از گناه، و وحدت وجود که با تمثیل موج و دریا بیان شده است. پایان بخش رباعی‌ای قلندرانه است که کفر عاشقانه را در برابر واعظ و دینداری ظاهری قرار می‌دهد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "ای جان جان جان ها جان را به لطف جان ده\r\nآنی که آن آنی دل را به رحمت آن ده\r\nدرد کمم فزون کن جانم ز عشق خون کن\r\nهجرم ز دل برون کن در وصل خود امان ده\r\nتو مالک جهانی مولای انس و جانی\r\nما را ز بی نشانی از خود به خود نشان ده",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای جانِ جانِ جان‌ها جان را به لطف جان ده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآنی که آن آنی دل را به رحمت آن ده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرد کمم فزون کن جانم ز عشق خون کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهجرم ز دل برون کن در وصل خود امان ده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو مالک جهانی مولای انس و جانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eما را ز بی نشانی از خود به خود نشان ده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 4
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "انده",
       "PlainText": "ای جان جان جان ها جان را به لطف جان ده\r\nآنی که آن آنی دل را به رحمت آن ده",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای جانِ جانِ جان‌ها جان را به لطف جان ده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآنی که آن آنی دل را به رحمت آن ده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 4,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ه",
       "PlainText": "درد کمم فزون کن جانم ز عشق خون کن\r\nهجرم ز دل برون کن در وصل خود امان ده",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدرد کمم فزون کن جانم ز عشق خون کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهجرم ز دل برون کن در وصل خود امان ده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 4,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ه",
       "PlainText": "تو مالک جهانی مولای انس و جانی\r\nما را ز بی نشانی از خود به خود نشان ده",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو مالک جهانی مولای انس و جانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eما را ز بی نشانی از خود به خود نشان ده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 4,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "ابیدگراست",
       "PlainText": "در میکده عشق شرابی دگر است\r\nدر شرع محبت احتسابی دگر است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر میکدهٔ عشق شرابی دگر است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر شرع محبت احتسابی دگر است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 16
     },
     {
       "Index": 6,
@@ -67,7 +76,9 @@
       "RhymeLetters": "ت",
       "PlainText": "مستان تو فارغند از روز حساب\r\nزین طایفه در حشر حسابی دگر است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمستان تو فارغند از روز حساب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزین طایفه در حشر حسابی دگر است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 16
     },
     {
       "Index": 7,
@@ -77,7 +88,9 @@
       "RhymeLetters": "اهمیبایدرفت",
       "PlainText": "می خورده ز خانقاه می باید رفت\r\nبی توشه و برگ راه می باید رفت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی خورده ز خانقاه می‌باید رفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی توشه و برگ راه می‌باید رفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 15
     },
     {
       "Index": 8,
@@ -87,7 +100,9 @@
       "RhymeLetters": "ت",
       "PlainText": "آلوده صد گناه می باید مرد\r\nشرمنده و روسیاه می باید رفت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآلودهٔ صد گناه می‌باید مرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشرمنده و روسیاه می‌باید رفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 15
     },
     {
       "Index": 9,
@@ -97,7 +112,9 @@
       "RhymeLetters": "است",
       "PlainText": "هر نقش که بر تخته هستی پیداست\r\nآن صورت آن کس است کان نقش آراست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر نقش که بر تختهٔ هستی پیداست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن صورت آن کس است کان نقش آراست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 14
     },
     {
       "Index": 10,
@@ -107,7 +124,9 @@
       "RhymeLetters": "ت",
       "PlainText": "دریای کهن چو برزند موجی نو\r\nموجش خوانند و در حقیقت دریاست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدریای کهن چو برزند موجی نو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eموجش خوانند و در حقیقت دریاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 14
     },
     {
       "Index": 11,
@@ -117,7 +136,9 @@
       "RhymeLetters": "ارشود",
       "PlainText": "از واعظ شهر کی مرا عار شود\r\nبا کفر من اسلام کجا یار شود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز واعظ شهر کی مرا عار شود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا کفر من اسلام کجا یار شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 13
     },
     {
       "Index": 12,
@@ -127,7 +148,9 @@
       "RhymeLetters": "د",
       "PlainText": "گر حبل متین به گردنم درفکنند\r\nبیم است ز کفر من که زنار شود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر حبل متین به گردنم درفکنند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیم است ز کفر من که زنّار شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 24,
+      "MetreRefSectionIndex": 13
     },
     {
       "Index": 13,
@@ -138,7 +161,8 @@
       "PlainText": "از واعظ شهر کی مرا عار شود\r\nبا کفر من اسلام کجا یار شود\r\nگر حبل متین به گردنم درفکنند\r\nبیم است ز کفر من که زنار شود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز واعظ شهر کی مرا عار شود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا کفر من اسلام کجا یار شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر حبل متین به گردنم درفکنند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیم است ز کفر من که زنّار شود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 14,
@@ -149,7 +173,8 @@
       "PlainText": "هر نقش که بر تخته هستی پیداست\r\nآن صورت آن کس است کان نقش آراست\r\nدریای کهن چو برزند موجی نو\r\nموجش خوانند و در حقیقت دریاست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر نقش که بر تختهٔ هستی پیداست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن صورت آن کس است کان نقش آراست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدریای کهن چو برزند موجی نو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eموجش خوانند و در حقیقت دریاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 15,
@@ -160,7 +185,8 @@
       "PlainText": "می خورده ز خانقاه می باید رفت\r\nبی توشه و برگ راه می باید رفت\r\nآلوده صد گناه می باید مرد\r\nشرمنده و روسیاه می باید رفت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی خورده ز خانقاه می‌باید رفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی توشه و برگ راه می‌باید رفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآلودهٔ صد گناه می‌باید مرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشرمنده و روسیاه می‌باید رفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     },
     {
       "Index": 16,
@@ -171,7 +197,8 @@
       "PlainText": "در میکده عشق شرابی دگر است\r\nدر شرع محبت احتسابی دگر است\r\nمستان تو فارغند از روز حساب\r\nزین طایفه در حشر حسابی دگر است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر میکدهٔ عشق شرابی دگر است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر شرع محبت احتسابی دگر است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمستان تو فارغند از روز حساب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزین طایفه در حشر حسابی دگر است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -180,7 +207,7 @@
       "Position": "Paragraph",
       "Text": "آن جناب از عارفین کامل و محققین واصل و به شمس الدین طغان مشهور است. شیخی صاحب کمال و فصیحی شیرین مقال. فاضلی گرانمایه و عالمی بلندپایه. از اوست:",
       "CoupletIndex": 0,
-      "CoupletSummary": "هوش مصنوعی: او شخصی از عارفان کامل و محققان برجسته است که به نام شمس الدین طغان شناخته می‌شود. او شیخی با کمال و سخنوری دلنشین است و فردی با دانش و مقام بالا به شمار می‌رود."
+      "CoupletSummary": "هوش مصنوعی: شمس‌الدین کرمانی از عارفان کامل و پژوهندگان به حق رسیده است و به شمس‌الدین طغان شهرت دارد. شیخی باکمال، سخنوری شیرین‌گفتار، دانشمندی ارجمند و عالمی بلندمرتبه بود. این اشعار از اوست:"
     },
     {
       "VOrder": 2,
@@ -194,7 +221,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ای عزیزتر از جان، جان را با لطف خود زنده کن، آن کسی که حقیقتاً ذاتش بی‌نظیر است، دل را نیز به رحمتش تسکین بده."
+      "CoupletSummary": "هوش مصنوعی: ای که جانِ جانِ همهٔ جان‌هایی، به لطف خود به جان ما زندگی تازه ببخش. تو همانی که آن لطف و زیبایی پنهان از آنِ توست؛ به رحمتت بهره‌ای از آن به دل ما هم بده."
     },
     {
       "VOrder": 4,
@@ -211,7 +238,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: عزیزم، کمی از درد من را بیفزا، دلم را با عشق پر از خون کن. جدایی را از دل من دور کن و در هنگام وصال، به من اجازه آرامش بده."
+      "CoupletSummary": "هوش مصنوعی: درد عشق اندک مرا افزون کن و جانم را از عشق خونین گردان. جدایی را از دلم بیرون کن و در پیوستن به خودت به من پناه و امان بده."
     },
     {
       "VOrder": 6,
@@ -228,7 +255,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: ای سرور و مولای ما، تو صاحب و مالک همه چیز هستی. ما را از عدم و بی‌نشانی به نشانی واضح و مخصوص خودت برسان."
+      "CoupletSummary": "هوش مصنوعی: تو فرمانروای جهان و سرور آدمیان و پریانی. ما را که بی‌نشان و گم‌شده‌ایم، از خودمان به سوی تو راه بنما و نشانی از تو در خودمان آشکار کن."
     },
     {
       "VOrder": 8,
@@ -250,7 +277,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 16,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: در میخانه عشق، شرابی تازه و متفاوت وجود دارد و در قوانین محبت، حساب و کتاب دیگری برقرار است."
+      "CoupletSummary": "هوش مصنوعی: در میخانهٔ عشق شرابی متفاوت نوشیده می‌شود و در آیین محبت، بازخواست و نظارت محتسب هم گونه‌ای دیگر است و با معیار شرع ظاهری سنجیده نمی‌شود."
     },
     {
       "VOrder": 11,
@@ -267,7 +294,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 16,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: مست ها و سرمستی‌ها از روز قیامت بی‌خبرند، چرا که برای این گروه در بهشت حساب و کتابی متفاوت وجود دارد."
+      "CoupletSummary": "هوش مصنوعی: مستانِ عشق تو از روز حساب آسوده‌اند؛ حساب این گروه در روز رستاخیز به شیوه‌ای دیگر است و با دیگران یکسان نیست."
     },
     {
       "VOrder": 13,
@@ -290,7 +317,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 15,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: برای رفتن از خانقاه باید می نوشید، اما بدون نیاز به تهیه توشه و زاد راه به سفر ادامه دادی."
+      "CoupletSummary": "هوش مصنوعی: باید مست و باده‌نوشیده از خانقاه بیرون رفت و بی‌توشه و ساز و برگ راه را پیمود."
     },
     {
       "VOrder": 16,
@@ -307,7 +334,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 15,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: انسانی که به گناهان زیادی آلوده شده، باید با احساس شرمندگی و سرافکندگی از این دنیا برود."
+      "CoupletSummary": "هوش مصنوعی: باید آلوده به صدها گناه از دنیا رفت و شرمسار و روسیاه به پیشگاه حق رسید؛ یعنی سرانجام آدمی ناتوانی و گناه است و تکیه‌گاهی جز رحمت ندارد."
     },
     {
       "VOrder": 18,
@@ -330,7 +357,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 14,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: هر تصویری که در دنیا دیده می‌شود، نمایانگر شخصیتی است که آن تصویر را به وجود آورده است."
+      "CoupletSummary": "هوش مصنوعی: هر نقشی که بر صفحهٔ هستی دیده می‌شود، جلوهٔ همان کسی است که آن نقش را آفریده و آراسته است."
     },
     {
       "VOrder": 21,
@@ -347,7 +374,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 14,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: دریای قدیمی وقتی که موج جدیدی به وجود می‌آید، آن موج را نام جدیدی می‌دهند، اما در واقعیت هنوز هم همان دریا است."
+      "CoupletSummary": "هوش مصنوعی: وقتی دریای دیرینه موجی تازه برمی‌آورد، آن را موج می‌نامند، اما در حقیقت همان دریاست؛ یعنی موجودات جلوه‌های گوناگون یک حقیقت‌اند."
     },
     {
       "VOrder": 23,
@@ -370,7 +397,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 13,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: از موعظه‌های واعظ در شهر، برای من ننگی نیست؛ چون با کفر من، اسلام هیچ جایی برای دوستی ندارد."
+      "CoupletSummary": "هوش مصنوعی: کی ممکن است از سرزنش واعظ شهر شرمسار شوم؟ کفر من، یعنی کفر عاشقانه‌ام، هرگز با اسلام ظاهری همراه و سازگار نمی‌شود."
     },
     {
       "VOrder": 26,
@@ -387,7 +414,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 13,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: اگر در گردنم یک طناب محکم بیاندازند، می‌ترسم کفر من باعث شود که این طناب به یک کمربند تبدیل شود."
+      "CoupletSummary": "هوش مصنوعی: اگر ریسمان استوار الهی را به گردنم بیندازند، بیم آن هست که کفر من آن را به زنّار بدل کند؛ این سخن بیانی قلندرانه در برابر زهد ظاهری است."
     },
     {
       "VOrder": 28,

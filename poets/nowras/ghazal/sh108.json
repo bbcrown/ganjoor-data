@@ -6,6 +6,7 @@
   "FullUrl": "/nowras/ghazal/sh108",
   "SourceName": "حسین آقایی",
   "SourceUrlSlug": "aghaei",
+  "PoemSummary": "هوش مصنوعی: این غزل کوتاه دربارهٔ دلبستگی شاعر به گل است که نشانه‌ای از چهرهٔ یار است. شاعر چشم خود را به شبنمی بر روی گل و بانگ بلبلان را به زنگ کاروان بوی گل مانند می‌کند. در بیت سوم آشکار می‌شود که شوق او به گل از آن روست که آن را به رخسار یار نسبت داده است. سپس زیبایی یار را در باغ هستی مانند بوی گل، هم آشکار و هم پنهان، می‌داند و در پایان چشم خود را آینه‌دار روی گل می‌خواند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "تا دلم مست رنگ و بوی گل است\r\nچشم چون شبنمم به روی گل است\r\nعندلیبان باغ را منقار\r\nجرس کاروان بوی گل است\r\nداده ام تا به عارضش نسبت\r\nخاطرم وقف آرزوی گل است\r\nجلوه ی حسن او به باغ وجود\r\nفاش و مستور همچو بوی گل است\r\nشبنم آسا در این چمن نورس\r\nدیده آیینه دار روی گل است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا دلم مست رنگ و بوی گل است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچشم چون شبنمم به روی گل است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعندلیبان باغ را منقار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجرس کاروان بوی گل است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eداده‌ام تا به عارضش نسبت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخاطرم وقف آرزوی گل است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجلوه‌ی حسن او به باغ وجود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفاش و مستور همچو بوی گل است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشبنم آسا در این چمن نورس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدیده آیینه دار روی گل است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "تا دلم مست رنگ و بوی گل است",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا وقتی دلم شیفته و سرمست رنگ و بوی گل است، چشمم مانند قطرهٔ شبنم بر روی گل خیره مانده است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "عندلیبان باغ را منقار",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: منقار بلبلان باغ مانند زنگ کاروانی است که بوی گل را همراهی می‌کند؛ یعنی نغمهٔ بلبلان خبر از رسیدن و پراکندن بوی گل می‌دهد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "داده‌ام تا به عارضش نسبت",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از وقتی که گل را به رخسار یار تشبیه کرده‌ام، دلم یکسره در آرزوی گل است، چون گل یادآور چهرهٔ اوست."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "جلوه‌ی حسن او به باغ وجود",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: جلوهٔ زیبایی او در باغ هستی مانند بوی گل است که هم آشکار است و حس می‌شود و هم پنهان است و دیده نمی‌شود."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "شبنم آسا در این چمن نورس",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نورس، شاعر، می‌گوید در این باغ چشمم مانند شبنم آینه‌ای شده است که روی گل را در خود می‌نمایاند."
     },
     {
       "VOrder": 10,

@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh110",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل وصف شبی شادمانه است که از صبح نوروز خوش‌تر است و در آن غم شکست خورده و شادی پیروز شده است. شاعر روی یار را به ماهی تابان در میان سیاهی شب تشبیه می‌کند و می‌گوید جهان برای تماشای زیبارویان سراپا چشم شده است. در پایان، خاقان با پایان یافتن خمار غم از ساقی شراب می‌خواهد و برای در امان ماندن روی یار از چشم بد دعا می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "شبی خوشتر ز صبح عید نوروز\r\nکه از خوبی شکسته رونق روز\r\nلوای لشکر غم سرنگون شد\r\nسپاه شادمانی گشت پیروز\r\nفروزان از سواد طره شب\r\nمهی چون آفتاب عالم افروز\r\nزمین را روزگار افکنده از پا\r\nبه غم ای آسمان می ساز و می سوز\r\nپی نظاره آهو نگاهان\r\nجهانی چشم گشته چون تن یوز\r\nچو خاقان خمار غم به سر شد\r\nبده ساقی شراب عشرت اندوز\r\nکه یا رب تا قیامت دوربادا\r\nز روی خوب تو چشم بدآموز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشبی خوشتر ز صبح عید نوروز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه از خوبی شکسته رونق روز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلوای لشکر غم سرنگون شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسپاه شادمانی گشت پیروز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفروزان از سواد طره شب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمهی چون آفتاب عالم‌افروز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزمین را روزگار افکنده از پا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه غم ای آسمان می‌ساز و می‌سوز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپی نظاره آهو‌نگاهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجهانی چشم گشته چون تن یوز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو خاقان خمار غم به سر شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبده ساقی شراب عشرت‌اندوز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه یا رب تا قیامت دوربادا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز روی خوب تو چشم بدآموز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "شبی خوشتر ز صبح عید نوروز",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شبی است دل‌انگیزتر از بامداد عید نوروز که از فرط زیبایی، رونق و جلوهٔ روز را از میان برده است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "لوای لشکر غم سرنگون شد",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در این شب، پرچم سپاه غم واژگون شد و لشکر شادی پیروز گشت."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "فروزان از سواد طره شب",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از میان سیاهی گیسوی شب، ماهی همچون خورشید جهان‌افروز می‌درخشد. یعنی چهرهٔ تابان یار از میان زلف سیاهش آشکار است."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "زمین را روزگار افکنده از پا",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: روزگار زمین را از پا انداخته و بی‌تاب کرده است. ای آسمان، تو نیز با غم بساز و در آن بسوز. احتمالاً مقصود این است که زیبایی این شب بر زمین چنان است که آسمان باید از رشک بسوزد."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "پی نظاره آهو‌نگاهان",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: برای تماشای زیبارویان آهوچشم، سراسر جهان چون تن یوزپلنگ که خال‌هایش به چشم می‌مانَد، یکسره چشم شده است."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "چو خاقان خمار غم به سر شد",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خاقان (شاعر) می‌گوید: اکنون که خماری و سردرد غم به پایان رسیده است، ای ساقی، شرابی بده که شادی و خوشی می‌افزاید."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "که یا رب تا قیامت دوربادا",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: و دعا می‌کند: خدایا، تا روز قیامت چشم بد و چشم‌زخم از روی زیبای تو دور باد."
     },
     {
       "VOrder": 14,

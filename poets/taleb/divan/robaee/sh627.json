@@ -1,0 +1,56 @@
+{
+  "Id": 154250,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۲۷",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۲۷",
+  "FullUrl": "/taleb/divan/robaee/sh627",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی متوجه می‌شود که سخن شکرگزارانه‌اش رنگ گلایه از معشوق گرفته است، معشوقی که جانش را فدای او می‌داند. در پایان صبر را خطاب می‌کند و از آن می‌خواهد بر دهانش بزند و او را از شکایت کردن از دوست باز دارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "نم",
+      "PlainText": "در شکرم و رنگ شکوه دارد سخنم\r\nزآن یار که بادش بفدا جان و تنم\r\nای صبر شکایتیست و آنگاه ز دوست\r\nدستت نبریده است زن بر دهنم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر شکرم و رنگ شکوه دارد سخنم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآن یار که بادش بفدا جان و تنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای صبر شکایتیست و آنگاه ز دوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدستت نبریده است زن بر دهنم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "در شکرم و رنگ شکوه دارد سخنم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر می‌گوید من در حال شکرگزاری‌ام، اما سخنم رنگ گلایه به خود گرفته است؛ گلایه از یاری که جان و تنم فدای او باد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "زآن یار که بادش بفدا جان و تنم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "ای صبر شکایتیست و آنگاه ز دوست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر صبر را خطاب می‌کند: ای صبر، این شکایت است، آن هم از دوست! دستت که بریده نیست؛ بر دهانم بزن و مرا خاموش کن. یعنی گلایه از معشوق شایسته نیست و صبر باید جلوی زبانش را بگیرد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "دستت نبریده است زن بر دهنم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

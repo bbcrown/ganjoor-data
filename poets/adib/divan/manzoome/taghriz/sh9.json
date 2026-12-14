@@ -6,7 +6,7 @@
   "FullUrl": "/adib/divan/manzoome/taghriz/sh9",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این شعر، نادر به عنوان یک افسر هندی توصیف می‌شود که در کوران جنگ و در موقعیتی سخت در تلاش است. او به وفا و حق پرستی اهمیت می‌دهد و در این راه با تمام قدرت خود تلاش می‌کند. تصاویری از نغمه‌های خواب و عشق نیز در شعر وجود دارد که نشان‌دهنده عمق احساسات و تعهد اوست. شعر به شکل کلی به ارزش‌های انسانی و ایستادگی در برابر چالش‌ها اشاره دارد.",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ ناتمام در ستایش نادرشاه و لشکرکشی او به هند است. شاعر گسترهٔ تاخت او را از رود آمو تا سند وصف می‌کند و او را در دلیری به گرشاسب پهلوان مانند می‌کند. سپس بی‌خوابی، پرکاری و پایبندی او به وفا و دین را می‌ستاید و متن در همین‌جا ناتمام می‌ماند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "نادر بهوای افسر هند\r\nز آمویه فشانده گرد تا سند\r\nدر کوه سپند کوفته فش\r\nگرشاسب سپندسان بر آتش\r\nنغنود بخواب چشم مستش\r\nناسود درون حق پرستش\r\nدر راه وفا و حق پرستی\r\nپرداخت بکارها دو دستی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنادر بهوای افسر هند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز آمویه فشانده گرد تا سند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر کوه سپند کوفته فش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرشاسب سپندسان بر آتش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنغنود بخواب چشم مستش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eناسود درون حق پرستش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر راه وفا و حق پرستی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپرداخت بکارها دو دستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 13
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ند",
       "PlainText": "نادر بهوای افسر هند\r\nز آمویه فشانده گرد تا سند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنادر بهوای افسر هند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز آمویه فشانده گرد تا سند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ش",
       "PlainText": "در کوه سپند کوفته فش\r\nگرشاسب سپندسان بر آتش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر کوه سپند کوفته فش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرشاسب سپندسان بر آتش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ستش",
       "PlainText": "نغنود بخواب چشم مستش\r\nناسود درون حق پرستش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنغنود بخواب چشم مستش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eناسود درون حق پرستش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "ستی",
       "PlainText": "در راه وفا و حق پرستی\r\nپرداخت بکارها دو دستی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر راه وفا و حق پرستی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپرداخت بکارها دو دستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: نادر به قصد تسخیر هند، به راهی از آمویه گذشت و گرد و غبار به پا کرد تا به سند برسد."
+      "CoupletSummary": "هوش مصنوعی: نادرشاه به آرزوی به دست آوردن تاج و تخت هند، از رود آمو تا رود سند را با لشکرکشی خود زیر پا گذاشت و گرد برانگیخت."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: در کوه، فش گرشاسب (دلاوری از شخصیت‌های اساطیر ایرانی) به شدت بر آتش کوه می‌کوبد."
+      "CoupletSummary": "هوش مصنوعی: در کوهستان، گرشاسب‌وار، مانند اسپندی که بر آتش می‌افتد بی‌قرار و جوشان بود و دشمنان را درهم می‌کوبید. یعنی دلاوری پهلوان‌گونه داشت و از شور و تکاپو آرام نمی‌گرفت."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: چشم مست او در خواب غنوده است و درونش پر از عشق و ارادت به حقیقت و پرستش الهی است."
+      "CoupletSummary": "هوش مصنوعی: چشم پرشور و سرمستش به خواب نرفت و دل خداپرستش هرگز آسوده نشست. یعنی شب و روز در تلاش و بیداری بود."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: در مسیر وفاداری و حقیقت جویی، باید تمام تلاش و انرژی خود را صرف کارها کنیم."
+      "CoupletSummary": "هوش مصنوعی: در راه وفاداری و خداپرستی، با تمام توان و با هر دو دست به کارها پرداخت و از کوشش کوتاهی نکرد."
     },
     {
       "VOrder": 8,

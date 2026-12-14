@@ -6,6 +6,7 @@
   "FullUrl": "/faralavi/parakande/sh7",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت در ستایش زیبایی معشوق است. شاعر می‌گوید چهرهٔ یار از گل بهاری زیباتر است و هیچ بتی در بتخانه‌ها به زیبایی او نمی‌رسد. هنر بیت در به‌کار بردن واژهٔ «بهار» به دو معناست: یکی فصل بهار و دیگری بتکده.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "نه همچون رخ خوبت گل بهار\r\nنه چون تو به نکویی بت بهار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنه همچون رخ خوبت گل بهار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه چون تو به نکویی بت بهار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 110
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "نه همچون رخ خوبت گل بهار",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هیچ گلی در فصل بهار به زیبایی چهرهٔ تو نیست، و هیچ بتی در «بهار» (بتکده) به خوبی و زیبایی تو نیست. «بهار» در مصراع دوم به معنای بتخانه است، و شاعر با تکرار این واژه به دو معنا بازی لفظی کرده است."
     },
     {
       "VOrder": 2,

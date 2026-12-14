@@ -6,7 +6,7 @@
   "FullUrl": "/jami/7ourang/7-1/sd1/sh142",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این بیت‌ها، پسر با لولی (مردی که به کارهای مرسوم اشاره دارد) صحبت می‌کند و به او می‌گوید که در ده نان گندم وجود ندارد. لولی در جواب می‌گوید که هرگز نان گندم نخورده، اما جدش کهنسال بوده و در زمان خود از نان گندم بهره‌مند بوده است. او اشاره می‌کند که جدش کسی را دیده که از نان گندم استفاده می‌کرده است.",
+  "PoemSummary": "هوش مصنوعی: این حکایت تمثیلی دربارهٔ لولی تهی‌دستی است که به پسرش می‌گوید هیچ چیز از نان گندم بهتر نیست. وقتی پسر می‌پرسد آیا خودش آن را خورده است، اعتراف می‌کند که نخورده و تنها پدربزرگش کسی را دیده بوده که نان گندم می‌خورده است. طنز حکایت در این است که ادعای او بر خبری چندواسطه تکیه دارد و جامی با آن کسانی را که بی‌تجربه و از راه نقل دیگران از حقیقتی سخن می‌گویند، به ریشخند می‌گیرد.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "با پسر گفت لولیی در ده\r\nنیست چیزی ز نان گندم به\r\nگفت هرگز تو خورده ای بابا\r\nگفت من خود نخورده ام اما\r\nبود جدی مرا کهنسالی\r\nیافته از زمانه اقبالی\r\nدیده بود او کسی حوالی شهر\r\nکه گرفتی ز نان گندم بهر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا پسر گفت لولیی در ده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیست چیزی ز نان گندم به\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت هرگز تو خورده ای بابا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفت من خود نخورده ام اما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود جدی مرا کهنسالی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیافته از زمانه اقبالی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدیده بود او کسی حوالی شهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه گرفتی ز نان گندم بهر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ه",
       "PlainText": "با پسر گفت لولیی در ده\r\nنیست چیزی ز نان گندم به",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا پسر گفت لولیی در ده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیست چیزی ز نان گندم به\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ا",
       "PlainText": "گفت هرگز تو خورده ای بابا\r\nگفت من خود نخورده ام اما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت هرگز تو خورده ای بابا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفت من خود نخورده ام اما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "الی",
       "PlainText": "بود جدی مرا کهنسالی\r\nیافته از زمانه اقبالی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود جدی مرا کهنسالی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیافته از زمانه اقبالی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "هر",
       "PlainText": "دیده بود او کسی حوالی شهر\r\nکه گرفتی ز نان گندم بهر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدیده بود او کسی حوالی شهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه گرفتی ز نان گندم بهر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: با پسر گفت که در این روستا هیچ چیزی به اندازه نان گندم نیست."
+      "CoupletSummary": "هوش مصنوعی: مردی لولی (کولی خانه‌به‌دوش و تهی‌دست) در روستا به پسرش گفت: هیچ خوراکی بهتر از نان گندم نیست."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: در اینجا شخصی می‌گوید که هرگز چیزی نخورده، اما در واقع پدرش نیز آن چیز را نخورده، اما به نوعی به آن اشاره می‌کند که خود، درگیر آن موضوع نیست. این جمله می‌تواند اشاره به طرز فکر یا رفتار فردی باشد که مایل نیست مسئولیتمان را بپذیرد یا درباره خود پیش‌داوری کند."
+      "CoupletSummary": "هوش مصنوعی: پسر پرسید: پدر، آیا تو هرگز نان گندم خورده‌ای؟ پدر پاسخ داد: خودم هرگز نخورده‌ام، اما…"
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: من به خاطر پیری و کهنسالی، از زمانه خوش شانسی و فرصتی یافته‌ام."
+      "CoupletSummary": "هوش مصنوعی: …من پدربزرگی سالخورده داشتم که روزگار به او اقبال و بختی داده بود."
     },
     {
       "VOrder": 6,
@@ -123,7 +132,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: او در اطراف شهر کسی را دیده بود که از نان گندم به خوبی بهره‌مند شده است."
+      "CoupletSummary": "هوش مصنوعی: او در حوالی شهر کسی را دیده بود که از نان گندم بهره می‌برد و آن را می‌خورد؛ یعنی دانستهٔ پدر از نان گندم، شنیده‌ای دست‌چندم است، نه تجربهٔ خودش."
     },
     {
       "VOrder": 8,

@@ -6,6 +6,7 @@
   "FullUrl": "/emadi/ghazal/sh14",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: شاعر ساقی را می‌خواند تا زود شراب بیاورد، چون یار گلرخ دیدار نموده و آنچه مقدّر بود رخ داده است. او با داشتن می و معشوق از غم و حساب سود و زیان آزاد است و به گذرا بودن جهان استدلال می‌کند تا عمر را به شادی بگذراند. در پایان با بازی میان «باد» و «باده» می‌گوید پس از سال‌ها رنج بی‌حاصل در عشق، اکنون نوبت باده‌پیمایی است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "قدح بر دست من نه ساقیا زود\r\nکه کار از حد گذشت و بودنی بود\r\nبه باران باده گلگون من ده\r\nکه یار گلرخم دیدار بنمود\r\nمی و معشوق دارم غم چه دارم\r\nنه دل اندر زیان بندم نه در سود\r\nنماند این جهان در دست کس دیر\r\nبه شادی بگذرانیم این جهان زود\r\nبسی پیموده ام در عاشقی باد\r\nکنون خواهم زمانی باده پیمود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقدح بر دست من نه ساقیا زود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه کار از حد گذشت و بودنی بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه باران باده گلگون من ده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه یار گلرخم دیدار بنمود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی و معشوق دارم غم چه دارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه دل اندر زیان بندم نه در سود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنماند این جهان در دست کس دیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه شادی بگذرانیم این جهان زود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبسی پیموده‌ام در عاشقی باد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکنون خواهم زمانی باده پیمود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "قدح بر دست من نه ساقیا زود",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای ساقی، زود جام را به دست من بده، زیرا کار از اندازه گذشته و آنچه مقدّر بود اتفاق افتاد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "به باران باده گلگون من ده",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در هوای بارانی، شراب سرخ‌رنگ به من بده، زیرا یار گل‌چهره‌ام خود را به من نشان داد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "می و معشوق دارم غم چه دارم",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی شراب و معشوق را دارم، دیگر چه غمی دارم؟ نه به زیان دل می‌بندم و نه به سود."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "نماند این جهان در دست کس دیر",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: این جهان مدت درازی در دست هیچ‌کس نمی‌ماند، پس بیا این عمر کوتاه را به شادی بگذرانیم."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "بسی پیموده‌ام در عاشقی باد",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در عاشقی بسیار باد پیموده‌ام، یعنی رنج بیهوده کشیده‌ام. اکنون می‌خواهم مدتی پیمانهٔ شراب بپیمایم و خوش باشم."
     },
     {
       "VOrder": 10,

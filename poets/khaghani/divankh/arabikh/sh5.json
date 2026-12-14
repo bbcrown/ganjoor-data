@@ -7,7 +7,7 @@
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
   "Language": "ar",
-  "PoemSummary": "هوش مصنوعی: این شعر درباره زیبایی‌ها و ویژگی‌های بغداد است و شاعر به توصیف حال و هوای این شهر می‌پردازد. او از روح زندگی و آرامش در بغداد سخن می‌گوید و به زیبایی‌های زنان، این شهر و آسمان آن اشاره می‌کند. شاعر با استفاده از تصاویری زیبا و تشبیهات زنده، به عطر و طعم زندگی در بغداد پرداخته و از دوستی‌ها و احساسی که این شهر به او می‌دهد، حرف می‌زند. در نهایت، شاعر به احساس تعلق و عشق عمیقش به بغداد اشاره دارد و آن را مکانی مقدس و آرام‌بخش توصیف می‌کند.",
+  "PoemSummary": "هوش مصنوعی: این شعر عربی خاقانی ستایش بغداد است و هر بیت به «بغداد» ختم می‌شود. نخست از هوای جان‌بخش شهر و زیبارویان آهوچشم آن می‌گوید، سپس به فخر بر سخن عربی خود و نکوهش حسودی چون حیص‌بیص می‌پردازد و خود را سیمرغ و او را سوسک می‌خواند. در پایان خلیفه المستضیء را پناه بغداد می‌ستاید و از اقامتش در کوی فالوذج و فال نیکی که از نام آن گرفت یاد می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -30,7 +30,8 @@
       "PlainText": "اعاد روحی هواء بغداد\r\nو زاد روحی قضاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاعاد روحی هواء بغداد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو زاد روحی قضاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +42,8 @@
       "PlainText": "یصید لیث الرجال خاتلة\r\nبعین ظبی نساء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیصید لیث الرجال خاتلة\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبعین ظبی نساء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -52,7 +54,8 @@
       "PlainText": "ترمی برشق اللحاظ و اعجبا\r\nآرامیات ظباء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eترمی برشق اللحاظ و اعجبا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآرامیات ظباء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -63,7 +66,8 @@
       "PlainText": "بالمسک قدت نبالها و لها\r\nابهی نصالا نساء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبالمسک قدت نبالها و لها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eابهی نصالا نساء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -74,7 +78,8 @@
       "PlainText": "اذا اظل السماء یحجبها\r\nاضحت و اضحت سماء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاذا اظل السماء یحجبها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاضحت و اضحت سماء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -85,7 +90,8 @@
       "PlainText": "من کل شمس اذا بدت فبدا\r\nوقت مساء ضحاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن کل شمس اذا بدت فبدا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوقت مساء ضحاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -96,7 +102,8 @@
       "PlainText": "امسی و شمس الضحاء تصحبنی\r\nفلی صباح مساء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eامسی و شمس الضحاء تصحبنی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفلی صباح مساء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -107,7 +114,8 @@
       "PlainText": "ملواح قلبی الملاح صادبها\r\nاشرق نار لقاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eملواح قلبی الملاح صادبها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاشرق نار لقاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 10,
@@ -118,7 +126,8 @@
       "PlainText": "بذات درع ذوی الدروع سنت\r\nللقتال التقاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبذات درع ذوی الدروع سنت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eللقتال التقاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 11,
@@ -129,7 +138,8 @@
       "PlainText": "قدسیق بالخراب و احربا\r\nانا الخدیر استباء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقدسیق بالخراب و احربا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eانا الخدیر استباء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 12,
@@ -140,7 +150,8 @@
       "PlainText": "رقیقة الراء عندها و غدا\r\nغلیظة الحرف باء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرقیقة الراء عندها و غدا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغلیظة الحرف باء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 13,
@@ -151,7 +162,8 @@
       "PlainText": "فی نکهة العید عطرت نفسی\r\nو ذاک عطر کباء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفی نکهة العید عطرت نفسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو ذاک عطر کباء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 14,
@@ -162,7 +174,8 @@
       "PlainText": "اوسع من فکرتی و انور من\r\nسواد قلبی سواء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاوسع من فکرتی و انور من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسواد قلبی سواء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 15,
@@ -173,7 +186,8 @@
       "PlainText": "اعذب من لهجتی و اطهر من\r\nماء جفونی عفاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاعذب من لهجتی و اطهر من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eماء جفونی عفاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 16,
@@ -184,7 +198,8 @@
       "PlainText": "فصار خاقان ماؤه حذقت\r\nاذا رآه اصطفاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفصار خاقان ماؤه حذقت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاذا رآه اصطفاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 17,
@@ -195,7 +210,8 @@
       "PlainText": "سیقتدی حیص بیص لی نعما\r\nبحیص بیص اقتداء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسیقتدی حیص بیص لی نعما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبحیص بیص اقتداء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 18,
@@ -206,7 +222,8 @@
       "PlainText": "وکم الم لی ارحه امل\r\nلما اتاه شفاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوکم الم لی ارحه امل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلما اتاه شفاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 19,
@@ -217,7 +234,8 @@
       "PlainText": "ما حیص بالفتی و لا بیص\r\nبل کلمات مراء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما حیص بالفتی و لا بیص\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبل کلمات مراء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 20,
@@ -228,7 +246,8 @@
       "PlainText": "حیص و بیص کاذب وقطا\r\nله و منه بکاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحیص و بیص کاذب وقطا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eله و منه بکاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 21,
@@ -239,7 +258,8 @@
       "PlainText": "ها انا عنقاء شایع خبری\r\nو حاسدی خنفساء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eها انا عنقاء شایع خبری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو حاسدی خنفساء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 22,
@@ -250,7 +270,8 @@
       "PlainText": "یسرق لفظی کانه جرد\r\nو نبته بافقاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیسرق لفظی کانه جرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو نبته بافقاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 23,
@@ -261,7 +282,8 @@
       "PlainText": "تشد و ابشعری طیور روضتها\r\nالغناء منها غناء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتشد و ابشعری طیور روضتها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالغناء منها غناء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 24,
@@ -272,7 +294,8 @@
       "PlainText": "یثار فیها معربا کیعربها\r\nفراش نیلی حناء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیثار فیها معربا کیعربها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفراش نیلی حناء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 25,
@@ -283,7 +306,8 @@
       "PlainText": "خطبت فیها کقس ساعدة\r\nفسا عدتنی ذکاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخطبت فیها کقس ساعدة\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفسا عدتنی ذکاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 26,
@@ -294,7 +318,8 @@
       "PlainText": "بالعربی الجدید مقولة\r\nشبهنی اولیء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبالعربی الجدید مقولة\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشبهنی اولیء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 27,
@@ -305,7 +330,8 @@
       "PlainText": "لاعجمی ولا قصیر لهی\r\nبل کنز نطقی براء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلاعجمی ولا قصیر لهی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبل کنز نطقی براء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 28,
@@ -316,7 +342,8 @@
       "PlainText": "فالعجمیون کلما افتقروا\r\nلم یغن عنهم ولاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفالعجمیون کلما افتقروا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلم یغن عنهم ولاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 29,
@@ -327,7 +354,8 @@
       "PlainText": "لحب مرضی الجفون جامرهم\r\nفی القلب داعیاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلحب مرضی الجفون جامرهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفی القلب داعیاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 30,
@@ -338,7 +366,8 @@
       "PlainText": "سود نقابهم و اوجههم\r\nصفر و فیها ابتلاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسود نقابهم و اوجههم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصفر و فیها ابتلاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 31,
@@ -349,7 +378,8 @@
       "PlainText": "اعجیب مدلین عرضت علی\r\nعیسی لا غیاد آء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاعجیب مدلین عرضت علی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعیسی لا غیاد آء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 32,
@@ -360,7 +390,8 @@
       "PlainText": "فالصفر و السود یغنیهم و لهم\r\nبیض و حمر دواء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفالصفر و السود یغنیهم و لهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبیض و حمر دواء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 33,
@@ -371,7 +402,8 @@
       "PlainText": "بارض بغداد تلتجی امم\r\nو بالامام التجاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبارض بغداد تلتجی امم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو بالامام التجاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 34,
@@ -382,7 +414,8 @@
       "PlainText": "خلیفةالله و النبی معا\r\nبمنصبیه ازدهاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخلیفةالله و النبی معا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبمنصبیه ازدهاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 35,
@@ -393,7 +426,8 @@
       "PlainText": "المستضی فی السواد بدرجی\r\nو من دجاه ضیاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eالمستضی فی السواد بدرجی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو من دجاه ضیاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 36,
@@ -404,7 +438,8 @@
       "PlainText": "تراب نعل الامام کحل ذوی\r\nالابصار بل کیمیاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتراب نعل الامام کحل ذوی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eالابصار بل کیمیاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 37,
@@ -415,7 +450,8 @@
       "PlainText": "غذت وجوه الملک تخدمه\r\nعنوی و ینوی علاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغذت وجوه الملک تخدمه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعنوی و ینوی علاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 38,
@@ -426,7 +462,8 @@
       "PlainText": "دعیت عند الامام ثم قضی\r\nعلی فرضا دعاء بغداد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدعیت عند الامام ثم قضی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعلی فرضا دعاء بغداد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 39,
@@ -437,7 +474,8 @@
       "PlainText": "ببغداد فی درب فالوذج\r\nمغان من الخلد انموذج",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eببغداد فی درب فالوذج\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمغان من الخلد انموذج\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 40,
@@ -448,7 +486,8 @@
       "PlainText": "نزلت بها ثم فی رحلتی\r\nتیمنت فالا بفالوذج",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنزلت بها ثم فی رحلتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتیمنت فالا بفالوذج\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "Language": "ar",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -459,7 +498,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: روح من با هوای بغداد زنده می‌شود و زندگی‌ام با قضا و قدر بغداد رقم می‌خورد."
+      "CoupletSummary": "هوش مصنوعی: هوای بغداد جانم را به من بازگرداند و تقدیرِ رسیدن به بغداد آسایش و شادی‌ام را افزون کرد."
     },
     {
       "VOrder": 2,
@@ -476,7 +515,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: یک شیر مردانه با چشمان زیبا و دلربا، در کمین است که بتواند شکار کند؛ همانند چشم‌های دلربای زنان بغداد."
+      "CoupletSummary": "هوش مصنوعی: زنان بغداد با چشمانی چون چشم آهو، فریبکارانه شیرمردان را شکار می‌کنند."
     },
     {
       "VOrder": 4,
@@ -493,7 +532,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: در اینجا به زیبایی و ظرافت‌هایی اشاره شده که در چشم‌ها و رفتارهای دختران بغداد وجود دارد. به نوعی می‌توان گفت که زیبایی آن‌ها به قدری خاص و شگفت‌انگیز است که انسان را متعجب می‌کند. در واقع، شاعر از جذابیت و آرامشی که در وجود آن‌ها مشهود است، سخن می‌گوید."
+      "CoupletSummary": "هوش مصنوعی: شگفتا که آهوان بغداد با تیرباران نگاه‌هایشان تیر می‌اندازند."
     },
     {
       "VOrder": 6,
@@ -510,7 +549,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: با عطر خوش به تاروپودش رنگ و نمک بخشیده‌ام و او از نظر زیبایی، شمشیرهایی به تمام معنا زیبا دارد، مانند زنان بغداد."
+      "CoupletSummary": "هوش مصنوعی: تیرهایشان گویی از مشک تراشیده شده (مژگان و زلف سیاه) و زنان بغداد زیباترین پیکان‌ها را دارند."
     },
     {
       "VOrder": 8,
@@ -527,7 +566,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: وقتی که آسمان ابری می‌شود و این ابرها را می‌پوشاند، آسمان بغداد روشن‌تر می‌شود و تابش نور بیشتری را نشان می‌دهد."
+      "CoupletSummary": "هوش مصنوعی: هرگاه آسمان ابری و پوشیده شود، آسمان بغداد از روی ایشان روشن و تابناک می‌گردد."
     },
     {
       "VOrder": 10,
@@ -544,7 +583,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: هرگاه خورشید در آسمان آشکار شود، زمان غروب آفتاب در بغداد آغاز می‌شود."
+      "CoupletSummary": "هوش مصنوعی: هر یک از آنان خورشیدی است که چون آشکار شود، در هنگام شامگاه، چاشتگاهِ روشن بغداد پدیدار می‌شود."
     },
     {
       "VOrder": 12,
@@ -561,7 +600,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: بانوی زیبا و درخشان، روز و شب در کنار من خواهی بود، چه در صبح‌ها و چه در شب‌های بغداد."
+      "CoupletSummary": "هوش مصنوعی: شب را به سر می‌برم در حالی که خورشید چاشتگاه (یار) همراه من است؛ پس شامگاه بغداد برای من صبح است."
     },
     {
       "VOrder": 14,
@@ -578,7 +617,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: دختران زیبا و دلربا مانند قایق‌های خوش‌ساختی هستند که با عشق در قلب جامعه شناورند و درخشش دیدار با بغداد شوقی را در دل برمی‌انگیزد."
+      "CoupletSummary": "هوش مصنوعی: دلم را زیبارویان شکار و تشنه و سوخته کرده‌اند و آتش دیدار بغداد شعله‌ور شده است."
     },
     {
       "VOrder": 16,
@@ -595,7 +634,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: سلاح‌هایی که به شکل دقیق ساخته شده‌اند، برای نبرد در کنار هم در بغداد آماده هستند."
+      "CoupletSummary": "هوش مصنوعی: دیدار در بغداد با زیبارویی زره‌پوش، گویی برای جنگ با زره‌داران آراسته شده است."
     },
     {
       "VOrder": 18,
@@ -612,7 +651,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: در این بیت اشاره به ویرانی و نابودی شهری به نام بغداد شده است. گویا زیبایی‌ها و شکوه آن شهر به خاطر جنگ و خرابی از بین رفته و حالا حال و هوای تلخی بر آن حاکم شده است. از این منظر، شاعر احساس ناامیدی و دلتنگی نسبت به گذشته‌ی آن مکان را به تصویر کشیده است."
+      "CoupletSummary": "هوش مصنوعی: افسوس که به ویرانی کشانده شدم؛ من همان پرده‌نشینی هستم که بغداد اسیرش کرد."
     },
     {
       "VOrder": 20,
@@ -629,7 +668,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 0,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: در اینجا به نوعی اشاره به تفاوت لهجه‌ها و گویش‌های مختلف در دو مکان مختلف است. به عبارتی می‌توان گفت که در یک مکان خاص، صحبت کردن با حروف و لهجه‌ای نرم و ملایم است، در حالی که در مکانی دیگر همین حروف و کلمات با صدای خشن و قوی ادا می‌شوند. به طور کلی، این شعر به تنوع فرهنگی و زبانی میان مردمان دو شهر، که به بغداد اشاره دارد، پرداخته است."
+      "CoupletSummary": "هوش مصنوعی: «ر» در زبان آن زیبارو نرم و لطیف ادا می‌شود و «ب» بغداد حرفی سنگین گشته است؛ اشاره‌ای به شیرینی سخن و لهجهٔ اوست."
     },
     {
       "VOrder": 22,
@@ -646,7 +685,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 0,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: در روز عید، بوی خوشی به مشامم رسید و آن عطر به عطر معروف بغداد شباهت داشت."
+      "CoupletSummary": "هوش مصنوعی: در بوی خوش عید جانم معطر شد و آن عطر، بوی عود و بخور بغداد است."
     },
     {
       "VOrder": 24,
@@ -663,7 +702,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 0,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: من از فکر و اندیشه‌ام گسترده‌تر و از روشنایی دلم پرنورتر هستم، چه در بغداد باشم."
+      "CoupletSummary": "هوش مصنوعی: گستره و میانهٔ بغداد از اندیشهٔ من فراخ‌تر و از سویدای دلم روشن‌تر است."
     },
     {
       "VOrder": 26,
@@ -680,7 +719,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 0,
       "SectionIndex2": 15,
-      "CoupletSummary": "هوش مصنوعی: زبان من شیرین‌تر و چشمانم پاک‌تر از آب فراتِ بغداد است."
+      "CoupletSummary": "هوش مصنوعی: خاک و آثار بغداد از سخن من شیرین‌تر و از اشک چشمانم پاک‌تر است."
     },
     {
       "VOrder": 28,
@@ -697,7 +736,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 0,
       "SectionIndex2": 16,
-      "CoupletSummary": "هوش مصنوعی: پس خاقان (سلطان) ملاحظه کرد که وقتی آن را دید، به خاطر انتخابش بغداد را برگزید."
+      "CoupletSummary": "هوش مصنوعی: چون بغداد خاقانی را دید و برگزید، آبروی و سخن او پخته و استادانه شد."
     },
     {
       "VOrder": 30,
@@ -714,7 +753,7 @@
       "CoupletIndex": 15,
       "SectionIndex1": 0,
       "SectionIndex2": 17,
-      "CoupletSummary": "هوش مصنوعی: در این بیت، شاعر به ناپایداری و بی‌نظمی در زندگی اشاره می‌کند، همچنین به نوعی از تأسیس و پیروی از الگوهای ناکارآمد در جامعه و شهر بغداد پرداخته است. به‌طور کلی، می‌توان به این معنا رسید که شرایط و وضعیت‌ها به‌گونه‌ای است که انسان‌ها نمی‌توانند بر اصول و الگوهای درست تکیه کنند و باید با وضعیت‌های متغیر و گیج‌کننده‌ای دست و پنجه نرم کنند."
+      "CoupletSummary": "هوش مصنوعی: حیص‌بیص (شاعر بغدادی) به زودی از من پیروی خواهد کرد، چنان‌که بغداد از حیص‌بیص پیروی می‌کرد."
     },
     {
       "VOrder": 32,
@@ -731,7 +770,7 @@
       "CoupletIndex": 16,
       "SectionIndex1": 0,
       "SectionIndex2": 18,
-      "CoupletSummary": "هوش مصنوعی: بسیاری از دردها و رنج‌ها به امیدی که شفای بغداد به آن‌ها خواهد آمد، تسکین می‌یابند."
+      "CoupletSummary": "هوش مصنوعی: چه بسیار دردهایی که داشتم و امید آن‌ها را آرام کرد، چون درمانِ بغداد به من رسید."
     },
     {
       "VOrder": 34,
@@ -748,7 +787,7 @@
       "CoupletIndex": 17,
       "SectionIndex1": 0,
       "SectionIndex2": 19,
-      "CoupletSummary": "هوش مصنوعی: ما در شرایطی ناامید و بی‌پناه قرار داریم، نه به خاطر ضعف‌مان، بلکه به دلیل کلمات درگیرکننده و چالش‌برانگیز از بغداد."
+      "CoupletSummary": "هوش مصنوعی: حیص‌بیص نه جوانمرد است و نه چیزی؛ بلکه نامش تنها واژه‌هایی از جدال و آشوب‌گویی بغداد است (به معنای لغوی «حیص بیص» یعنی آشوب)."
     },
     {
       "VOrder": 36,
@@ -765,7 +804,7 @@
       "CoupletIndex": 18,
       "SectionIndex1": 0,
       "SectionIndex2": 20,
-      "CoupletSummary": "هوش مصنوعی: این عبارت به نوعی به وضعیت نابه‌سامان و بی‌نظمی اشاره دارد و همچنین به معنای فقدان و ابراز اندوه در مورد بغداد است. به‌طور کلی، احساسات متضادی از ناامیدی و اندوه در آن وجود دارد که ناشی از شرایط اجتماعی یا سیاسی نامطلوب است."
+      "CoupletSummary": "هوش مصنوعی: حیص‌بیص دروغگوست و بغداد هم بر او و هم از دست او می‌گرید."
     },
     {
       "VOrder": 38,
@@ -782,7 +821,7 @@
       "CoupletIndex": 19,
       "SectionIndex1": 0,
       "SectionIndex2": 21,
-      "CoupletSummary": "هوش مصنوعی: من مانند یک پرنده افسانه‌ای هستم که خبرها را در خود حمل می‌کنم و حسادت‌هایی مانند سوسک‌های بغداد را به دوش می‌کشم."
+      "CoupletSummary": "هوش مصنوعی: اینک من سیمرغی هستم که آوازه‌ام همه‌جا پراکنده شده و حسودم سوسکِ بغداد است."
     },
     {
       "VOrder": 40,
@@ -799,7 +838,7 @@
       "CoupletIndex": 20,
       "SectionIndex1": 0,
       "SectionIndex2": 22,
-      "CoupletSummary": "هوش مصنوعی: زبان من به گونه‌ای درخشان و زنده است مانند گلی که در باغ‌های بغداد شکفته شده است."
+      "CoupletSummary": "هوش مصنوعی: او مانند موش سخنان مرا می‌دزدد و در گوشه‌وکنار بغداد پنهان می‌شود."
     },
     {
       "VOrder": 42,
@@ -816,7 +855,7 @@
       "CoupletIndex": 21,
       "SectionIndex1": 0,
       "SectionIndex2": 23,
-      "CoupletSummary": "هوش مصنوعی: پرندگان باغ‌ها آوازهایی خوش مثل آوازهای بغداد سر می‌دهند."
+      "CoupletSummary": "هوش مصنوعی: پرندگان باغ‌های بغداد شعر مرا می‌خوانند و آواز بغداد همان نغمهٔ آنان است."
     },
     {
       "VOrder": 44,
@@ -833,7 +872,7 @@
       "CoupletIndex": 22,
       "SectionIndex1": 0,
       "SectionIndex2": 24,
-      "CoupletSummary": "هوش مصنوعی: این عبارت به توصیف یک صحنه زیبا و دل‌انگیز می‌پردازد که در آن رنگ‌ها و زیبایی‌های طبیعی جلوه‌گر شده‌اند. به تصویر کشیدن جلوه‌های هنری و فرهنگی که با عطر و رنگ‌های خاصی در هم تنیده شده‌اند، احساساتی از جمله عشق و ارادت را به نمایش می‌گذارد. به طور کلی، این جمله نشان‌دهندهٔ زیبایی و شگفتی است که در طبیعت و فرهنگ محسوس است."
+      "CoupletSummary": "هوش مصنوعی: در آنجا سخن من چون سخن عرب اصیل فصیح است و پروانه‌هایی به رنگ نیل و حنای بغداد در آن پراکنده‌اند."
     },
     {
       "VOrder": 46,
@@ -850,7 +889,7 @@
       "CoupletIndex": 23,
       "SectionIndex1": 0,
       "SectionIndex2": 25,
-      "CoupletSummary": "هوش مصنوعی: شما مانند دستی ماهر و توانا هستید که به من کمک کرده‌اید تا عقل و هوش بغداد را پیدا کنم."
+      "CoupletSummary": "هوش مصنوعی: در بغداد چون قُسّ بن ساعده خطبه خواندم و هوشمندی و درخشش بغداد یاری‌ام کرد."
     },
     {
       "VOrder": 48,
@@ -867,7 +906,7 @@
       "CoupletIndex": 24,
       "SectionIndex1": 0,
       "SectionIndex2": 26,
-      "CoupletSummary": "هوش مصنوعی: در زبان عربی جدید، گفته‌ای وجود دارد که به من یادآوری می‌کند این افراد، بغداد را به یاد می‌آورند."
+      "CoupletSummary": "هوش مصنوعی: به سبب سخن عربی تازه‌ام، دوستان و بزرگان بغداد مرا به او همانند کردند."
     },
     {
       "VOrder": 50,
@@ -884,7 +923,7 @@
       "CoupletIndex": 25,
       "SectionIndex1": 0,
       "SectionIndex2": 27,
-      "CoupletSummary": "هوش مصنوعی: این متن به این معناست که شخص مورد نظر نه فردی بیگانه است و نه کوتاه‌قد، بلکه او گنجینه‌ای از سخنانی است که از بغداد برمی‌خیزد."
+      "CoupletSummary": "هوش مصنوعی: نه زبانم عجمی و الکن است و نه کوتاه‌سخن؛ بلکه گنج سخنم مایهٔ توانگری بغداد است."
     },
     {
       "VOrder": 52,
@@ -901,7 +940,7 @@
       "CoupletIndex": 26,
       "SectionIndex1": 0,
       "SectionIndex2": 28,
-      "CoupletSummary": "هوش مصنوعی: عجم‌ها هر زمان که دچار فقر شدند، رابطه‌ و وابستگی به بغداد برایشان کمکی نکرد."
+      "CoupletSummary": "هوش مصنوعی: عجمیان هرگاه تهی‌دست شدند، دوستی و وابستگی به بغداد بی‌نیازشان نکرد."
     },
     {
       "VOrder": 54,
@@ -918,7 +957,7 @@
       "CoupletIndex": 27,
       "SectionIndex1": 0,
       "SectionIndex2": 29,
-      "CoupletSummary": "هوش مصنوعی: عشق او چشمانم را بیمار کرده و در دل، صدای دعوتی از بغداد به گوش می‌رسد."
+      "CoupletSummary": "هوش مصنوعی: از عشق زیبارویانِ خمار‌چشم، آتشی در دلشان است که از دردهای بغداد است."
     },
     {
       "VOrder": 56,
@@ -935,7 +974,7 @@
       "CoupletIndex": 28,
       "SectionIndex1": 0,
       "SectionIndex2": 30,
-      "CoupletSummary": "هوش مصنوعی: این بیت به توصیف وضعیت سخت و دشوار در بغداد اشاره دارد و نشان می‌دهد که با وجود ظاهری زیبا و جذاب، مشکلات و چالش‌های زیادی در درون شهر وجود دارد. به عبارت دیگر، ظاهر زیبا و فریبنده نمی‌تواند مشکلات و مسائل واقعی را پنهان کند و مردم با سختی‌های زیادی مواجه‌اند."
+      "CoupletSummary": "هوش مصنوعی: نقاب‌هایشان سیاه و چهره‌هایشان زرد است و گرفتاری بغداد در همین است."
     },
     {
       "VOrder": 58,
@@ -952,7 +991,7 @@
       "CoupletIndex": 29,
       "SectionIndex1": 0,
       "SectionIndex2": 31,
-      "CoupletSummary": "هوش مصنوعی: به طور کلی، این بیت به توصیف زیبایی و ویژگی‌های خاصی اشاره دارد که در هیچ جای دیگر نمی‌توان به راحتی یافت. به عبارت دیگر، شاعر به عظمت و جاذبه خاصی اشاره کرده که انتظار می‌رود فقط در بغداد یا در سیاقی خاص وجود داشته باشد. حس تحسین و حیرت نیز در این توضیح خود را نشان می‌دهد."
+      "CoupletSummary": "هوش مصنوعی: بیمارانی شگفت را بر عیسی عرضه کردم، اما درد بغداد درمان نشد."
     },
     {
       "VOrder": 60,
@@ -969,7 +1008,7 @@
       "CoupletIndex": 30,
       "SectionIndex1": 0,
       "SectionIndex2": 32,
-      "CoupletSummary": "هوش مصنوعی: صفر و سیاه آنها را به تنهایی تأمین می‌کند و رنگ‌های سفید و قرمز داروی بغداد را دارند."
+      "CoupletSummary": "هوش مصنوعی: زردی و سیاهی (رنج و بیماری) دامن‌گیرشان است و داروی بغداد برای آنان سپید و سرخ (سیم و زر) است."
     },
     {
       "VOrder": 62,
@@ -986,7 +1025,7 @@
       "CoupletIndex": 31,
       "SectionIndex1": 0,
       "SectionIndex2": 33,
-      "CoupletSummary": "هوش مصنوعی: در بغداد، ملت‌ها به آن پناه می‌آورند و به رهبری در بغداد پناه می‌برند."
+      "CoupletSummary": "هوش مصنوعی: امت‌ها به سرزمین بغداد پناه می‌برند و بغداد به امام (خلیفه) پناه می‌برد."
     },
     {
       "VOrder": 64,
@@ -1003,7 +1042,7 @@
       "CoupletIndex": 32,
       "SectionIndex1": 0,
       "SectionIndex2": 34,
-      "CoupletSummary": "هوش مصنوعی: خلیفه و پیامبر هر دو در مقام خود در بغداد در حال شکوفایی و رونق هستند."
+      "CoupletSummary": "هوش مصنوعی: او هم خلیفهٔ خداست و هم جانشین پیامبر، و شکوه بغداد به این دو منصب اوست."
     },
     {
       "VOrder": 66,
@@ -1020,7 +1059,7 @@
       "CoupletIndex": 33,
       "SectionIndex1": 0,
       "SectionIndex2": 35,
-      "CoupletSummary": "هوش مصنوعی: کسی که در تاریکی قرار دارد، مانند ستاره‌ای در آسمان شب است و از دل تاریکی، نور بغداد به او می‌تابد."
+      "CoupletSummary": "هوش مصنوعی: المستضیء (خلیفهٔ عباسی) در جامهٔ سیاه چون ماه تمام در شب تار است و روشنی بغداد از همان سیاهی اوست."
     },
     {
       "VOrder": 68,
@@ -1037,7 +1076,7 @@
       "CoupletIndex": 34,
       "SectionIndex1": 0,
       "SectionIndex2": 36,
-      "CoupletSummary": "هوش مصنوعی: این بیت به توصیف ویژگی‌های خاص و جذاب یک شیء می‌پردازد. در اینجا به نوعی اشاره شده که چیزی مانند خاک یا زمین، همانند سرمه‌ای است که برای چشم‌های بینا زیبا و جذاب است و یا مانند کیمیای بغداد، با ارزش و خاص است. به طور کلی می‌توان گفت که این متن در تلاش است تا زیبایی و ارزش خاص یک چیز را مورد تأکید قرار دهد."
+      "CoupletSummary": "هوش مصنوعی: خاک نعلین امام سرمهٔ چشم بینایان است، بلکه کیمیای بغداد است."
     },
     {
       "VOrder": 70,
@@ -1054,7 +1093,7 @@
       "CoupletIndex": 35,
       "SectionIndex1": 0,
       "SectionIndex2": 37,
-      "CoupletSummary": "هوش مصنوعی: این بیت اشاره به مقام و عظمت بغداد دارد و بیان می‌کند که چهره‌های پادشاهی و قدرت، برای خدمت به او در تلاشند و در پی ترفیع و تعالی این شهر هستند."
+      "CoupletSummary": "هوش مصنوعی: بزرگان و شاهان با فروتنی به خدمت او درآمده‌اند و بلندی بغداد را خواهانند."
     },
     {
       "VOrder": 72,
@@ -1071,7 +1110,7 @@
       "CoupletIndex": 36,
       "SectionIndex1": 0,
       "SectionIndex2": 38,
-      "CoupletSummary": "هوش مصنوعی: دعوت شدم به حضور امام و سپس به برآورده شدن دعایم درباره یک امر ضروری در بغداد اشاره می‌کند."
+      "CoupletSummary": "هوش مصنوعی: نزد امام فراخوانده شدم و پس از آن دعا کردن برای بغداد بر من واجب شد."
     },
     {
       "VOrder": 74,
@@ -1088,7 +1127,7 @@
       "CoupletIndex": 37,
       "SectionIndex1": 0,
       "SectionIndex2": 39,
-      "CoupletSummary": "هوش مصنوعی: در بغداد در درب فالوذج، مغان بهشتی را به نمایش گذاشته‌اند."
+      "CoupletSummary": "هوش مصنوعی: در بغداد، در کوی فالوذج، خانه‌هایی است که نمونه‌ای از بهشت‌اند."
     },
     {
       "VOrder": 76,
@@ -1105,7 +1144,7 @@
       "CoupletIndex": 38,
       "SectionIndex1": 0,
       "SectionIndex2": 40,
-      "CoupletSummary": "هوش مصنوعی: در اینجا شاعر به سفری اشاره دارد که در آن با حالتی خوش و مثبت حرکت کرده است. او از تجربه‌ای لذت‌بخش و ارتقاء معنوی سخن می‌گوید که به او احساس رضایت و خوشحالی می‌دهد. این سفر نمادی از رشد و پیشرفت شخصی است که بر او تأثیرگذار بوده است."
+      "CoupletSummary": "هوش مصنوعی: در آنجا فرود آمدم و سپس در سفرم از نام «فالوذج» فال نیک گرفتم."
     },
     {
       "VOrder": 78,

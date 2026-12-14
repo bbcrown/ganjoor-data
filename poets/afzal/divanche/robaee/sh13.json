@@ -1,0 +1,56 @@
+{
+  "Id": 154679,
+  "CatId": 3507,
+  "Title": "شمارهٔ  ۱۳",
+  "FullTitle": "افضل‌الدین کرمانی » دیوانچهٔ اشعار » رباعیات » شمارهٔ  ۱۳",
+  "FullUrl": "/afzal/divanche/robaee/sh13",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق از آزار و غمی می‌نالد که هر روز از معشوق به او می‌رسد. با این‌که خوی بد معشوق را می‌شناسد، دل ساده‌اش هر بار از او شفاعت می‌کند و با وعدهٔ «این بار آخر است» او را به گذشت وامی‌دارد. نکتهٔ رباعی در همین تکرار بی‌پایان بخشش است که با تکرار «دگر» در پایان هر مصراع نیز نمایانده می‌شود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اردگر",
+      "PlainText": "هر روز کشم من از تو آزار دگر\r\nهر روز خورم من از تو تیمار دگر\r\nخوی تو دانم و دل ساده کند\r\nهر بار شفاعتم که این بار دگر",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر روز کشم من از تو آزار دگر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر روز خورم من از تو تیمار دگر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخوی تو دانم و دل ساده کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر بار شفاعتم که این بار دگر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "هر روز کشم من از تو آزار دگر",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر روز از دست تو رنج و آزاری تازه می‌کشم و هر روز از تو غم و اندوهی تازه می‌خورم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "هر روز خورم من از تو تیمار دگر",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "خوی تو دانم و دل ساده کند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خوی و رفتار تو را خوب می‌شناسم، اما دل ساده‌ام هر بار برای تو پیش من میانجی می‌شود و می‌گوید: فقط همین یک بار دیگر ببخش."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "هر بار شفاعتم که این بار دگر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

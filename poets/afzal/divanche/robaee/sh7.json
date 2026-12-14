@@ -1,0 +1,56 @@
+{
+  "Id": 154673,
+  "CatId": 3507,
+  "Title": "شمارهٔ  ۷",
+  "FullTitle": "افضل‌الدین کرمانی » دیوانچهٔ اشعار » رباعیات » شمارهٔ  ۷",
+  "FullUrl": "/afzal/divanche/robaee/sh7",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش سخن شیرین و پرمعنای کسی است، شاید محبوب یا سخنوری توانا. شاعر لب او را به طوطیِ شکرخوار، دلش را به دریا و سخنش را به موج همانند کرده است. در پایان، لب او صندوقچه‌ای است که مانند ابرِ باران‌زا بر چمن، مرواریدهای معنا می‌افشاند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یزد",
+      "PlainText": "طوطی لبش چو در شکر آویزد\r\nاز بحر دلش موج سخن برخیزد\r\nچون ابر که بر فرش چمن در بیزد\r\nاز درج لبش لؤلؤ معنی ریزد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطوطی لبش چو در شکر آویزد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز بحر دلش موج سخن برخیزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون ابر که بر فرش چمن در بیزد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز درج لبش لؤلؤ معنی ریزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "طوطی لبش چو در شکر آویزد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی لبِ طوطی‌مانندِ محبوب (یا سخنور) به شکر می‌آویزد، یعنی به سخن شیرین گشوده می‌شود، از دریای دلش موجِ سخن برمی‌خیزد. سخن او مانند موج، از ژرفای دلش می‌جوشد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "از بحر دلش موج سخن برخیزد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چون ابر که بر فرش چمن در بیزد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همان‌گونه که ابر بر فرشِ سبزهٔ چمن مروارید باران می‌افشاند، از صندوقچهٔ لبِ او مرواریدهای معنا فرومی‌ریزد. سخنانش پرمعنا و گران‌بهاست."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "از درج لبش لؤلؤ معنی ریزد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

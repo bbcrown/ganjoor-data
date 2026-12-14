@@ -1,0 +1,56 @@
+{
+  "Id": 154009,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۸۶ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۸۶ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh386",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف معشوق است. لب او را به معجزهٔ پیامبر و تن او را به بلور حلب مانند می‌کند. در پایان با بازی میان واژه‌های عجم، ترک و عرب می‌گوید که چشم مستِ معشوق، با آنکه ترک است، به زبانی عربی سخن می‌گوید که ما عجمیان آن را درنمی‌یابیم.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "بیمیگوید",
+      "PlainText": "لب حرف زمعجز نبی می گوید\r\nتن راز بلور حلبی می گوید\r\nما اعجمیم و چشم مستی که تراست\r\nترکست ولیکن عربی می گوید",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلب حرف زمعجز نبی می‌گوید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتن راز بلور حلبی می‌گوید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما اعجمیم و چشم‌مستی که تراست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eترکست ولیکن عربی می‌گوید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "لب حرف زمعجز نبی می‌گوید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: لب تو از معجزهٔ پیامبر سخن می‌گوید، یعنی مانند معجزهٔ او جان‌بخش و شگفت‌انگیز است. تن تو نیز از شفافی و پاکیِ بلورِ حلبی حکایت می‌کند و مانند آن روشن و صاف است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "تن راز بلور حلبی می‌گوید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "ما اعجمیم و چشم‌مستی که تراست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ما عجمی هستیم و زبان عربی نمی‌دانیم. چشم مستِ تو ترک است، یعنی دلبر و بی‌رحم است، اما به زبان عربی سخن می‌گوید. پس اشارهٔ چشم تو برای ما نامفهوم و شگفت است و نیز با معجزهٔ عربیِ پیامبر در بیت نخست پیوند دارد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "ترکست ولیکن عربی می‌گوید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,7 +6,7 @@
   "FullUrl": "/shahnematollah/masnavish/sh55",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: این شعر به بیان حقیقت وجود و تنوع مفاهیم می‌پردازد. شاعر اشاره می‌کند که درک عمیق از وجود و وحدت الهی در کلمات نمی‌گنجد و این علم فراتر از تصورات معمولی است. او توضیح می‌دهد که مسائلی مانند وصال و هجران فقط در ذهن وجود دارند و در واقعیت اتفاق نمی‌افتند. در نهایت، شاعر به محدودیت زبان و قلم برای بیان این معانی اشاره می‌کند و نشان می‌دهد که وقتی دایره وجود به هم پیوسته می‌شود، قلم قادر به بیان آن نیست و به شکسته می‌افتد.",
+  "PoemSummary": "هوش مصنوعی: این مثنوی کوتاه در بیان توحید وجودی است: جز حق چیزی نیست و حتی شمارش «یک» و تقابل بود و نبود و وصل و هجران در آن مقام خیال است. شاعر می‌گوید علم توحید و حقیقت اعیان را آشکار کرده، اما سرانجام اقرار می‌کند که این حقیقت در سخن نمی‌گنجد. با پیوستن دایرهٔ آغاز و انجام، قلم از نوشتن بازمی‌ماند و سخن به خاموشی می‌رسد.",
   "Metre": {
     "Id": 31,
     "Rhythm": "مفعول مفاعلن مفاعیلن (هزج مسدس اخرب مقبوض)"
@@ -21,7 +21,8 @@
       "PlainText": "دو چه گویی یکی نمی گنجد\r\nغیر او بی شکی نمی گنجد\r\nبود و نابود را مجالی نیست\r\nوصل و هجران به جز خیالی نیست\r\nعلم توحید را بیان کردیم\r\nگنج اعیان به تو عیان کردیم\r\nسخن اینجا در نمی گنجد\r\nگنج و ناگنج در نمی گنجد\r\nدایره چون به همدگر پیوست\r\nقلم اینجا رسید و سر بشکست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو چه گوئی یکی نمی گنجد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغیر او بی شکی نمی گنجد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود و نابود را مجالی نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوصل و هجران به جز خیالی نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعلم توحید را بیان کردیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگنج اعیان به تو عیان کردیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسخن اینجا در نمی گنجد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگنج و ناگنج در نمی گنجد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدایره چون به همدگر پیوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقلم اینجا رسید و سر بشکست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 31
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "کینمیگنجد",
       "PlainText": "دو چه گویی یکی نمی گنجد\r\nغیر او بی شکی نمی گنجد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو چه گوئی یکی نمی گنجد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغیر او بی شکی نمی گنجد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 31,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "الینیست",
       "PlainText": "بود و نابود را مجالی نیست\r\nوصل و هجران به جز خیالی نیست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود و نابود را مجالی نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوصل و هجران به جز خیالی نیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 31,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "یانکردیم",
       "PlainText": "علم توحید را بیان کردیم\r\nگنج اعیان به تو عیان کردیم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعلم توحید را بیان کردیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگنج اعیان به تو عیان کردیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 31,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "درنمیگنجد",
       "PlainText": "سخن اینجا در نمی گنجد\r\nگنج و ناگنج در نمی گنجد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسخن اینجا در نمی گنجد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگنج و ناگنج در نمی گنجد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 31,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ست",
       "PlainText": "دایره چون به همدگر پیوست\r\nقلم اینجا رسید و سر بشکست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدایره چون به همدگر پیوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقلم اینجا رسید و سر بشکست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 31,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: دوست عزیز، این جمله به این معناست که هیچ چیز نمی‌تواند در دوگانگی و تضاد وجود داشته باشد، بلکه همه چیز در وحدت و یک‌دلی قرار دارد. بنابراین، در غیر از او هیچ چیزی به‌طور قطعی وجود ندارد."
+      "CoupletSummary": "هوش مصنوعی: چرا از دوگانگی سخن می‌گویی؟ در این مقام حتی «یکی» هم نمی‌گنجد، و بی‌گمان جز او (حق) هیچ چیز دیگری جای ندارد."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: وجود و عدم فرصتی برای یکدیگر ندارند و جدایی و وصال تنها در خیال ممکن است."
+      "CoupletSummary": "هوش مصنوعی: در این مرتبه، هستی و نیستی مجالی برای جلوه ندارند و وصل و جدایی جز پنداری بیش نیستند؛ زیرا وقتی تنها او هست، دوگانگیِ عاشق و معشوق معنا ندارد."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: ما علم و معرفت توحید را برای تو توضیح دادیم و گوهرهای حقیقی را به تو نشان دادیم."
+      "CoupletSummary": "هوش مصنوعی: ما دانش توحید را شرح دادیم و گنج «اعیان» (حقایق ثابت موجودات در علم الهی) را برای تو آشکار کردیم."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اینجا جای گفتن سخن نیست، زیرا در این فضا نه گنج و نه چیزهای دیگر جا نمی‌شود."
+      "CoupletSummary": "هوش مصنوعی: در این مقام سخن نمی‌گنجد و گفتن ممکن نیست؛ حتی گنج و ناگنج (پنهان و آشکار، یا بود و نبود) نیز در آن جای ندارند."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: وقتی دایره‌ها به هم متصل شدند، قلم اینجا متوقف شد و کارش به پایان رسید."
+      "CoupletSummary": "هوش مصنوعی: چون دایرهٔ هستی به هم پیوست و آغاز و انجامش یکی شد، قلم به این‌جا که رسید سرش شکست؛ یعنی نوشتن و بیان در این نقطه به پایان می‌رسد."
     },
     {
       "VOrder": 10,

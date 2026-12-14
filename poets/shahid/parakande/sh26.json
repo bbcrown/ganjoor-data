@@ -6,6 +6,7 @@
   "FullUrl": "/shahid/parakande/sh26",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت پراکنده، عشق معشوق را به عنکبوتی مانند می‌کند که گرد دل عاشق تار می‌تند. شاعر با این تشبیه نشان می‌دهد که عشق آرام‌آرام دل را در میان گرفته و آن را در بند خود گرفتار کرده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "عشق او عنکبوت را ماند\r\nبتنیدست تفنه گرد دلم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق او عنکبوت را ماند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبتنیدست تفنه گرد دلم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "عشق او عنکبوت را ماند",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عشق او به عنکبوت می‌ماند که گرداگرد دلم تار تنیده است؛ یعنی عشقش دلم را از هر سو در بر گرفته و گرفتار کرده است. «تفنه» به معنای تار و پردهٔ عنکبوت است."
     },
     {
       "VOrder": 2,

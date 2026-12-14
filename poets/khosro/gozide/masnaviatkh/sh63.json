@@ -6,7 +6,7 @@
   "FullUrl": "/khosro/gozide/masnaviatkh/sh63",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر درباره‌ی باد است که به شادی و زیبایی زندگی مرتبط است. باد به عنوان یک عنصر تاثیرگذار در خوشی‌ها و مراسم‌های مختلف معرفی می‌شود و به همراه خود حس و حال خاصی دارد. همچنین اشاره به لشکری از سواران دارد که قدرتمند و مشهورند و با شمشیر و کینه می‌جنگند. در کل، شعر به زیبایی و قدرت باد و تاثیر آن بر زندگی و نبردها پرداخته است.",
+  "PoemSummary": "هوش مصنوعی: این پاره نمونه‌ای از صنعت «تنسیق الصفات» است که در آن چند صفت پشت سر هم برای یک موصوف آورده می‌شود. شاعر برای ممدوح شادی و پیروزی همیشگی آرزو می‌کند و سپس سپاه او را، از «زاوده» تا بنگاله، با صفت‌های دلیری، بی‌باکی و شمشیرزنی می‌ستاید.",
   "Metre": {
     "Id": 19,
     "Rhythm": "مفتعلن مفتعلن فاعلن (سریع مطوی مکشوف)"
@@ -21,7 +21,8 @@
       "PlainText": "باد همه وقت به شادی و ناز\r\nباده کش و خصم کش و بزم ساز\r\nلشکر مشرق زاوده تا به بنگ\r\nچیره دل و خیره کش و تیز چنگ\r\nچند هزارش ز سواران کار\r\nتیغ زن و کینه کش و نامدار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباد! همه وقت، به شادی و ناز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباده کش و خصم کش و بزم ساز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلشکر مشرق «زاودهٔ» تا به بنگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچیره دل و خیره کش و تیز چنگ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچند هزارش ز سواران کار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتیغ زن و کینه کش و نامدار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 19
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "از",
       "PlainText": "باد همه وقت به شادی و ناز\r\nباده کش و خصم کش و بزم ساز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباد! همه وقت، به شادی و ناز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباده کش و خصم کش و بزم ساز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "نگ",
       "PlainText": "لشکر مشرق زاوده تا به بنگ\r\nچیره دل و خیره کش و تیز چنگ",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلشکر مشرق «زاودهٔ» تا به بنگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچیره دل و خیره کش و تیز چنگ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ار",
       "PlainText": "چند هزارش ز سواران کار\r\nتیغ زن و کینه کش و نامدار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچند هزارش ز سواران کار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتیغ زن و کینه کش و نامدار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -62,7 +69,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ای باد! همیشه خوشی و لذت را به همراه داشته باش، دشمن را از میان بردار و جشنی فراهم کن."
+      "CoupletSummary": "هوش مصنوعی: دعا می‌کند که ممدوح همیشه در شادی و ناز باشد؛ باده بنوشد، دشمن را بکشد و بزم بیاراید."
     },
     {
       "VOrder": 2,
@@ -79,7 +86,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: لشکری از سوی مشرق آمده‌اند که با دل‌های شجاع و نگاه خیره، قوی و تند هستند."
+      "CoupletSummary": "هوش مصنوعی: سپاه او در خاور، از «زاوده» تا بنگاله، دلیر و بی‌باک در کشتن دشمن و تندچنگ و چابک است."
     },
     {
       "VOrder": 4,
@@ -96,7 +103,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: بسیاری از سواران، ماهر و با شهرت، در کار نبرد، نیروی شمشیر و حس انتقام خود را به نمایش می‌گذارند."
+      "CoupletSummary": "هوش مصنوعی: چندین هزار سوار کارآزموده دارد که شمشیرزن، کینه‌خواه از دشمن و نامدارند."
     },
     {
       "VOrder": 6,

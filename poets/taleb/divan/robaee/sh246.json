@@ -1,0 +1,56 @@
+{
+  "Id": 153869,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۴۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۴۶",
+  "FullUrl": "/taleb/divan/robaee/sh246",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف زیبایی معشوق است. شاعر چهرهٔ درخشان یار را خورشید و لب خندانش را صبح می‌داند. سپس با تصویری شگفت می‌گوید تنها خورشیدی که در سایه نشسته، روی معشوق است که زیر زلف سیاهش پنهان مانده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انگردد",
+      "PlainText": "روی تو شود مهر چو تابان گردد\r\nلعل تو شود صبح چو خندان گردد\r\nجز روی تو در حمایت زلف که دید\r\nخورشید که از سایه نشینان گردد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروی تو شود مهر چو تابان گردد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلعل تو شود صبح چو خندان گردد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجز روی تو در حمایت زلف که دید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخورشید که از سایه نشینان گردد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "روی تو شود مهر چو تابان گردد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چهرهٔ تو وقتی می‌درخشد به خورشید تبدیل می‌شود، و لب سرخ تو وقتی می‌خندد مانند صبح می‌شکفد و روشنی می‌پراکند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "لعل تو شود صبح چو خندان گردد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "جز روی تو در حمایت زلف که دید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چه کسی جز چهرهٔ تو، خورشیدی را دیده است که در پناه زلف قرار بگیرد و در سایه بنشیند؟ یعنی چهرهٔ تو خورشیدی شگفت است که زلف سیاه بر آن سایه انداخته، و این کار از خورشید آسمان برنمی‌آید."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "خورشید که از سایه نشینان گردد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

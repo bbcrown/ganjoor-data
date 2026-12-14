@@ -1,0 +1,56 @@
+{
+  "Id": 154832,
+  "CatId": 3519,
+  "Title": "شمارهٔ  ۱۳",
+  "FullTitle": "عایشهٔ مقریه » رباعیات » شمارهٔ  ۱۳",
+  "FullUrl": "/ayeshe/robaee/sh13",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: شاعر می‌گوید شنیده است معشوقی که از او روی‌گردان است قصد رفتن دارد. سپس می‌گوید خواهش او برای ماندن اثری ندارد و معشوق را به اشک خود مانند می‌کند که با التماس هم از رفتن بازنمی‌ایستد. نکتهٔ رباعی همین همانندیِ رفتنِ معشوق با روان شدن اشک است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ندارد",
+      "PlainText": "آن بت که ز من کشیده دامن دارد\r\nدی گفت کسی که عزم رفتن دارد\r\nفرمان نکند گرش بگویم که مرو\r\nکاو شیوه آب دیده من دارد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن بت که ز من کشیده دامن دارد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدی گفت کسی که عزم رفتن دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفرمان نکند گرش بگویم که مرو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکاو شیوه آب دیده من دارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آن بت که ز من کشیده دامن دارد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن معشوق زیبارو که از من دوری می‌کند و دامن از من برچیده است، دیروز کسی خبر داد که او قصد رفتن و سفر دارد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "دی گفت کسی که عزم رفتن دارد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "فرمان نکند گرش بگویم که مرو",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر به او بگویم که نرو، فرمانم را نمی‌پذیرد، زیرا او خوی اشک چشم مرا دارد. اشک من نیز هرچه بگویم بمان، باز روان می‌شود و می‌رود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "کاو شیوه آب دیده من دارد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

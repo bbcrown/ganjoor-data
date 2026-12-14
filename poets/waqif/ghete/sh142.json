@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghete/sh142",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه شکوه‌ای از درد دوری است. گوینده که از آستان معشوق یا مخدوم خود جدا افتاده، می‌گوید از غم و حال او نپرسند، زیرا جوشش اشکش خود گواه رنج اوست و حال بنده‌ای که از درگاه دور مانده، در بیان نمی‌گنجد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "از غم دوری جانکاه مپرس\r\nجوش اشکم بنگر آه مپرس\r\nدور افتادم از درگاهی\r\nحال این بنده درگاه مپرس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز غم دوری جانکاه مپرس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجوش اشکم بنگر آه مپرس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدور افتادم از درگاهی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eحال این بندهٔ درگاه مپرس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 35
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "از غم دوری جانکاه مپرس",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از غم جدایی که جان را می‌فرساید چیزی مپرس؛ فقط به جوشش و فراوانی اشکم نگاه کن و از آه و ناله‌ام سؤال مکن. یعنی اشک من خود گواه این درد است و نیازی به گفتن نیست."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "دور افتادم از درگاهی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از درگاه و آستان معشوق دور افتاده‌ام؛ پس از حال این بندهٔ آن درگاه مپرس، که حالش از شدت پریشانی گفتنی نیست."
     },
     {
       "VOrder": 4,

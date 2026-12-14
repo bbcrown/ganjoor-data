@@ -1,0 +1,56 @@
+{
+  "Id": 153851,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۲۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۲۸",
+  "FullUrl": "/taleb/divan/robaee/sh228",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی خودستایی شاعرانه است. طالب آملی می‌گوید وقتی طبع و اندیشه‌اش آشکار شد، جهان را پر از نور کرد. سپس با تصویری تازه می‌گوید با شکفتن غنچهٔ طبع او، بلبل صبح خورشید را که چون برگ گلی در منقار داشت، رها کرد؛ یعنی فروغ سخن او بر روشنی خورشید هم چیره شد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ارافکند",
+      "PlainText": "چون خاطر من پرده ز رخسار افکند\r\nصد قافله نور در جهان بار افکند\r\nتا غنچه من شکفته شد بلبل صبح\r\nبرگ گل خورشید ز منقار افکند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون خاطر من پرده ز رخسار افکند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصد قافله نور در جهان بار افکند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا غنچهٔ من شکفته شد بلبل صبح\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرگ گل خورشید ز منقار افکند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "چون خاطر من پرده ز رخسار افکند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی ذهن و طبع شاعرانهٔ من نقاب از چهره برداشت و خود را آشکار کرد، صدها کاروان نور به جهان آورد و آن را روشن کرد. شاعر از درخشش اندیشه و شعر خود به خودستایی سخن می‌گوید."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "صد قافله نور در جهان بار افکند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "تا غنچهٔ من شکفته شد بلبل صبح",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همین که غنچهٔ طبع من شکفت، بلبلِ صبح از شرمساری یا ناتوانی در برابر آن، برگ گلِ خورشید را از منقار خود انداخت. یعنی روشنی و زیبایی سخن من خورشید صبح را هم از جلوه انداخت."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "برگ گل خورشید ز منقار افکند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghazal/sh995",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: شاعر در این غزل معشوقی خودشیفته را سرزنش می‌کند که پیوسته در آیینه به خود می‌نگرد و از زیبایی خود مست و حیران است. معشوق مانند نرگسِ عاشقِ تصویر خود، از حال عاشقانش غافل است و جان خریداران را می‌سوزاند. در بیت پایانی، واقف شکایت می‌کند که معشوق چون دل‌باختهٔ چشم خمار خود است، درد دل او را درمان نمی‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "از خودی بس که گرفتار خودی\r\nغافل از حال دل افگار خودی\r\nغرق در چشمه آیینه شدی\r\nچقدر تشنه دیدار خودی\r\nچشم پرکار تو از پشت برد\r\nمست از ساغر سرشار خودی\r\nبینی آیینه و خوانی غزلی\r\nعندلیب گل چنار خودی\r\nسوختی جان خریداران را\r\nبر سر گرمی بازار خودی\r\nیک نفش آیینه از کف ندهی\r\nبس که حیرت زده در کار خودی\r\nدفع درد دل واقف نکنی\r\nواله نرگس بیمار خودی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز خودی بس که گرفتار خودی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغافل از حال دل‌افگار خودی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغرق در چشمهٔ آیینه شدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچقدر تشنهٔ دیدار خودی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچشم پرکار تو از پشت برد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمست از ساغر سرشار خودی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبینی آیینه و خوانی غزلی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعندلیب گل چنار خودی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسوختی جان خریداران را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر سر گرمی بازار خودی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیک نفش آیینه از کف ندهی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبس که حیرت‌زده در کار خودی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدفع درد دل واقف نکنی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eواله نرگس بیمار خودی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 7
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "از خودی بس که گرفتار خودی",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن‌قدر گرفتار خودت و خودپسندی‌ات هستی که از حال عاشقِ دل‌خسته و دل‌زخمیِ خودت بی‌خبری."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "غرق در چشمهٔ آیینه شدی",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چنان در آیینه، که مانند چشمه‌ای است، به تماشای خود فرو رفته‌ای که گویی در آن غرق شده‌ای. چه اندازه تشنهٔ دیدن روی خودت هستی! این بیت به داستان نرگسِ دل‌باخته به تصویر خود اشاره دارد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "چشم پرکار تو از پشت برد",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چشمِ پرافسون و پرکرشمهٔ تو خودت را هم از پا درآورده و بی‌اختیار کرده است. تو از جامِ لبریزِ زیبایی خودت مست شده‌ای."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "بینی آیینه و خوانی غزلی",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: به آیینه نگاه می‌کنی و برای خودت غزل می‌خوانی. تو بلبلِ گلِ زیبایی خودت شده‌ای، یعنی عاشق و ستایشگر خودت هستی."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "سوختی جان خریداران را",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در گرمیِ بازارِ زیبایی و جلوه‌گری خودت، جان خریداران و عاشقانت را سوزانده‌ای، ولی تنها به رونق کار خودت سرگرمی."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "یک نفش آیینه از کف ندهی",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن‌قدر در کار زیبایی خودت حیران و شگفت‌زده‌ای که حتی یک لحظه آیینه را از دست زمین نمی‌گذاری."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "دفع درد دل واقف نکنی",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: درد دل واقف را درمان نمی‌کنی، چون شیفته و سرگشتهٔ چشمِ خمار و بیمارگونِ خودت هستی."
     },
     {
       "VOrder": 14,

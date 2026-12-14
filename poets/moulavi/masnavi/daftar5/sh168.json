@@ -6,7 +6,7 @@
   "FullUrl": "/moulavi/masnavi/daftar5/sh168",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: خلیفه تصمیم می‌گیرد که به سوی زنی برود تا با او نزدیکی کند. او در مورد آن زن صحبت می‌کند و به خواسته‌هایش می‌پردازد. اما وقتی که در کنار آن زن می‌نشیند، ناگهان مشکلاتی برایش پیش می‌آید؛ صدای موش‌ها باعث می‌شود که شهوت او از بین برود و عیشش مختل شود.",
+  "PoemSummary": "هوش مصنوعی: در این بخش از داستان خلیفه و کنیزک، خلیفه برای هم‌بستری نزد کنیزک می‌رود و برانگیخته می‌شود. اما در همان لحظه صدای خش‌خش موشی را می‌شنود و گمان می‌کند ماری زیر حصیر می‌جنبد. همین ترس و پندار، شهوتش را یکباره فرو می‌نشاند و کامجویی‌اش ناکام می‌ماند؛ زمینه‌ای برای خندیدن کنیزک به ضعف شهوت خلیفه در بخش بعد.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "آن خلیفه کرد رای اجتماع\r\nسوی آن زن رفت از بهر جماع\r\nذکر او کرد و ذکر بر پای کرد\r\nقصد خفت و خیز مهرافزای کرد\r\nچون میان پای آن خاتون نشست\r\nپس قضا آمد ره عیشش ببست\r\nخشت و خشت موش در گوشش رسید\r\nخفت کیرش شهوتش کلی رمید\r\nوهم آن کز مار باشد این صریر\r\nکه همی جنبد بتندی از حصیر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن خلیفه کرد رای اجتماع\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسوی آن زن رفت از بهر جماع\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eذکر او کرد و ذکر بر پای کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقصد خفت و خیز مهرافزای کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون میان پای آن خاتون نشست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپس قضا آمد ره عیشش ببست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخشت و خشت موش در گوشش رسید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخفت کیرش شهوتش کلی رمید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوهم آن کز مار باشد این صریر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه همی‌جنبد بتندی از حصیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ماع",
       "PlainText": "آن خلیفه کرد رای اجتماع\r\nسوی آن زن رفت از بهر جماع",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن خلیفه کرد رای اجتماع\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسوی آن زن رفت از بهر جماع\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ایکرد",
       "PlainText": "ذکر او کرد و ذکر بر پای کرد\r\nقصد خفت و خیز مهرافزای کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eذکر او کرد و ذکر بر پای کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقصد خفت و خیز مهرافزای کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ست",
       "PlainText": "چون میان پای آن خاتون نشست\r\nپس قضا آمد ره عیشش ببست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون میان پای آن خاتون نشست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپس قضا آمد ره عیشش ببست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ید",
       "PlainText": "خشت و خشت موش در گوشش رسید\r\nخفت کیرش شهوتش کلی رمید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخشت و خشت موش در گوشش رسید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخفت کیرش شهوتش کلی رمید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "یر",
       "PlainText": "وهم آن کز مار باشد این صریر\r\nکه همی جنبد بتندی از حصیر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوهم آن کز مار باشد این صریر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه همی‌جنبد بتندی از حصیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: آن خلیفه به سمت آن زن رفت تا با او نزدیک شود و جمعی را ترتیب دهد."
+      "CoupletSummary": "هوش مصنوعی: آن خلیفه تصمیم گرفت با آن زن (کنیزک زیبا) هم‌بستر شود و برای آمیزش به سوی او رفت."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: او نام پروردگار را به یاد آورد و در حال نماز ایستاد، در حالی که نیت خفتن و برخاستن را داشت و به یاد محبوبش، حالتی نشاط‌آور پیدا کرد."
+      "CoupletSummary": "هوش مصنوعی: به یاد او افتاد و همین یاد، آلت او را برانگیخت و برپا کرد؛ و آهنگ هم‌آغوشی و کامجویی محبت‌افزا کرد."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: وقتی آن بانوی بزرگ در برابرش قرار گرفت، سرنوشت باعث شد که خوشی‌هایش به پایان برسد."
+      "CoupletSummary": "هوش مصنوعی: هنگامی که میان پاهای آن بانو نشست، قضا و تقدیر رسید و راه کامجویی‌اش را بست."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: در دل شب، صدای موش‌ها به گوشش رسید و خواب از چشمانش رفت؛ شهوت و تحریکش به کلی از بین رفت."
+      "CoupletSummary": "هوش مصنوعی: صدای خش‌خش حرکت موشی به گوشش رسید؛ آلتش سست شد و شهوتش یکسره گریخت و از میان رفت."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: فکر نکن که صدای تند و تیز از روی فرش، ناشی از جنبش مار است؛ این تنها یک خیالی است که به ذهنت آمده."
+      "CoupletSummary": "هوش مصنوعی: گمان کرد که این صدا از ماری است که به‌تندی از زیر حصیر می‌جنبد، و همین ترس شهوتش را از بین برد."
     },
     {
       "VOrder": 10,

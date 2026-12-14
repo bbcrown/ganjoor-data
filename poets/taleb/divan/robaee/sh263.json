@@ -1,0 +1,56 @@
+{
+  "Id": 153886,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۶۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۶۳",
+  "FullUrl": "/taleb/divan/robaee/sh263",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش ممدوحی است که شاعر مقام و بخشش او را برتر از خورشید می‌داند. خورشید در برابر جاه او شرمنده است و همیشه چشم به دست او دارد. در پایان، شاعر نسبت را وارونه می‌کند: خورشید برای فیض گرفتن در سایهٔ ممدوح پناه می‌گیرد، همان‌گونه که ذره در پناه خورشید است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اهخورشید",
+      "PlainText": "ای منفعل از جاه تو جاه خورشید\r\nبر دست تو روز و شب نگاه خورشید\r\nخورشید بکسب فیض در سایه تو\r\nچون ذره خزیده در پناه خورشید",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای منفعل از جاه تو جاه خورشید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر دست تو روز و شب‌نگاه خورشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخورشید بکسب فیض در سایهٔ تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون ذره خزیده در پناه خورشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای منفعل از جاه تو جاه خورشید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که حتی خورشید با همهٔ بلندی مقامش در برابر شکوه و مقام تو شرمنده است، و خورشید شب و روز چشم به دست بخشندهٔ تو دوخته است تا از آن بهره‌ای بگیرد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بر دست تو روز و شب‌نگاه خورشید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "خورشید بکسب فیض در سایهٔ تو",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خورشید برای به دست آوردن فیض و بخشش، در سایهٔ تو پناه گرفته است؛ همان‌گونه که ذره در پرتو خورشید پناه می‌گیرد. یعنی خورشید در برابر تو مانند ذره‌ای در برابر خورشید است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چون ذره خزیده در پناه خورشید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

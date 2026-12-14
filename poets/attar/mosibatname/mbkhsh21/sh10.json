@@ -6,7 +6,7 @@
   "FullUrl": "/attar/mosibatname/mbkhsh21/sh10",
   "SourceName": "کتابخانه تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: در این شعر، درویشی به حیدر مراجعه می‌کند و از او سه سؤال می‌پرسد. او می‌گوید که از راه دوری آمده و دل‌تنگ است. سؤالات او درباره درویشی، بیماری و مرگ است. حیدر به او پاسخ می‌دهد که درویشی به معنی جهل است و فقر واقعی درک اشتباه از علم است. همچنین، بیماری اصلی حسد و بدخویی است که باعث مردن روح انسان می‌شود.",
+  "PoemSummary": "هوش مصنوعی: درویشی از راه دور نزد حضرت علی می‌آید و از او معنای درویشی، بیماری و مرگ را می‌پرسد. علی این سه را از معنای ظاهری به معنای اخلاقی و باطنی برمی‌گرداند: فقر حقیقی نادانی است، بیماری حقیقی حسد است و مرگ حقیقی بدخویی. پس با دانش، فقرِ مال آسان می‌شود و رنج اصلی آدمی از عیب‌های درونی اوست.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "پیش حیدر آمد آن درویش حال\r\nکرد ازان دریای دانش سه سؤال\r\nگفت از هفتاد فرسنگ آمدم\r\nهین جوابم ده که دلتنگ آمدم\r\nچیست درویشی و بیماری و مرگ\r\nداد حیدر سه جواب او ببرگ\r\nگفت درویشی تو جهل آمدست\r\nفقر تو گر عالمی سهل آمدست\r\nهست بیماری حسد بردن همه\r\nهست بد خویی تو مردن همه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیش حیدر آمد آن درویش حال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرد ازان دریای دانش سه سؤال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت از هفتاد فرسنگ آمدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهین جوابم ده که دلتنگ آمدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچیست درویشی و بیماری و مرگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eداد حیدر سه جواب او ببرگ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت درویشی تو جهل آمدست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفقر تو گر عالمی سهل آمدست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهست بیماری حسد بردن همه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهست بد خوئی تو مردن همه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ال",
       "PlainText": "پیش حیدر آمد آن درویش حال\r\nکرد ازان دریای دانش سه سؤال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیش حیدر آمد آن درویش حال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرد ازان دریای دانش سه سؤال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "نگامدم",
       "PlainText": "گفت از هفتاد فرسنگ آمدم\r\nهین جوابم ده که دلتنگ آمدم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت از هفتاد فرسنگ آمدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهین جوابم ده که دلتنگ آمدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "رگ",
       "PlainText": "چیست درویشی و بیماری و مرگ\r\nداد حیدر سه جواب او ببرگ",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچیست درویشی و بیماری و مرگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eداد حیدر سه جواب او ببرگ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "هلامدست",
       "PlainText": "گفت درویشی تو جهل آمدست\r\nفقر تو گر عالمی سهل آمدست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت درویشی تو جهل آمدست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفقر تو گر عالمی سهل آمدست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ردنهمه",
       "PlainText": "هست بیماری حسد بردن همه\r\nهست بد خویی تو مردن همه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهست بیماری حسد بردن همه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهست بد خوئی تو مردن همه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: یک درویش به پیش حیدر رفت و از دریای عظیم دانش او سه پرسش کرد."
+      "CoupletSummary": "هوش مصنوعی: درویشی دل‌سوخته و اهل حال نزد حضرت علی (حیدر) آمد و از آن دریای دانش سه پرسش کرد."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: گفت: من از راهی بسیار دور و طولانی آمده‌ام، پس لطفاً به من پاسخ بده که خیلی نارحت و بی‌تاب هستم."
+      "CoupletSummary": "هوش مصنوعی: درویش گفت: از هفتاد فرسنگ راه آمده‌ام؛ به من پاسخ بده که دلم گرفته و بی‌قرارم."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: درویشی، بیماری و مرگ سه پاسخ هستند که حیدر به آن‌ها می‌دهد. این به نوعی به وضعیت‌های مختلف زندگی و چالش‌هایی اشاره دارد که انسان با آن‌ها روبرو می‌شود. حیدر به دنبال درک و پاسخ به این موضوعات است."
+      "CoupletSummary": "هوش مصنوعی: پرسید: درویشی و بیماری و مرگ به‌راستی چیست؟ و حیدر سه پاسخ سنجیده و پرمایه به او داد."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: در اینجا سخن از درویش و فقر است. درویش می‌گوید که جهل در زندگی‌اش حاکم است و حتی اگر فقر بر او سخت نگذرد، باز هم علم و دانش در دسترسی او نیست. به عبارتی، او می‌گوید که بی‌پولی را می‌توان تحمل کرد، اما عدم آگاهی و دانش به مراتب سخت‌تر و دردناک‌تر است."
+      "CoupletSummary": "هوش مصنوعی: علی گفت: درویشی و تهی‌دستی واقعیِ تو نادانی است؛ اگر دانا باشی، فقر و نداریِ مال برایت آسان و ناچیز است."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: حسادت بیماری خطرناکی است که همه را تحت تأثیر قرار می‌دهد و به بدی کار و رفتار انسان منجر می‌شود. این احساس می‌تواند حتی به نابودی شخصیت و روح انسان بیانجامد."
+      "CoupletSummary": "هوش مصنوعی: بیماری راستین سراسر رشک بردن است، و مرگ راستین سراسر بدخویی و بداخلاقی توست."
     },
     {
       "VOrder": 10,

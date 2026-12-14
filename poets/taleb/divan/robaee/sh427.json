@@ -1,0 +1,56 @@
+{
+  "Id": 154050,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۲۷ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۲۷ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh427",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از ناپختگی سخن خود عذر می‌خواهد. شعرش را به اسبی نوآموز تشبیه می‌کند که هنوز لگامش سنگین است و درست نمی‌خرامد. سبب این خامی را تازه‌کاری می‌داند و می‌گوید طبعش سرخوش است، ولی هنوز به پختگی نرسیده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اماستهنوز",
+      "PlainText": "رخش سخنم گران لگام است هنوز\r\nزآن رو که نوآموز خرام است هنوز\r\nنا پخته بود گر سخنم معذور است\r\nسر خوش طبیعت است و خام است هنوز",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرخش سخنم گران لگام است هنوز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآن رو که نوآموز خرام است هنوز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنا پخته بود گر سخنم معذور است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسر خوش طبیعت است و خام است هنوز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "رخش سخنم گران لگام است هنوز",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اسب سخن من هنوز لگامی سنگین دارد و رام نشده است، زیرا هنوز تازه راه‌رفتن و خرامیدن را می‌آموزد. شاعر سخن خود را به کرّه‌اسبی نوآموز تشبیه می‌کند که هنوز ورزیده نشده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "زآن رو که نوآموز خرام است هنوز",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "نا پخته بود گر سخنم معذور است",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر سخنم ناپخته است، باید معذورم داشت؛ چون طبع من سرمست و شاداب است، اما هنوز خام و ناآزموده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "سر خوش طبیعت است و خام است هنوز",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "Id": 155004,
+  "CatId": 3527,
+  "Title": "شمارهٔ  ۵۸",
+  "FullTitle": "رضی‌الدین نیشابوری » دیوان اشعار » قطعات » شمارهٔ  ۵۸",
+  "FullUrl": "/rn/divan/ghete/sh58",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه خطابی است به ممدوحی که «کمال شریعت» و «بزرگ جهان» خوانده شده است. شاعر از دوری او شکایت می‌کند و می‌گوید چون تنها مقصودش از زندگی اوست، زنده ماندنش بی او را بی‌معنا و شگفت می‌داند. این سخن اظهار دلتنگی و ارادت مبالغه‌آمیز به ممدوح است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "امیزیم",
+      "PlainText": "کمال شریعت بزرگ جهان\r\nمنم این که از تو جدا می زیم\r\nچو مقصودم از زندگانی تویی\r\nندانم که بی تو چرا می زیم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکمال شریعت بزرگ جهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمنم این که از تو جدا می‌زیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو مقصودم از زندگانی تویی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eندانم که بی‌تو چرا می‌زیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghete",
+      "CoupletsCount": 2,
+      "MetreId": 23
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "کمال شریعت بزرگ جهان",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کمال‌الدینِ شریعت و بزرگِ جهان، این منم که دور و جدا از تو زندگی می‌کنم. «کمال شریعت» احتمالاً لقب ممدوح (کمال‌الدین) است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "منم این که از تو جدا می‌زیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چو مقصودم از زندگانی تویی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چون تنها هدف و مقصودم از زندگی تو هستی، نمی‌دانم چرا بی تو هنوز زنده‌ام و به زندگی ادامه می‌دهم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "ندانم که بی‌تو چرا می‌زیم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

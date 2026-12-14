@@ -6,6 +6,7 @@
   "FullUrl": "/ashtari/divan/2beyti/sh1",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
+  "PoemSummary": "هوش مصنوعی: عاشق می‌گوید که از شدت غم کهنه، لبش پیوسته به شکایت باز می‌شود. در بیت دوم چاره را در این می‌بیند که بوسهٔ معشوق مانند مُهری لبش را ببندد تا رازهای دلش فاش نشود. بوسه هم درمان شکوه است و هم پوشانندهٔ راز عشق.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "هر دم آید ز لب مشتاقم\r\nشکوه ای از غم دیرینه برون\r\nمهری از بوسه به لب باید داشت\r\nتا نریزد سخن از سینه برون",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر دم آید ز لب مشتاقم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشکوه ای از غم دیرینه برون\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمهری از بوسه به لب باید داشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا نریزد سخن از سینه برون\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 30
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "هر دم آید ز لب مشتاقم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر لحظه از لب منِ مشتاق و دلداده، گلایه‌ای از غمی کهنه که سال‌هاست در دل دارم بیرون می‌آید."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "مهری از بوسه به لب باید داشت",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: باید با بوسه‌ای بر لبم مُهر زد و آن را بست تا رازها و سخن‌های درون سینه‌ام بیرون نریزد. شاعر از معشوق می‌خواهد با بوسه‌اش او را خاموش کند."
     },
     {
       "VOrder": 4,

@@ -6,7 +6,7 @@
   "FullUrl": "/hoseyni/kanzorromooz/sh21",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: این شعر بیانگر این است که انسان باید برای خود انتخاب کند و به رضایت درونی برسد. شاعر اشاره می‌کند که تا زمانی که فرد از علم و حقیقت غافل باشد و در اندوه دنیا غرق باشد، نمی‌تواند به دانش واقعی و بصیرت دست یابد. باید ابتدا خود را آماده کند و به مسائل عمیق‌تر بپردازد تا به درک بهتری از زندگی و معانی آن دست یابد.",
+  "PoemSummary": "هوش مصنوعی: این بخش از کنز الرموز رضا را برترین منزل سلوک می‌شمارد. شاعر شرط رسیدن به آن را رها کردن اختیار و خواست خود می‌داند. سپس می‌گوید بی معرفت حقیقی و بی آزادی از غم دنیا، کسی از این مقام بهره نمی‌برد و راز آن را درنمی‌یابد.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "از رضا خود نیست بهتر منزلی\r\nگوی این بیامد هر دلی\r\nاختیار خود بنه باری نخست\r\nپس رضا اندر میان بربند چست\r\nتا تو از علم حقیقی غافلی\r\nاز چنین دار الأدب بیحاصلی\r\nچون نۀ فارغ زاندوه جهان\r\nکی شوی دانای این حرف نهان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز رضا خود نیست بهتر منزلی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگوی این بیامد هر دلی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاختیار خود بنه باری نخست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپس رضا اندر میان بربند چست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا تو از علم حقیقی غافلی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز چنین دار الأدب بیحاصلی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون نۀ فارغ زاندوه جهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکی شوی دانای این حرف نهان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "لی",
       "PlainText": "از رضا خود نیست بهتر منزلی\r\nگوی این بیامد هر دلی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز رضا خود نیست بهتر منزلی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگوی این بیامد هر دلی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ست",
       "PlainText": "اختیار خود بنه باری نخست\r\nپس رضا اندر میان بربند چست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاختیار خود بنه باری نخست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپس رضا اندر میان بربند چست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "لی",
       "PlainText": "تا تو از علم حقیقی غافلی\r\nاز چنین دار الأدب بیحاصلی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا تو از علم حقیقی غافلی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز چنین دار الأدب بیحاصلی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "هان",
       "PlainText": "چون نۀ فارغ زاندوه جهان\r\nکی شوی دانای این حرف نهان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون نۀ فارغ زاندوه جهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکی شوی دانای این حرف نهان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: بهتر از این که برای دل‌ها وجود دارد، چیزی مرتبط با رضایت نیست. این نشان می‌دهد که هر دلی می‌تواند به این حقیقت پی ببرد."
+      "CoupletSummary": "هوش مصنوعی: هیچ منزلی در راه سلوک بهتر از مقام رضا نیست؛ هر دلی که به این منزل برسد، گوی سبقت را برده است."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: ابتدا اختیار خود را به دست بگیر و سپس رضایت را به خوبی در میان قرار ده."
+      "CoupletSummary": "هوش مصنوعی: نخست اختیار و خواست خود را کنار بگذار، آن‌گاه چابک و آماده کمر به رضا ببند و تسلیم خواست حق شو."
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: تا زمانی که از علم واقعی بی‌خبری، چنین محیط آموزشی هیچ فایده‌ای برایت نخواهد داشت."
+      "CoupletSummary": "هوش مصنوعی: تا وقتی از معرفت حقیقی بی‌خبری، از این ادب‌خانهٔ رضا بهره‌ای نمی‌بری."
     },
     {
       "VOrder": 6,
@@ -123,7 +132,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: زمانی که از غم و اندوه دنیا رها نشوی، چگونه می‌توانی به دانش واقعیت‌های پنهان دست یابی؟"
+      "CoupletSummary": "هوش مصنوعی: وقتی هنوز از غم و گرفتاری‌های دنیا آزاد نشده‌ای، چگونه می‌توانی به این راز پنهان رضا آگاه شوی؟"
     },
     {
       "VOrder": 8,

@@ -1,0 +1,56 @@
+{
+  "Id": 153857,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۳۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۳۴",
+  "FullUrl": "/taleb/divan/robaee/sh234",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی گلایهٔ شاعر از راه ندادنش به مجلس پادشاه است و تقصیر را به گردن دربان می‌اندازد. او بارگاه شاه را به باغ و گلستان و خود را به بلبل تشبیه می‌کند تا نشان دهد بازداشتن شاعرِ ستایشگر از درگاه، همانند دور کردن بلبل از گلستان، ناروا و خلاف طبیعت است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اناید",
+      "PlainText": "کس مانع من ز بزم سلطان آید\r\nاین نااهلی مگر ز دربان آید\r\nمنعم زین روضه آنجنان دان که کسی\r\nبلبل نگذارد بگلستان آید",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکس مانع من ز بزم سلطان آید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین نااهلی مگر ز دربان آید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمنعم زین روضه آنجنان دان که کسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبلبل نگذارد بگلستان آید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "کس مانع من ز بزم سلطان آید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر با شگفتی می‌پرسد: آیا کسی جلوی آمدن من به مجلس پادشاه را می‌گیرد؟ چنین ناشایستگی و بی‌انصافی جز از دربان برنمی‌آید."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "این نااهلی مگر ز دربان آید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "منعم زین روضه آنجنان دان که کسی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بازداشتن مرا از این باغ (بارگاه شاه) چنان بدان که کسی نگذارد بلبل به گلستان درآید؛ یعنی جای طبیعی من در این درگاه است و منع من کاری خلاف طبیعت و بی‌جاست."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "بلبل نگذارد بگلستان آید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,7 +6,7 @@
   "FullUrl": "/mir/divan/masnavi",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این متن، شاعر به نقد استدلال و ذهنیت کسانی می‌پردازد که به ظواهر وابسته‌اند و از فهم عمیق‌تر عاجزند. او می‌گوید که استدلالی که بر پایه‌ی عقل و فهم درست نباشد، مانند پای چوبین است که نمی‌تواند به راحتی حرکت کند. او به فخر رازی و شکاکیت او اشاره می‌کند و از او می‌خواهد که به نصیر الدین مراجعه کند که در برهان و عقل استاد است. همچنین به تفاوت میان عقل و وهم اشاره کرده و تأکید می‌کند که نباید به ظواهر و شک‌های نادرست توجه کرد. در نهایت، بر اهمیت علم و عقل تأکید می‌کند و می‌گوید که واقعیت‌های عمیق تنها با عقل و فکر صحیح قابل درک است.",
+  "PoemSummary": "هوش مصنوعی: میرداماد در این مثنوی به بیت مشهور مولوی دربارهٔ «پای چوبین استدلالیان» پاسخ می‌دهد. او می‌گوید ضعف از تشکیک‌های فخر رازی و از وهم است، نه از برهان عقلی؛ خواجه نصیر و آیات قرآنیِ ستایش خرد گواه این سخن‌اند. سپس با اشاره به کتاب‌های خود، «الصراط المستقیم»، «الافق المبین» و «القبسات»، ادعا می‌کند که پای استدلال را آهنین کرده است. در پایان، شنونده را می‌خواند که موش وهم را از انبار عقل دور کند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "پای استدلالیان چوبین بود\r\nپای چوبین سخت بی تمکین بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپای استدلالیان چوبین بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپای چوبین سخت بی تمکین بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6
     },
     {
       "Index": 1,
@@ -28,7 +29,8 @@
       "PlainText": "ای که گفتی پای چوبین شد دلیل\r\nورنه بودی فخر رازی بی دلیل\r\nفخر رازی نیست جز مرد شکوک\r\nگر تو مردی ازنصیر الدین بکوک\r\nهست در تحقیق برهان اوستاد\r\nداده خاک خرمن شبهت به باد\r\nفرق ناکرده میان عقل و وهم\r\nطعنه بر برهان مزن ای کج به فهم\r\nدر کتاب حق الولالباب بین\r\nوان تدبر را که کرده است آفرین\r\nچیست آن جز مسلک عقل مصون\r\nگر نداری هستی از لایعقلون\r\nخار شبهت نیست جزدر راه وهم\r\nدر خرد بد ظن مشو ای کور فهم\r\nاز هیولا وهم ها را پا کج است\r\nکج نظر پندارد این ره اعوج است\r\nز آهن تثبیت فیاض مبین\r\nپای استدلال کردم آهنین\r\nپای برهان آهنین خواهی به راه\r\nاز صراط المستقیم ما بخواه\r\nپای استدلال خواهی آهنین\r\nنحن ثبتناه فی الافق المبین\r\nکرده ام از ابر خالص ده قبس\r\nتا که شد عقل مضاعف مقتبس\r\nعقل و روح وجان به هم بگداختم\r\nتا کتاب ده قبس پرداختم\r\nنسخه کردش فیض فیاض حکیم\r\nتاشفا یابد از و عقل سقیم\r\nدر کتاب ده قبس بین صبح و شام\r\nعالم انوار عقلی و السلام\r\nگرنه موش وهم در انبار ماست\r\nگندم تحصیل چل ساله کجاست\r\nدفع شر موش وهم از هوش کن\r\nپس در انبار عقل از گوش کن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای که گفتی پای چوبین شد دلیل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eورنه بودی فخر رازی بی دلیل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفخر رازی نیست جز مرد شکوک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر تو مردی ازنصیر الدین بکوک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهست در تحقیق برهان اوستاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eداده خاک خرمن شبهت به باد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفرق ناکرده میان عقل و وهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطعنه بر برهان مزن ای کج به فهم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر کتاب حق الولالباب بین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوان تدبر را که کرده است آفرین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچیست آن جز مسلک عقل مصون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر نداری هستی از لایعقلون\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخار شبهت نیست جزدر راه وهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر خرد بد ظن مشو ای کور فهم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn8\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز هیولا وهم ها را پا کج است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکج نظر پندارد این ره اعوج است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn9\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز آهن تثبیت فیاض مبین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپای استدلال کردم آهنین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn10\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپای برهان آهنین خواهی به راه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز صراط المستقیم ما بخواه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn11\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپای استدلال خواهی آهنین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنحن ثبتناه فی الافق المبین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn12\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکرده ام از ابر خالص ده قبس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا که شد عقل مضاعف مقتبس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn13\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعقل و روح وجان به هم بگداختم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا کتاب ده قبس پرداختم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn14\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنسخه کردش فیض فیاض حکیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتاشفا یابد از و عقل سقیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn15\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر کتاب ده قبس بین صبح و شام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعالم انوار عقلی و السلام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn16\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرنه موش وهم در انبار ماست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگندم تحصیل چل ساله کجاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn17\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدفع شر موش وهم از هوش کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپس در انبار عقل از گوش کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 17
+      "CoupletsCount": 17,
+      "MetreId": 6
     },
     {
       "Index": 3,
@@ -38,7 +40,9 @@
       "RhymeLetters": "دلیل",
       "PlainText": "ای که گفتی پای چوبین شد دلیل\r\nورنه بودی فخر رازی بی دلیل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای که گفتی پای چوبین شد دلیل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eورنه بودی فخر رازی بی دلیل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 4,
@@ -48,7 +52,9 @@
       "RhymeLetters": "کوک",
       "PlainText": "فخر رازی نیست جز مرد شکوک\r\nگر تو مردی ازنصیر الدین بکوک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفخر رازی نیست جز مرد شکوک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر تو مردی ازنصیر الدین بکوک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 5,
@@ -58,7 +64,9 @@
       "RhymeLetters": "اد",
       "PlainText": "هست در تحقیق برهان اوستاد\r\nداده خاک خرمن شبهت به باد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهست در تحقیق برهان اوستاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eداده خاک خرمن شبهت به باد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 6,
@@ -68,7 +76,9 @@
       "RhymeLetters": "هم",
       "PlainText": "فرق ناکرده میان عقل و وهم\r\nطعنه بر برهان مزن ای کج به فهم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفرق ناکرده میان عقل و وهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطعنه بر برهان مزن ای کج به فهم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 7,
@@ -78,7 +88,9 @@
       "RhymeLetters": "ین",
       "PlainText": "در کتاب حق الولالباب بین\r\nوان تدبر را که کرده است آفرین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر کتاب حق الولالباب بین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوان تدبر را که کرده است آفرین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 8,
@@ -88,7 +100,9 @@
       "RhymeLetters": "ون",
       "PlainText": "چیست آن جز مسلک عقل مصون\r\nگر نداری هستی از لایعقلون",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچیست آن جز مسلک عقل مصون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر نداری هستی از لایعقلون\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 9,
@@ -98,7 +112,9 @@
       "RhymeLetters": "هم",
       "PlainText": "خار شبهت نیست جزدر راه وهم\r\nدر خرد بد ظن مشو ای کور فهم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخار شبهت نیست جزدر راه وهم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر خرد بد ظن مشو ای کور فهم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 10,
@@ -108,7 +124,9 @@
       "RhymeLetters": "جاست",
       "PlainText": "از هیولا وهم ها را پا کج است\r\nکج نظر پندارد این ره اعوج است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز هیولا وهم ها را پا کج است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکج نظر پندارد این ره اعوج است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 11,
@@ -118,7 +136,9 @@
       "RhymeLetters": "ین",
       "PlainText": "ز آهن تثبیت فیاض مبین\r\nپای استدلال کردم آهنین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز آهن تثبیت فیاض مبین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپای استدلال کردم آهنین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 12,
@@ -128,7 +148,9 @@
       "RhymeLetters": "اه",
       "PlainText": "پای برهان آهنین خواهی به راه\r\nاز صراط المستقیم ما بخواه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپای برهان آهنین خواهی به راه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز صراط المستقیم ما بخواه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 13,
@@ -138,7 +160,9 @@
       "RhymeLetters": "ین",
       "PlainText": "پای استدلال خواهی آهنین\r\nنحن ثبتناه فی الافق المبین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپای استدلال خواهی آهنین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنحن ثبتناه فی الافق المبین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 14,
@@ -148,7 +172,9 @@
       "RhymeLetters": "بس",
       "PlainText": "کرده ام از ابر خالص ده قبس\r\nتا که شد عقل مضاعف مقتبس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکرده ام از ابر خالص ده قبس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا که شد عقل مضاعف مقتبس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 15,
@@ -158,7 +184,9 @@
       "RhymeLetters": "داختم",
       "PlainText": "عقل و روح وجان به هم بگداختم\r\nتا کتاب ده قبس پرداختم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعقل و روح وجان به هم بگداختم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا کتاب ده قبس پرداختم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 16,
@@ -168,7 +196,9 @@
       "RhymeLetters": "یم",
       "PlainText": "نسخه کردش فیض فیاض حکیم\r\nتاشفا یابد از و عقل سقیم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنسخه کردش فیض فیاض حکیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتاشفا یابد از و عقل سقیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 17,
@@ -178,7 +208,9 @@
       "RhymeLetters": "ام",
       "PlainText": "در کتاب ده قبس بین صبح و شام\r\nعالم انوار عقلی و السلام",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر کتاب ده قبس بین صبح و شام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعالم انوار عقلی و السلام\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 18,
@@ -188,7 +220,9 @@
       "RhymeLetters": "است",
       "PlainText": "گرنه موش وهم در انبار ماست\r\nگندم تحصیل چل ساله کجاست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرنه موش وهم در انبار ماست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگندم تحصیل چل ساله کجاست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     },
     {
       "Index": 19,
@@ -198,7 +232,9 @@
       "RhymeLetters": "وشکن",
       "PlainText": "دفع شر موش وهم از هوش کن\r\nپس در انبار عقل از گوش کن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدفع شر موش وهم از هوش کن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپس در انبار عقل از گوش کن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 1
     }
   ],
   "Verses": [
@@ -206,7 +242,8 @@
       "VOrder": 1,
       "Position": "Paragraph",
       "Text": "در جواب مولوی که گفته:",
-      "CoupletIndex": 0
+      "CoupletIndex": 0,
+      "CoupletSummary": "هوش مصنوعی: این سخن در پاسخ به مولوی است که چنین گفته است:"
     },
     {
       "VOrder": 2,
@@ -214,7 +251,7 @@
       "Text": "پای استدلالیان چوبین بود",
       "CoupletIndex": 1,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: پای استدلال‌گران مانند چوب است و این چوب بی‌سختی و ناتوانی است."
+      "CoupletSummary": "هوش مصنوعی: بیت مولوی: پای کسانی که با استدلال عقلی راه می‌روند از چوب است و پای چوبین بسیار سست و بی‌ثبات است."
     },
     {
       "VOrder": 3,
@@ -227,7 +264,8 @@
       "VOrder": 4,
       "Position": "Paragraph",
       "Text": "می‌فرماید:",
-      "CoupletIndex": 2
+      "CoupletIndex": 2,
+      "CoupletSummary": "هوش مصنوعی: میرداماد در پاسخ چنین می‌گوید:"
     },
     {
       "VOrder": 5,
@@ -236,7 +274,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 1,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: ای کسی که گفته‌ای پای چوبین دلیل می‌آورد، اگر این‌طور بود، دیگر فخر رازی بی‌دلیل نمی‌داشت."
+      "CoupletSummary": "هوش مصنوعی: ای کسی که گفتی استدلال پای چوبین است و اگر چنین نبود فخر رازی راهبر و رازدار دین می‌شد."
     },
     {
       "VOrder": 6,
@@ -253,7 +291,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 1,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: فخر رازی تنها به کسانی چون مردانی شکاک و تردیدآمیز می‌بالد. اگر تو هم مردی هستی، به نصیرالدین بخوان و او را تحسین کن."
+      "CoupletSummary": "هوش مصنوعی: فخر رازی کسی جز اهل شک و تشکیک نیست؛ اگر مرد این راهی، در خانهٔ خواجه نصیرالدین طوسی را بزن و از او بیاموز."
     },
     {
       "VOrder": 8,
@@ -270,7 +308,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 1,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: در جستجوی حقیقت، دلیلی قوی وجود دارد که شک و تردید را مانند خاکی از خرمن در باد پراکنده می‌کند."
+      "CoupletSummary": "هوش مصنوعی: خواجه نصیر در تحقیق و اثبات برهان استاد است و همهٔ شبهه‌ها را چون خاک خرمن به باد داده است."
     },
     {
       "VOrder": 10,
@@ -287,7 +325,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 1,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: هرگز بین عقل و خیالات فرق نگذار و به استدلال‌های منطقی توهین نکن، ای کسی که مسیر فهمت کج است."
+      "CoupletSummary": "هوش مصنوعی: ای کج‌فهم، تو که میان عقل و وهم فرق نگذاشته‌ای، بر برهان طعنه مزن."
     },
     {
       "VOrder": 12,
@@ -304,7 +342,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 1,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: این بیت به اهمیت مطالعه و اندیشه در مفاهیم حقیقی زندگی اشاره دارد. به ما می‌گوید که با دقت و تفکر در کتاب‌ها و آثاری که به مسائل اخلاقی و انسانی پرداخته‌اند، می‌توانیم به درک عمیق‌تری از حقیقت و هدف زندگی دست یابیم. از این رو، به مطالعه و تدبر در این متون تأکید می‌شود."
+      "CoupletSummary": "هوش مصنوعی: در قرآن، ستایش «اولوالالباب» یعنی خردمندان را ببین و آن «تدبر» را که خداوند ستوده است."
     },
     {
       "VOrder": 14,
@@ -321,7 +359,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 1,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: آنچه از عقل محفوظ و مصون است، چیست جز این که اگر تو از نادانی و بی‌عقلی دوری کنی؟"
+      "CoupletSummary": "هوش مصنوعی: آن جز راه عقلِ محفوظ از خطا چیست؟ اگر از آن بی‌بهره باشی، از کسانی هستی که قرآن دربارهٔ آنان می‌گوید «نمی‌اندیشند»."
     },
     {
       "VOrder": 16,
@@ -338,7 +376,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 1,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: تپه‌ای که به نظر می‌رسد خار است، تنها در ذهن انسان‌هایی که خُلق و فکر بد دارند، وجود دارد. بنابراین، ای کسی که درک کمتری داری، بدگمان نباش."
+      "CoupletSummary": "هوش مصنوعی: خار شبهه فقط در راه وهم می‌روید؛ ای کوردل، به عقل بدگمان مباش."
     },
     {
       "VOrder": 18,
@@ -355,7 +393,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 1,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: چون از موجودات غیرواقعی و پریشان از فکری نادرست به دنیا نگاه می‌کند، این فرد فکر می‌کند که راه راست منحرف و کج است."
+      "CoupletSummary": "هوش مصنوعی: کجی پای وهم‌ها از ماده و جهان جسمانی است؛ اما کج‌بین گمان می‌کند خود راه عقل کج است."
     },
     {
       "VOrder": 20,
@@ -372,7 +410,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 1,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: من با استدلال خود به حقیقتی محکم و روشن دست یافته‌ام؛ مانند آهن که استحکام خاصی دارد."
+      "CoupletSummary": "هوش مصنوعی: من با آهنِ تأیید و تثبیت خداوندِ فیض‌بخش، پای استدلال را آهنین و استوار ساختم."
     },
     {
       "VOrder": 22,
@@ -389,7 +427,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 1,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: اگر می‌خواهی به راه راست برسی و استدلال و دلیل‌های قوی داشته باشی، از ما طلب کن."
+      "CoupletSummary": "هوش مصنوعی: اگر در این راه پای آهنین برهان می‌خواهی، آن را از کتاب «الصراط المستقیم» ما بجوی."
     },
     {
       "VOrder": 24,
@@ -406,7 +444,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 1,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: اگر دنبال دلیل و منطق هستی، باید بدانی که ما این حقایق را در آسمان روشن قرار داده‌ایم."
+      "CoupletSummary": "هوش مصنوعی: اگر پای آهنین استدلال می‌خواهی، ما آن را در «الافق المبین» استوار کرده‌ایم؛ اشاره به کتاب دیگر خود شاعر است."
     },
     {
       "VOrder": 26,
@@ -423,7 +461,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 1,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: من از ابر پاک و زلال، ده قطره دریافت کرده‌ام تا عقل و دانش‌ام دوچندان و آموخته شده باشد."
+      "CoupletSummary": "هوش مصنوعی: از ابرِ پاک، ده پارهٔ آتش (ده «قبس») فراهم کرده‌ام تا عقل دوچندان از آن روشنی بگیرد؛ اشاره به کتاب «القبسات» که در ده قبس است."
     },
     {
       "VOrder": 28,
@@ -440,7 +478,7 @@
       "CoupletIndex": 15,
       "SectionIndex1": 1,
       "SectionIndex2": 15,
-      "CoupletSummary": "هوش مصنوعی: من عقل و روح و جانم را به هم آمیختم تا به نوشتن کتابی ده فصلی بپردازم."
+      "CoupletSummary": "هوش مصنوعی: عقل و روح و جانم را با هم گداختم تا کتاب ده قبس را سامان دادم."
     },
     {
       "VOrder": 30,
@@ -457,7 +495,7 @@
       "CoupletIndex": 16,
       "SectionIndex1": 1,
       "SectionIndex2": 16,
-      "CoupletSummary": "هوش مصنوعی: او به خاطر حکمت و فیض بیکرانش دعایی می‌کند تا از درد و رنج عقل ناتوانش رهایی یابد."
+      "CoupletSummary": "هوش مصنوعی: فیض خداوندِ حکیم آن را چون نسخهٔ پزشک نوشت تا عقل بیمار از آن شفا یابد."
     },
     {
       "VOrder": 32,
@@ -474,7 +512,7 @@
       "CoupletIndex": 17,
       "SectionIndex1": 1,
       "SectionIndex2": 17,
-      "CoupletSummary": "هوش مصنوعی: در کتاب ده قبس، از صبح تا شام، جهان مملو از نور عقل و سلام است."
+      "CoupletSummary": "هوش مصنوعی: در کتاب ده قبس، شب و روز جهان انوار عقلی را ببین؛ سخن همین است و بس."
     },
     {
       "VOrder": 34,
@@ -491,7 +529,7 @@
       "CoupletIndex": 18,
       "SectionIndex1": 1,
       "SectionIndex2": 18,
-      "CoupletSummary": "هوش مصنوعی: اگر موش و وهم در انبار ما وجود داشته باشد، پس تمام گندم‌هایی که در طول چهل سال به دست آمده، چه فایده‌ای دارد؟"
+      "CoupletSummary": "هوش مصنوعی: اگر موش وهم در انبار ما نیفتاده است، پس گندمِ چهل سال دانش‌اندوزی کجاست؟ یعنی وهم است که حاصل اندیشه را می‌خورد، نه عقل."
     },
     {
       "VOrder": 36,
@@ -508,7 +546,7 @@
       "CoupletIndex": 19,
       "SectionIndex1": 1,
       "SectionIndex2": 19,
-      "CoupletSummary": "هوش مصنوعی: برای مقابله با خطرات و افکار منفی، باید از عقل و درک خود بهره بگیریم و گوش به حرف‌های منطقی و خرد داشته باشیم."
+      "CoupletSummary": "هوش مصنوعی: آسیب موش وهم را از ذهن خود دور کن، آن‌گاه با گوش جان در انبار عقل را بگشا و بشنو."
     },
     {
       "VOrder": 38,

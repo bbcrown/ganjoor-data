@@ -1,0 +1,56 @@
+{
+  "Id": 153752,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۲۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۲۹",
+  "FullUrl": "/taleb/divan/robaee/sh129",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش ممدوحی است. شاعر او را به عرشی برتر از آسمان، خورشیدی در قامت انسان و دریایی بیکران مانند می‌کند. در پایان، بستن و گشودن دست او را در هنگام بخشش به جزر و مد این دریا تشبیه می‌کند تا بخشندگی پیوستهٔ او را نشان دهد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "دتست",
+      "PlainText": "عرشی که فراز آسمان مسند تست\r\nمهری که لباس مردمی بر قد تست\r\nدریای محیطی که گه گه موج سخا\r\nهر بست و گشاد دست جز رو مد تست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعرشی که فراز آسمان مسند تست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمهری که لباس مردمی بر قد تست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدریای محیطی که گه گه موج سخا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر بست و گشاد دست جز رو مدّ تست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "عرشی که فراز آسمان مسند تست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای ممدوح، تو چون عرشی هستی که جایگاهت بالاتر از آسمان است، و چون خورشیدی هستی که جامهٔ انسانی بر قامتت دوخته شده؛ یعنی خورشیدی در پیکر آدمی هستی."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "مهری که لباس مردمی بر قد تست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "دریای محیطی که گه گه موج سخا",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو دریای بیکرانی هستی که هنگام برخاستن موج بخشش، هر بستن و گشودن دستت همان جزر و مد این دریاست؛ یعنی بخشیدن تو مانند جزر و مد دریا پیوسته و طبیعی است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "هر بست و گشاد دست جز رو مدّ تست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

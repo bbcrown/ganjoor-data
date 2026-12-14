@@ -1,0 +1,56 @@
+{
+  "Id": 151883,
+  "CatId": 3493,
+  "Title": "شمارهٔ  ۱۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » قطعات » شمارهٔ  ۱۹",
+  "FullUrl": "/taleb/divan/ghete/sh19",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه با اغراقی طنزآمیز، هم از فقر شاعر و ویرانی کلبه‌اش سخن می‌گوید و هم از شدت گریهٔ او. کلبه چنان سوراخ‌سوراخ است که به غربال و قفس پرنده می‌ماند. اشک خونین شاعر چنان سیلی به راه می‌اندازد که تا سقف بالا می‌آید و قفس پرنده را به تور ماهی بدل می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اهیشد",
+      "PlainText": "دوش در کلبه چو غربالی\r\nسیل اشکم ز چشم راهی شد\r\nموج خون آستین بسقف رسید\r\nقفس مرغ دام ماهی شد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدوش در کلبهٔ چو غربالی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسیل‌اشکم ز چشم راهی شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eموج خون آستین بسقف رسید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقفس مرغ دام ماهی شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghete",
+      "CoupletsCount": 2,
+      "MetreId": 9
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دوش در کلبهٔ چو غربالی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دیشب در کلبهٔ ویرانم که مانند غربال پر از سوراخ بود، سیلی از اشک از چشمانم روان شد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "سیل‌اشکم ز چشم راهی شد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "موج خون آستین بسقف رسید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: موج اشکِ خونین چنان بالا آمد که تا سقف رسید. کلبه‌ام که از بس سوراخ داشت به قفس پرنده می‌مانْد، پر از آب شد و به تور ماهیگیری بدل گشت. «آستین» احتمالاً به این اشاره دارد که اشک از آستینی که با آن اشک را پاک می‌کردم گذشت و بالا رفت."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "قفس مرغ دام ماهی شد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

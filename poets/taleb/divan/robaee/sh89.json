@@ -1,0 +1,56 @@
+{
+  "Id": 153712,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۸۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۸۹",
+  "FullUrl": "/taleb/divan/robaee/sh89",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از تنگی جهان شکایت می‌کند و می‌گوید از همین روست که با فلک به سختی در ستیز است. سپس سبب پریشانی خود را عشق می‌داند که طبع و دلش را شکسته است. اکنون از آن طبع و دل جز اثر و رنگی از شکستگی‌ها برایش نمانده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "نگست",
+      "PlainText": "تنگست فضای دهر بر من تنگست\r\nزآنروی دو تیغه با سپهرم جنگست\r\nطبعی و دلی بود محبت بشکست\r\nاکنون بکف از شکستگیها رنگست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتنگست فضای دهر بر من تنگست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزآنروی دو تیغه با سپهرم جنگست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطبعی و دلی بود محبت بشکست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاکنون بکف از شکستگیها رنگست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "تنگست فضای دهر بر من تنگست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عرصهٔ روزگار بر من بسیار تنگ است و جایی برای آسودن ندارم. به همین سبب با آسمان (فلک) جنگی سخت و آشکار، با شمشیر دو دم، دارم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "زآنروی دو تیغه با سپهرم جنگست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "طبعی و دلی بود محبت بشکست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: روزگاری طبعی سالم و دلی درست داشتم، اما عشق و محبت آن‌ها را شکست. اکنون از آن شکسته‌ها جز رنگ و نشانی در دستم باقی نمانده است؛ مانند شیشهٔ شکسته‌ای که تنها پاره‌های رنگینش به جا مانده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "اکنون بکف از شکستگیها رنگست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

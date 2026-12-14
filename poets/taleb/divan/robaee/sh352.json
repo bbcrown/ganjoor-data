@@ -1,0 +1,56 @@
+{
+  "Id": 153975,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۵۲ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۵۲ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh352",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی دربارهٔ دوری از معشوق است. شاعر می‌گوید بی معشوق دل عقل و هوش را از دست می‌دهد و جان چراغ هستی خود را خاموش می‌کند. سپس معشوق یا درگاهش را به کعبه مانند می‌کند و می‌گوید لبی که از بوسیدن آن آستان دور مانده، طبیعی است که مزهٔ بوسه را فراموش کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اموشکند",
+      "PlainText": "دل بیتو وداع خرد و هوش کند\r\nجان شمع وجود خویش خاموش کند\r\nای کعبه جدا ز آستانت چه عجب\r\nگر لب مزه بوسه فراموش کند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل بیتو وداع خرد و هوش کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجان شمع وجود خویش خاموش کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای کعبه جدا ز آستانت چه عجب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگر لب مزهٔ بوسه فراموش کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دل بیتو وداع خرد و هوش کند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بی تو دل با عقل و هوش خداحافظی می‌کند و دیوانه و بی‌خود می‌شود، و جان چراغ هستی خود را خاموش می‌کند و می‌میرد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "جان شمع وجود خویش خاموش کند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "ای کعبه جدا ز آستانت چه عجب",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که آستانت مانند کعبه است (یا ای معشوقِ کعبه‌وار)، شگفت نیست اگر لبِ دورافتاده از درگاه تو مزهٔ بوسه را از یاد ببرد؛ زیرا بوسه‌ای که ارزش داشت، بوسه بر آستان تو بود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "گر لب مزهٔ بوسه فراموش کند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

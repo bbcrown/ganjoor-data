@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh192",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق از معشوق شوخ می‌خواهد خونش را بر سر راهی بریزد که خود از آن می‌گذرد، و یادآوری می‌کند که گناهی جز دوستی ندارد. رنگ زرد و اشک خونین را گواه عشق خود می‌آورد و معشوق را شاهی می‌خواند که با سپاه مژگان دل‌ها را تسخیر می‌کند. در پایان، شاعر با تخلص «خاقان» اعتراف می‌کند که قلمش از وصف شایستهٔ معشوق ناتوان است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "بریز ای شوخ خونم را به راهی\r\nکز آن ره بگذری تو گاه گاهی\r\nمکن تعجیل در قتلم که نبود\r\nمرا جز دوستی جرم و گناهی\r\nز عشقت رنگ زرد و اشک گلگون\r\nبود بر حال من نیکو گواهی\r\nز مژگان می کند تسخیر دل ها\r\nندیده کس چنین شاه و سپاهی\r\nنیاید وصف تو از کلک خاقان\r\nکه از آن وصف تو ناید کماهی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبریز ای شوخ خونم را به راهی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز آن ره بگذری تو گاه‌گاهی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمکن تعجیل در قتلم که نبود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرا جز دوستی جرم و گناهی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز عشقت رنگ زرد و اشک گلگون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود بر حال من نیکو گواهی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز مژگان می‌کند تسخیر دل‌ها\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eندیده کس چنین شاه و سپاهی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنیاید وصف تو از کلک خاقان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه از آن وصف تو ناید کماهی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "بریز ای شوخ خونم را به راهی",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق شوخ و طناز، خون مرا در راهی بریز که تو گاه‌گاهی از آن می‌گذری؛ یعنی دست‌کم پس از مرگ، گذر تو بر خاک و خونم بیفتد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "مکن تعجیل در قتلم که نبود",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در کشتن من شتاب مکن، زیرا من جز دوست داشتن تو هیچ جرم و گناهی ندارم."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "ز عشقت رنگ زرد و اشک گلگون",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چهرهٔ زردم و اشک خونینم از عشق تو، گواهان خوبی بر حال پریشان من هستند."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "ز مژگان می‌کند تسخیر دل‌ها",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: معشوق با مژگانش دل‌ها را فتح می‌کند؛ هیچ‌کس چنین شاهی با چنین لشکری ندیده است. مژگان به سپاه و معشوق به شاه تشبیه شده است."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "نیاید وصف تو از کلک خاقان",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: قلم خاقان (شاعر) از وصف تو ناتوان است، زیرا با آن نمی‌توان تو را چنان‌که سزاوار است و به‌تمامی وصف کرد."
     },
     {
       "VOrder": 10,

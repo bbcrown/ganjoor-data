@@ -6,7 +6,7 @@
   "FullUrl": "/moulavi/masnavi/daftar1/sh57",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این قسمت از متن، گروهی از خرگوش‌ها به خرگوشی چابک می‌گویند که باید درباره وضعیت خود با دیگران مشورت کند. آن‌ها از او می‌خواهند که نظر خود را بازگو کند و بر اهمیت مشورت و همفکری تأکید دارند. در نهایت، پیغامبری می‌گوید که مشورت کردن امری ضروری است و عقل‌ها باید به یکدیگر کمک کنند.",
+  "PoemSummary": "هوش مصنوعی: در ادامهٔ داستان شیر و نخچیران، حیوانات از خرگوش می‌خواهند نقشه‌ای را که برای رهایی از شیر در سر دارد برایشان بازگوید. آنان برای قانع کردن او از فایدهٔ مشورت سخن می‌گویند که عقل‌ها را به یاری هم می‌آورد و به حدیث پیامبر دربارهٔ امین بودن مشاور استناد می‌کنند. این درخواست زمینه‌ساز پاسخ خرگوش در بخش بعد است که از فاش کردن راز خودداری می‌کند.",
   "Metre": {
     "Id": 6,
     "Rhythm": "فاعلاتن فاعلاتن فاعلن (رمل مسدس محذوف یا وزن مثنوی)"
@@ -21,7 +21,8 @@
       "PlainText": "بعد از آن گفتند کای خرگوش چست\r\nدر میان آر آنچ در ادراک تست\r\nای که با شیری تو در پیچیده ای\r\nبازگو رایی که اندیشیده ای\r\nمشورت ادراک و هشیاری دهد\r\nعقلها مر عقل را یاری دهد\r\nگفت پیغامبر بکن ای رای زن\r\nمشورت کالمستشار مؤتمن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبعد از آن گفتند کای خرگوش چست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر میان آر آنچ در ادراک تست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای که با شیری تو در پیچیده‌ای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبازگو رایی که اندیشیده‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمشورت ادراک و هشیاری دهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعقلها مر عقل را یاری دهد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت پیغامبر بکن ای رای‌زن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمشورت کالمستشار مؤتمن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 6
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ست",
       "PlainText": "بعد از آن گفتند کای خرگوش چست\r\nدر میان آر آنچ در ادراک تست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبعد از آن گفتند کای خرگوش چست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر میان آر آنچ در ادراک تست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "یدهای",
       "PlainText": "ای که با شیری تو در پیچیده ای\r\nبازگو رایی که اندیشیده ای",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای که با شیری تو در پیچیده‌ای\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبازگو رایی که اندیشیده‌ای\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "یاریدهد",
       "PlainText": "مشورت ادراک و هشیاری دهد\r\nعقلها مر عقل را یاری دهد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمشورت ادراک و هشیاری دهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعقلها مر عقل را یاری دهد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ن",
       "PlainText": "گفت پیغامبر بکن ای رای زن\r\nمشورت کالمستشار مؤتمن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت پیغامبر بکن ای رای‌زن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمشورت کالمستشار مؤتمن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 6,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: سپس گفتند ای خرگوش چابک، آن چه را که در توانایی تو است، در میان قرار بده."
+      "CoupletSummary": "هوش مصنوعی: سپس حیوانات شکاری به خرگوش گفتند: ای خرگوش چابک و زیرک، آنچه را در فکر و فهم خود داری با ما در میان بگذار."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: ای که در زنجیر شیر قرار داری، نظر و فکر خود را بیان کن."
+      "CoupletSummary": "هوش مصنوعی: ای کسی که با شیر درافتاده‌ای و به ستیز با او برخاسته‌ای، تدبیری را که اندیشیده‌ای برای ما بازگو کن."
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: مشورت کردن باعث افزایش آگاهی و درک می‌شود و عقل‌ها با هم به همدیگر کمک می‌کنند."
+      "CoupletSummary": "هوش مصنوعی: مشورت کردن به انسان فهم و هوشیاری بیشتر می‌بخشد، زیرا عقل‌های دیگران به یاری عقل آدمی می‌آیند."
     },
     {
       "VOrder": 6,
@@ -123,7 +132,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: پیامبر فرمود که ای صاحب نظر، مشورت کن، زیرا کسی که مشورت می‌کند، مورد اعتماد است."
+      "CoupletSummary": "هوش مصنوعی: پیامبر فرمود: ای اهل تدبیر، مشورت کن، زیرا کسی که با او مشورت می‌شود امین است و باید امانت‌دار باشد. این اشاره به حدیث «المستشار مؤتمن» است."
     },
     {
       "VOrder": 8,

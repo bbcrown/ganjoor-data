@@ -1,0 +1,56 @@
+{
+  "Id": 153941,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۱۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۱۸",
+  "FullUrl": "/taleb/divan/robaee/sh318",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی دربارهٔ رگ زدن (فصد) ممدوح یا معشوق است. شاعر خونی را که با نیشتر از رگ او بیرون می‌آید، در زیبایی برتر از شراب سرخ می‌داند. سپس دست او را از نظر بخشندگی به دریا مانند می‌کند و نیشتر را به غواصی که از این دریا گوهری لعل‌رنگ بیرون می‌آورد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ونارد",
+      "PlainText": "فصاد به نشتر ز رکت خون آرد\r\nیا آب رخ باده گلگون آرد\r\nدر بحر کفت چو نیش غواصی کرد\r\nگوهر بلباس لعل بیرون آرد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفصاد به نشتر ز رکت خون آرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیا آب رخ بادهٔ گلگون آرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر بحر کفت چو نیش غواصی کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگوهر بلباس لعل بیرون آرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "فصاد به نشتر ز رکت خون آرد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: رگ‌زن با نیشتر از رگ تو خون بیرون می‌آورد؛ گویی آبروی شراب سرخ‌رنگ را بیرون می‌کشد، یعنی خون تو چنان زیبا و سرخ است که آبروی باده را می‌برد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "یا آب رخ بادهٔ گلگون آرد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "در بحر کفت چو نیش غواصی کرد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چون نیشتر در دریای دست تو مانند غواص فرو رفت، مروارید را در جامهٔ لعل بیرون آورد؛ یعنی خونی که از دست بخشندهٔ تو بیرون آمد، گوهری سرخ‌رنگ چون لعل است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "گوهر بلباس لعل بیرون آرد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

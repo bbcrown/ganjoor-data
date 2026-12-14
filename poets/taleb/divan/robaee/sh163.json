@@ -1,0 +1,56 @@
+{
+  "Id": 153786,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۶۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۶۳",
+  "FullUrl": "/taleb/divan/robaee/sh163",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در وصف پایداری دل عاشق است. دل جوانمرد شاعر با آنکه در درد عشق جان داده و خاکش بر باد رفته، از طلب دست نکشیده و آرام نگرفته است. نکتهٔ پایانی این است که این «مرده» حتی تا قیامت سرد نمی‌شود و آتش عشقش پس از مرگ هم خاموش نمی‌گردد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ردنگشت",
+      "PlainText": "سرداز طلب این دل جوانمرد نگشت\r\nجان داد بدرد عشق و بی درد نگشت\r\nشد خاک و باد رفت و نگرفت قرار\r\nاین مرده قیامت آمد و سرد نگشت",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرداز طلب این دل جوانمرد نگشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجان داد بدرد عشق و بی‌درد نگشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشد خاک و باد رفت و نگرفت قرار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین مرده قیامت آمد و سرد نگشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "سرداز طلب این دل جوانمرد نگشت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: این دل جوانمرد هرگز از طلب و جست‌وجوی معشوق سرد و دلسرد نشد؛ در درد عشق جان داد اما هیچ‌گاه از این درد خالی نشد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "جان داد بدرد عشق و بی‌درد نگشت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "شد خاک و باد رفت و نگرفت قرار",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دل پس از مرگ خاک شد و خاکش را باد برد، ولی باز آرام نگرفت؛ این مردهٔ عاشق تا قیامت هم سرد نشد و گرمی و سوز عشقش باقی ماند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "این مرده قیامت آمد و سرد نگشت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

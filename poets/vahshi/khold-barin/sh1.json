@@ -6,7 +6,7 @@
   "FullUrl": "/vahshi/khold-barin/sh1",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این شعر، شاعر به توصیف زیبایی‌های یک باغ می‌پردازد که در آن بلبل با صدای دلنوازش آواز می‌خواند. \u0022خلدبرین\u0022 یا باغ بهشتی نماد زیبایی و طراوت است و بلبل به عنوان نماد عشق و هنر در این فضا به سر می‌برد. زمین این باغ همیشه سرسبز و پر گل است و هیچگاه خشکی و پژمردگی در آن دیده نمی‌شود. به نوعی، شاعر از این باغ به عنوان نمادی از حیات و جوانی یاد می‌کند که به واسطه باد و آب زندگی‌بخش آن، همیشه تازه و رونق دارد.",
+  "PoemSummary": "هوش مصنوعی: این بیت‌ها آغاز منظومهٔ «خلد برین» وحشی بافقی است که در آن شاعر کتاب خود را به بهشت و باغی همیشه‌سبز و قلمش را به بلبلی نغمه‌خوان مانند می‌کند. او برای قلمش سرود تازه و پیوسته آرزو می‌کند و با اشاره به آب حیات خضر و دم جان‌بخش مسیح، سخن خود را جاودانه و زنده‌کننده می‌خواند.",
   "Metre": {
     "Id": 19,
     "Rhythm": "مفتعلن مفتعلن فاعلن (سریع مطوی مکشوف)"
@@ -21,7 +21,8 @@
       "PlainText": "خامه برآورد صدای صریر\r\nبلبلی از خلدبرین زد صفیر\r\nخلدبرین ساحت این گلشن است\r\nخامه در او بلبل دستان زن است\r\nبلبل این باغ پرآوازه باد\r\nدم به دمش زمزمه ای تازه باد\r\nطرفه ریاضی ست که تا رستخیز\r\nسبزه او را نبود برگ ریز\r\nز آب خضر سرزده گلها در او\r\nغنچه گشا باد مسیحا در او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخامه برآورد صدای صریر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبلبلی از خلدبرین زد صفیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخلدبرین ساحت این گلشن است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخامه در او بلبل دستان زن است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبلبل این باغ پرآوازه باد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدم به دمش زمزمه‌ای تازه باد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطرفه ریاضی‌ست که تا رستخیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسبزهٔ او را نبود برگ ریز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز آب خضر سرزده گلها در او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغنچه گشا باد مسیحا در او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 19
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "یر",
       "PlainText": "خامه برآورد صدای صریر\r\nبلبلی از خلدبرین زد صفیر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخامه برآورد صدای صریر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبلبلی از خلدبرین زد صفیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ناست",
       "PlainText": "خلدبرین ساحت این گلشن است\r\nخامه در او بلبل دستان زن است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخلدبرین ساحت این گلشن است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخامه در او بلبل دستان زن است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ازهباد",
       "PlainText": "بلبل این باغ پرآوازه باد\r\nدم به دمش زمزمه ای تازه باد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبلبل این باغ پرآوازه باد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدم به دمش زمزمه‌ای تازه باد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "یز",
       "PlainText": "طرفه ریاضی ست که تا رستخیز\r\nسبزه او را نبود برگ ریز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطرفه ریاضی‌ست که تا رستخیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسبزهٔ او را نبود برگ ریز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "ادراو",
       "PlainText": "ز آب خضر سرزده گلها در او\r\nغنچه گشا باد مسیحا در او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eز آب خضر سرزده گلها در او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغنچه گشا باد مسیحا در او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: قلم صدای زیبا و دلنشینی از بلبلی در باغ به گوش می‌رسد و صدای آن مانند نوای خوشی است که دل را می‌نوازد."
+      "CoupletSummary": "هوش مصنوعی: قلم به نوشتن درآمد و صدای خش‌خش آن برخاست؛ گویی بلبلی از بهشت برین آواز سر داد."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: این باغ بهشتی مکانی زیبا و دل‌انگیز است و در آن، بلبل با صدای دلنشینش به سرودن و نغمه‌خوانی مشغول است."
+      "CoupletSummary": "هوش مصنوعی: بهشت برین (که نام این منظومه نیز هست) همان فضای این گلستان سخن است و قلم در آن مانند بلبلی است که نغمه می‌خواند."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: بلبل این باغ معروف و خوشآواز است و هر لحظه نغمه‌ای نو و دلنواز می‌سراید."
+      "CoupletSummary": "هوش مصنوعی: شاعر دعا می‌کند که بلبلِ این باغ، یعنی قلم، همیشه پرآوازه باشد و هر لحظه سرود و سخنی تازه بسراید."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: این جمله به صورت شاعرانه اشاره دارد به این که تا زمان قیامت و برقراری زندگی دوباره، هیچ گاه سبزه و طراوت او از بین نمی‌رود و همچنان زنده و پایدار خواهد بود."
+      "CoupletSummary": "هوش مصنوعی: این کتاب باغ شگفتی است که سبزه‌اش تا روز قیامت خزان و برگ‌ریز ندارد؛ یعنی سخنش جاودانه است."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: از آب خضر، گل‌ها در او شکفته می‌شوند و نسیم خوشی مانند مسیحا در او وزیده است."
+      "CoupletSummary": "هوش مصنوعی: گل‌های این باغ از آب حیات خضر روییده‌اند و نسیم جان‌بخشِ مسیح در آن غنچه‌ها را می‌گشاید؛ یعنی سخن آن زنده و جان‌بخش است."
     },
     {
       "VOrder": 10,

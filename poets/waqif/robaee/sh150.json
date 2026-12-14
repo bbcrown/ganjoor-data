@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh150",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: گوینده از کوی یار کوچ می‌کند و صدها گله از روزگار را با خود می‌برد. در بیت دوم با لحنی تلخ و طعنه‌آمیز می‌گوید چون ناله‌هایش مایهٔ زحمت دیگران بود، با رفتن خود این دردسر را از آن دیار برده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "من رخت ز کوی یار بردم رفتم\r\nصد شکوه ز روزگار بردم رفتم\r\nاز ناله من بود کسان را تصدیع\r\nدردسر ازین دیار بردم رفتم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن رخت ز کوی یار بردم رفتم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصد شکوه ز روزگار بردم رفتم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز نالهٔ من بود کسان را تصدیع\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدردسر ازین دیار بردم رفتم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "من رخت ز کوی یار بردم رفتم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من بار و بنهٔ خود را از کوی یار برداشتم و رفتم و صدها گله و شکایت از روزگار با خود بردم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "از نالهٔ من بود کسان را تصدیع",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نالهٔ من مایهٔ آزار و زحمت مردم بود. پس این دردسر را از این سرزمین بیرون بردم و رفتم؛ یعنی رفتنم مردم را از رنج ناله‌هایم آسوده کرد."
     },
     {
       "VOrder": 4,

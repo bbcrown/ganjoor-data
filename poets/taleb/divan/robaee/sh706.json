@@ -1,0 +1,56 @@
+{
+  "Id": 154329,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۷۰۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۷۰۶",
+  "FullUrl": "/taleb/divan/robaee/sh706",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: گوینده پس از آزمودن همهٔ هستی، از ماه تا ماهی، می‌گوید هیچ‌کس از حال او آگاه نیست. سپس با اغراق، جایگاه خود را چنان دور از دسترس و ناشناخته می‌داند که در آنجا حتی خضر، راهنمای گم‌شدگان، در گمراهی مثل است. موضوع رباعی تنهایی و ناشناخته ماندن حال گوینده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اهی",
+      "PlainText": "بس تجربه کردیم ز مه تا ماهی\r\nکس را نبود ز حال ما آگاهی\r\nجاییکه زما نام و نشانست آنجا\r\nضرب المثل است خضر در گمراهی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبس تجربه کردیم ز مه تا ماهی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکس را نبود ز حال ما آگاهی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجائیکه زما نام و نشانست آنجا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eضرب‌المثل است خضر در گمراهی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "بس تجربه کردیم ز مه تا ماهی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از ماه آسمان تا ماهی زیر زمین، یعنی سراسر هستی، را بسیار آزمودیم و دیدیم که هیچ‌کس از حال و درون ما خبر ندارد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "کس را نبود ز حال ما آگاهی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "جائیکه زما نام و نشانست آنجا",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در جایی که نام و نشان ما هست، حتی خضر که راهنمای گم‌شدگان است، در گم‌کردن راه زبانزد است. یعنی منزلگاه ما چنان دور و پنهان است که راهنماترین کس هم آنجا راه را گم می‌کند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "ضرب‌المثل است خضر در گمراهی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

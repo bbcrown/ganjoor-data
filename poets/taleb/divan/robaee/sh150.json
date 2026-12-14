@@ -1,0 +1,56 @@
+{
+  "Id": 153773,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۵۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۵۰",
+  "FullUrl": "/taleb/divan/robaee/sh150",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی دربارهٔ آشکار شدن جنون عاشقانه است. سودایی که در سر شاعر بود، مانند گلی می‌شکفد و راز پنهانِ او را فاش و رسوایش می‌کند. در پایان، داغی که تنها بر دل بود، گل می‌شود و بر همهٔ اندام‌هایش می‌روید؛ یعنی دیوانگیِ عشق همهٔ وجود او را فرامی‌گیرد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ابشکفت",
+      "PlainText": "آخر ز دماغم گل سودا بشکفت\r\nو آنگاه بزیر پرده رسوا بشکفت\r\nداغی که ز دیوانگیم بردل بود\r\nگل گشت و مرا بر همه اعضا بشکفت",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآخر ز دماغم گل سودا بشکفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو آنگاه بزیر پرده رسوا بشکفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eداغی که ز دیوانگیم بردل بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگل گشت و مرا بر همه اعضا بشکفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آخر ز دماغم گل سودا بشکفت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سرانجام از مغز من گلِ سودا و جنون شکفت؛ یعنی دیوانگیِ عاشقانه‌ام آشکار شد. این گل نخست پنهان و زیر پرده بود، اما سپس شکفت و مرا رسوا کرد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "و آنگاه بزیر پرده رسوا بشکفت",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "داغی که ز دیوانگیم بردل بود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: داغی که از دیوانگیِ عشق بر دلم نشسته بود، مانند گل شکفت و بر همهٔ اندام‌هایم پخش شد. یعنی رنج عشق دیگر تنها در دل نماند و در سراسر وجودم آشکار شد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "گل گشت و مرا بر همه اعضا بشکفت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "Id": 154042,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۱۹ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۱۹ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh419",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی شادی شاعر را از رسیدن صبح و دیدن جام شراب بیان می‌کند. او صبح را به گلی شکفته مانند می‌کند و طلوع ساغر را از صبح هم شکفته‌تر می‌داند. سپس دلیل این شادی را می‌گوید: شب پیش را با رنج خمار تا سحر گذرانده بوده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ر",
+      "PlainText": "صبحم چو گل شکفته آمد بنظر\r\nوز صبح شکفته بر طلوع ساغر\r\nوقت دم صبح خوش که در رنج خمار\r\nشام عجبی رسانده بودم بسحر",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصبحم چو گل شکفته آمد بنظر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز صبح شکفته بر طلوع ساغر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوقت دم صبح خوش که در رنج خمار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشام عجبی رسانده بودم بسحر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "صبحم چو گل شکفته آمد بنظر",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: صبح در چشم من مانند گلی شکفته و شاداب جلوه کرد، و برآمدن جام شراب از خود صبح شکفته‌تر و دلگشاتر بود. ساغر به خورشیدی تشبیه شده که طلوع می‌کند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وز صبح شکفته بر طلوع ساغر",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "وقت دم صبح خوش که در رنج خمار",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خوشا لحظهٔ سپیده‌دم! زیرا من شبی سخت و شگفت را در رنج خماری و بی‌شرابی گذرانده و به سحر رسانده بودم. پس رسیدن صبح و جام برای من رهایی از آن رنج بود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "شام عجبی رسانده بودم بسحر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

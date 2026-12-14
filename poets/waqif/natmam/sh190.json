@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/natmam/sh190",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: عاشق در این غزل از بی‌وفایی معشوق گله می‌کند. معشوق با هوسبازان نشسته، عهد خود را شکسته و دل عاشق را آزرده است. در میانهٔ گله، زیبایی او را نیز می‌ستاید: بتی است که خداپرستی را از رونق انداخته و سرو در برابر قامتش سر فرود می‌آورد. ردیف «آخر» در همهٔ بیت‌ها سرانجام تلخ این دلدادگی را تکرار می‌کند و غزل با گلی پایان می‌یابد که به جای لطف، خار در جگر عاشق شکسته است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "با اهل هوس نشستی آخر\r\nپیمان وفا گسستر آخر\r\nبا زلف تو جمعی کوته اندیش\r\nکردند درازدستی آخر\r\nبستی عهد که نشکنم دل\r\nغمگین دل من شکستی آخر\r\nتا چون تو بتی به عرصه آمد\r\nشد دور خداپرستی آخر\r\nهر سرو بلند پیش قدت\r\nمایل گردد به پستی آخر\r\nگفتی خون تو را بریزم\r\nکارم کردی ز مستی آخر\r\nمی دانستم گلت ولیکن\r\nخارم به جگر شکستی آخر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا اهل هوس نشستی آخر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیمان وفا گسستر آخر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا زلف تو جمعی کوته‌اندیش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکردند درازدستی آخر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبستی عهد که نشکنم دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغمگین دل من شکستی آخر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا چون تو بتی به عرصه آمد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشد دور خداپرستی آخر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر سرو بلند پیش قدت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمایل گردد به پستی آخر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفتی خون تو را بریزم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکارم کردی ز مستی آخر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌دانستم گلت ولیکن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخارم به جگر شکستی آخر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "با اهل هوس نشستی آخر",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سرانجام با هوسبازان همنشین شدی و پیمان وفاداری را که با من بسته بودی شکستی."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "با زلف تو جمعی کوته‌اندیش",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گروهی کوته‌فکر و بی‌مایه سرانجام به زلف تو دست‌درازی کردند. شاعر میان «کوته‌اندیش» و «درازدستی» و درازی زلف بازی لفظی کرده است."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "بستی عهد که نشکنم دل",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عهد بستی که دلم را نشکنی، اما سرانجام دل غمگینم را شکستی."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "تا چون تو بتی به عرصه آمد",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از وقتی بت زیبایی چون تو به میدان آمد، روزگار خداپرستی به پایان رسید؛ یعنی همه به پرستش زیبایی تو روی آوردند."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "هر سرو بلند پیش قدت",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر سرو بلندی در برابر قامت تو سرانجام سر فرود می‌آورد و از شرم یا فروتنی به پستی می‌گراید."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "گفتی خون تو را بریزم",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گفته بودی که خونم را می‌ریزی، و سرانجام در حال مستی کارم را ساختی و مرا کشتی."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "می‌دانستم گلت ولیکن",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو را گل می‌پنداشتم، ولی سرانجام خاری در جگرم فرو بردی و شکستی؛ یعنی از کسی که امید لطف داشتم، زخم دیدم."
     },
     {
       "VOrder": 14,

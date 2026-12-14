@@ -6,6 +6,7 @@
   "FullUrl": "/mahsati/dehghan/sh122",
   "SourceName": "مهدی دهقان",
   "SourceUrlSlug": "mdehghan",
+  "PoemSummary": "هوش مصنوعی: در این رباعی گوینده معشوقِ پیمان‌شکن را خطاب می‌کند و می‌گوید از آغاز سستیِ عهد او را می‌شناخت و می‌دانست که آن را خواهد شکست. در پایان با لحنی تلخ و طعنه‌آمیز می‌گوید دشمنی‌ای که دوست سرانجام با او کرد، برایش تازگی نداشت و از اول آن را پیش‌بینی کرده بود.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "من عهد تو سخت سست می دانستم\r\nبشکستن آن درست می دانستم\r\nاین دشمنی ای دوست که کردی با من\r\nآخر کردی نخست می دانستم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن عهد تو، سخت سست می‌دانستم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبشکستن آن درست می‌دانستم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاین دشمنی ای دوست که کردی با من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآخر کردی، نخست می‌دانستم!\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "من عهد تو، سخت سست می‌دانستم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من از همان آغاز می‌دانستم که پیمان تو بسیار سست و بی‌پایه است و یقین داشتم که آن را خواهی شکست."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "این دشمنی ای دوست که کردی با من",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای دوست، این دشمنی و بی‌وفایی‌ای که با من کردی، سرانجام انجام دادی، اما من از نخست آن را می‌دانستم و از آن خبر داشتم."
     },
     {
       "VOrder": 4,

@@ -6,6 +6,7 @@
   "FullUrl": "/saaghar/ghazal/sh26",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: غزلی عاشقانه که در آن شاعر اسارت در بند معشوق را آزادی و سعادت می‌داند و می‌گوید همهٔ جهان گرفتار زلف اویند. سپس از معشوقِ چون طبیبِ بی‌وفا درمان دل شکسته‌اش را می‌خواهد و جان و دل خود را پیشکش او می‌کند. در پایان، شاعر خطاب به خود، درمان دردش را نوشیدن شراب در بهار و کنار چمن می‌داند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "آزاد بنده ای که گرفتار بند توست\r\nفرخنده طایری که اسیر کمند توست\r\nخرم دلی که خاک بود در هوای تو\r\nفرخ سری که در کف پای سمند توست\r\nتنها نه من به حلقه زلفت شدم اسیر\r\nعالم تمام بسته مشکین کمند توست\r\nای بی وفا طبیب خدا را عنایتی\r\nآخر دل شکسته من دردمند توست\r\nشیرینی شکر بودم تلخ تر ز زهر\r\nتا شربتم ز شهد لب نوش خند توست\r\nراضی ست گر دلت به نثار محقری\r\nاینک مراست جان و دلی گر پسند توست\r\nساغر علاج درد تو گویم به فصل گل\r\nداروی می به طرف چمن سودمند توست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآزاد بنده‌ای که گرفتار بند توست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفرخنده طایری که اسیر کمند توست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخرم دلی که خاک بود در هوای تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفرخ سری که در کف پای سمند توست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتنها نه من به حلقه زلفت شدم اسیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعالم تمام بسته مشکین کمند توست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای بی‌وفا طبیب خدا را عنایتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآخر دل شکسته من دردمند توست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشیرینی شکر بودم تلخ تر ز زهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا شربتم ز شهد لب نوش‌خند توست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eراضی‌ست گر دلت به نثار محقری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاینک مراست جان و دلی گر پسند توست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eساغر علاج درد تو گویم به فصل گل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eداروی می به طرف چمن سودمند توست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 1
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "آزاد بنده‌ای که گرفتار بند توست",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بنده‌ای که گرفتار بند عشق توست در حقیقت آزاد است و پرنده‌ای که در کمند تو اسیر شده خوشبخت است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "خرم دلی که خاک بود در هوای تو",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خوشا دلی که در آرزو و عشق تو خاک شده باشد و خوشا سری که زیر پای اسب تو افتاده باشد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "تنها نه من به حلقه زلفت شدم اسیر",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تنها من گرفتار حلقهٔ زلف تو نشده‌ام؛ همهٔ جهان در بند کمند سیاه و خوشبوی زلف تو هستند."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "ای بی‌وفا طبیب خدا را عنایتی",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای طبیب بی‌وفا، تو را به خدا لطفی کن؛ سرانجام دل شکستهٔ من بیمار و دردمند توست."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "شیرینی شکر بودم تلخ تر ز زهر",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از وقتی که نوشیدنی‌ام از شیرینی لب خندان تو فراهم می‌شود، شیرینی شکر در کامم از زهر تلخ‌تر شده است."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "راضی‌ست گر دلت به نثار محقری",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر دلت به پیشکشی ناچیز راضی می‌شود، اینک جان و دلی دارم که اگر بپسندی نثارت می‌کنم."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "ساغر علاج درد تو گویم به فصل گل",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر به خود می‌گوید: ای ساغر، درمان درد تو را می‌گویم: در فصل بهار، نوشیدن شراب در کنار چمن برایت سودمند است."
     },
     {
       "VOrder": 14,

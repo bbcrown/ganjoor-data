@@ -1,0 +1,56 @@
+{
+  "Id": 153873,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۵۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۵۰",
+  "FullUrl": "/taleb/divan/robaee/sh250",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش ممدوحی است. شاعر رأی و اندیشهٔ او را چنان روشن می‌داند که با نور برابری می‌کند و جهان را مانند کوه طور پر از تجلی می‌سازد. سپس بزم او را به کعبه تشبیه می‌کند و می‌گوید هیبت آن به اندازه‌ای است که پروانه هم از سر ادب، شمع را از دور طواف می‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ورکند",
+      "PlainText": "رأی تو همه ستیزه نور کند\r\nآفاق پر از تجلی طور کند\r\nبزمت بود آن کعبه که دروی ز ادب\r\nپروانه طواف شمع از دور کند",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرأی تو همه ستیزهٔ نور کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآفاق پر از تجلی طور کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبزمت بود آن کعبه که دروی ز ادب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپروانه طواف شمع از دور کند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "رأی تو همه ستیزهٔ نور کند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اندیشه و تدبیر روشن تو با خودِ نور به رقابت و ستیز برمی‌خیزد و روشنی آن همهٔ جهان را مانند کوه طور، که خداوند بر آن تجلی کرد، پر از نور و جلوه می‌کند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "آفاق پر از تجلی طور کند",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بزمت بود آن کعبه که دروی ز ادب",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مجلس بزم تو مانند کعبه‌ای مقدس است. در آن مجلس حتی پروانه هم از روی ادب و حرمت به شمع نزدیک نمی‌شود و از دور گرد آن می‌چرخد، همان‌گونه که زائران گرد کعبه طواف می‌کنند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "پروانه طواف شمع از دور کند",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

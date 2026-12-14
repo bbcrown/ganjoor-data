@@ -1,0 +1,56 @@
+{
+  "Id": 155496,
+  "CatId": 3542,
+  "Title": "شمارهٔ  ۲۰",
+  "FullTitle": "روح عطار » دیوانچهٔ اشعار » رباعیات » شمارهٔ  ۲۰",
+  "FullUrl": "/rooh/divan/robaee/sh20",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: در این رباعی عاشق می‌گوید معشوق تنها همدم اوست و بی او هیچ خواهشی برای جان و جهان ندارد. سپس گفت‌وگویی کوتاه می‌آورد: عاشق از تنگی دل در دوری او می‌نالد و معشوق با بازی با واژهٔ «تنگ» پاسخ می‌دهد که تنگی دل او به تنگی دهان معشوق نمی‌رسد. پایان رباعی با این پاسخ شوخ و بی‌اعتنا رقم می‌خورد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "هانمنبود",
+      "PlainText": "با آنکه جز او مونس جانم نبود\r\nبی او هوس جان و جهانم نبود\r\nگفتم جانا بی تو دلم بس تنگ است\r\nگفتا که بتنگی دهانم نبود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا آنکه جز او مونس جانم نبود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی‌او هوس جان و جهانم نبود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفتم جانا بی‌تو دلم بس تنگ است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگفتا که بتنگی دهانم نبود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "با آنکه جز او مونس جانم نبود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با اینکه جز معشوق همدم و انیسی برای جانم ندارم، بی او به جان و جهان هیچ میل و آرزویی ندارم؛ یعنی همه دلبستگی‌ام به اوست."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بی‌او هوس جان و جهانم نبود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "گفتم جانا بی‌تو دلم بس تنگ است",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: به معشوق گفتم: ای جان، بی تو دلم بسیار تنگ و غمگین است. او پاسخ داد: دلت هرگز به تنگی دهان من نیست؛ یعنی با شوخی دهان کوچک خود را که نشانهٔ زیبایی است به رخ کشید و غم عاشق را کوچک شمرد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "گفتا که بتنگی دهانم نبود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

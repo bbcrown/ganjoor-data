@@ -6,7 +6,7 @@
   "FullUrl": "/saghir/divan/masnavi/sh62",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این متن به اهمیت یاد خدا و نیت خالص در عبادت‌ها اشاره دارد. همچنین به دوری از آزار مردم و تمرکز بر محبت و خدمت به دیگران تأکید می‌کند. نکته کلیدی آن عبور از خودبینی و غرور است و یادآوری می‌کند که انسان در نهایت جز خود و اعمالش چیزی به همراه نخواهد داشت. ",
+  "PoemSummary": "هوش مصنوعی: این مثنوی کوتاه اندرزی اخلاقی است که خواننده را به یاد دائمی خدا و پرهیز از ریا در عبادت فرامی‌خواند. شاعر سپس به نیازردن دل مردم، مهربانی و خدمت به خلق و دوری از غرور سفارش می‌کند و در پایان با تمثیل کاشتن و درو کردن یادآور می‌شود که هر کس نتیجهٔ کار خود را می‌بیند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "از یاد خدا مباش غافل\r\nطاعت به ریا مساز باطل\r\nاز دست و زبان دلی میازار\r\nرفعت طلبی دلی بدست آر\r\nپرداز به لطف و مهربانی\r\nکن خدمت خلق تا توانی\r\nبگذر ز غرور و خودپرستی\r\nبنگر که چه می شوی چه هستی\r\nخود میدروی هر آنچه کاری\r\nجز کشته خویش بر نداری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز یاد خدا مباش غافل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطاعت به ریا مساز باطل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز دست و زبان دلی میازار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرفعت طلبی دلی بدست آر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپرداز به لطف و مهربانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکن خدمت خلق تا توانی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبگذر ز غرور و خودپرستی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبنگر که چه می‌شوی چه هستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخود میدروی هر آنچه کاری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز کشتهٔ خویش بر نداری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 13
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ل",
       "PlainText": "از یاد خدا مباش غافل\r\nطاعت به ریا مساز باطل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز یاد خدا مباش غافل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطاعت به ریا مساز باطل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ار",
       "PlainText": "از دست و زبان دلی میازار\r\nرفعت طلبی دلی بدست آر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز دست و زبان دلی میازار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرفعت طلبی دلی بدست آر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "انی",
       "PlainText": "پرداز به لطف و مهربانی\r\nکن خدمت خلق تا توانی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپرداز به لطف و مهربانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکن خدمت خلق تا توانی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "ستی",
       "PlainText": "بگذر ز غرور و خودپرستی\r\nبنگر که چه می شوی چه هستی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبگذر ز غرور و خودپرستی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبنگر که چه می‌شوی چه هستی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -67,7 +76,9 @@
       "RhymeLetters": "اری",
       "PlainText": "خود میدروی هر آنچه کاری\r\nجز کشته خویش بر نداری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخود میدروی هر آنچه کاری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز کشتهٔ خویش بر نداری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 13,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -78,7 +89,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: از یاد خدا غافل نشو و عبادتت را به نیت نمایش دادن و ریا نکن، زیرا این کار بی‌فایده است."
+      "CoupletSummary": "هوش مصنوعی: هیچ‌گاه از یاد خدا غافل مشو و عبادتت را با ریا و خودنمایی تباه و بی‌ارزش مکن."
     },
     {
       "VOrder": 2,
@@ -95,7 +106,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: به دیگران آزار نرسان و زبانت را به درد و رنج نگمار. اگر دنبال بلندی و موفقیت هستی، دل و روحی را که شایسته است به دست بیاور."
+      "CoupletSummary": "هوش مصنوعی: با رفتار و گفتارت دل کسی را میازار؛ اگر بلندی مقام می‌خواهی، دلی را به دست آور و شاد کن."
     },
     {
       "VOrder": 4,
@@ -112,7 +123,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: با کمال محبت و مهربانی با مردم رفتار کن و تا جایی که می‌توانی به آنها کمک کن."
+      "CoupletSummary": "هوش مصنوعی: به نیکی و مهربانی بپرداز و تا جایی که می‌توانی به مردم خدمت کن."
     },
     {
       "VOrder": 6,
@@ -129,7 +140,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: از خودبزرگ‌بینی و غرور عبور کن و ببین که در نهایت چه موجودی خواهی شد و چه جایگاهی داری."
+      "CoupletSummary": "هوش مصنوعی: غرور و خودپرستی را کنار بگذار و بیندیش که اکنون چه هستی و سرانجام به چه حالی درمی‌آیی؛ یعنی به اصل ناچیز و پایان کار خود (مرگ) توجه کن."
     },
     {
       "VOrder": 8,
@@ -146,7 +157,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: هر کاری که انجام می‌دهی، جز اینکه خودت را به خطر بیندازی و آسیب ببینی، باز هم خودت را دچار دردسر می‌کنی."
+      "CoupletSummary": "هوش مصنوعی: هر چه بکاری همان را خودت درو می‌کنی و جز حاصل کار خودت چیزی برنمی‌داری؛ یعنی نتیجهٔ هر عملی به خود انسان بازمی‌گردد."
     },
     {
       "VOrder": 10,

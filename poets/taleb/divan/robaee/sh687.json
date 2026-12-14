@@ -1,0 +1,56 @@
+{
+  "Id": 154310,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۸۷",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۸۷",
+  "FullUrl": "/taleb/divan/robaee/sh687",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش بخشندگی ممدوح است. شاعر می‌گوید او گوهر و لعل را مانند آب روان می‌بخشد و به موری خرمنی و به خسی ناچیز سرمایهٔ صد گلستان عطا می‌کند. نکتهٔ پایانی این است که این بخشش با گشاده‌رویی و شادمانی همراه است، مانند گلی که شکفته باشد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وبخشیده",
+      "PlainText": "ای لعل و گهر چو آب جو بخشیده\r\nمور آمده خرمنی باو بخشیده\r\nبخشیده متاع صد گلستان بخسی\r\nو آنگاه چو گل شکفته زو بخشیده",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای لعل و گهر چو آب جو بخشیده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمور آمده خرمنی باو بخشیده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبخشیده متاع صد گلستان بخسی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو آنگاه چو گل شکفته زو بخشیده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای لعل و گهر چو آب جو بخشیده",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که لعل و گوهر را مانند آب جوی، فراوان و بی‌دریغ می‌بخشی؛ موری نزد تو آمد و تو خرمنی کامل به او بخشیدی. یعنی به کوچک‌ترین و ناچیزترین خواهنده نیز عطایی بزرگ می‌دهی."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "مور آمده خرمنی باو بخشیده",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بخشیده متاع صد گلستان بخسی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سرمایهٔ صد گلستان را به خس و خاشاکی ناچیز بخشیده‌ای و سپس با چهره‌ای گشاده و خندان، مانند گل شکفته، این بخشش را کرده‌ای. یعنی بخشش تو هم بزرگ است و هم با خوش‌رویی همراه است، نه با منت و ترشرویی."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "و آنگاه چو گل شکفته زو بخشیده",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

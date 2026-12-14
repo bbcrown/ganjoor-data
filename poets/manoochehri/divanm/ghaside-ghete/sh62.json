@@ -7,7 +7,7 @@
   "RhymeLetters": "ری",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: شعر \u0022نوروز درآمد\u0022 اثر منوچهری دامغانی با توصیف زیبایی‌های بهار و جشن نوروز آغاز می‌شود. شاعر به تصویر کشیدن طراوت و زندگی در این فصل می‌پردازد و از شوق پرندگان، گل‌ها و گیاهان سخن می‌گوید. او به انحاء مختلف به شادمانی و زیبایی بهار اشاره می‌کند و طبیعت را زنده و شاداب توصیف می‌کند.\n\nشاعر همچنین به تنوع فرهنگی و زبانی در میان پرندگان اشاره می‌کند که هر کدام به زبانی سرود می‌خوانند. او با اشاره به زیبایی‌ها و جذابیت‌های بهار، از عواطف انسانی و لحظات خوشی سخن می‌گوید.\n\nدر نهایت، شعر به مفهوم اتحاد و همبستگی مردم در جشن‌های مشترک و زیبایی‌های انسانی می‌رسد و نگرانی‌ها و اختلافات را به کناری می‌نهد و بر اهمیت دوستی و محبت میان انسان‌ها تأکید می‌کند.",
+  "PoemSummary": "هوش مصنوعی: شعر به توصیف آمدن نوروز و مدح ملک محمد قصری می‌پردازد. در آن، فصل بهار با شکوفه‌ها و پرندگانِ خوش‌آواز توصیف می‌شود، که نویدبخش شادی و زیبایی است. سپس، به زیبایی‌های ملک محمد اشاره می‌شود و او را به عنوان انسانی بزرگوار و عادل معرفی می‌کند که در فضائل و شرافت بر دیگران برتری دارد. شاعر با تشبیهات زیبا و تصاویری از طبیعت و آداب و رسوم به تحسین این شخصیت و جشن نوروز می‌پردازد و بر اتحاد جامعه تأکید می‌کند. در نهایت، شعر بر قدرت و اراده انسان در برابر مشکلات و نیاز به همدلی در جامعه تأکید می‌کند.",
   "Metre": {
     "Id": 31,
     "Rhythm": "مفعول مفاعلن مفاعیلن (هزج مسدس اخرب مقبوض)"
@@ -19,10 +19,11 @@
       "SectionType": "WholePoem",
       "VerseType": "First",
       "RhymeLetters": "ری",
-      "PlainText": "نوروز درآمد ای منوچهری\r\nبا لاله لعل و با گل خمری\r\nمرغان زبان گرفته را یکسر\r\nبگشاده زبان رومی و عبری\r\nیک مرغ سرود پارسی گوید\r\nیک مرغ سرود ماورالنهری\r\nدر زمجره شد چو مطربان بلبل\r\nدر زمزمه شد چو موبدان قمری\r\nماند ورشان به مقری کوفی\r\nماند ورشان به مقری بصری\r\nدر دامن کوه کبک شبگیران\r\nدر رفت به هم به رقص با کدری\r\nبر پر الفی کشید و نتوانست\r\nخمیده کشید الف ز بی صبری\r\nبر پربکشید هفت الف یا نه\r\nاز بی قلمی و یا ز بی حبری\r\nطوطی به حدیث و قصه اندر شد\r\nبا مردم روستایی و شهری\r\nپیراهنکی برید و شلواری\r\nاز بیرم سرخ و از گل حمری\r\nپیراهنکی بی آستین لیکن\r\nشلوار چو آستین بوعمری\r\nهدهد چو کنیزکیست دوشیزه\r\nبا زلف ایاز و دیده فخری\r\nبر فرق زده ست شانه ای شیزین\r\nبی گیسو یکی دراز از غمری\r\nبر شاخ درخت ارغوان بلبل\r\nماند به جمیل معمر عذری\r\nبی وزن عروض شعرها گوید\r\nشاعر نبود بدین نکو شعری\r\nطاووس مدیح عنصری خواند\r\nدراج مسمط منوچهری\r\nبر برگ سپید یاسمین تر\r\nبر ریخت قرابه می حمری\r\nجنبید سر خجسته نتواند\r\nبرگردن کوتهش ز پر عطری\r\nخون دل لاله در دل لاله\r\nافسرده شد از نهیب کم عمری\r\nصد گردنک زبرجدین دیدی\r\nبر یک تن خرد نرگس بری\r\nزرین سرکی فراز هر گردن\r\nشش گوش بر او ز سیم هل تدری\r\nشمشاد نگر بدان نکوزلفی\r\nگلنار نگر بدان نکوچهری\r\nای تازه بهار سخت پدرامی\r\nپیرایه دره و زیور عصری\r\nبا رنگ و نگار جنت العدنی\r\nبا نور و ضیاء لیلةالقدری\r\nاز بوی بدیع و از نسیم خوش\r\nچون نافه مشک و عنبر تری\r\nوز رنگ و نگار و صورت نیکو\r\nچون قصر ملک محمد قصری\r\nمیر اجل مظفر عادل\r\nقطب کرم و نتیجه حری\r\nبا چهره ماه و طلعت زهره\r\nبا زهره شیر و عفت زهری\r\nبرداشته زرق مهتر و کهتر\r\nدریافته طبع بری و بحری\r\nافزون به شرف ز شرقی و غربی\r\nافزون به نسب ز تیمی و بکری\r\nبریده چو طبع مؤمن از مرتد\r\nاز بددلی و بدی و بدمهری\r\nبا مهره آهنین دبوس او\r\nبر مهره پشت شیر نر بگری\r\nگر سنگ ده آسیا فرو افتد\r\nدر پیش رخش ز کوکب دری\r\nاز پس نجهد دلش به یک ذره\r\nکس را نبود دلی بدین نری\r\nور زانکه بغردی بناگاهان\r\nپیرامن او پلنگ یا ببری\r\nزان جانب خویش ننگرد زین سو\r\nاز ننگ حقارت و ز بی قدری\r\nمیرا ملکا ستاره و بدرا\r\nمیری ملکی ستاره و بدری\r\nگر یمن کسی طلب کند یمنی\r\nور یسر کسی طلب کند یسری\r\nدیوانه طناب کاغذین ندرد\r\nچونانکه تو صف آهنین دری\r\nچون تیغ که شاخ گندنا برد\r\nتو سنگ بزرگ آسیا بری\r\nآنگاه که شعر تازی آغازی\r\nهمتای لبید و اوس بن حجری\r\nوانگاه که شعر پارسی گویی\r\nاستاد شهید و میر بونصری\r\nبا جام به بزم خیر برخیری\r\nبا تیغ به رزم شر بر شری\r\nدر حرب هزار کیمیا دانی\r\nچون حارث ابن ظالم المری\r\nتا هست خلاف شیعی و سنی\r\nتا هست وفاق طبعی و دهری\r\nتا فاتحةالکتاب برخواند\r\nاندر عرب و عجم یکی مقری\r\nدر دولت فرخجسته آزادی\r\nدر دایره سپهر بی غدری",
-      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنوروز درآمد ای منوچهری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا لالهٔ لعل و با گل خمری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرغان زبان گرفته را یکسر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبگشاده زبان رومی و عبری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیک مرغ سرود پارسی گوید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک مرغ سرود ماورالنهری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر زمجره شد چو مطربان، بلبل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر زمزمه شد چو موبدان، قمری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eماند ورشان به مقری کوفی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eماند ورشان به مقری بصری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر دامن کوه، کبک شبگیران\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر رفت به هم به رقص با کدری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر پر الفی کشید و نتوانست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخمیده کشید الف ز بی‌صبری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn8\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر پربکشید هفت الف یا نه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز بی‌قلمی و یا ز بی‌حبری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn9\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطوطی به حدیث و قصه اندر شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا مردم روستایی و شهری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn10\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیراهنکی برید و شلواری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز بیرم سرخ و از گل حمری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn11\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیراهنکی بی‌آستین، لیکن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشلوار چو آستین بوعمری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn12\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهدهد چو کنیزکیست دوشیزه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا زلف ایاز و دیدهٔ فخری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn13\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر فرق زده‌ست شانه‌ای شیزین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی‌گیسو یکی دراز از غمری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn14\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر شاخ درخت ارغوان بلبل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eماند به جمیل معمر عذری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn15\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی وزن عروض شعرها گوید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشاعر نبود بدین نکو شعری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn16\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطاووس مدیح عنصری خواند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدراج مسمط منوچهری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn17\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر برگ سپید یاسمین تر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر ریخت قرابهٔ می حمری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn18\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجنبید سر خجسته نتواند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرگردن کوتهش ز پر عطری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn19\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخون دل لاله در دل لاله\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eافسرده شد از نهیب کم عمری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn20\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصد گردنک زبرجدین دیدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر یک تن خرد نرگس بری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn21\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزرین سرکی فراز هر گردن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشش گوش بر او ز سیم هل تدری؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn22\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشمشاد نگر بدان نکوزلفی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگلنار نگر بدان نکوچهری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn23\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای تازه بهار! سخت پدرامی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیرایهٔ دره و زیور عصری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn24\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا رنگ و نگار جنت العدنی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا نور و ضیاء لیلةالقدری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn25\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز بوی بدیع و از نسیم خوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون نافهٔ مشک و عنبر تری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn26\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوز رنگ و نگار و صورت نیکو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون قصر ملک محمد قصری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn27\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمیر اجل مظفر عادل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقطب کرم و نتیجه حری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn28\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا چهرهٔ ماه و طلعت زهره\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا زهرهٔ شیر و عفت زهری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn29\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرداشته زرق مهتر و کهتر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدریافته طبع بری و بحری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn30\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eافزون به شرف ز شرقی و غربی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eافزون به نسب ز تیمی و بکری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn31\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبریده چو طبع مؤمن از مرتد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز بددلی و بدی و بدمهری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn32\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا مهرهٔ آهنین دبوس او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر مهرهٔ پشت شیر نر بگری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn33\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر سنگ ده آسیا فرو افتد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر پیش رخش ز کوکب دری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn34\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز پس نجهد دلش به یک ذره\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکس را نبود دلی بدین نری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn35\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eور زانکه بغردی بناگاهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیرامن او پلنگ یا ببری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn36\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزان جانب خویش ننگرد زین سو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز ننگ حقارت و ز بی‌قدری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn37\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمیرا! ملکا! ستاره و بدرا!\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمیری، ملکی، ستاره و بدری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn38\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر یمن کسی طلب کند، یمنی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eور یسر کسی طلب کند، یسری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn39\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدیوانه طناب کاغذین ندرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچونانکه تو صف آهنین دری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn40\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون تیغ که شاخ گندنا برد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو سنگ بزرگ آسیا بری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn41\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنگاه که شعر تازی آغازی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمتای لبید و اوس بن حجری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn42\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوانگاه که شعر پارسی گویی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاستاد شهید و میر بونصری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn43\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا جام به بزم، خیر برخیری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا تیغ، به رزم، شر بر شری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn44\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر حرب، هزار کیمیا دانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون حارث ابن ظالم المری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn45\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا هست خلاف شیعی و سنی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا هست وفاق طبعی و دهری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn46\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا «فاتحةالکتاب» برخواند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاندر عرب و عجم یکی مقری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn47\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر دولت فرخجسته آزادی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر دایرهٔ سپهر بی‌غدری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PlainText": "نوروز درآمد ای منوچهری\r\nبا لاله لعل و با گل خمری\r\nمرغان زبان گرفته را یکسر\r\nبگشاده زبان رومی و عبری\r\nیک مرغ سرود پارسی گوید\r\nیک مرغ سرود ماورالنهری\r\nدر زمجره شد چو مطربان بلبل\r\nدر زمزمه شد چو موبدان قمری\r\nماند ورشان به مقری کوفی\r\nماند ورشان به مقری بصری\r\nدر دامن کوه کبک شبگیران\r\nدر رفت به هم به رقص با کدری\r\nبر پر الفی کشید و نتوانست\r\nخمیده کشید الف ز بی صبری\r\nبر پر بکشید هفت الف یا نه\r\nاز بی قلمی و یا ز بی حبری\r\nطوطی به حدیث و قصه اندر شد\r\nبا مردم روستایی و شهری\r\nپیراهنکی برید و شلواری\r\nاز بیرم سرخ و از گل حمری\r\nپیراهنکی بی آستین لیکن\r\nشلوار چو آستین بوعمری\r\nهدهد چو کنیزکیست دوشیزه\r\nبا زلف ایاز و دیده فخری\r\nبر فرق زده ست شانه ای شیزین\r\nبی گیسویکی دراز از غمری\r\nبر شاخ درخت ارغوان بلبل\r\nماند به جمیل معمر عذری\r\nبی وزن عروض شعرها گوید\r\nشاعر نبود بدین نکو شعری\r\nطاووس مدیح عنصری خواند\r\nدراج مسمط منوچهری\r\nبر برگ سپید یاسمین تر\r\nبر ریخت قرابه می حمری\r\nجنبید سر خجسته نتواند\r\nبر گردن کوتهش ز پر عطری\r\nخون دل لاله در دل لاله\r\nافسرده شد از نهیب کم عمری\r\nصد گردنک زبرجدین دیدی\r\nبر یک تن خرد نرگس بری\r\nزرین سرکی فراز هر گردن\r\nشش گوش بر او ز سیم هل تدری\r\nشمشاد نگر بدان نکوزلفی\r\nگلنار نگر بدان نکوچهری\r\nای تازه بهار سخت پدرامی\r\nپیرایه دهر و زیور عصری\r\nبا رنگ و نگار جنت العدنی\r\nبا نور و ضیاء لیلةالقدری\r\nاز بوی بدیع و از نسیم خوش\r\nچون نافه مشک و عنبر تری\r\nوز رنگ و نگار و صورت نیکو\r\nچون قصر ملک محمد قصری\r\nمیر اجل مظفر عادل\r\nقطب کرم و نتیجه حری\r\nبا چهره ماه و طلعت زهره\r\nبا زهره شیر و عفت زهری\r\nبرداشته زرق مهتر و کهتر\r\nدریافته طبع بری و بحری\r\nافزون به شرف ز شرقی و غربی\r\nافزون به نسب ز تیمی و بکری\r\nبریده چو طبع مؤمن از مرتد\r\nاز بددلی و بدی و بدمهری\r\nبا مهره آهنین دبوس او\r\nبر مهره پشت شیر نر بگری\r\nگر سنگ ده آسیا فرو افتد\r\nدر پیش رخش ز کوکب دری\r\nاز پس نجهد دلش به یک ذره\r\nکس را نبود دلی بدین نری\r\nور زانکه بغردی بناگاهان\r\nپیرامن او پلنگ یا ببری\r\nزان جانب خویش ننگرد زین سو\r\nاز ننگ حقارت و ز بی قدری\r\nمیرا ملکا ستاره و بدرا\r\nمیری ملکی ستاره و بدری\r\nگر یمن کسی طلب کند یمنی\r\nور یسر کسی طلب کند یسری\r\nدیوانه طناب کاغذین ندرد\r\nچونانکه تو صف آهنین دری\r\nچون تیغ که شاخ گندنا برد\r\nتو سنگ بزرگ آسیا بری\r\nآنگاه که شعر تازی آغازی\r\nهمتای لبید و اوس بن حجری\r\nوانگاه که شعر پارسی گویی\r\nاستاد شهید و میر بونصری\r\nبا جام به بزم خیر برخیری\r\nبا تیغ به رزم شر بر شری\r\nدر حرب هزار کیمیا دانی\r\nچون حارث ابن ظالم المری\r\nتا هست خلاف شیعی و سنی\r\nتا هست وفاق طبعی و دهری\r\nتا فاتحةالکتاب برخواند\r\nاندر عرب و عجم یکی مقری\r\nدر دولت فرخجسته آزادی\r\nدر دایره سپهر بی غدری",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنوروز درآمد ای منوچهری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا لالهٔ لعل و با گُلِ خَمری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمُرغانِ زبان گرفته را یکسر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبگشاده زبانِ رومی و عبری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیک مُرغ سرودِ پارسی گوید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک مُرغ سرودِ ماوَرَالنَّهری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر زَمجَره شد چو مطربان، بلبل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر زمزمه شد چو موبدان، قُمری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eماند وَرَشان به مُقریِ کوفی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eماند وَرَشان به مُقریِ بصری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر دامنِ کوه، کبک شبگیران\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر رفت به هم به رقص با کُدری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر پَر اَلِفی کشید و نتوانست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخمّیده کشید الف ز بی‌صبری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn8\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر پَر بکشید هفت الف یا نُه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز بی‌قلمی و یا ز بی‌حبری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn9\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطوطی به حدیث و قصّه اندر شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا مردمِ روستایی و شهری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn10\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیراهنکی برید و شلواری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز بَیرمِ سرخ و از گُلِ حَمری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn11\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپیراهنکی بی‌آستین، لیکن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشلوار چو آستینِ بوعَمری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn12\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهدهد چو کنیزکیست دوشیزه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا زلفِ ایاز و دیدهٔ فخری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn13\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر فرق زده‌ست شانه‌ای شیزین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبی‌گیسویَکی دراز از غَمری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn14\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر شاخِ درختِ ارغوان بلبل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eماند به جمیلِ مَعمِرِ عَذری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn15\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی وزنِ عروض شعرها گوید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشاعر نبُوَد بدین نکو شعری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn16\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطاووس مدیحِ عنصری خواند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدرّاج مُسمَّطِ منوچهری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn17\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر برگِ سپیدِ یاسمینِ تر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر ریخت قِرابهٔ میِ حَمری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn18\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجنبید سرِ خجسته نتواند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر گردنِ کوتهش ز پُر عطری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn19\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخونِ دلِ لاله در دلِ لاله\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eافسرده شد از نهیبِ کم عمری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn20\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصد گردنکِ زبرجدین دیدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر یک تنِ خُردِ نرگسِ بَرّی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn21\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزرّین سرَکی فرازِ هر گردن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشش گوش بر او ز سیم هَل تَدری؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn22\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشمشاد نگر بدان نکوزلفی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگلنار نگر بدان نکوچهری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn23\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای تازه بهار! سخت پدرامی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیرایهٔ دهر و زیورِ عصری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn24\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا رنگ و نگارِ جَنَّتُ العَدنی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا نور و ضیاءِ لَیلَةُالقَدری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn25\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز بویِ بدیع و از نسیمِ خوش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون نافهٔ مُشک و عنبرِ ترّی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn26\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوز رنگ و نگار و صورتِ نیکو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون قصرِ مَلِک محمّدِ قصری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn27\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمیرِ اجل مظفّرِ عادل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقطبِ کَرَم و نتیجهٔ حُرّی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn28\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا چهرهٔ ماه و طلعتِ زهره\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا زَهرهٔ شیر و عفّتِ زهری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn29\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرداشته زرقِ مهتر و کهتر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدریافته طبعِ بَرّی و بحری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn30\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eافزون به شرف ز شرقی و غربی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eافزون به نسب ز تیمی و بَکری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn31\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرّیده چو طبعِ مؤمن از مرتد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز بددلی و بدی و بدمهری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn32\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا مهرهٔ آهنین دبوس او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبر مهرهٔ پشت شیر نر بگری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn33\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر سنگ ده آسیا فرو افتد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر پیش رخش ز کوکب دری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn34\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز پس نجهد دلش به یک ذره\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکس را نبود دلی بدین نری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn35\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eور زانکه بغردی بناگاهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیرامن او پلنگ یا ببری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn36\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزان جانب خویش ننگرد زین سو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز ننگ حقارت و ز بی‌قدری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn37\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمیرا! ملکا! ستاره و بدرا!\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمیری، ملکی، ستاره و بدری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn38\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر یمن کسی طلب کند، یمنی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eور یسر کسی طلب کند، یسری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn39\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدیوانه طناب کاغذین ندرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچونانکه تو صف آهنین دری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn40\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون تیغ که شاخ گندنا برد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو سنگ بزرگ آسیا بری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn41\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنگاه که شعر تازی آغازی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمتای لبید و اوس بن حجری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn42\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوانگاه که شعر پارسی گویی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاستاد شهید و میر بونصری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn43\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا جام به بزم، خیر برخیری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبا تیغ، به رزم، شر بر شری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn44\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر حرب، هزار کیمیا دانی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون حارث ابن ظالم المری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn45\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا هست خلاف شیعی و سنی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا هست وفاق طبعی و دهری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn46\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا «فاتحةالکتاب» برخواند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاندر عرب و عجم یکی مقری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn47\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدر دولت فرخجسته آزادی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر دایرهٔ سپهر بی‌غدری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghaside",
-      "CoupletsCount": 47
+      "CoupletsCount": 47,
+      "MetreId": 31
     }
   ],
   "Verses": [
@@ -32,112 +33,112 @@
       "Text": "نوروز درآمد ای منوچهری",
       "CoupletIndex": 0,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: بهار آمد و ای منوچهری، همراه با گل‌های زیبای لاله و گل‌های رنگارنگ."
+      "CoupletSummary": "هوش مصنوعی: ای منوچهری، نوروز رسید و لالهٔ سرخ و گلِ سرخِ شراب‌رنگ را با خود آورد."
     },
     {
       "VOrder": 2,
       "Position": "Left",
-      "Text": "با لالهٔ لعل و با گل خمری",
+      "Text": "با لالهٔ لعل و با گُلِ خَمری",
       "CoupletIndex": 0,
       "SectionIndex1": 0
     },
     {
       "VOrder": 3,
       "Position": "Right",
-      "Text": "مرغان زبان گرفته را یکسر",
+      "Text": "مُرغانِ زبان گرفته را یکسر",
       "CoupletIndex": 1,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: پرندگان خاموش اکنون به‌راحتی زبان خود را باز کرده‌اند و به زبان‌های رومی و عبری سخن می‌گویند."
+      "CoupletSummary": "هوش مصنوعی: نوروز پرندگانی را که در زمستان خاموش بودند به سخن آورده است. گویی همه به زبان‌های گوناگون، مانند رومی و عبری، به آواز درآمده‌اند."
     },
     {
       "VOrder": 4,
       "Position": "Left",
-      "Text": "بگشاده زبان رومی و عبری",
+      "Text": "بگشاده زبانِ رومی و عبری",
       "CoupletIndex": 1,
       "SectionIndex1": 0
     },
     {
       "VOrder": 5,
       "Position": "Right",
-      "Text": "یک مرغ سرود پارسی گوید",
+      "Text": "یک مُرغ سرودِ پارسی گوید",
       "CoupletIndex": 2,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: یکی از پرندگان به زبان فارسی سرود می‌خواند و پرنده دیگری به زبان ماوراء النهر."
+      "CoupletSummary": "هوش مصنوعی: یکی از پرندگان سرود فارسی می‌خواند و دیگری سرودی به شیوهٔ مردم ماوراءالنهر."
     },
     {
       "VOrder": 6,
       "Position": "Left",
-      "Text": "یک مرغ سرود ماورالنهری",
+      "Text": "یک مُرغ سرودِ ماوَرَالنَّهری",
       "CoupletIndex": 2,
       "SectionIndex1": 0
     },
     {
       "VOrder": 7,
       "Position": "Right",
-      "Text": "در زمجره شد چو مطربان، بلبل",
+      "Text": "در زَمجَره شد چو مطربان، بلبل",
       "CoupletIndex": 3,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: بلبل در نغمه‌سرایی مثل موسیقیدان‌ها به شوق و شادی پرداخته و قمری در آوازش مانند روحانیون به تفکر و تامل می‌پردازد."
+      "CoupletSummary": "هوش مصنوعی: بلبل مانند نوازندگان بلند می‌خواند. قمری مانند موبدان زیر لب زمزمه می‌کند."
     },
     {
       "VOrder": 8,
       "Position": "Left",
-      "Text": "در زمزمه شد چو موبدان، قمری",
+      "Text": "در زمزمه شد چو موبدان، قُمری",
       "CoupletIndex": 3,
       "SectionIndex1": 0
     },
     {
       "VOrder": 9,
       "Position": "Right",
-      "Text": "ماند ورشان به مقری کوفی",
+      "Text": "ماند وَرَشان به مُقریِ کوفی",
       "CoupletIndex": 4,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: مانند افرادی که در شهر کوفه سکونت دارند، آنها در مکان خود باقی مانده‌اند و همچنین به افرادی که در شهر بصره زندگی می‌کنند هم اشاره شده است."
+      "CoupletSummary": "هوش مصنوعی: آواز وَرَشان (نوعی کبوتر) گاهی به قرآن‌خوانی قاریان کوفه می‌ماند و گاهی به قاریان بصره."
     },
     {
       "VOrder": 10,
       "Position": "Left",
-      "Text": "ماند ورشان به مقری بصری",
+      "Text": "ماند وَرَشان به مُقریِ بصری",
       "CoupletIndex": 4,
       "SectionIndex1": 0
     },
     {
       "VOrder": 11,
       "Position": "Right",
-      "Text": "در دامن کوه، کبک شبگیران",
+      "Text": "در دامنِ کوه، کبک شبگیران",
       "CoupletIndex": 5,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: در پای کوه، کبک‌ها در دامن شب به تلاطم و رقصی با حالت غمگین و تاری می‌پردازند."
+      "CoupletSummary": "هوش مصنوعی: سحرگاهان در دامنهٔ کوه، کبک همراه پرندهٔ کُدری (سنگ‌خوارک) به رقص درآمد."
     },
     {
       "VOrder": 12,
       "Position": "Left",
-      "Text": "در رفت به هم به رقص با کدری",
+      "Text": "در رفت به هم به رقص با کُدری",
       "CoupletIndex": 5,
       "SectionIndex1": 0
     },
     {
       "VOrder": 13,
       "Position": "Right",
-      "Text": "بر پر الفی کشید و نتوانست",
+      "Text": "بر پَر اَلِفی کشید و نتوانست",
       "CoupletIndex": 6,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: او سعی کرد با خط خوش حرف \u0022الف\u0022 را کشیده و زیبا بنویسد، اما به دلیل بی‌صبری و عجله نتوانست آن را به درستی و صحیح بنویسد."
+      "CoupletSummary": "هوش مصنوعی: کبک خواست بر پرهایش الفی راست بکشد، اما از بی‌تابی نتوانست و الف را خمیده کشید. منظور خط‌های خمیدهٔ روی پر کبک است."
     },
     {
       "VOrder": 14,
       "Position": "Left",
-      "Text": "خمیده کشید الف ز بی‌صبری",
+      "Text": "خمّیده کشید الف ز بی‌صبری",
       "CoupletIndex": 6,
       "SectionIndex1": 0
     },
     {
       "VOrder": 15,
       "Position": "Right",
-      "Text": "بر پربکشید هفت الف یا نه",
+      "Text": "بر پَر بکشید هفت الف یا نُه",
       "CoupletIndex": 7,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: در اینجا به کسی اشاره می‌شود که باید از هفت حرف یا چیز مهم عبور کند، یا اینکه از نبود قلم و نوشته رنج می‌برد، یا اینکه به خاطر بی‌توجهی و نداشتن دقت، مشکلاتی برایش پیش آمده است. این اشاره به اهمیت نوشتن و دقت در کارها دارد."
+      "CoupletSummary": "هوش مصنوعی: بر بالش شاید هفت الف کشید و شاید هم نه، چون قلم یا مرکب نداشت. اشاره به خط‌های ناتمام و کم‌رنگ روی پر کبک است."
     },
     {
       "VOrder": 16,
@@ -149,15 +150,15 @@
     {
       "VOrder": 17,
       "Position": "Right",
-      "Text": "طوطی به حدیث و قصه اندر شد",
+      "Text": "طوطی به حدیث و قصّه اندر شد",
       "CoupletIndex": 8,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: طوطی با مردم روستا و شهر به گفتگو و داستان‌گویی مشغول شد."
+      "CoupletSummary": "هوش مصنوعی: طوطی با مردم روستا و شهر به گفت‌وگو و قصه‌گویی پرداخت."
     },
     {
       "VOrder": 18,
       "Position": "Left",
-      "Text": "با مردم روستایی و شهری",
+      "Text": "با مردمِ روستایی و شهری",
       "CoupletIndex": 8,
       "SectionIndex1": 0
     },
@@ -167,12 +168,12 @@
       "Text": "پیراهنکی برید و شلواری",
       "CoupletIndex": 9,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: پیراهنی سیاه و شلواری قرمز از پارچه‌ای نرم و لطیف، که گل‌های ریز بر روی آن نقش بسته است."
+      "CoupletSummary": "هوش مصنوعی: این پرنده از پارچهٔ سرخ بیرم و از گل سرخ برای خود پیراهن و شلواری کوچک برید. منظور رنگ سرخ پرهای اوست."
     },
     {
       "VOrder": 20,
       "Position": "Left",
-      "Text": "از بیرم سرخ و از گل حمری",
+      "Text": "از بَیرمِ سرخ و از گُلِ حَمری",
       "CoupletIndex": 9,
       "SectionIndex1": 0
     },
@@ -182,12 +183,12 @@
       "Text": "پیراهنکی بی‌آستین، لیکن",
       "CoupletIndex": 10,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: شلوار مثل آستین بوعمری است، اما پیراهنی بدون آستین است."
+      "CoupletSummary": "هوش مصنوعی: پیراهنش آستین ندارد، اما شلوارش مانند آستین بوعمر گشاد و بلند است. احتمالاً اشاره به پرهای پرپشت پای پرنده است."
     },
     {
       "VOrder": 22,
       "Position": "Left",
-      "Text": "شلوار چو آستین بوعمری",
+      "Text": "شلوار چو آستینِ بوعَمری",
       "CoupletIndex": 10,
       "SectionIndex1": 0
     },
@@ -197,12 +198,12 @@
       "Text": "هدهد چو کنیزکیست دوشیزه",
       "CoupletIndex": 11,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: هدهد مانند دختری زیبا و معصوم است که موهایش مثل زلف ایاز است و چشمانش به زیبایی فخر اشاره دارد."
+      "CoupletSummary": "هوش مصنوعی: هدهد مانند کنیزی دوشیزه است که زلفی چون زلف ایاز و چشمی چون چشم فخری دارد. این دو در زیبایی نامدار بوده‌اند."
     },
     {
       "VOrder": 24,
       "Position": "Left",
-      "Text": "با زلف ایاز و دیدهٔ فخری",
+      "Text": "با زلفِ ایاز و دیدهٔ فخری",
       "CoupletIndex": 11,
       "SectionIndex1": 0
     },
@@ -212,132 +213,132 @@
       "Text": "بر فرق زده‌ست شانه‌ای شیزین",
       "CoupletIndex": 12,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: شانه‌ای زیبا و بلند بر سر شخصی قرار دارد که موهایش بلند و براق نیست. این تصویر حس غم و دلتنگی را منتقل می‌کند."
+      "CoupletSummary": "هوش مصنوعی: هدهد بر سرش شانه‌ای از چوب آبنوس زده است، با آنکه گیسویی ندارد. منظور تاج پرهای سر اوست. پارهٔ پایانی مصراع دوم روشن نیست."
     },
     {
       "VOrder": 26,
       "Position": "Left",
-      "Text": "بی‌گیسو یکی دراز از غمری",
+      "Text": "بی‌گیسویَکی دراز از غَمری",
       "CoupletIndex": 12,
       "SectionIndex1": 0
     },
     {
       "VOrder": 27,
       "Position": "Right",
-      "Text": "بر شاخ درخت ارغوان بلبل",
+      "Text": "بر شاخِ درختِ ارغوان بلبل",
       "CoupletIndex": 13,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: بلبل در شاخ درخت ارغوان نشسته و به زیبایی دل‌انگیز معمر عذری (زهره معمر) خیره شده است."
+      "CoupletSummary": "هوش مصنوعی: بلبل بر شاخهٔ درخت ارغوان به جمیل بن معمر عُذری می‌ماند، همان شاعر عاشق عرب."
     },
     {
       "VOrder": 28,
       "Position": "Left",
-      "Text": "ماند به جمیل معمر عذری",
+      "Text": "ماند به جمیلِ مَعمِرِ عَذری",
       "CoupletIndex": 13,
       "SectionIndex1": 0
     },
     {
       "VOrder": 29,
       "Position": "Right",
-      "Text": "بی وزن عروض شعرها گوید",
+      "Text": "بی وزنِ عروض شعرها گوید",
       "CoupletIndex": 14,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: شاعرانی که بدون رعایت وزن و قافیه شعر می‌گویند، هنر خلق شعر را ندارند و اثرشان به زیبایی واقعی شعر نمی‌رسد."
+      "CoupletSummary": "هوش مصنوعی: بلبل بی‌آنکه وزن عروضی بداند شعر می‌سراید، و هیچ شاعری چنین شعر نیکویی ندارد."
     },
     {
       "VOrder": 30,
       "Position": "Left",
-      "Text": "شاعر نبود بدین نکو شعری",
+      "Text": "شاعر نبُوَد بدین نکو شعری",
       "CoupletIndex": 14,
       "SectionIndex1": 0
     },
     {
       "VOrder": 31,
       "Position": "Right",
-      "Text": "طاووس مدیح عنصری خواند",
+      "Text": "طاووس مدیحِ عنصری خواند",
       "CoupletIndex": 15,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: طاووس در مدح عنصر مولانا شعر زیبایی خواند که به سبک مسمط منوچهری سروده شده است."
+      "CoupletSummary": "هوش مصنوعی: طاووس قصیدهٔ مدحی عنصری را می‌خواند و درّاج مسمّط منوچهری را. شاعر در اینجا به هنر خود می‌بالد."
     },
     {
       "VOrder": 32,
       "Position": "Left",
-      "Text": "دراج مسمط منوچهری",
+      "Text": "درّاج مُسمَّطِ منوچهری",
       "CoupletIndex": 15,
       "SectionIndex1": 0
     },
     {
       "VOrder": 33,
       "Position": "Right",
-      "Text": "بر برگ سپید یاسمین تر",
+      "Text": "بر برگِ سپیدِ یاسمینِ تر",
       "CoupletIndex": 16,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: بر روی برگ سفید یاسمین، قطره‌های شرابی از می به چشم می‌خورد."
+      "CoupletSummary": "هوش مصنوعی: گویی بر برگ سپید و تازهٔ یاسمن شیشه‌ای شراب سرخ ریخته‌اند. منظور لکه‌ها یا رگه‌های سرخ روی گل است."
     },
     {
       "VOrder": 34,
       "Position": "Left",
-      "Text": "بر ریخت قرابهٔ می حمری",
+      "Text": "بر ریخت قِرابهٔ میِ حَمری",
       "CoupletIndex": 16,
       "SectionIndex1": 0
     },
     {
       "VOrder": 35,
       "Position": "Right",
-      "Text": "جنبید سر خجسته نتواند",
+      "Text": "جنبید سرِ خجسته نتواند",
       "CoupletIndex": 17,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: تلاش مکن که سر خوشبختی بر گردن کسی که به خاطر کوتاهی‌اش نمی‌تواند بر آن تکیه کند، قرار بگیرد."
+      "CoupletSummary": "هوش مصنوعی: گل خجسته از بس عطرآگین و سنگین است، نمی‌تواند سرش را روی گردن کوتاهش بجنباند."
     },
     {
       "VOrder": 36,
       "Position": "Left",
-      "Text": "برگردن کوتهش ز پر عطری",
+      "Text": "بر گردنِ کوتهش ز پُر عطری",
       "CoupletIndex": 17,
       "SectionIndex1": 0
     },
     {
       "VOrder": 37,
       "Position": "Right",
-      "Text": "خون دل لاله در دل لاله",
+      "Text": "خونِ دلِ لاله در دلِ لاله",
       "CoupletIndex": 18,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: خون غم لاله به خاطر کوتاهی عمرش در دل خودش غمگین شد."
+      "CoupletSummary": "هوش مصنوعی: خون دل لاله از ترسِ کوتاهیِ عمرش در دلش منجمد شده است. منظور لکهٔ سیاه میان گل لاله است."
     },
     {
       "VOrder": 38,
       "Position": "Left",
-      "Text": "افسرده شد از نهیب کم عمری",
+      "Text": "افسرده شد از نهیبِ کم عمری",
       "CoupletIndex": 18,
       "SectionIndex1": 0
     },
     {
       "VOrder": 39,
       "Position": "Right",
-      "Text": "صد گردنک زبرجدین دیدی",
+      "Text": "صد گردنکِ زبرجدین دیدی",
       "CoupletIndex": 19,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: صد گردنک زبرجدین به معنای این است که تعداد زیادی از زیورهای قیمتی و دلربا به یک تن ضعیف و آسیب‌پذیر نظاره‌گر هستند. مانند این است که زیبایی و جاذبه‌های ظاهری بر یک فرد با اراده و توانایی کم تمرکز کرده‌اند."
+      "CoupletSummary": "هوش مصنوعی: بر تن کوچک یک نرگس صحرایی صد ساقهٔ باریک و سبزِ زبرجدی می‌دیدی."
     },
     {
       "VOrder": 40,
       "Position": "Left",
-      "Text": "بر یک تن خرد نرگس بری",
+      "Text": "بر یک تنِ خُردِ نرگسِ بَرّی",
       "CoupletIndex": 19,
       "SectionIndex1": 0
     },
     {
       "VOrder": 41,
       "Position": "Right",
-      "Text": "زرین سرکی فراز هر گردن",
+      "Text": "زرّین سرَکی فرازِ هر گردن",
       "CoupletIndex": 20,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: در این بیت به توصیف چیزی بسیار زیبا و ارزشمند اشاره شده است که بر سر انسانی بسیار خوش‌چهره و متناسب قرار دارد. زیبایی و درخشندگی آن نشان‌دهنده‌ی اهمیت و شکوه آن فرد است. همچنین، به نوعی پرسش از بیننده یا شنونده وجود دارد که آیا این زیبایی و شکوه را می‌دانند یا نه."
+      "CoupletSummary": "هوش مصنوعی: بر سر هر ساقه سری زرین است و شش گوشِ سیمین گرداگرد آن. آیا می‌دانی این چیست؟ منظور میانهٔ زرد و شش گلبرگ سپید نرگس است."
     },
     {
       "VOrder": 42,
       "Position": "Left",
-      "Text": "شش گوش بر او ز سیم هل تدری؟",
+      "Text": "شش گوش بر او ز سیم هَل تَدری؟",
       "CoupletIndex": 20,
       "SectionIndex1": 0
     },
@@ -347,7 +348,7 @@
       "Text": "شمشاد نگر بدان نکوزلفی",
       "CoupletIndex": 21,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: به زیبایی و لطافت چهرهٔ معشوق نگاه کن که مانند شمشاد و زلف‌های گلنار است."
+      "CoupletSummary": "هوش مصنوعی: شمشاد را ببین که زلفی زیبا دارد و گلنار را ببین که چهره‌ای زیبا دارد."
     },
     {
       "VOrder": 44,
@@ -362,102 +363,102 @@
       "Text": "ای تازه بهار! سخت پدرامی",
       "CoupletIndex": 22,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: ای بهار تازه! تو به قدری زیبا و دلنشینی که درختان و دشت‌ها را با زیبایی و زینت خود آراسته‌ای."
+      "CoupletSummary": "هوش مصنوعی: ای بهار تازه، بسیار خرم و دل‌انگیزی و آرایه و زیور روزگاری."
     },
     {
       "VOrder": 46,
       "Position": "Left",
-      "Text": "پیرایهٔ دره و زیور عصری",
+      "Text": "پیرایهٔ دهر و زیورِ عصری",
       "CoupletIndex": 22,
       "SectionIndex1": 0
     },
     {
       "VOrder": 47,
       "Position": "Right",
-      "Text": "با رنگ و نگار جنت العدنی",
+      "Text": "با رنگ و نگارِ جَنَّتُ العَدنی",
       "CoupletIndex": 23,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: با زیبایی‌ها و جلوه‌های بهشت برین، که پر از نور و روشنایی شب قدر است."
+      "CoupletSummary": "هوش مصنوعی: در رنگ و نقش به بهشت عدن می‌مانی و در روشنی و فروغ به شب قدر."
     },
     {
       "VOrder": 48,
       "Position": "Left",
-      "Text": "با نور و ضیاء لیلةالقدری",
+      "Text": "با نور و ضیاءِ لَیلَةُالقَدری",
       "CoupletIndex": 23,
       "SectionIndex1": 0
     },
     {
       "VOrder": 49,
       "Position": "Right",
-      "Text": "از بوی بدیع و از نسیم خوش",
+      "Text": "از بویِ بدیع و از نسیمِ خوش",
       "CoupletIndex": 24,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: از عطر تازه و نسیم دلپذیر مانند بوی خوش مشک و عنبر خوشایند است."
+      "CoupletSummary": "هوش مصنوعی: ای بهار، از بوی تازه و نسیم خوشت مانند نافهٔ مشک و عنبر تازه هستی."
     },
     {
       "VOrder": 50,
       "Position": "Left",
-      "Text": "چون نافهٔ مشک و عنبر تری",
+      "Text": "چون نافهٔ مُشک و عنبرِ ترّی",
       "CoupletIndex": 24,
       "SectionIndex1": 0
     },
     {
       "VOrder": 51,
       "Position": "Right",
-      "Text": "وز رنگ و نگار و صورت نیکو",
+      "Text": "وز رنگ و نگار و صورتِ نیکو",
       "CoupletIndex": 25,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: این بیت به توصیف زیبایی و جذابیت ظاهری می‌پردازد، به طوری که رنگ و طرح و چهرهٔ نیکو مانند قصر مجلل و باشکوه ملک محمد به نظر می‌رسد. در واقع، به زیبایی و شکوهی اشاره دارد که می‌تواند به شکلی شگفت‌انگیز دلربا باشد."
+      "CoupletSummary": "هوش مصنوعی: و از رنگ و نقش و چهرهٔ زیبا مانند کاخ ملک محمد قصری هستی."
     },
     {
       "VOrder": 52,
       "Position": "Left",
-      "Text": "چون قصر ملک محمد قصری",
+      "Text": "چون قصرِ مَلِک محمّدِ قصری",
       "CoupletIndex": 25,
       "SectionIndex1": 0
     },
     {
       "VOrder": 53,
       "Position": "Right",
-      "Text": "میر اجل مظفر عادل",
+      "Text": "میرِ اجل مظفّرِ عادل",
       "CoupletIndex": 26,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: میر اجل مظفر عادل به عنوان انسانی فرزانه و با فضیلت شناخته می‌شود، که در دنیای اخلاق و نیکی نقش برجسته‌ای دارد. او همانند ستاره‌ای درخشان در آسمان معنویات می‌درخشد و به عنوان نماد کرم و بخشندگی شناخته می‌شود. نسل او نیز از ویژگی‌های نیکو و انسانی برخوردارند، که به خاطر آثار ارزشمندش، نسل به نسل ادامه می‌یابد."
+      "CoupletSummary": "هوش مصنوعی: ممدوح امیری بزرگ، پیروز و دادگر است؛ محور بخشندگی است و زادهٔ آزادگی و نجابت."
     },
     {
       "VOrder": 54,
       "Position": "Left",
-      "Text": "قطب کرم و نتیجه حری",
+      "Text": "قطبِ کَرَم و نتیجهٔ حُرّی",
       "CoupletIndex": 26,
       "SectionIndex1": 0
     },
     {
       "VOrder": 55,
       "Position": "Right",
-      "Text": "با چهرهٔ ماه و طلعت زهره",
+      "Text": "با چهرهٔ ماه و طلعتِ زهره",
       "CoupletIndex": 27,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: با چهرهٔ زیبا و دلربایی چون ماه و با ویژگی‌های دلنشین و معصومیت مانند زهره، همچون شیری با شرافت و پاکدامنی بی‌نظیر."
+      "CoupletSummary": "هوش مصنوعی: چهره‌اش چون ماه و دیدارش چون ستارهٔ زهره است؛ دلیری شیر دارد و پاکدامنی‌ای که به پارسایی زهری مانند می‌شود."
     },
     {
       "VOrder": 56,
       "Position": "Left",
-      "Text": "با زهرهٔ شیر و عفت زهری",
+      "Text": "با زَهرهٔ شیر و عفّتِ زهری",
       "CoupletIndex": 27,
       "SectionIndex1": 0
     },
     {
       "VOrder": 57,
       "Position": "Right",
-      "Text": "برداشته زرق مهتر و کهتر",
+      "Text": "برداشته زرقِ مهتر و کهتر",
       "CoupletIndex": 28,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: که از هر طرف مردم و بزرگان را دیده و شناخته‌اند، حالا طبع و ذوق آن‌ها را مانند دریای وسیع و بی‌کران دریافته‌اند."
+      "CoupletSummary": "هوش مصنوعی: فریب و ریاکاری را از میان بزرگ و کوچک برداشته است و خوی مردم خشکی و دریا را شناخته است."
     },
     {
       "VOrder": 58,
       "Position": "Left",
-      "Text": "دریافته طبع بری و بحری",
+      "Text": "دریافته طبعِ بَرّی و بحری",
       "CoupletIndex": 28,
       "SectionIndex1": 0
     },
@@ -467,22 +468,22 @@
       "Text": "افزون به شرف ز شرقی و غربی",
       "CoupletIndex": 29,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: به انسان‌هایی که از نظر شخصیت و فضایل اخلاقی برتری دارند، و همچنین به خاندان‌ها و نسل‌های مختلفی که به خاطر نژاد و تاریخ‌شان ارزشمند هستند، نباید فقط از منظر جغرافیایی یا نسبی نگاه کرد. برتری‌ها بیشتر به ویژگی‌های انسانی و فضیلت‌ها بستگی دارد تا به محل زندگی یا نسل."
+      "CoupletSummary": "هوش مصنوعی: در بزرگی از مردم شرق و غرب برتر است و در نژاد و تبار از قبیله‌های نامدار عرب، تیم و بکر، برتر است."
     },
     {
       "VOrder": 60,
       "Position": "Left",
-      "Text": "افزون به نسب ز تیمی و بکری",
+      "Text": "افزون به نسب ز تیمی و بَکری",
       "CoupletIndex": 29,
       "SectionIndex1": 0
     },
     {
       "VOrder": 61,
       "Position": "Right",
-      "Text": "بریده چو طبع مؤمن از مرتد",
+      "Text": "برّیده چو طبعِ مؤمن از مرتد",
       "CoupletIndex": 30,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: وقتی که روح و خلق و خوی مؤمن از فردی که راه کفر را پیش گرفته قطع می‌شود، این به خاطر ناپسندیدن بدی‌ها و رفتارهای ناخوشایند است."
+      "CoupletSummary": "هوش مصنوعی: همان‌گونه که مؤمن از از دین برگشته بیزار و جداست، او از ترس و بدی و نامهربانی بریده و دور است."
     },
     {
       "VOrder": 62,
@@ -497,7 +498,7 @@
       "Text": "با مهرهٔ آهنین دبوس او",
       "CoupletIndex": 31,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: با چکش آهنی او بر مهرهٔ پشت شیر نر بزند."
+      "CoupletSummary": "هوش مصنوعی: ببین که گرز آهنینِ گلوله‌سرِ او بر مهره‌های پشت شیر نر چه می‌کند و آن را درهم می‌شکند."
     },
     {
       "VOrder": 64,
@@ -512,7 +513,7 @@
       "Text": "گر سنگ ده آسیا فرو افتد",
       "CoupletIndex": 32,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: اگر سنگ آسیا در جلوی اسب او بیفتد، به اندازه ستاره‌ای در دریا ارزش ندارد."
+      "CoupletSummary": "هوش مصنوعی: اگر سنگی به بزرگی ده سنگ آسیا از ستارهٔ درخشان آسمان در برابر چهره‌اش فرو افتد،"
     },
     {
       "VOrder": 66,
@@ -527,7 +528,7 @@
       "Text": "از پس نجهد دلش به یک ذره",
       "CoupletIndex": 33,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: دل او از شدت عشق نمی‌تواند به یک ذره کم‌سویی کند، زیرا هیچ کس به اندازه او دل پرشور و نیرومندی ندارد."
+      "CoupletSummary": "هوش مصنوعی: دلش ذره‌ای به عقب نمی‌جهد و نمی‌هراسد؛ هیچ کس دلی به این دلیری ندارد."
     },
     {
       "VOrder": 68,
@@ -542,7 +543,7 @@
       "Text": "ور زانکه بغردی بناگاهان",
       "CoupletIndex": 34,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: اگر به ناگاه در کنار او، پلنگ یا ببر ظاهر شود و او را تهدید کند، باید با شجاعت و استواری برخورد کند."
+      "CoupletSummary": "هوش مصنوعی: و اگر ناگهان پلنگ یا ببری در پیرامون او بغرد،"
     },
     {
       "VOrder": 70,
@@ -557,7 +558,7 @@
       "Text": "زان جانب خویش ننگرد زین سو",
       "CoupletIndex": 35,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: او از طرف خود به آن‌چه در این سو است، نمی‌نگرد، چون از ننگ و حقارت و بی‌قدری می‌ترسد."
+      "CoupletSummary": "هوش مصنوعی: از سر حقیر و بی‌ارزش شمردن آن جانور، حتی سرش را از آن سو به این سو برنمی‌گرداند."
     },
     {
       "VOrder": 72,
@@ -572,7 +573,7 @@
       "Text": "میرا! ملکا! ستاره و بدرا!",
       "CoupletIndex": 36,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: ای میرا! ای پادشاه! ای ستاره و ای ماه! تو در حال رفتنی، پادشاهی، مانند ستاره و ماه زیبایی."
+      "CoupletSummary": "هوش مصنوعی: ای امیر، ای پادشاه، ای ستاره و ای ماه تمام! تو به‌راستی امیر و پادشاه و ستاره و ماه تمامی."
     },
     {
       "VOrder": 74,
@@ -587,7 +588,7 @@
       "Text": "گر یمن کسی طلب کند، یمنی",
       "CoupletIndex": 37,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: اگر کسی یمن را بخواهد، یمنی به دست می‌آورد، و اگر کسی یسر را بخواهد، یسری به دست خواهد آورد."
+      "CoupletSummary": "هوش مصنوعی: اگر کسی خجستگی و برکت بخواهد، تو خود خجستگی هستی؛ و اگر کسی آسانی و گشایش بخواهد، تو خود گشایشی."
     },
     {
       "VOrder": 76,
@@ -602,7 +603,7 @@
       "Text": "دیوانه طناب کاغذین ندرد",
       "CoupletIndex": 38,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: دیوانه به سادگی نمی‌تواند طنابی از کاغذ را پاره کند، همان‌طور که تو نمی‌توانی در برابر درب آهنی مقاومت کنی."
+      "CoupletSummary": "هوش مصنوعی: دیوانه طناب کاغذی را به آن آسانی پاره نمی‌کند که تو صف سپاه آهن‌پوش را می‌دری."
     },
     {
       "VOrder": 78,
@@ -617,7 +618,7 @@
       "Text": "چون تیغ که شاخ گندنا برد",
       "CoupletIndex": 39,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: مثل تیغی که از شاخ گندنا (گلابی وحشی) جدا می‌شود، تو هم سنگ بزرگ آسیا را کنار می‌زنی."
+      "CoupletSummary": "هوش مصنوعی: همان‌گونه که شمشیر ساقهٔ تره را به آسانی می‌برد، تو سنگ بزرگ آسیا را می‌بری."
     },
     {
       "VOrder": 80,
@@ -632,7 +633,7 @@
       "Text": "آنگاه که شعر تازی آغازی",
       "CoupletIndex": 40,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: زمانی که شعر عربی آغاز شد و هم‌تراز با اشعار لبید و اوس بن حجری قرار گرفت."
+      "CoupletSummary": "هوش مصنوعی: هنگامی که شعر عربی می‌سرایی، همتای لبید و اوس بن حجر، شاعران بزرگ عرب، هستی."
     },
     {
       "VOrder": 82,
@@ -647,7 +648,7 @@
       "Text": "وانگاه که شعر پارسی گویی",
       "CoupletIndex": 41,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: زمانی که شعر فارسی را با مهارت بیان می‌کنی، استاد شهید و میر بونصری درخشش خاصی دارند."
+      "CoupletSummary": "هوش مصنوعی: و هنگامی که شعر فارسی می‌گویی، در استادی مانند شهید بلخی و امیر ابونصر هستی."
     },
     {
       "VOrder": 84,
@@ -662,7 +663,7 @@
       "Text": "با جام به بزم، خیر برخیری",
       "CoupletIndex": 42,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: در جمع‌های شادی، اوقات خوش را با نوشیدنی سپری کن، اما در میدان جنگ، مقابله با دشمنان را با شمشیر انجام بده. "
+      "CoupletSummary": "هوش مصنوعی: در بزم با جام در دست، نیکی بر روی نیکی هستی؛ و در جنگ با شمشیر، برای دشمنان بلای بر روی بلایی."
     },
     {
       "VOrder": 86,
@@ -677,7 +678,7 @@
       "Text": "در حرب، هزار کیمیا دانی",
       "CoupletIndex": 43,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: در میدان جنگ، هزاران کسی که مانند حارث ابن ظالم المری مهارت دارند، وجود دارند."
+      "CoupletSummary": "هوش مصنوعی: در جنگ هزار چاره و فن می‌دانی، مانند حارث بن ظالم مری، دلاور نامدار عرب."
     },
     {
       "VOrder": 88,
@@ -692,7 +693,7 @@
       "Text": "تا هست خلاف شیعی و سنی",
       "CoupletIndex": 44,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: تا زمانی که اختلاف بین شیعه و سنی وجود دارد، پذیرش هماهنگی و توافق طبیعی و دایمی ممکن نخواهد بود."
+      "CoupletSummary": "هوش مصنوعی: تا زمانی که اختلاف شیعه و سنی برجاست و تا زمانی که هم‌رأیی طبیعی‌مذهبان و دهریان برقرار است،"
     },
     {
       "VOrder": 90,
@@ -707,7 +708,7 @@
       "Text": "تا «فاتحةالکتاب» برخواند",
       "CoupletIndex": 45,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: یک قاری در میان عرب و عجم وجود دارد که فاتحه‌الکتاب را می‌خواند."
+      "CoupletSummary": "هوش مصنوعی: و تا زمانی که در عرب و عجم قاری‌ای سورهٔ فاتحه را بخواند،"
     },
     {
       "VOrder": 92,
@@ -722,7 +723,7 @@
       "Text": "در دولت فرخجسته آزادی",
       "CoupletIndex": 46,
       "SectionIndex1": 0,
-      "CoupletSummary": "هوش مصنوعی: در زمان خوشایند آزادی، در آسمان بدون دشمنی."
+      "CoupletSummary": "هوش مصنوعی: در دولتی خجسته و آزاد بمانی و در گردش آسمان از نیرنگ و بی‌وفایی روزگار در امان باشی."
     },
     {
       "VOrder": 94,

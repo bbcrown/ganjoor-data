@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh199",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل در وصف زیبایی بی‌مانند معشوق است. شاعر دلربایی او را به غارتگری دل‌ها تشبیه می‌کند و وصالش را از هر دو جهان گران‌تر می‌داند. سپس با بزرگ‌نمایی می‌گوید که زیبایی او فرشتگان را از حوریان روی‌گردان می‌کند و آیینهٔ اسکندری را بی‌رونق می‌سازد. در پایان، از زبان خورشید، معشوق را زینت هر کاخ زیبا می‌خواند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "چون شوی از غمزه به غارتگری\r\nدل ز همه خلق به غارت بری\r\nوصل تو را هر دو جهان گر بهاست\r\nسود کند هر که شود مشتری\r\nختم نموده است خداوندگار\r\nدر رخ تو صنعت صورتگری\r\nدیده بدوزند ملایک ز حور\r\nجلوه کند گر به بهشت این پری\r\nپرتو رویت به جهان بشکند\r\nرونق آیینه اسکندری\r\nغوص نکرده است دگر روزگار\r\nاز صدف چرخ چنین گوهری\r\nمهر فلک گفت به خاقان تو را\r\nشمسه هر قصر نکومنظری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون شوی از غمزه به غارتگری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل ز همه خلق به غارت بری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوصل تو را هر دو جهان گر بهاست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسود کند هر که شود مشتری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eختم نموده است خداوندگار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر رخ تو صنعت صورتگری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدیده بدوزند ملایک ز حور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجلوه کند گر به بهشت این پری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپرتو رویت به جهان بشکند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرونق آیینه اسکندری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغوص نکرده است دگر روزگار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز صدف چرخ چنین گوهری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمهر فلک گفت به خاقان تو را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشمسه هر قصر نکومنظری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 6
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "چون شوی از غمزه به غارتگری",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی با ناز و کرشمهٔ چشم به غارتگری برخیزی، دل همهٔ مردم را به یغما می‌بری."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "وصل تو را هر دو جهان گر بهاست",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر بهای وصال تو هر دو جهان باشد، هر کس آن را بخرد سود کرده است، زیرا وصل تو از هر دو جهان گران‌بهاتر است."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "ختم نموده است خداوندگار",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خداوند هنر صورتگری را در چهرهٔ تو به کمال رسانده و به پایان برده است؛ یعنی زیباتر از تو نقشی نیافریده و نخواهد آفرید."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "دیده بدوزند ملایک ز حور",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر این معشوق پری‌وار در بهشت جلوه کند، فرشتگان از حوریان چشم برمی‌گیرند و به او می‌نگرند."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "پرتو رویت به جهان بشکند",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: درخشش چهرهٔ تو در جهان، شکوه و جلوهٔ آیینهٔ اسکندری را از رونق می‌اندازد."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "غوص نکرده است دگر روزگار",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: روزگار دیگر چنین گوهری را از صدف آسمان بیرون نیاورده است؛ یعنی مانند تو کسی در جهان پدید نیامده است."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "مهر فلک گفت به خاقان تو را",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خورشید آسمان به خاقان (شاعر) گفت که معشوق تو زینت و نگین هر کاخ زیبا و خوش‌منظر است. مقصود از «شمسه»، نقش خورشیدمانندی است که بر سقف و ایوان کاخ‌ها می‌کشیدند."
     },
     {
       "VOrder": 14,

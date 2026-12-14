@@ -6,7 +6,7 @@
   "FullUrl": "/bahar/masnavibk/sh3",
   "SourceName": "پروژهٔ بازبینی OCR",
   "SourceUrlSlug": "ocr",
-  "PoemSummary": "هوش مصنوعی: در این اشعار، شاعر به مفهوم جنگ و نزاع پرداخته و بیان می‌کند که دشمنی که در بیرون وجود دارد، از درون روح انسان ناشی می‌شود. زمانی که درگیری‌ها از درون افزایش یابد، دشمن قوی‌تر می‌شود. بنابراین، باید مراقب بود و از دوستانی که ممکن است به ما آسیب برسانند، فاصله گرفت. در نهایت، شاعر با مثالی از دو کبوتر که به خاطر نزاع با یکدیگر، طعمه گربه می‌شوند، به عواقب منفی جنگ و جدال اشاره می‌کند.",
+  "PoemSummary": "هوش مصنوعی: این مثنوی کوتاه دربارهٔ زیان اختلاف و جنگ خانگی است: دشمن بیرونی بر در کمین کرده و اهل خانه با هم می‌جنگند. بهار هشدار می‌دهد که هرچه نزاع درونی بیشتر شود دشمن نیرومندتر می‌شود و باید از سرزنش و آزار هم‌پیمان دست کشید. در پایان با تمثیل دو کبوتری که بال هم را می‌شکنند و طعمهٔ گربه می‌شوند، پیام همبستگی در برابر دشمن را روشن می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "خصم بر در ستاده کینه سگال\r\nدر درون سرای جنگ و جدال\r\nهرچه جنگ از درون شود افزون\r\nخصم گردن فرازد از بیرون\r\nچون عدو در کمین بود زنهار\r\nدست از شنعت رفیق بدار\r\nدو کبوتر که بال هم شکنند\r\nلقمه گربه را درست کنند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخصم بر در ستاده کینه‌سگال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر درون سرای جنگ و جدال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرچه جنگ از درون شود افزون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخصم گردن فرازد از بیرون\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون عدو در کمین بود، زنهار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدست از شنعت رفیق بدار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو کبوتر که بال هم شکنند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلقمهٔ گربه را درست کنند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ال",
       "PlainText": "خصم بر در ستاده کینه سگال\r\nدر درون سرای جنگ و جدال",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخصم بر در ستاده کینه‌سگال\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر درون سرای جنگ و جدال\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ون",
       "PlainText": "هرچه جنگ از درون شود افزون\r\nخصم گردن فرازد از بیرون",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرچه جنگ از درون شود افزون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخصم گردن فرازد از بیرون\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ار",
       "PlainText": "چون عدو در کمین بود زنهار\r\nدست از شنعت رفیق بدار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون عدو در کمین بود، زنهار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدست از شنعت رفیق بدار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "کنند",
       "PlainText": "دو کبوتر که بال هم شکنند\r\nلقمه گربه را درست کنند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدو کبوتر که بال هم شکنند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلقمهٔ گربه را درست کنند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: دشمن در آستانه در ایستاده و کینه را همچون سگی درون خانه‌ای پر از درگیری و نزاع حمل می‌کند."
+      "CoupletSummary": "هوش مصنوعی: دشمنِ کینه‌توز بر در خانه ایستاده و نقشهٔ دشمنی می‌کشد، در حالی که درون خانه اهل آن با هم در جنگ و ستیزند."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: هرچه اختلاف و نزاع در درون جامعه یا گروهی بیشتر شود، دشمنان و رقبای آن گروه از بیرون بیشتر قدرت پیدا کرده و به چالش می‌کشند."
+      "CoupletSummary": "هوش مصنوعی: هرچه نزاع و درگیری در درون بیشتر شود، دشمن بیرونی گستاخ‌تر و قدرتمندتر می‌شود."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: زمانی که دشمن در انتظار فرصت است، مراقب باش و از دوستی با افرادی که به آنها اعتماد نداری، اجتناب کن."
+      "CoupletSummary": "هوش مصنوعی: وقتی دشمن در کمین نشسته است، زنهار که از سرزنش و بدگویی و آزار همراه و هم‌پیمان خود دست بکش."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: دو کبوتر که با هم درگیر می‌شوند، در نهایت منجر به این می‌شود که گربه به راحتی به شکار آنها بپردازد."
+      "CoupletSummary": "هوش مصنوعی: دو کبوتری که بال یکدیگر را بشکنند، خود را آمادهٔ طعمه شدن برای گربه می‌کنند؛ یعنی اختلاف درونی، کار دشمن را آسان می‌کند."
     },
     {
       "VOrder": 8,

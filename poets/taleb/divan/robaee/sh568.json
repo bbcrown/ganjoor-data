@@ -1,0 +1,56 @@
+{
+  "Id": 154191,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۶۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۶۸",
+  "FullUrl": "/taleb/divan/robaee/sh568",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: گوینده از روزگاری یاد می‌کند که در عشق جان‌گدازی کرده و بی‌باکانه از خون خود گذشته است. سپس می‌گوید با ریختن اشکِ فراوان، گویی اشکِ صد چشم، تنها توانست گوشه‌ای از دامن آلوده‌اش را پاک و نمازی کند. این رباعی بزرگیِ رنج و ناچیزیِ حاصل آن را در برابر هم می‌نشاند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ازیکردیم",
+      "PlainText": "یکچند بعشق جانگدازی کردیم\r\nمردانه بخون خویش بازی کردیم\r\nسرمایه صد چشم فشاندیم بخاک\r\nتاگوشه دامنی نمازی کردیم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکچند بعشق جانگدازی کردیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمردانه بخون خویش بازی کردیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرمایهٔ صد چشم فشاندیم بخاک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتاگوشهٔ دامنی نمازی کردیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "یکچند بعشق جانگدازی کردیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مدتی در راه عشق جان خود را سوزاندیم و گداختیم و دلیرانه با خون و جان خویش بازی کردیم و از جان گذشتیم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "مردانه بخون خویش بازی کردیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "سرمایهٔ صد چشم فشاندیم بخاک",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اشکِ صد چشم را، که سرمایهٔ ما بود، بر خاک ریختیم تا تنها گوشه‌ای از دامن آلودهٔ خود را پاک و شایستهٔ نماز کنیم؛ یعنی آن‌همه گریه فقط اندکی از آلودگی ما را شست."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تاگوشهٔ دامنی نمازی کردیم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

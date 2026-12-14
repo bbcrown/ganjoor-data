@@ -6,7 +6,7 @@
   "FullUrl": "/rahi/tarane/sh24",
   "SourceName": "تبیان",
   "SourceUrlSlug": "tebyan",
-  "PoemSummary": "هوش مصنوعی: در این شعر، گوینده به بی‌محبتی و بی‌وفایی معشوق شکایت می‌کند. او احساس می‌کند که در عشق خود ناامید و تنها مانده و از محبت چیزی جز درد و غم عایدش شده است. گوینده به یاد روزهایی می‌افتد که محبت و امید داشته، اما حالا با جدایی معشوق، آتش عذاب و اندوه وجودش را فرا گرفته است. او خود را در وضعیتی سرگردان و بی‌پناه توصیف می‌کند که تنها چیزی که در دامن دارد، اشک و غم است. عشقش به معشوق تبدیل به دردی بزرگ شده و او را به یأس و ناامیدی کشانده است.",
+  "PoemSummary": "هوش مصنوعی: این ترانه گلایهٔ عاشقی از معشوقِ بی‌وفاست که با رفتنش بزم و دلِ او را ویران کرده و مهرش نصیبِ رقیب شده است. عاشق از مهربانی پشیمان شده و جز اشک همدمی ندارد. در پایان، عشقِ آتشین را جز خون‌دل بی‌حاصل می‌داند و خود را موجی سرگردان در دریای غمی بی‌ساحل می‌بیند.",
   "Sections": [
     {
       "Index": 0,
@@ -27,7 +27,8 @@
       "RhymeLetters": "ارینداری",
       "PlainText": "با عاشقان ای گل سر یاری نداری\r\nگویم اگر بوی وفاداری نداری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا عاشقان ای گل سر یاری نداری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگویم اگر بوی وفاداری نداری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +38,8 @@
       "RhymeLetters": "یدم",
       "PlainText": "دامن ز مهر و محبت کشیدم کز مهربانی در زندگانی سودی ندیدم\r\nاشک ندامت ز چشمم گشودی خوابم ربودی با آن که بودی صبح امیدم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدامن ز مهر و محبت کشیدم، کز مهربانی، در زندگانی، سودی ندیدم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاشک ندامت ز چشمم گشودی، خوابم ربودی، با آن که بودی، صبح امیدم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +49,8 @@
       "RhymeLetters": "لمرا",
       "PlainText": "رفتی و آتش زدی محفلم را\r\nچون تار مویت شکستی دلم را",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرفتی و آتش زدی محفلم را\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون تار مویت شکستی دلم را\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +60,8 @@
       "RhymeLetters": "یبی",
       "PlainText": "فغان کز محبت نداری نصیبی\r\nسراپا فریبی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفغان کز محبت، نداری نصیبی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسراپا فریبی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -67,7 +71,8 @@
       "RhymeLetters": "یبی",
       "PlainText": "می نابی اما به جام رقیبی\r\nسراپا فریبی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی نابی اما، به جام رقیبی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسراپا فریبی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -77,7 +82,8 @@
       "RhymeLetters": "اریندارم",
       "PlainText": "به جز اشک غم یاری ندارم\r\nبه آسودگان کاری ندارم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه جز اشک غم، یاری ندارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه آسودگان، کاری ندارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -87,7 +93,8 @@
       "RhymeLetters": "من",
       "PlainText": "عشق تو باشد به عالم غم من\r\nای مایه غم ببین حالت من",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعشق تو باشد، به عالم غم من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای مایه غم، ببین حالت من\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -97,7 +104,8 @@
       "RhymeLetters": "جزخوندلحاصلندارد",
       "PlainText": "دردا که عشق آتشین\r\nجز خون دل حاصل ندارد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدردا که عشق آتشین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجز خون دل، حاصل ندارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 10,
@@ -107,7 +115,8 @@
       "RhymeLetters": "دریایغمساحلندارد",
       "PlainText": "سرگشته چون موجم ولی\r\nدریای غم ساحل ندارد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرگشته چون موجم ولی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدریای غم، ساحل ندارد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -118,7 +127,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ای گل، اگر با عاشقان همدلی نداری، باید بگویم که اگر بوی وفاداری را هم حس نمی‌کنی، در واقع عشق واقعی را نمی‌شناسی."
+      "CoupletSummary": "هوش مصنوعی: ای معشوقِ گل‌مانند، تو با عاشقانت سرِ دوستی و همراهی نداری؛ اگر بگویم بویی از وفاداری نبرده‌ای، درست گفته‌ام."
     },
     {
       "VOrder": 2,
@@ -135,7 +144,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: من از عشق و محبت دست کشیدم، زیرا در زندگی به هیچ سودی نرسیدم. اشک ندامت از چشمانم سرازیر شد و خواب من را ربود، با اینکه تو همیشه در کنارم بودی و صبح امیدم را روشن کردی."
+      "CoupletSummary": "هوش مصنوعی: از مهر و محبت کناره گرفتم، چون از مهربانی در زندگی سودی ندیدم. تو با آنکه امید و روشنی صبحِ زندگی‌ام بودی، اشکِ پشیمانی از چشمم روان کردی و خواب را از من گرفتی."
     },
     {
       "VOrder": 4,
@@ -152,7 +161,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: تو رفتی و با رفتنت به دل من آسیب زدی، مثل اینکه با شکستن تار موهایت، قلب من را هم شکسته‌ای."
+      "CoupletSummary": "هوش مصنوعی: رفتی و بزم و جمعِ مرا به آتش کشیدی و دلم را مانند تار مویت شکستی."
     },
     {
       "VOrder": 6,
@@ -169,7 +178,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: آه و ناله‌ای از عشق، که تو هیچ بهره‌ای از آن نداری و همه چیز دروغی بیش نیست."
+      "CoupletSummary": "هوش مصنوعی: افسوس که تو از محبت بهره‌ای نداری و سراسر فریب و نیرنگی."
     },
     {
       "VOrder": 8,
@@ -186,7 +195,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: تو نوشیدنی دلپذیری هستی، اما در جام دیگری تمام حقیقتت پنهان است."
+      "CoupletSummary": "هوش مصنوعی: تو شرابی ناب و گوارایی، اما در جامِ رقیب ریخته شده‌ای؛ یعنی خوبی‌ات نصیب دیگری است و با من سراسر فریبی."
     },
     {
       "VOrder": 10,
@@ -203,7 +212,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: مگر اینکه اشک‌های غم من را همراهم باشد، به کسانی که در آرامش هستند، هیچ ارتباطی ندارم."
+      "CoupletSummary": "هوش مصنوعی: جز اشک غم، یار و همدمی ندارم و با آدم‌های آسوده و بی‌دردسر کاری ندارم."
     },
     {
       "VOrder": 12,
@@ -220,7 +229,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: عشق تو سبب غم من است، ای سبب اندوه من، حال مرا ببین."
+      "CoupletSummary": "هوش مصنوعی: غمِ من در این جهان تنها عشقِ توست؛ ای سرچشمهٔ غم‌هایم، ببین که حالم چگونه است."
     },
     {
       "VOrder": 14,
@@ -237,7 +246,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: ای کاش عشق سوزان تنها به جز خون دل، نتیجه‌ای نداشته باشد."
+      "CoupletSummary": "هوش مصنوعی: افسوس که عشقِ سوزان و پرشور جز خون‌دل و رنج حاصلی ندارد."
     },
     {
       "VOrder": 16,
@@ -254,7 +263,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: اینجا احساس می‌کنم چون یک موج سرگردان هستم، اما دریای غم من هیچ سواحلی ندارد."
+      "CoupletSummary": "هوش مصنوعی: مانند موج سرگردان و بی‌قرارم، اما دریای غمِ من ساحلی ندارد که به آن برسم و آرام بگیرم."
     },
     {
       "VOrder": 18,

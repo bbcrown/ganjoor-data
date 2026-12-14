@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh14",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این رباعی شِکوه از غم روزگار است که چنان دل شاعر را گوشمالی داده که هوش از سرش رفته است. در پایان، شاعر تنها امیدش را خداوند می‌داند و می‌گوید جز او کسی نمی‌تواند این بار بلا را از دوش دلش بردارد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "مالید غم زمانه گوش دل ما\r\nزان سان که ز سر برید هوش دل ما\r\nجز بار خدای کیست تا بردارد\r\nاین بار بلا باز سر و دوش دل ما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمالید غم زمانه گوش دل ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزان‌سان که ز سر برید هوش دل ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجز بار خدای کیست تا بردارد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین‌بار بلا باز سر و دوش دل ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "مالید غم زمانه گوش دل ما",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: غم روزگار چنان گوش دل ما را مالید و ادبش کرد که هوش و آرامش را از سر دلمان برد و آن را بی‌خود و پریشان کرد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "جز بار خدای کیست تا بردارد",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: جز خداوند چه کسی می‌تواند این بار سنگین بلا را از سر و دوش دل ما بردارد؟ میان «بار» در «بارخدای» و «بار» به معنای بار سنگین نیز بازی لفظی هست."
     },
     {
       "VOrder": 4,

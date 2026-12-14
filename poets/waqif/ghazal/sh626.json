@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/ghazal/sh626",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این غزل از شادیِ دل بستن به معشوق آغاز می‌شود و به رهایی از بند او می‌رسد. شاعر از رندی و مستیِ خود دفاع می‌کند و در میانه از بی‌وفایی و از دست رفتن یار و ملالی که برای دیگران پدید آورده سخن می‌گوید. در پایان واقف با پس گرفتن دل از زلف یار، رهایی از این بلا را شکر می‌گوید.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "تا به آن سرو ناز دل بستم\r\nیک قد آدم از طرب جستم\r\nمن اگر رند و عاشق و مستم\r\nهرچه هستم برای خود هستم\r\nبرنیایم ز آشیان دیگر\r\nاگر این بار از قفس جستم\r\nرفت آخر ز دست من هرچند\r\nچو حنا آن نگار را بستم\r\nشب گرفتم به خواب طره یار\r\nنافه گردید داغ در دستم\r\nمن که گشتم غبار حیرانم\r\nبه دل خلق از چه بنشستم\r\nدل گرفتم ز زلف او واقف\r\nلله الحمد از بلا رستم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا به آن سرو ناز دل بستم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک قد آدم از طرب جستم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن اگر رند و عاشق و مستم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهرچه هستم برای خود هستم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرنیایم ز آشیان دیگر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاگر این بار از قفس جستم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرفت آخر ز دست من هرچند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچو حنا آن نگار را بستم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشب گرفتم به خواب طرهٔ یار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنافه گردید داغ در دستم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن که گشتم غبار حیرانم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه دل خلق از چه بنشستم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل گرفتم ز زلف او واقف\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلله الحمد از بلا رستم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "تا به آن سرو ناز دل بستم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از وقتی که به آن معشوقِ سروقامتِ نازنین دل بستم، از شادی به اندازهٔ یک قد آدم به هوا پریدم؛ یعنی شادی‌ام بی‌اندازه شد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "من اگر رند و عاشق و مستم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر من رند و عاشق و مست هستم، هرچه هستم برای خودم هستم و زیانش به کسی نمی‌رسد؛ پس دیگران را با کار من کاری نیست."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "برنیایم ز آشیان دیگر",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر این بار از قفس رها شوم، دیگر هرگز از آشیانه بیرون نمی‌آیم؛ یعنی از گرفتاری پیشین عبرت گرفته‌ام و دیگر خود را به دام نمی‌اندازم."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "رفت آخر ز دست من هرچند",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرچند آن معشوق زیبا را مانند حنا به خود بستم و به او چسبیدم، سرانجام از دستم رفت؛ همان‌گونه که رنگ حنا هم سرانجام از دست می‌رود."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "شب گرفتم به خواب طرهٔ یار",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شب در خواب گیسوی یار را گرفتم و از بوی آن گیسو، داغِ دستم مانند نافهٔ آهو خوشبو شد."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "من که گشتم غبار حیرانم",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من که غباری حیران و بی‌قرار شده‌ام، نمی‌دانم چرا بر دل مردم نشستم و سنگینی کردم؛ یعنی چرا مایهٔ ملال و کدورت دیگران شدم."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "دل گرفتم ز زلف او واقف",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: واقف می‌گوید دلم را از بند زلف او پس گرفتم؛ خدا را شکر که از این بلا رهایی یافتم."
     },
     {
       "VOrder": 14,

@@ -6,7 +6,7 @@
   "FullUrl": "/safayee/divan/nouhe/sh2",
   "SourceName": "چکامه",
   "SourceUrlSlug": "chekameh",
-  "PoemSummary": "هوش مصنوعی: در این شعر، گوینده با احساس عمیقی از درد و رنج، فقدان پدرش را بیان می‌کند. او به تشنگی روحي خود اشاره می‌کند و با تصاویری از شهیدان جنگ، دلتنگی و غم عمیقش را نسبت به پدر شهیدش توصیف می‌کند. او از وضعیت بدن پدر، بی‌کفنی او و همچنین بی‌پناهی خود پس از مرگ پدر می‌گوید. گوینده از دردهایش، اشک‌ها و احساساتی که به یاد پدرش دارد، سخن می‌گوید و در نهایت خواهان رحمت و بخشش برای پدر در روز قیامت است. احساساتی چون اندوه، تنهایی و آرزو برای دیدار دوباره‌ی پدر در این شعر به وضوح حس می‌شود.",
+  "PoemSummary": "هوش مصنوعی: این نوحهٔ چندبندی از زبانِ دختری اسیر سروده شده که پدرِ شهیدِ تشنه‌لبش را در کربلا خطاب می‌کند و از سرِ بریده بر نیزه، تنِ بی‌کفن، کشته شدنِ علمدار و یاران و اسارتِ دختران می‌نالد. او بی‌کسی و خواریِ خود را بازگو می‌کند و از پدر می‌خواهد که از میدان به اشک و آهش بنگرد. در بندِ پایانی، شاعر با تخلصِ صفایی خود به میان می‌آید و از آن امام شفاعت و بخشش در روزِ قیامت می‌طلبد، چون بی آن نامهٔ اعمالش سیاه است.",
   "Sections": [
     {
       "Index": 0,
@@ -26,7 +26,8 @@
       "RhymeLetters": "ن",
       "PlainText": "شه لب تشنه ی بی غمگسارم پدر\r\nسرور سینه محزون زارم پدر\r\nشهید بی کفن آه ای پدر جان\r\nبه خونت غرقه تن افتاده عریان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشه لب تشنه ی بی غمگسارم پدر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسرور سینه محزون زارم پدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشهید بی کفن آه ای پدر جان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه خونت غرقه تن افتاده عریان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 2,
@@ -36,7 +37,8 @@
       "RhymeLetters": "",
       "PlainText": "بر جای بالین زرت واویلا\r\nشدخاک خواری بسترت واویلا\r\nشه اقلیم غم آخر سرت کو پدر\r\nسپهدارت کجا شد لشکرت کو پدر\r\nقتیل خنجر کین یاورانت\r\nذلیل قید دشمن دخترانت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر جای بالین زرت واویلا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشدخاک خواری بسترت واویلا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشه اقلیم غم آخر سرت کو پدر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسپهدارت کجا شد لشکرت کو پدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eقتیل خنجر کین یاورانت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eذلیل قید دشمن دخترانت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -46,7 +48,8 @@
       "RhymeLetters": "",
       "PlainText": "میر علمدارت چه شد واویلا\r\nاولاد و انصارت چه شد واویلا\r\nسرت بر نیزه چون مه جلوه گر شد پدر\r\nتنت در لجه چون بط غوطه ور شد پدر\r\nبه داغت جامه ی جان چاکم اولی\r\nوزین غم بر سر من خاکم اولی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمیر علمدارت چه شد واویلا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاولاد و انصارت چه شد واویلا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرت بر نیزه چون مه جلوه گر شد پدر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتنت در لجه چون بط غوطه ور شد پدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه داغت جامه ی جان چاکم اولی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوزین غم بر سر من خاکم اولی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -56,7 +59,8 @@
       "RhymeLetters": "",
       "PlainText": "چاک گریبانم نگر واویلا\r\nآهنگ افغانم نگر واویلا\r\nیکی از روی میدان کن نگاهم پدر\r\nبه سیلاب سرشک و سوز آهم پدر\r\nسرشکم موج خون انگیخت بر خاک\r\nفغانم برد دود دل بر افلاک",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچاک گریبانم نگر واویلا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآهنگ افغانم نگر واویلا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی از روی میدان کن نگاهم پدر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه سیلاب سرشک و سوز آهم پدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرشکم موج خون انگیخت بر خاک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفغانم برد دود دل بر افلاک\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -66,7 +70,8 @@
       "RhymeLetters": "",
       "PlainText": "مژگان گهر ریزم ببین واویلا\r\nافغان فلک خیزم ببین واویلا\r\nصفایی زین رزیت در فغان شد پدر\r\nبه استدعای بخشایش نوان شد پدر\r\nکه فرمایش در محشر عنایت\r\nکنی احوالش از رحمت رعایت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمژگان گهر ریزم ببین واویلا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eافغان فلک خیزم ببین واویلا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eصفایی زین رزیت در فغان شد پدر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه استدعای بخشایش نوان شد پدر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه فرمایش در محشر عنایت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکنی احوالش از رحمت رعایت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -76,7 +81,8 @@
       "RhymeLetters": "هواویلا",
       "PlainText": "طومار اعمالش سیه واویلا\r\nسامان احوالش تبه واویلا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eطومار اعمالش سیه واویلا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسامان احوالش تبه واویلا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -85,7 +91,8 @@
       "VerseType": "Second",
       "PlainText": "شدت سر به نی بر\r\nتنت چاک به خون در\r\nبدن چاک کفن خاک\r\nستم کش تعبناک\r\nبه یکبار شدم خوار\r\nنه محرم نه غمخوار\r\nدم آمیز یم انگیز\r\nجگرسوز شرربیز\r\nنبخشی گر آنجا\r\nگناهش سراپا",
       "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eشدت سر به نی بر\u003C/p\u003E\r\n\u003Cp\u003Eتنت چاک به خون در\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn2\u0022\u003E\u003Cp\u003Eبدن چاک کفن خاک\u003C/p\u003E\r\n\u003Cp\u003Eستم کش تعبناک\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn3\u0022\u003E\u003Cp\u003Eبه یکبار شدم خوار\u003C/p\u003E\r\n\u003Cp\u003Eنه محرم نه غمخوار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn4\u0022\u003E\u003Cp\u003Eدم آمیز یم انگیز\u003C/p\u003E\r\n\u003Cp\u003Eجگرسوز شرربیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b2\u0022 id=\u0022bn5\u0022\u003E\u003Cp\u003Eنبخشی گر آنجا\u003C/p\u003E\r\n\u003Cp\u003Eگناهش سراپا\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -95,7 +102,8 @@
       "RhymeLetters": "ر",
       "PlainText": "شدت سر به نی بر\r\nتنت چاک به خون در",
       "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eشدت سر به نی بر\u003C/p\u003E\r\n\u003Cp\u003Eتنت چاک به خون در\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -105,7 +113,8 @@
       "RhymeLetters": "اک",
       "PlainText": "بدن چاک کفن خاک\r\nستم کش تعبناک",
       "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eبدن چاک کفن خاک\u003C/p\u003E\r\n\u003Cp\u003Eستم کش تعبناک\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 10,
@@ -115,7 +124,8 @@
       "RhymeLetters": "مخوار",
       "PlainText": "به یکبار شدم خوار\r\nنه محرم نه غمخوار",
       "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eبه یکبار شدم خوار\u003C/p\u003E\r\n\u003Cp\u003Eنه محرم نه غمخوار\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 11,
@@ -125,7 +135,8 @@
       "RhymeLetters": "یز",
       "PlainText": "دم آمیز یم انگیز\r\nجگرسوز شرربیز",
       "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eدم آمیز یم انگیز\u003C/p\u003E\r\n\u003Cp\u003Eجگرسوز شرربیز\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 12,
@@ -135,7 +146,8 @@
       "RhymeLetters": "ا",
       "PlainText": "نبخشی گر آنجا\r\nگناهش سراپا",
       "HtmlText": "\u003Cdiv class=\u0022b2\u0022 id=\u0022bn1\u0022\u003E\u003Cp\u003Eنبخشی گر آنجا\u003C/p\u003E\r\n\u003Cp\u003Eگناهش سراپا\u003C/p\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -146,7 +158,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 1,
-      "CoupletSummary": "هوش مصنوعی: من در دل تشنه‌ای هستم که هیچ کس آرامش نمی‌دهد، پدر. سینه‌ام پر از غم و اندوه است، پدر."
+      "CoupletSummary": "هوش مصنوعی: ای پدر، ای شاه تشنه‌لبِ من که غمخواری ندارم، ای مایهٔ شادیِ دلِ اندوهگین و زارِ من. گوینده دختری است که با پدرِ شهیدش سخن می‌گوید."
     },
     {
       "VOrder": 2,
@@ -163,7 +175,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 1,
-      "CoupletSummary": "هوش مصنوعی: شهید بدون کفن، ای پدر جان، بدنش به خون آغشته شده و عریان بر زمین افتاده است."
+      "CoupletSummary": "هوش مصنوعی: ای پدر جان، ای شهیدِ بی‌کفن، افسوس که تنت غرقه در خون و برهنه بر زمین افتاده است."
     },
     {
       "VOrder": 4,
@@ -181,7 +193,7 @@
       "SectionIndex1": 0,
       "SectionIndex2": 7,
       "SectionIndex3": 8,
-      "CoupletSummary": "هوش مصنوعی: در اثر شدت و فشار، در بدن تو زخم‌های عمیق و خونینی ایجاد شده است."
+      "CoupletSummary": "هوش مصنوعی: سرت بر سرِ نیزه رفته و تنِ پاره‌پاره‌ات در خون افتاده است."
     },
     {
       "VOrder": 6,
@@ -199,7 +211,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: درد و اندوه بر بالین تو نشسته و خاک تو را در بر گرفته است. گویی بر غمت فریاد می‌زنم."
+      "CoupletSummary": "هوش مصنوعی: واویلا، به جای بالشِ زرّین، خاکِ خواری بسترِ تو شده است."
     },
     {
       "VOrder": 8,
@@ -216,7 +228,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: ای فرمانروا، آسمان غم بر سر تو سایه افکنده، پدر سپهبد تو کجاست و کجاست لشکری که باید تو را یاری کند؟"
+      "CoupletSummary": "هوش مصنوعی: ای پادشاهِ سرزمینِ غم، پدر جان، سرت کجاست؟ سپهسالارت چه شد و لشکرت کجاست؟"
     },
     {
       "VOrder": 10,
@@ -233,7 +245,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: کشته شدن با خنجر کینه، دوستانت را ذلیل می‌کند و دشمنان دخترانت را به زنجیر می‌کشاند."
+      "CoupletSummary": "هوش مصنوعی: یارانت با خنجرِ کینه کشته شدند و دخترانت در بندِ دشمن خوار و اسیر گشتند."
     },
     {
       "VOrder": 12,
@@ -251,7 +263,7 @@
       "SectionIndex1": 0,
       "SectionIndex2": 7,
       "SectionIndex3": 9,
-      "CoupletSummary": "هوش مصنوعی: بدن فرسوده و چاک‌چاک شده که نشان‌دهنده‌ی سختی و رنجی است که بر انسان رفته و به خاک سپرده شده است."
+      "CoupletSummary": "هوش مصنوعی: تنت پاره‌پاره است و کفنت خاک؛ ستم‌دیده و رنج‌کشیده‌ای."
     },
     {
       "VOrder": 14,
@@ -269,7 +281,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: میر علمدار چه بر سرش آمد، واویلا! اولاد و یارانت چه شدند، واویلا!"
+      "CoupletSummary": "هوش مصنوعی: واویلا، امیرِ علمدارت چه شد؟ فرزندان و یارانت چه شدند؟"
     },
     {
       "VOrder": 16,
@@ -286,7 +298,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: سرت بر نیزه مانند ماه نمایان شد و بدنت در آب مانند قو غوطه ور گردید."
+      "CoupletSummary": "هوش مصنوعی: پدر، سرت بر نیزه مانند ماه می‌درخشید و تنت مانند مرغابی در دریای خون فرو رفته بود."
     },
     {
       "VOrder": 18,
@@ -303,7 +315,7 @@
       "CoupletIndex": 9,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: برای عشق تو، خود را به داغ و دردی می‌زنم و از غم تو، بر سرم خاک می‌ریزم."
+      "CoupletSummary": "هوش مصنوعی: در داغِ تو سزاوارتر آن است که جامهٔ جانم را پاره کنم و از این غم خاک بر سرم بریزم."
     },
     {
       "VOrder": 20,
@@ -321,7 +333,7 @@
       "SectionIndex1": 0,
       "SectionIndex2": 7,
       "SectionIndex3": 10,
-      "CoupletSummary": "هوش مصنوعی: به یکباره دانستم که هیچ‌کس به کمک من نیامد، نه کسی که رازهایم را بداند و نه کسی که برایم دل بسوزاند."
+      "CoupletSummary": "هوش مصنوعی: یکباره خوار و بی‌کس شدم؛ نه محرمی دارم و نه غمخواری."
     },
     {
       "VOrder": 22,
@@ -339,7 +351,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: نگاهی به چاک‌های گریبانم بینداز، واویلا! به صدای ناله‌ام گوش کن، واویلا!"
+      "CoupletSummary": "هوش مصنوعی: واویلا، گریبانِ چاک‌شده‌ام را ببین و نالهٔ سوزناکم را بشنو."
     },
     {
       "VOrder": 24,
@@ -356,7 +368,7 @@
       "CoupletIndex": 12,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: ای کاش یک نگاه به من بیندازی، پدر، و ببینی چقدر غم و اندوه در چشمانم جاری است."
+      "CoupletSummary": "هوش مصنوعی: پدر، یک بار از میدانِ نبرد به من نگاه کن و سیلِ اشک و سوزِ آهم را ببین."
     },
     {
       "VOrder": 26,
@@ -373,7 +385,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اشک من مانند موجی از خون بر زمین افتاد و صدای ناله‌ام به آسمان رسید."
+      "CoupletSummary": "هوش مصنوعی: اشکم بر خاک موجِ خون به راه انداخت و فریادم دودِ دلم را به آسمان‌ها رساند."
     },
     {
       "VOrder": 28,
@@ -391,7 +403,7 @@
       "SectionIndex1": 0,
       "SectionIndex2": 7,
       "SectionIndex3": 11,
-      "CoupletSummary": "هوش مصنوعی: آتش و شور و هیجان در دل و جان آدمی زبانه می‌کشد و احساسات عمیق و سوزان را برمی‌انگیزد."
+      "CoupletSummary": "هوش مصنوعی: آه و اشکم با نفس آمیخته، دریاآفرین، جگرسوز و شراره‌افشان است."
     },
     {
       "VOrder": 30,
@@ -409,7 +421,7 @@
       "CoupletIndex": 15,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: به چشمان زیبای تو، اشک‌های گرانبهایی میریزم و از دل می‌گویم که ای آسمان، تو هم ببین چه حال و روزی دارم!"
+      "CoupletSummary": "هوش مصنوعی: واویلا، مژگانم را ببین که مروارید اشک می‌بارد و فریادم را که تا آسمان برمی‌خیزد."
     },
     {
       "VOrder": 32,
@@ -426,7 +438,7 @@
       "CoupletIndex": 16,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: پدر به خاطر زحمات و دردسرهای زیادی که کشیده، حالا در حال درخواست عفو و بخشش است. او به خاطر زخم‌های دلش، به فغان و ناله افتاده و به دنبال آرامش و راحتی است."
+      "CoupletSummary": "هوش مصنوعی: پدر، صفایی (شاعر) از این مصیبت به فریاد آمده و ناتوان و لرزان از تو درخواستِ بخشش دارد."
     },
     {
       "VOrder": 34,
@@ -443,7 +455,7 @@
       "CoupletIndex": 17,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: در روز قیامت، لطف و محبت تو باعث خواهد شد که به حال او توجه شود و مهر و رحمتت او را در نظر بگیرد."
+      "CoupletSummary": "هوش مصنوعی: درخواستش این است که در روزِ رستاخیز به او عنایت کنی و از روی رحمت حالِ او را در نظر بگیری."
     },
     {
       "VOrder": 36,
@@ -461,7 +473,7 @@
       "SectionIndex1": 0,
       "SectionIndex2": 7,
       "SectionIndex3": 12,
-      "CoupletSummary": "هوش مصنوعی: اگر در آنجا خطایی دارد، کامل و بی‌نقص نبخشید."
+      "CoupletSummary": "هوش مصنوعی: اگر در آنجا همهٔ گناهانش را نبخشی،"
     },
     {
       "VOrder": 38,
@@ -479,7 +491,7 @@
       "CoupletIndex": 19,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: اوضاع او خراب است و کردارهایش پر از سیاهی و بدی است."
+      "CoupletSummary": "هوش مصنوعی: واویلا، نامهٔ اعمالش سیاه است و کار و حالش تباه خواهد شد."
     },
     {
       "VOrder": 40,

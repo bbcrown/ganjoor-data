@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh103",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به معرفی یکی از اسمای الهی به نام \u0022رب\u0022 می‌پردازد که به ذات حضرت حق نسبت داده شده است. این اسم نمایانگر صفات ربوبیت مانند منعم (نعمت‌دهنده)، رزاق (روزیه‌رسان) و خالق (آفریننده) است. هر چیزی که از او ظاهر می‌شود، به نوعی تحت تأثیر این اسم ربانی قرار دارد.",
+  "PoemSummary": "هوش مصنوعی: این بخش از بحرالحقایق در شرح اصطلاح عرفانی «ربّ» است. شاعر ربّ را اسمی از اسماء الهی می‌داند که نسبت ذات حق با اعیان موجودات را نشان می‌دهد. نام‌هایی چون منعم و رزّاق و خالق را از مصداق‌های آن می‌شمارد و هر آنچه در هستی ظاهر شده را جلوهٔ این اسم می‌داند.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "بود رب اسمی از اسماء حضرت\r\nکه از ذاتش باعیانست نسبت\r\nباسماء ربوبیت مصادق\r\nمثال منعم و رزاق و خالق\r\nدراکون هر چه او گردید ظاهر\r\nبود آن اسم ربانی و باهر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود رب اسمی از اسماء حضرت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه از ذاتش باعیانست نسبت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباسماء ربوبیت مصادق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمثال منعم و رزاق و خالق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدراکون هر چه او گردید ظاهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود آن اسم ربانی و باهر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ت",
       "PlainText": "بود رب اسمی از اسماء حضرت\r\nکه از ذاتش باعیانست نسبت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبود رب اسمی از اسماء حضرت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه از ذاتش باعیانست نسبت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ق",
       "PlainText": "باسماء ربوبیت مصادق\r\nمثال منعم و رزاق و خالق",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eباسماء ربوبیت مصادق\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمثال منعم و رزاق و خالق\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "اهر",
       "PlainText": "دراکون هر چه او گردید ظاهر\r\nبود آن اسم ربانی و باهر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدراکون هر چه او گردید ظاهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود آن اسم ربانی و باهر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -58,7 +65,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: رب نامی از نام‌های حضرت است که ارتباطش با ذات او از طریق عینیت است."
+      "CoupletSummary": "هوش مصنوعی: «ربّ» نامی از نام‌های خداوند است که بیانگر نسبت و پیوند ذات حق با اعیان، یعنی حقایق و موجودات، است."
     },
     {
       "VOrder": 2,
@@ -75,7 +82,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: با نام‌های پروردگاری که به عنوان بخشنده، روزی‌دهنده و آفریننده شناخته می‌شود، مثال می‌زنم."
+      "CoupletSummary": "هوش مصنوعی: مصداق‌های این اسم، نام‌های ربوبی خداوند است، مانند منعم یعنی نعمت‌دهنده، رزّاق یعنی روزی‌دهنده و خالق یعنی آفریننده."
     },
     {
       "VOrder": 4,
@@ -92,7 +99,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: هر چه دراکون به نمایش در می‌آید، همان نام روشن و الهی است که به وضوح نمایان است."
+      "CoupletSummary": "هوش مصنوعی: هر چه در دو جهان یا عالم هستی از حق آشکار شده، جلوهٔ همان اسم ربّانیِ روشن و آشکار است. یعنی همهٔ پدیده‌ها مظهر ربوبیت خداوندند."
     },
     {
       "VOrder": 6,

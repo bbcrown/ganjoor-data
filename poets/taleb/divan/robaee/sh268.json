@@ -1,0 +1,56 @@
+{
+  "Id": 153891,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۶۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۶۸",
+  "FullUrl": "/taleb/divan/robaee/sh268",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: عاشق از محرومیت کامل در کوی معشوق گلایه می‌کند: نه بویی از آنجا به او رسیده و نه ذره‌ای از ناز و لطف یار. نکتهٔ اصلی در بیت دوم است: با آنکه عمری در گلستان معشوق بوده، حتی دستش به زلف نسیم آن باغ، یعنی ناچیزترین بهره، نرسیده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یمینرسید",
+      "PlainText": "از کوی تو هرگزم شمیمی نرسید\r\nیک تحفه ناز بلکه نیمی نرسید\r\nعمری بگلستان تو بودیم اما\r\nدستم بسر زلف نسیمی نرسید",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز کوی تو هرگزم شمیمی نرسید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک تحفهٔ ناز بلکه نیمی نرسید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعمری بگلستان تو بودیم اما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدستم بسر زلف نسیمی نرسید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "از کوی تو هرگزم شمیمی نرسید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از کوی تو هرگز حتی بوی خوشی به من نرسید؛ نه یک هدیهٔ ناز از تو به من رسید و نه حتی نیمی از آن."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "یک تحفهٔ ناز بلکه نیمی نرسید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "عمری بگلستان تو بودیم اما",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عمری در گلستان تو به سر بردیم، اما دستم حتی به سر زلف نسیمی هم نرسید؛ یعنی با همهٔ نزدیکی، از کمترین بهره و لطف تو بی‌نصیب ماندم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "دستم بسر زلف نسیمی نرسید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

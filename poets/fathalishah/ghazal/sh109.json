@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh109",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق در آغاز می‌گوید راز دلش را حتی به جان خود هم نگفته است. سپس بی‌قراری دل را با پروانهٔ گرد شمع و کبوترِ گرفتار در چنگال شاهباز نشان می‌دهد و بازگشت معشوق را مانند بازگشت عمرِ رفته شگفت می‌شمارد. در پایان اعتراف می‌کند که با همهٔ رازداری، اشک چشمِ غمازش راز عشق او را بر همه آشکار کرد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "حال دل را به جان نگفتم باز\r\nکس به نامحرمان نگوید راز\r\nهمچو پروانه مرغ دل همه شب\r\nگرد شمع رخت کند پرواز\r\nدل من می تپد به چنگ غمت\r\nچون کبوتر به چنگل شهباز\r\nرفت و بازآمد این عجب باشد\r\nعمر رفته که دیگر آید باز\r\nفاش گردید عاقبت به جهان\r\nراز خاقان ز دیده غماز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحال دل را به جان نگفتم باز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکس به نامحرمان نگوید راز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمچو پروانه مرغ دل همه شب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرد شمع رخت کند پرواز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل من می‌تپد به چنگ غمت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون کبوتر به چنگل شهباز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرفت و بازآمد این عجب باشد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eعمر رفته که دیگر آید باز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفاش گردید عاقبت به جهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eراز خاقان ز دیده غماز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "حال دل را به جان نگفتم باز",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: حال دلم را حتی به جان خود هم بازگو نکردم، چون هیچ‌کس راز را به بیگانه و نامحرم نمی‌گوید. یعنی راز عشق چنان پنهان است که حتی جان هم محرم آن نیست."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "همچو پروانه مرغ دل همه شب",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دل من مانند پروانه هر شب دور شمعِ چهرهٔ تو می‌چرخد و پرواز می‌کند."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "دل من می‌تپد به چنگ غمت",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلم در چنگال غم تو می‌لرزد و بی‌قرار است، همان‌گونه که کبوتر در چنگال شاهباز می‌تپد."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "رفت و بازآمد این عجب باشد",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: معشوق رفت و دوباره بازگشت و این شگفت است، چون گویی عمرِ رفته دوباره برگشته است؛ حال آنکه عمر رفته هرگز باز نمی‌گردد."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "فاش گردید عاقبت به جهان",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سرانجام راز عشق خاقان (شاعر) به سبب چشمِ سخن‌چینش در جهان آشکار شد. یعنی اشک چشم، عشقی را که پنهان کرده بود فاش کرد."
     },
     {
       "VOrder": 10,

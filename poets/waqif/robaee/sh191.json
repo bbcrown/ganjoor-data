@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh191",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این رباعی وصف حال خود شاعر است. او از مستی و بی‌خودی‌اش شرمنده است و خود را دل‌شکسته، آشفته‌حال و رنج‌دیده توصیف می‌کند. این آدم گاه بر حال خود می‌گرید و گاه به آن می‌خندد، و در پایان شاعر آشکار می‌کند که این رنج‌کش روزگار خود اوست.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "از مستی خویشتن بسی شرمنده\r\nدل خورده دماغ سوخته جان کنده\r\nگه گریه به حال خود کند گه خنده\r\nمحنت کش روزگار یعنی بنده",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز مستی خویشتن بسی شرمنده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل خورده دماغ سوخته جان کنده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگه گریه به حال خود کند گه خنده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمحنت‌کش روزگار یعنی بنده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "از مستی خویشتن بسی شرمنده",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از مستی و بی‌خودی خود بسیار شرمسارم؛ دلم غصه خورده، حالم آشفته و تلخ شده و جانم به لب رسیده و رنج فراوان کشیده است."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "گه گریه به حال خود کند گه خنده",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گاهی بر حال خود می‌گرید و گاهی بر آن می‌خندد؛ آن رنج‌کشیدهٔ روزگار که از او سخن می‌گویم، همین من هستم."
     },
     {
       "VOrder": 4,

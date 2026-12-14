@@ -1,0 +1,56 @@
+{
+  "Id": 154363,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۷۴۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۷۴۰",
+  "FullUrl": "/taleb/divan/robaee/sh740",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی دگرگونی حال شاعر را از دیروز تا امروز نشان می‌دهد. دیروز، با همهٔ راحت‌طلبی، هوای سفر و گشت‌وگذار در سر داشت. امروز پا در دامن کشیده، گوشه‌نشین شده و کلاه درویشی بر سر گذاشته است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یشی",
+      "PlainText": "دی باهمه تازکی و راحت کیشی\r\nمی پخت سرم خیال سیر اندیشی\r\nپایم کند امروز بدامن خویشی\r\nفرقم بکلاه گوشه درویشی",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدی باهمه تازکی و راحت کیشی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌پخت سرم خیال سیر اندیشی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eپایم کند امروز بدامن خویشی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفرقم بکلاه گوشهٔ درویشی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دی باهمه تازکی و راحت کیشی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دیروز با همهٔ نازپروردگی و راحت‌طلبی‌ام، در سرم اندیشهٔ سفر و گشت‌وگذار در جهان می‌پخت و هوای رفتن داشتم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "می‌پخت سرم خیال سیر اندیشی",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "پایم کند امروز بدامن خویشی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اما امروز پایم با دامنم خویشاوند شده است، یعنی پا در دامن کشیده‌ام و گوشه‌نشین شده‌ام. سرم نیز با گوشهٔ کلاه درویشی آشنا شده و به قناعت و درویشی رسیده‌ام."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "فرقم بکلاه گوشهٔ درویشی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

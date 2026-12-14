@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh111",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل عاشقانه از قدرت معشوق بر عاشق سخن می‌گوید. نفس معشوق مانند نفس عیسی مرده را زنده می‌کند، و نگاهش عاشق را اسیر کرده است؛ همان‌گونه که محمود اسیر ایاز شد و شاهباز اسیر تذرو. در پایان، شاعر با تخلص «خاقان» به غزل خود می‌بالد و می‌گوید امیرخسرو دهلوی و سعدی نیز با خواندن آن جان نثارش می‌کنند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "دم تو جان به مرده بخشد باز\r\nتو پیمبر نه ای به این اعجاز\r\nدل محمود بر دو چشم ایاز\r\nشد کبوتر اسیر چنگل باز\r\nبا سپاه غمت چه چاره کند\r\nدل بیچاره در شبان دراز\r\nبر دلم تیر غمزه اش بنشست\r\nجان بود مزد شست تیرانداز\r\nسحر چشم تذرو رعنا بین\r\nکز مژه دوخت دیده شهباز\r\nگر بخوانند این غزل خاقان\r\nآن دو دانشور سخن پرداز\r\nنقد جان را نثار می سازند\r\nخسرو از هند و سعدی از شیراز",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدم تو جان به مرده بخشد باز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتو پیمبر نه‌ای به این اعجاز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل محمود بر دو چشم ایاز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشد کبوتر اسیر چنگل باز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا سپاه غمت چه چاره کند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل بیچاره در شبان دراز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر دلم تیر غمزه‌اش بنشست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجان بود مزد شست تیرانداز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسحر چشم تذرو رعنا بین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکز مژه دوخت دیده شهباز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر بخوانند این غزل خاقان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن دو دانشور سخن‌پرداز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنقد جان را نثار می‌سازند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخسرو از هند و سعدی از شیراز\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 7
+      "CoupletsCount": 7,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "دم تو جان به مرده بخشد باز",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: نفس تو مانند نفس عیسی مرده را دوباره زنده می‌کند؛ با آنکه پیامبر نیستی، چنین معجزه‌ای داری."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "دل محمود بر دو چشم ایاز",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دل محمود گرفتار دو چشم ایاز شد؛ گویی کبوتری اسیر چنگال باز شده است. یعنی عاشق، حتی اگر پادشاه باشد، در برابر معشوق ناتوان است."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "با سپاه غمت چه چاره کند",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دل بیچاره در شب‌های دراز هجران در برابر لشکر غم عشق تو چه چاره‌ای می‌تواند داشته باشد؟"
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "بر دلم تیر غمزه‌اش بنشست",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تیر نگاه و ناز او بر دلم نشست و کارگر افتاد. پاداش شست و مهارت چنین تیراندازی، جان من است و باید جان را نثارش کرد."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "سحر چشم تذرو رعنا بین",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: جادوی چشم معشوق را ببین که مانند تذرو زیباخرامی است و با مژه‌اش چشم شاهباز را دوخت. یعنی شکار ناتوان، شکارچی نیرومند را از کار انداخته و معشوق، عاشق قدرتمند را رام کرده است."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "گر بخوانند این غزل خاقان",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای خاقان، اگر آن دو سخن‌سرای دانا این غزل را بخوانند..."
     },
     {
       "VOrder": 12,
@@ -109,7 +117,8 @@
       "Position": "Right",
       "Text": "نقد جان را نثار می‌سازند",
       "CoupletIndex": 6,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ...امیرخسرو از هند و سعدی از شیراز جان خود را در برابر آن نثار می‌کنند. شاعر در این بیت به شعر خود می‌بالد."
     },
     {
       "VOrder": 14,

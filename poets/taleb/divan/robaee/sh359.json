@@ -1,0 +1,56 @@
+{
+  "Id": 153982,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۵۹",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۵۹",
+  "FullUrl": "/taleb/divan/robaee/sh359",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی با اغراق، شدت سوز و اندوه درونی شاعر را نشان می‌دهد. آه او اگر به باغ برسد برگ‌های گل را مانند پر کلاغ سیاه می‌کند. جای پایش نیز هر جا بیفتد مانند فتیلهٔ داغ، اثر سوختگی بر زمین می‌گذارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اغافتد",
+      "PlainText": "گر آه مرا گذر سوی باغ افتد\r\nهر برگ ز گلبن چو پر زاغ افتد\r\nهرجا که نهم پای ز بس کز مردی\r\nنقش قدم فتیله داغ افتد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگر آه مرا گذر سوی باغ افتد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر برگ ز گلبن چو پر زاغ افتد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرجا که نهم پای ز بس کز مردی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنقش قدم فتیله داغ افتد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "گر آه مرا گذر سوی باغ افتد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر آه سوزان من به باغ برسد، هر برگ گل از دود و سوزش آن سیاه می‌شود و مانند پر کلاغ فرو می‌ریزد."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "هر برگ ز گلبن چو پر زاغ افتد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "هرجا که نهم پای ز بس کز مردی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر جا که پا بگذارم، از شدت سوز درونم، جای پایم مانند فتیلهٔ داغ‌نهادن می‌شود و بر زمین نشان سوختگی می‌گذارد. عبارت «ز بس کز مردی» روشن نیست؛ شاید مقصود این باشد که این سوز را از سر مردانگی و تاب‌آوری با خود دارم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "نقش قدم فتیله داغ افتد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

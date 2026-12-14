@@ -1,0 +1,56 @@
+{
+  "Id": 154025,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۰۲ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۰۲ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh402",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از ستم آسمان و انبوه دشمنانی می‌نالد که بر سرش ایستاده‌اند. سپس داغ دیوانگی عاشقانه‌اش را می‌ستاید. این داغ چنان سرخ و درخشان است که گل از رونق افتاده و بلبل دیگر آهنگ گلستان نمی‌کند.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ونمبرسر",
+      "PlainText": "تا هست سپهر نیلگونم بر سر\r\nدشمن بود از هوی فزونم برسر\r\nبلبل نکند سوی گلستان آهنگ\r\nتا دیده گل داغ جنونم برسر",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا هست سپهر نیلگونم بر سر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدشمن بود از هوی فزونم برسر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبلبل نکند سوی گلستان آهنگ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا دیده گل داغ جنونم برسر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "تا هست سپهر نیلگونم بر سر",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا وقتی این آسمان کبود بالای سر من است، دشمنانی که بر سرم ایستاده‌اند از هوا هم بیشترند. یعنی گردون خود دشمن من است و از هر سو دشمن مرا فراگرفته است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "دشمن بود از هوی فزونم برسر",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بلبل نکند سوی گلستان آهنگ",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از وقتی گل داغ دیوانگی را بر سر من دیده، بلبل دیگر به سوی گلستان نمی‌رود. داغ جنون من سرخ‌تر و زیباتر از گل است. گل در برابر آن از رونق افتاده و بلبل هم از گلستان روی گردانده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تا دیده گل داغ جنونم برسر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

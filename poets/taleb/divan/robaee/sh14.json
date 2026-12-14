@@ -1,0 +1,56 @@
+{
+  "Id": 153637,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۴",
+  "FullUrl": "/taleb/divan/robaee/sh14",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی دربارهٔ حنابستن معشوق است. شاعر نخست دست حنابستهٔ معشوق را می‌ستاید که رنگ گل و بوی حنا دارد. سپس با بازی با تعبیر «رنگ بر روی»، سرخی حنا را نشانهٔ سرافرازی آن از سودن رو بر پای معشوق می‌شمارد. همین سرافرازی رشک عاشق را برمی‌انگیزد، تا آنجا که تاب دیدن آن را ندارد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ویحنا",
+      "PlainText": "ای میل ملاقات کفت سوی حنا\r\nوی دست خوشت رنگ گل و بوی حنا\r\nتا رخ بکف پای تو سود از غیرت\r\nنتوانم دید رنگ بر روی حنا",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای میل ملاقات کفت سوی حنا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوی دست خوشت رنگ گل و بوی حنا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا رخ بکف پای تو سود از غیرت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنتوانم دید رنگ بر روی حنا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای میل ملاقات کفت سوی حنا",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای کسی که کف دستت میل دیدار و همنشینی با حنا دارد، و ای که دست زیبایت رنگ گل و بوی خوش حنا را گرفته است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وی دست خوشت رنگ گل و بوی حنا",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "تا رخ بکف پای تو سود از غیرت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از وقتی که حنا چهره‌اش را به کف پای تو مالیده، از رشک نمی‌توانم ببینم که روی حنا رنگ و آبرو و شادابی پیدا کرده است. سرخی حنا را نشانهٔ سرافرازی او از تماس با پای معشوق گرفته و خود بر آن حسد می‌برد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "نتوانم دید رنگ بر روی حنا",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -6,7 +6,7 @@
   "FullUrl": "/hazin/manavi-hz/safir-e-del/sh26",
   "SourceName": "پروژهٔ بازبینی OCR",
   "SourceUrlSlug": "ocr",
-  "PoemSummary": "هوش مصنوعی: در این شعر، شاعر داستان شب خود را در نشابور و نزد قبر عطار روایت می‌کند. او در حالی که مراقب و آگاه است، به سخنانی از یک پیر راه گوش می‌دهد. این پیر به کسانی که عاشق هستند، توصیه می‌کند که از طلب مراد خود دست بکشند. پس از این صحبت، شاعر متوجه می‌شود که پیر سکوت کرده و به تأمل فرو رفته است. این شعر به جستجوی معانی عمیق عشق و دوری از خواسته‌ها می‌پردازد.",
+  "PoemSummary": "هوش مصنوعی: حزین در این حکایت کوتاه شبی را روایت می‌کند که در نیشابور بر سر مزار عطار به مراقبه نشسته بود. در نیمه‌شب حالش صفا یافت و از روح عطار این پند را شنید که عاشق راستین نباید مرادی برای خود بخواهد. پس از این سخنِ گوهرگونه، پیر خاموش شد و همین یک جمله چکیدهٔ پیام حکایت است: ترک خواستِ خود در راه عشق.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "شبی در نشابور مأوای من\r\nبه تقدیر فرمانده ذوالمنن\r\nسرتربت پاک عطار بود\r\nدلم آگه و دیده بیدار بود\r\nمراقب نشستم چو نیمی ز شب\r\nصفا یافت وقتم صفایی عجب\r\nشنیدم که می گفت آن پیر راه\r\nاگر مرد عشقی مرادی مخواه\r\nچو این حرف ازو گوهر گوش شد\r\nز گفتار لب بست و خاموش شد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشبی در نشابور مأوای من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه تقدیر فرمانده ذوالمنن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرتربت پاک عطار بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدلم آگه و دیده بیدار بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمراقب نشستم چو نیمی ز شب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصفا یافت وقتم، صفایی عجب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشنیدم که می گفت آن پیر راه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاگر مرد عشقی، مرادی مخواه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو این حرف ازو گوهر گوش شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز گفتار لب بست و خاموش شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ن",
       "PlainText": "شبی در نشابور مأوای من\r\nبه تقدیر فرمانده ذوالمنن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشبی در نشابور مأوای من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه تقدیر فرمانده ذوالمنن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "اربود",
       "PlainText": "سرتربت پاک عطار بود\r\nدلم آگه و دیده بیدار بود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرتربت پاک عطار بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدلم آگه و دیده بیدار بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ب",
       "PlainText": "مراقب نشستم چو نیمی ز شب\r\nصفا یافت وقتم صفایی عجب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمراقب نشستم چو نیمی ز شب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصفا یافت وقتم، صفایی عجب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "اه",
       "PlainText": "شنیدم که می گفت آن پیر راه\r\nاگر مرد عشقی مرادی مخواه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشنیدم که می گفت آن پیر راه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاگر مرد عشقی، مرادی مخواه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "وششد",
       "PlainText": "چو این حرف ازو گوهر گوش شد\r\nز گفتار لب بست و خاموش شد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو این حرف ازو گوهر گوش شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز گفتار لب بست و خاموش شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: یک شب در نشابور، به سرنوشت و ارده فرمانده ذوالمنن پناه بردم."
+      "CoupletSummary": "هوش مصنوعی: شاعر می‌گوید شبی به تقدیر خداوندِ صاحب نعمت‌ها و فرمانروای عالم، جایگاه و منزلم در نیشابور بود."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: در خاک پاک عطار، سرم بود و دلم آگاه و چشمانم بیدار و روشنگر بود."
+      "CoupletSummary": "هوش مصنوعی: آن شب بر سر مزار پاک عطار بودم؛ دلم هشیار و آگاه و چشمم بیدار بود."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: در نیمه‌های شب، با دقت نشسته‌ام و وقتی که آرامش به من دست می‌دهد، حسی عجیب از خوشبختی را تجربه می‌کنم."
+      "CoupletSummary": "هوش مصنوعی: در حال مراقبه نشسته بودم و چون نیمی از شب گذشت، حال و وقتم صفا و روشنی شگفتی یافت."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: می‌گفتند آن سالخورده با تجربه که اگر کسی عاشق واقعی باشد، نباید خواسته‌ای جز عشق داشته باشد."
+      "CoupletSummary": "هوش مصنوعی: شنیدم که آن پیر طریقت، یعنی عطار، می‌گفت: اگر اهل عشق هستی، هیچ مراد و خواسته‌ای برای خود مخواه."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: وقتی این سخن از او به گوش رسید، دیگر چیزی نگفت و سکوت کرد."
+      "CoupletSummary": "هوش مصنوعی: چون این سخن از او همچون گوهری آویزهٔ گوش من شد، او از سخن گفتن لب فروبست و خاموش شد."
     },
     {
       "VOrder": 10,

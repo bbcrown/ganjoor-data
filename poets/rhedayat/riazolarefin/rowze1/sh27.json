@@ -6,7 +6,7 @@
   "FullUrl": "/rhedayat/riazolarefin/rowze1/sh27",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: آقاحسین خان فردی با ویژگی‌های برجسته‌ای چون تحصیل علم، کمک به فقرا و ارتباط با عرفا بود. او با طرز بیان فصیح، مثنوی‌ای به نام \u0022مثنوی به طرز بوستان شیخ سعدی\u0022 به حجم ده هزار بیت سروده است. اشعار او به مضامینی چون آزادی، دل‌سوزی و نیکی به دیگران پرداخته و از ابیاتش می‌توان به نکات حکمت‌آمیز درباره زندگی و رفتار انسان‌ها اشاره کرد. او در پی درک معنای زندگی و توجه به احوال دیگران بود و به اهمیت بخشش و کمک به نیازمندان تاکید داشت. همچنین در اشعارش به پرهیز از کینه و اهمیت نیکویی و جوانمردی اشاره می‌کند. در نهایت، او به این نتیجه می‌رسد که سکوت و رنجش در زندگی انسانی نباید باعث آسیب به دیگران شود.",
+  "PoemSummary": "هوش مصنوعی: هدایت در این بخش از ریاض العارفین اسیری اصفهانی، یعنی آقاحسین خان، را درویشی خوش‌خلق و همنشین عارفان معرفی می‌کند که مثنوی‌ای ده‌هزاربیتی به شیوهٔ بوستان سروده است. سپس نمونه‌هایی از شعر او می‌آورد: دو غزل‌گونهٔ کوتاه دربارهٔ ناتوانی و بی‌نصیبی، و چند حکایت اخلاقی به سبک سعدی. این حکایت‌ها از پرهیز از کینه و آزار، مکافات عمل، نیکی به یتیمان، ارزش عیب‌گویی صادقانه، ناپایداری قدرت، و تحمل رنج برای آسودگی دیگران سخن می‌گویند.」",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "گرفتم آنکه گشایند پای بسته ما\r\nچه می کنند به بال و پر شکسته ما\r\nگواه اینکه نه رند و نه زاهدیم بس است\r\nپیاله تهی و سبحه گسسته ما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرفتم آنکه گشایند پای بستهٔ ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچه می‌کنند به بال و پر شکستهٔ ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگواه اینکه نه رند و نه زاهدیم بس است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیالهٔ تهی و سُبحهٔ گسستهٔ ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 3
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ستهما",
       "PlainText": "گرفتم آنکه گشایند پای بسته ما\r\nچه می کنند به بال و پر شکسته ما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگرفتم آنکه گشایند پای بستهٔ ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچه می‌کنند به بال و پر شکستهٔ ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ا",
       "PlainText": "گواه اینکه نه رند و نه زاهدیم بس است\r\nپیاله تهی و سبحه گسسته ما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگواه اینکه نه رند و نه زاهدیم بس است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپیالهٔ تهی و سُبحهٔ گسستهٔ ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 3,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "اند",
       "PlainText": "خوش است این باغ اما باغبانش حیف نتواند\r\nگلی بر شاخسار و بلبلی در آشیان بیند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخوش است این باغ اما باغبانش حیف نتواند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگلی بر شاخسار و بلبلی در آشیان بیند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 2,
+      "MetreRefSectionIndex": 20
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "هر",
       "PlainText": "به کسری چه خوش گفت بوذر جمهر\r\nکه تا می خرامد به کامت سپهر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه کسری چه خوش گفت بوذر جمهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه تا می‌خرامد به کامت سپهر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 19
     },
     {
       "Index": 6,
@@ -67,7 +76,9 @@
       "RhymeLetters": "رزددلت",
       "PlainText": "مبادا به کس کینه ورزد دلت\r\nملرزان دلی تا نلرزد دلت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمبادا به کس کینه ورزد دلت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eملرزان دلی تا نلرزد دلت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 19
     },
     {
       "Index": 7,
@@ -77,7 +88,9 @@
       "RhymeLetters": "اد",
       "PlainText": "یکی اره بر پای سروی نهاد\r\nبه دست وی آن سرو از پا فتاد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی اره بر پای سروی نهاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه دست وی آن سرو از پا فتاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 19
     },
     {
       "Index": 8,
@@ -87,7 +100,9 @@
       "RhymeLetters": "ست",
       "PlainText": "دگر روز دادش مکافات دست\r\nکه از سروی افتاد پایش شکست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگر روز دادش مکافات دست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه از سروی افتاد پایش شکست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 19
     },
     {
       "Index": 9,
@@ -97,7 +112,9 @@
       "RhymeLetters": "ده",
       "PlainText": "چه نیکو به زن گفت دهقان ده\r\nکه نانی به ایتام همسایه ده",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه نیکو به زن گفت دهقان ده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه نانی به ایتام همسایه ده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 19
     },
     {
       "Index": 10,
@@ -107,7 +124,9 @@
       "RhymeLetters": "امما",
       "PlainText": "که چون ما نمانیم ز انعام ما\r\nگرسنه نمانند ایتام ما",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه چون ما نمانیم ز انعام ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرسنه نمانند ایتام ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 19
     },
     {
       "Index": 11,
@@ -117,7 +136,9 @@
       "RhymeLetters": "گردیدمی",
       "PlainText": "به دوران دو کس را اگر دیدمی\r\nبه گرد سر هر دو گردیدمی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه دوران دو کس را اگر دیدمی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه گرد سر هر دو گردیدمی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 19
     },
     {
       "Index": 12,
@@ -127,7 +148,9 @@
       "RhymeLetters": "ن",
       "PlainText": "یکی آنکه گوید بد من به من\r\nدگر آنکه پرسد بدخویشتن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی آنکه گوید بد من به من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدگر آنکه پرسد بدخویشتن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 19
     },
     {
       "Index": 13,
@@ -137,7 +160,9 @@
       "RhymeLetters": "رد",
       "PlainText": "دلم سوخت بر سالکی ره نورد\r\nکه می گفت با حسرت و سوز و درد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدلم سوخت بر سالکی ره نورد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه می‌گفت با حسرت و سوز و درد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 19
     },
     {
       "Index": 14,
@@ -147,7 +172,9 @@
       "RhymeLetters": "افتم",
       "PlainText": "که عمری در این راه بشتافتم\r\nنه رستم نه وارسته ام یافتم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه عمری در این راه بشتافتم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه رستم نه وارسته‌ام یافتم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 19
     },
     {
       "Index": 15,
@@ -157,7 +184,9 @@
       "RhymeLetters": "ست",
       "PlainText": "بر آن تخت زرین که جم می نشست\r\nشنیدم چو برخاست این نقش بست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر آن تخت زرین که جم می‌نشست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشنیدم چو برخاست این نقش بست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 19
     },
     {
       "Index": 16,
@@ -167,7 +196,9 @@
       "RhymeLetters": "رخاستن",
       "PlainText": "چو باید از این تخت درخاستن\r\nنیرزد نشستن به برخاستن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو باید از این تخت درخاستن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیرزد نشستن به برخاستن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 19
     },
     {
       "Index": 17,
@@ -177,7 +208,9 @@
       "RhymeLetters": "س",
       "PlainText": "یکی از اسیران شیرین نفس\r\nنمی راند در بزم از خود مگس",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی از اسیران شیرین نفس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنمی‌راند در بزم از خود مگس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 19
     },
     {
       "Index": 18,
@@ -187,7 +220,9 @@
       "RhymeLetters": "گران",
       "PlainText": "که چون گیرد از راندن من گران\r\nمبادا دهد زحمت دیگران",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه چون گیرد از راندن من گران\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمبادا دهد زحمت دیگران\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 19
     },
     {
       "Index": 19,
@@ -198,7 +233,8 @@
       "PlainText": "به کسری چه خوش گفت بوذر جمهر\r\nکه تا می خرامد به کامت سپهر\r\nمبادا به کس کینه ورزد دلت\r\nملرزان دلی تا نلرزد دلت\r\nیکی اره بر پای سروی نهاد\r\nبه دست وی آن سرو از پا فتاد\r\nدگر روز دادش مکافات دست\r\nکه از سروی افتاد پایش شکست\r\nچه نیکو به زن گفت دهقان ده\r\nکه نانی به ایتام همسایه ده\r\nکه چون ما نمانیم ز انعام ما\r\nگرسنه نمانند ایتام ما\r\nبه دوران دو کس را اگر دیدمی\r\nبه گرد سر هر دو گردیدمی\r\nیکی آنکه گوید بد من به من\r\nدگر آنکه پرسد بدخویشتن\r\nدلم سوخت بر سالکی ره نورد\r\nکه می گفت با حسرت و سوز و درد\r\nکه عمری در این راه بشتافتم\r\nنه رستم نه وارسته ام یافتم\r\nبر آن تخت زرین که جم می نشست\r\nشنیدم چو برخاست این نقش بست\r\nچو باید از این تخت درخاستن\r\nنیرزد نشستن به برخاستن\r\nیکی از اسیران شیرین نفس\r\nنمی راند در بزم از خود مگس\r\nکه چون گیرد از راندن من گران\r\nمبادا دهد زحمت دیگران",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه کسری چه خوش گفت بوذر جمهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه تا می‌خرامد به کامت سپهر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمبادا به کس کینه ورزد دلت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eملرزان دلی تا نلرزد دلت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی اره بر پای سروی نهاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه دست وی آن سرو از پا فتاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدگر روز دادش مکافات دست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه از سروی افتاد پایش شکست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچه نیکو به زن گفت دهقان ده\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه نانی به ایتام همسایه ده\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه چون ما نمانیم ز انعام ما\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگرسنه نمانند ایتام ما\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn7\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه دوران دو کس را اگر دیدمی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه گرد سر هر دو گردیدمی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn8\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی آنکه گوید بد من به من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدگر آنکه پرسد بدخویشتن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn9\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدلم سوخت بر سالکی ره نورد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه می‌گفت با حسرت و سوز و درد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn10\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه عمری در این راه بشتافتم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنه رستم نه وارسته‌ام یافتم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn11\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر آن تخت زرین که جم می‌نشست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشنیدم چو برخاست این نقش بست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn12\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو باید از این تخت درخاستن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنیرزد نشستن به برخاستن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn13\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی از اسیران شیرین نفس\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنمی‌راند در بزم از خود مگس\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn14\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه چون گیرد از راندن من گران\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمبادا دهد زحمت دیگران\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 14
+      "CoupletsCount": 14,
+      "MetreId": 23
     },
     {
       "Index": 20,
@@ -209,7 +245,8 @@
       "PlainText": "خوش است این باغ اما باغبانش حیف نتواند\r\nگلی بر شاخسار و بلبلی در آشیان بیند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخوش است این باغ اما باغبانش حیف نتواند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگلی بر شاخسار و بلبلی در آشیان بیند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 2
     }
   ],
   "Verses": [
@@ -218,7 +255,7 @@
       "Position": "Paragraph",
       "Text": "آقاحسین خان نام داشته و بر تحصیل مراتب علیا همت می‌گماشته. اوقاتش به خدمت فقرا مصروف و خاطرش به صحبت عرفا مشعوف. سالکی خلیق و خوشحال و درویشی شفیق و صاحب کمال بوده. مثنوی به طرز بوستان شیخ سعدی به قرب ده هزار بیت منظوم نموده. نهایت فصاحت دارد. از آن جناب نوشته شد:",
       "CoupletIndex": 0,
-      "CoupletSummary": "هوش مصنوعی: آقاحسین خان فردی پرعلم و اندیشمند بوده و تلاش زیادی برای بالا بردن دانش خود کرده است. وقتش را به کمک به فقرا اختصاص داده و از معاشرت با عرفا لذت می‌برده است. او شخصیتی خوشرو و شاداب داشته و به درویشی عاطفی و کامل شناخته می‌شود. همچنین، او مثنوی معناداری به سبک بوستان شیخ سعدی نوشته که به حدود ده هزار بیت می‌رسد و در کلام خود بسیار فصیح و شیوا است."
+      "CoupletSummary": "هوش مصنوعی: نام اسیری اصفهانی آقاحسین خان بوده و همتش را صرف رسیدن به مرتبه‌های بلند معنوی می‌کرده است. وقتش را به خدمت درویشان می‌گذرانده و از همنشینی با عارفان شاد بوده است. او رهروی خوش‌خلق و درویشی مهربان و باکمال بوده و مثنوی‌ای نزدیک به ده هزار بیت به شیوهٔ بوستان سعدی سروده که بسیار فصیح است. نمونه‌هایی از شعرش در پی می‌آید."
     },
     {
       "VOrder": 2,
@@ -227,7 +264,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: من فهمیدم که کسانی که به ما کمک می‌کنند تا از بند و موانع آزاد شویم، چه کارهایی با بال‌ها و پرهای شکسته‌ی ما می‌کنند."
+      "CoupletSummary": "هوش مصنوعی: گیرم که بند از پای ما بگشایند؛ با بال و پر شکستهٔ ما چه خواهند کرد؟ یعنی آزادی از بند سودی ندارد، چون توان پرواز در ما نمانده است."
     },
     {
       "VOrder": 3,
@@ -244,7 +281,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: این جمله نشان می‌دهد که نه ما آدم‌های شریر و تندخو هستیم و نه افراد زاهد و متعصب. فقط کافی است که به وضعیت هم‌اکنون خودمان نگاه کنیم؛ پیالهٔ خالی و تسبیحی که پاره شده، نمایانگر حالتی از عدم وابستگی به مادیات و عادات سخت‌گیرانه است."
+      "CoupletSummary": "هوش مصنوعی: گواه اینکه ما نه رندیم و نه زاهد، همین بس که پیالهٔ ما خالی است و تسبیح ما پاره شده است؛ نه از می بهره‌ای داریم و نه از عبادت."
     },
     {
       "VOrder": 5,
@@ -267,7 +304,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 20,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: این باغ زیباست، اما افسوس که نگهدار آن نمی‌تواند گلی روی شاخه‌ها ببیند و بلبل را در لانه‌اش مشاهده کند."
+      "CoupletSummary": "هوش مصنوعی: این باغ خوش است، اما افسوس که باغبانش نمی‌تواند گلی بر شاخه و بلبلی در لانه ببیند؛ یعنی کسی که باغ را پرورده از بهره و تماشای آن بی‌نصیب است."
     },
     {
       "VOrder": 8,
@@ -289,7 +326,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 19,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: بوذر جمهر با لحن خوشی به کسری گفت که تا زمانی که آسمان به خواسته‌ات پاسخ می‌دهد، تو هم در آرامش و خوشی قدم بردار."
+      "CoupletSummary": "هوش مصنوعی: بزرگمهر به انوشیروان سخنی نیکو گفت: اکنون که روزگار به کام تو می‌گردد،"
     },
     {
       "VOrder": 11,
@@ -306,7 +343,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 19,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: احتیاط کن که به کسی کینه نوریزی، تا قلبت آرام باشد و نلرزد."
+      "CoupletSummary": "هوش مصنوعی: مبادا دلت با کسی کینه بورزد؛ دل کسی را مترسان و میازار تا دل خودت نیز نلرزد و گرفتار نشود."
     },
     {
       "VOrder": 13,
@@ -323,7 +360,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 19,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: یک نفر اره‌ای را بر پای درختی گذاشت و هنگامی که به کار خود ادامه داد، آن درخت از جای خود افتاد."
+      "CoupletSummary": "هوش مصنوعی: کسی اره بر پای درخت سروی گذاشت و آن سرو به دست او از پا افتاد."
     },
     {
       "VOrder": 15,
@@ -340,7 +377,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 19,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: روزی دیگر، او که دستش را به طعنه و ناز برداشت، نتیجه‌اش را دید که مانند درختی که به زمین افتاده، پایش شکست."
+      "CoupletSummary": "هوش مصنوعی: روز بعد روزگار سزای کارش را داد: از درخت سروی افتاد و پایش شکست؛ یعنی هر کار بد مکافاتی همانند خود دارد."
     },
     {
       "VOrder": 17,
@@ -363,7 +400,7 @@
       "CoupletIndex": 10,
       "SectionIndex1": 19,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: یک کشاورز به زنی گفت که چقدر خوب است اگر به یتیمان همسایه کمک کنی و نان و غذای لازم را به آن‌ها بدهی."
+      "CoupletSummary": "هوش مصنوعی: کشاورز روستا چه نیکو به همسرش گفت: نانی به یتیمان همسایه بده،"
     },
     {
       "VOrder": 20,
@@ -380,7 +417,7 @@
       "CoupletIndex": 11,
       "SectionIndex1": 19,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: زمانی که ما دیگر در میان نباشیم، فرزندان یتیم ما از نعمت‌ها و خوبی‌هایی که داشتیم، بی‌نصیب نخواهند ماند."
+      "CoupletSummary": "هوش مصنوعی: تا وقتی ما از دنیا رفتیم، به پاداش این بخشش، یتیمان ما گرسنه نمانند."
     },
     {
       "VOrder": 22,
@@ -403,7 +440,7 @@
       "CoupletIndex": 13,
       "SectionIndex1": 19,
       "SectionIndex2": 11,
-      "CoupletSummary": "هوش مصنوعی: اگر در دوران زندگی دو نفر را می‌دیدم، به دور هر دو آن‌ها می‌چرخیدم."
+      "CoupletSummary": "هوش مصنوعی: اگر در روزگار دو کس را می‌دیدم، گرد سر هر دو می‌گشتم و خود را فدایشان می‌کردم:"
     },
     {
       "VOrder": 25,
@@ -420,7 +457,7 @@
       "CoupletIndex": 14,
       "SectionIndex1": 19,
       "SectionIndex2": 12,
-      "CoupletSummary": "هوش مصنوعی: یک نفر وجود دارد که از من بد می‌گوید و نفر دیگری هست که از خُوی خود می‌پرسد و در جستجوی حقیقت است."
+      "CoupletSummary": "هوش مصنوعی: یکی آنکه عیب مرا رو در رو به خودم بگوید، و دیگری آنکه از عیب خودش بپرسد و جویای آن باشد."
     },
     {
       "VOrder": 27,
@@ -443,7 +480,7 @@
       "CoupletIndex": 16,
       "SectionIndex1": 19,
       "SectionIndex2": 13,
-      "CoupletSummary": "هوش مصنوعی: دل من برای شخصی که در مسیر زندگی خود گام برداشته و با احساس اندوه و افسوس حرف می‌زد، بسیار ناراحت شد."
+      "CoupletSummary": "هوش مصنوعی: دلم برای رهرویی راه‌پیما سوخت که با حسرت و سوز و درد می‌گفت:"
     },
     {
       "VOrder": 30,
@@ -460,7 +497,7 @@
       "CoupletIndex": 17,
       "SectionIndex1": 19,
       "SectionIndex2": 14,
-      "CoupletSummary": "هوش مصنوعی: من سال‌ها در این مسیر تلاش کرده‌ام، اما نه قهرمان هستم نه از مشکلات رهایی یافته‌ام."
+      "CoupletSummary": "هوش مصنوعی: عمری در این راه شتافتم، اما نه خودم رهایی یافتم و نه انسان وارسته و آزاده‌ای پیدا کردم."
     },
     {
       "VOrder": 32,
@@ -483,7 +520,7 @@
       "CoupletIndex": 19,
       "SectionIndex1": 19,
       "SectionIndex2": 15,
-      "CoupletSummary": "هوش مصنوعی: بر روی تخت طلایی که جمشید در آن می‌نشست، شنیدم که به محضی که او از آن برخاست، این تصویر شکل گرفت."
+      "CoupletSummary": "هوش مصنوعی: شنیدم که بر آن تخت زرینی که جمشید بر آن می‌نشست، وقتی او برخاست این نوشته نقش بست:"
     },
     {
       "VOrder": 35,
@@ -500,7 +537,7 @@
       "CoupletIndex": 20,
       "SectionIndex1": 19,
       "SectionIndex2": 16,
-      "CoupletSummary": "هوش مصنوعی: اگر قرار باشد که از این مقام و جایگاه بلند پایین بیایم، نشستن در آن موقعیت به پا خواستن و ترک آن ارزشش را ندارد."
+      "CoupletSummary": "هوش مصنوعی: چون سرانجام باید از این تخت برخاست، نشستن بر آن به رنج برخاستن نمی‌ارزد؛ یعنی قدرت دنیا ناپایدار است و ارزش دل بستن ندارد."
     },
     {
       "VOrder": 37,
@@ -523,7 +560,7 @@
       "CoupletIndex": 22,
       "SectionIndex1": 19,
       "SectionIndex2": 17,
-      "CoupletSummary": "هوش مصنوعی: یکی از اسیران شیرین‌سخن در مجالس خوش‌گذرانی، هرگز نه از خود ترس و نه از کسی مگس را می‌راند."
+      "CoupletSummary": "هوش مصنوعی: یکی از اسیران خوش‌سخن در مجلس مگس را از خود نمی‌راند."
     },
     {
       "VOrder": 40,
@@ -540,7 +577,7 @@
       "CoupletIndex": 23,
       "SectionIndex1": 19,
       "SectionIndex2": 18,
-      "CoupletSummary": "هوش مصنوعی: هرگاه از من به سختی کار کشیده شود، نگذارم که این زحمت به دیگران منتقل شود."
+      "CoupletSummary": "هوش مصنوعی: زیرا می‌گفت اگر مگس از راندن من آزرده شود، مبادا به سراغ دیگران برود و آنان را آزار دهد؛ پس رنج را خود تحمل می‌کرد تا به دیگران نرسد."
     },
     {
       "VOrder": 42,

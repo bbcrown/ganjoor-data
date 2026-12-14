@@ -1,0 +1,56 @@
+{
+  "Id": 154113,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۹۰ - ۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۹۰ - ۳",
+  "FullUrl": "/taleb/divan/robaee/sh490",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی ستایش باده در دوران جوانی است. گوینده می‌گوید یک جرعه از آن را با عمر جاودان و یک قطره‌اش را با آب حیات عوض نمی‌کند. نکتهٔ پایانی آن است که حتی شرابی که خمارش چون مرگ جانکاه است، از زندگی جاوید برتر شمرده می‌شود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انیندهیم",
+      "PlainText": "ما باده ز دست در جوانی ندهیم\r\nیک جرعه بعمر جاودانی ندهیم\r\nزآن می که خمارش چو خمار اجل است\r\nیک قطره بآب زندگانی ندهیم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما باده ز دست در جوانی ندهیم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک جرعه بعمر جاودانی ندهیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزآن می که خمارش چو خمار اجل است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک قطره بآب زندگانی ندهیم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ما باده ز دست در جوانی ندهیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ما در روزگار جوانی باده را از دست نمی‌گذاریم و حتی یک جرعه از آن را با عمر جاودان هم عوض نمی‌کنیم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "یک جرعه بعمر جاودانی ندهیم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "زآن می که خمارش چو خمار اجل است",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از آن شرابی که خماری‌اش به سختیِ مرگ است، یک قطره را هم با آب حیات معاوضه نمی‌کنیم؛ یعنی حتی رنج خمارش برای ما از جاودانگی ارزشمندتر است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "یک قطره بآب زندگانی ندهیم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

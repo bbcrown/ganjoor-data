@@ -6,7 +6,7 @@
   "FullUrl": "/shahnematollah/masnavish/sh80",
   "SourceName": "کتابخانهٔ تصوف",
   "SourceUrlSlug": "sufi",
-  "PoemSummary": "هوش مصنوعی: شعر بیانگر عشق و نزدیکی به خداوند است. شاعر به اهمیت رابطه با خدا اشاره می‌کند و می‌گوید اگر کسی بخواهد به حقیقت و علم والدنیا برسد، تنها با اتصال به خدا می‌تواند به این مقام برسد. در این راه، نه پیامبری و نه فرشته‌ای به یاری او می‌آید. وقتی خانه دل از غیر پر شود، تنها خداوند در آنجا باقی می‌ماند.",
+  "PoemSummary": "هوش مصنوعی: این مثنوی کوتاه شرحی صوفیانه بر حدیث «لی مع‌الله وقت» است. شاعر می‌گوید پیامبر را لحظه‌ای با خدا بود که در آن نه پیامبری و نه فرشته‌ای مقرّب به حریم او راه نداشت. نتیجه می‌گیرد که چون دل از غیر خدا تهی شود، جز حق کسی در آن نمی‌ماند.",
   "Metre": {
     "Id": 9,
     "Rhythm": "فعلاتن مفاعلن فعلن (خفیف مسدس مخبون)"
@@ -21,7 +21,8 @@
       "PlainText": "لی مع الله حدیث خواجه ماست\r\nآنکه عالم به نور خود آراست\r\nگفت وقتی مرا شود حاصل\r\nکه شوم تا به حضرتش واصل\r\nنه نبی نه ملک بود یارش\r\nفهم فرما لطیف اسراش\r\nخانه چون گشت خالی از اغیار \r\nلیس فی الدار غیره دیار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلی مع‌اللّه حدیث خواجهٔ ماست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآنکه عالم به نور خود آراست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت وقتی مرا شود حاصل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه شوم تا به حضرتش واصل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنه نبی نه ملک بود یارش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفهم فرما لطیف اسراش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخانه چون گشت خالی از اغیار \u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلیس فی الدار غیره دیار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 9
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "است",
       "PlainText": "لی مع الله حدیث خواجه ماست\r\nآنکه عالم به نور خود آراست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلی مع‌اللّه حدیث خواجهٔ ماست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآنکه عالم به نور خود آراست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "اصل",
       "PlainText": "گفت وقتی مرا شود حاصل\r\nکه شوم تا به حضرتش واصل",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eگفت وقتی مرا شود حاصل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه شوم تا به حضرتش واصل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "ش",
       "PlainText": "نه نبی نه ملک بود یارش\r\nفهم فرما لطیف اسراش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنه نبی نه ملک بود یارش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفهم فرما لطیف اسراش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "یار",
       "PlainText": "خانه چون گشت خالی از اغیار \r\nلیس فی الدار غیره دیار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخانه چون گشت خالی از اغیار \u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلیس فی الدار غیره دیار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -72,7 +81,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: این بیت اشاره به کسی دارد که با نور الهی خود را تزئین کرده و از علم و دانش بالایی برخوردار است. در واقع، این فرد به قدری با خداوند ارتباط دارد که کلام او خود نمایانگر حقیقت و معرفت است."
+      "CoupletSummary": "هوش مصنوعی: حدیث «لی مع‌الله وقت» (مرا با خدا لحظه‌ای است) سخن سرور ما پیامبر است؛ همان کسی که جهان را با نور خود آراست و روشن کرد."
     },
     {
       "VOrder": 2,
@@ -89,7 +98,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: او گفت زمانی به خواسته‌ام می‌رسم که بتوانم به او نزدیك شوم و به او برسم."
+      "CoupletSummary": "هوش مصنوعی: پیامبر فرمود که مرا وقتی (حالتی) دست می‌دهد که تا پیشگاه حق می‌رسم و به او واصل می‌شوم."
     },
     {
       "VOrder": 4,
@@ -106,7 +115,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: خدایی که یار اوست نه پیامبر است و نه فرشته، بلکه درک و فهم لطیف او فراتر از هر چیزی است."
+      "CoupletSummary": "هوش مصنوعی: در آن حال نه پیامبری مُرسَل و نه فرشته‌ای مقرّب همراه و همدم او نیست؛ رازهای لطیف این سخن را دریاب."
     },
     {
       "VOrder": 6,
@@ -123,7 +132,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: وقتی خانه پر از غریبه‌ها شد، دیگر هیچ چیزی جز خود آنجا باقی نماند."
+      "CoupletSummary": "هوش مصنوعی: وقتی خانهٔ دل از بیگانگان و غیر خدا خالی شد، دیگر در آن خانه کسی جز او نمی‌ماند؛ یعنی در دل جز حق هیچ‌کس نیست."
     },
     {
       "VOrder": 8,

@@ -1,0 +1,46 @@
+{
+  "Id": 155316,
+  "CatId": 3535,
+  "Title": "شمارهٔ  ۱۷",
+  "FullTitle": "رضی‌الدین نیشابوری » رضی نامه (اشعار نویافته) » ابیات پراکنده » شمارهٔ  ۱۷",
+  "FullUrl": "/rn/raziname/parakande/sh17",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این تک‌بیت پراکنده شکوه‌ای عاشقانه از درد فراق است. شاعر هجران معشوق را مانند دشمنی جان‌دار وصف می‌کند که پس از هر آزاری که به او می‌رساند، باز جست‌وجو می‌کند که آیا آزاری بدتر هم مانده است. بدین‌سان بی‌پایانی رنج جدایی را نشان می‌دهد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "بنگردزاولتاهیچبترمیباید",
+      "PlainText": "فرقتت بکند هر بد که بباید با من\r\nبنگرد ز اول تا هیچ بتر می باید",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفرقتت بکند هر بد که بباید با من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبنگرد ز اول تا هیچ بتر می‌باید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Generic",
+      "CoupletsCount": 1,
+      "MetreId": 7
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "فرقتت بکند هر بد که بباید با من",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دوری از تو هر بدی را که بتوان با من کرد، انجام می‌دهد. سپس از نو نگاه می‌کند که آیا بدتر از این هم کاری مانده که باید با من بکند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بنگرد ز اول تا هیچ بتر می‌باید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Comment",
+      "Text": "این بیت از قطعه شماره ۳۴ ذیل در گنجور با مطلع (ای خداوندی کز تربیت شامل توست) می‌باشد."
+    }
+  ]
+}

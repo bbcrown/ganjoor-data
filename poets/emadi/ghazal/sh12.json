@@ -6,6 +6,7 @@
   "FullUrl": "/emadi/ghazal/sh12",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل کوتاه سراسر در وصف سوزِ عشق و هجران است و ردیفِ «همی‌سوزد» در همهٔ بیت‌ها تکرار می‌شود. عاشق می‌گوید فروغِ چهرهٔ معشوق نگاه را می‌سوزاند و اشک نه‌تنها آتشِ دل را فرو نمی‌نشاند، بلکه آن را تیزتر می‌کند. در پایان، دل را به شمعی تشبیه می‌کند که در میانِ اشک، هر شب تا سحر می‌سوزد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "سوز عشقت جگر همی سوزد\r\nتاب رویت نظر همی سوزد\r\nتو چه دانی که آتش رخ تو\r\nنظر اندر بصر همی سوزد\r\nهر چه در دیده بیش ریزم آب\r\nدل مسکین بتر همی سوزد\r\nآنچنان سوخته جگر شده ام\r\nکه دلم بر جگر همی سوزد\r\nهجر تو هر چه یابد از دل و جان\r\nهمه در یکدگر همی سوزد\r\nهمچو شمعی در آب دیده دلم\r\nهر شبی تا سحر همی سوزد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسوز عشقت جگر همی‌سوزد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتاب رویت نظر همی‌سوزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو چه دانی که آتش رخ تو\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنظر اندر بصر همی‌سوزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر چه در دیده بیش ریزم آب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل مسکین بتر همی‌سوزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنچنان سوخته جگر شده‌ام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه دلم بر جگر همی‌سوزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهجر تو هر چه یابد از دل و جان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه در یکدگر همی‌سوزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمچو شمعی در آب دیده دلم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر شبی تا سحر همی‌سوزد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "سوز عشقت جگر همی‌سوزد",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سوزِ عشقِ تو جگرم را می‌سوزاند و درخشش و فروغِ چهره‌ات نگاهِ بیننده را می‌سوزاند."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "تو چه دانی که آتش رخ تو",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو خبر نداری که آتشِ چهرهٔ تو نگاه را درونِ چشم می‌سوزاند؛ یعنی چنان تابناکی که تاب دیدنت نیست."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "هر چه در دیده بیش ریزم آب",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرچه بیشتر از چشمانم اشک می‌ریزم، دلِ بیچاره‌ام بدتر و سخت‌تر می‌سوزد؛ اشک آتشِ دل را خاموش نمی‌کند."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "آنچنان سوخته جگر شده‌ام",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: چنان جگرسوخته شده‌ام که دلم به حالِ جگرم می‌سوزد؛ با بازیِ «دل سوختن» یعنی هم دل در آتش است و هم بر جگر دلسوزی می‌کند."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "هجر تو هر چه یابد از دل و جان",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دوریِ تو هرچه از دل و جان بیابد، همه را با هم و در هم می‌سوزاند و چیزی باقی نمی‌گذارد."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "همچو شمعی در آب دیده دلم",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلم مانند شمعی که در میان اشک باشد، هر شب تا صبح می‌سوزد؛ شمع هم می‌گرید و هم می‌سوزد."
     },
     {
       "VOrder": 12,

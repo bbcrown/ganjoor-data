@@ -1,0 +1,56 @@
+{
+  "Id": 153717,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۹۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۹۴",
+  "FullUrl": "/taleb/divan/robaee/sh94",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر باد را پیک خود می‌کند و از او می‌خواهد پیامش را به معشوق برساند. سپس از باد می‌خواهد هنگام گذر از زلف معشوق آن را بجنباند و بوی مشک‌آسای آن را برایش بیاورد، زیرا شامه‌اش چشم‌انتظار همین بوست.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اممبرتست",
+      "PlainText": "ای باد بر آوردن کامم بر تست\r\nیعنی بر او عرض پیامم بر تست\r\nچون دست در آن طره زدی تحر بکی\r\nای نافه گشا چشم مشامم بر تست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eای باد بر آوردن کامم بر تست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیعنی بر او، عرض پیامم بر تست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون دست در آن طره زدی تحر بکی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eای نافه گشا چشم مشامم بر تست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "ای باد بر آوردن کامم بر تست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای باد، برآوردن آرزوی من بر عهدهٔ توست؛ یعنی رساندن پیغام من به نزد معشوق کار توست."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "یعنی بر او، عرض پیامم بر تست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چون دست در آن طره زدی تحر بکی",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: وقتی دست در زلف او زدی، آن را اندکی تکان بده و بجنبان. ای بادی که نافهٔ مشک را می‌گشایی، شامهٔ من چشم‌انتظار توست تا بوی آن زلف را برایم بیاوری."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "ای نافه گشا چشم مشامم بر تست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

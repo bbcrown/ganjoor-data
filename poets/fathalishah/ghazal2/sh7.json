@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal2/sh7",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: شاعر از روزگار بی‌وفا که او را از درگاه معشوق جدا کرده می‌نالد و امید دیدار را به روز قیامت وامی‌گذارد. می‌گوید جانش همراه باد صبا به دنبال یار رفته و آرزو می‌کند معشوق لحظه‌ای از کنارش بگذرد تا جان فدایش کند. غزل با گلایه از ستم و جفای معشوق سرکش بر خاقان پایان می‌یابد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "آه که با صد امید این فلک بی وفا\r\nکرد مرا از درت با غم و حسرت جدا\r\nمحنت شب های هجر با تو بگویم اگر\r\nمن به وصالت رسم در صف روز جزا\r\nرفتی اگر از برم جان غمین از پیت\r\nمی رسد اینک ببین هم ره باد صبا\r\nکاش دمی ای پری از بر من بگذری\r\nتا کنم از جان و دل بر تو دل و جان فدا\r\nچند به عاشق کنی ای بت مهوش ستم\r\nچند به خاقان کنی ای بت سرکش جفا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآه که با صد امید این فلک بی‌وفا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکرد مرا از درت با غم و حسرت جدا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمحنت شب‌های هجر با تو بگویم اگر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمن به وصالت رسم در صف روز جزا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرفتی اگر از برم جان غمین از پیت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمی‌رسد اینک ببین هم‌ره باد صبا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکاش دمی ای پری از بر من بگذری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا کنم از جان و دل بر تو دل و جان فدا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچند به عاشق کنی ای بت مهوش ستم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچند به خاقان کنی ای بت سرکش جفا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 15
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "آه که با صد امید این فلک بی‌وفا",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: افسوس که این روزگار بی‌وفا، با آنکه صد امید داشتم، مرا با غم و حسرت از درگاه تو دور کرد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "محنت شب‌های هجر با تو بگویم اگر",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر در روز قیامت به دیدار تو برسم، رنج شب‌های جدایی را برایت بازگو خواهم کرد؛ یعنی در این دنیا امید وصال ندارم."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "رفتی اگر از برم جان غمین از پیت",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اگر تو از کنار من رفتی، جان اندوهگینم به دنبال تو روان است و ببین که اکنون همراه باد صبا به تو می‌رسد."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "کاش دمی ای پری از بر من بگذری",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای زیباروی پری‌وار، کاش لحظه‌ای از کنار من بگذری تا از صمیم قلب، دل و جانم را فدای تو کنم."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "چند به عاشق کنی ای بت مهوش ستم",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق ماه‌رو و سرکش، تا کی بر عاشق ستم می‌کنی و تا کی بر خاقان (شاعر) جفا روا می‌داری؟"
     },
     {
       "VOrder": 10,

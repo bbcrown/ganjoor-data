@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/robaee/sh15",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: عاشق از بی‌اعتنایی معشوق زیبارو گله می‌کند که حتی نگاهی به او نمی‌اندازد. در پایان برای این بی‌پروایی دلیلی می‌آورد: آه آتشین عاشق معشوق را نمی‌ترساند، چون معشوق خود تندخو و آتشین‌مزاج است و آتش بر آتش اثری ندارد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "با آن رخ تابنده به من رو نکند\r\nسویم نظری به چشم و ابرو نکند\r\nاز شعله آه من نترسد آری\r\nآتش اثری به آتشین خو نکند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبا آن رخ تابنده به من رو نکند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسویم نظری به چشم و ابرو نکند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز شعله آه من نترسد آری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآتش اثری به آتشین‌خو نکند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "با آن رخ تابنده به من رو نکند",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: معشوق با آن چهرهٔ درخشانش به من روی نمی‌آورد و حتی با گوشهٔ چشم و ابرو نگاهی به سوی من نمی‌اندازد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "از شعله آه من نترسد آری",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: معشوق از آتش آه سوزان من هراسی ندارد، و این طبیعی است، زیرا آتش بر کسی که خودش سرشتی آتشین و تند دارد اثری نمی‌گذارد."
     },
     {
       "VOrder": 4,

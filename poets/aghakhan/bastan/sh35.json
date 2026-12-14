@@ -6,7 +6,7 @@
   "FullUrl": "/aghakhan/bastan/sh35",
   "SourceName": "چکامه",
   "SourceUrlSlug": "chekameh",
-  "PoemSummary": "هوش مصنوعی: در این متن داستانی درباره برادری به نام اردشیر است که به علت کارهای نادرست و خشونت‌آمیزش، دل برادرش را به درد می‌آورد. برادر در پی کشتار شاهزادگان به شدت نگران و پریشان می‌شود. او به صورت پنهانی از آن مکان فرار کرده و به نشابور می‌رود. در آنجا همسری می‌گیرد و فرزندی به دنیا می‌آورد که نامش را ساسان می‌گذارد. او همچنین نژاد و اصل و نسبش را پنهان نگه می‌دارد.",
+  "PoemSummary": "هوش مصنوعی: این بخش سرگذشت ساسان پسر بهمن، برادر داراب، را بازمی‌گوید. ساسان که از خونریزی برادرش و کشتن شاهزادگان بیزار و هراسان شده بود، پنهانی از اهواز به نیشابور گریخت. در آنجا زن گرفت و پسری به نام ساسان یافت و نژاد کیانی خود را از همه پوشیده داشت؛ این ماجرا زمینهٔ پیوند خاندان ساسانی با کیانیان است.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "برادر بد او را یکی شیرگیر\r\nکه ساسان همی خواندش اردشیر\r\nزکار برادر دلش بررمید\r\nکه شه زادگان را همی سر برید\r\nسراسیمه گردید از کار او\r\nکه آشفته می دید بازار او\r\nنهانی از آن جایگه دور شد\r\nزاهواز سوی نشابور شد\r\nزنی کرد و فرزندش آمد دمان\r\nورا نام ساسان نهاد آن زمان\r\nنژادش به گیتی کسی را نگفت\r\nهمی داشت تخم کیی در نهفت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرادر بد او را یکی شیرگیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه ساسان همی خواندش اردشیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزکار برادر دلش بررمید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه شه زادگان را همی سر برید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسراسیمه گردید از کار او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه آشفته می دید بازار او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنهانی از آن جایگه دور شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزاهواز سوی نشابور شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزنی کرد و فرزندش آمد دمان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eورا نام ساسان نهاد آن زمان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنژادش به گیتی کسی را نگفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمی داشت تخم کیی در نهفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "یر",
       "PlainText": "برادر بد او را یکی شیرگیر\r\nکه ساسان همی خواندش اردشیر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبرادر بد او را یکی شیرگیر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه ساسان همی خواندش اردشیر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ید",
       "PlainText": "زکار برادر دلش بررمید\r\nکه شه زادگان را همی سر برید",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزکار برادر دلش بررمید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه شه زادگان را همی سر برید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "اراو",
       "PlainText": "سراسیمه گردید از کار او\r\nکه آشفته می دید بازار او",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسراسیمه گردید از کار او\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه آشفته می دید بازار او\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "ورشد",
       "PlainText": "نهانی از آن جایگه دور شد\r\nزاهواز سوی نشابور شد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنهانی از آن جایگه دور شد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزاهواز سوی نشابور شد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "مان",
       "PlainText": "زنی کرد و فرزندش آمد دمان\r\nورا نام ساسان نهاد آن زمان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزنی کرد و فرزندش آمد دمان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eورا نام ساسان نهاد آن زمان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -81,7 +92,9 @@
       "RhymeLetters": "فت",
       "PlainText": "نژادش به گیتی کسی را نگفت\r\nهمی داشت تخم کیی در نهفت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنژادش به گیتی کسی را نگفت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمی داشت تخم کیی در نهفت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -92,7 +105,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: برادر بد به آن کسی گفته می‌شود که همچون یک شیر قدرتمند و خطرناک است، و او را به نام اردشیر می‌شناسند که ساسان آن را نام برده است."
+      "CoupletSummary": "هوش مصنوعی: داراب برادری دلیر و شیرافکن داشت که پدرشان اردشیر (بهمن) او را ساسان می‌نامید."
     },
     {
       "VOrder": 2,
@@ -109,7 +122,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: برادر ناراحت و نگران شد، زیرا که شاهزاده‌ها را به قتل می‌رساندند."
+      "CoupletSummary": "هوش مصنوعی: دل ساسان از رفتار برادرش بیزار و رمیده شد، زیرا او شاهزادگان را سر می‌برید و می‌کشت."
     },
     {
       "VOrder": 4,
@@ -126,7 +139,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: او از انجام کارهایش به شدت نگران و شتابزده شده بود، زیرا وضعیت بازارش را در هم و برهم و آشفته می‌دید."
+      "CoupletSummary": "هوش مصنوعی: ساسان از کارهای برادر پریشان و هراسان شد، چون اوضاع کار و فرمانروایی او را آشفته و نابسامان می‌دید."
     },
     {
       "VOrder": 6,
@@ -143,7 +156,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: به طور پنهانی از آن مکان دور شد و به سمت نشابور حرکت کرد."
+      "CoupletSummary": "هوش مصنوعی: پس پنهانی از آنجا دور شد و از اهواز به سوی نیشابور رفت."
     },
     {
       "VOrder": 8,
@@ -160,7 +173,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: زن فرزندی به دنیا آورد و در دم، او را ساسان نامید."
+      "CoupletSummary": "هوش مصنوعی: در نیشابور زنی گرفت و به‌زودی فرزندی برایش به دنیا آمد که او نیز همان هنگام نامش را ساسان گذاشت."
     },
     {
       "VOrder": 10,
@@ -177,7 +190,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: او از اصل و نسب خود چیزی را به کسی نگفت و در دل خود به پنهانی، از بزرگی و مقام خود نگهداری می‌کرد."
+      "CoupletSummary": "هوش مصنوعی: او نژاد و تبار خود را به هیچ‌کس در جهان نگفت و نسب شاهان کیانی را پنهان نگه داشت."
     },
     {
       "VOrder": 12,

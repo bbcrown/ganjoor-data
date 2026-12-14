@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh15",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: رباعی حسرت عاشق بر روزگار وصال از دست‌رفته است. در روزهای وصل، روی یار شب‌های او را چون سحر روشن می‌کرد. اما اکنون همان دستی که در آغوش یار بر کمر او بود، از اندوه جدایی بر سر عاشق کوبیده می‌شود. نکتهٔ اصلی در تقابل «دست در کمر یار» و «دست بر سر زدن» است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "رفت آنکه رخت پیش نظر بود مرا\r\nدر خانه تمام شب سحر بود مرا\r\nاکنون هر لحظه می زنم بر سر خویش\r\nآن دست که با تو در کمر بود مرا",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eرفت آنکه رخت پیش نظر بود مرا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر خانه تمام شب سحر بود مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاکنون هر لحظه می‌زنم بر سر خویش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eآن دست که با تو در کمر بود مرا\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "رفت آنکه رخت پیش نظر بود مرا",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: گذشت آن روزگاری که چهرهٔ تو پیش چشمم بود؛ در آن هنگام از روشنی روی تو، همهٔ شب در خانه‌ام مانند سحر روشن بود."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "اکنون هر لحظه می‌زنم بر سر خویش",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اکنون در فراق تو، همان دستی را که روزی در آغوش گرفتن تو بر کمرت بود، هر لحظه از غم و حسرت بر سر خود می‌کوبم."
     },
     {
       "VOrder": 4,

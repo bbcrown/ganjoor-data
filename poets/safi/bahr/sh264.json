@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh264",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به بیان حقیقت و وجود خداوند اشاره دارد و بیان می‌کند که خداوند با خلق و آغاز زندگی، حق خود را نشان می‌دهد. او در خفا و در میان خلق خود، امور را نمایان می‌سازد و نیز به خیرات و خوبی‌ها تعلیم و هدایت کرده است. در واقع، این اشعار بر نقش خداوند در آغاز و هدایت بشر تأکید دارند.",
+  "PoemSummary": "هوش مصنوعی: این بخش در شرح مقام «عبدالمبدی» است، یعنی بنده‌ای که مظهر نام «المبدی» (آغازکنندهٔ آفرینش) شده است. به گفتهٔ شاعر، خداوند او را بر سرآغاز آفرینش و اصل خلق و امر در باطنش گواه و آگاه می‌کند. در نتیجه چنین بنده‌ای به اذن حق در کارهای نیک پیش‌قدم و آغازگر می‌شود.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "تو عبدالمبدی آنرا دان که اشهاد\r\nدهد حقش ز بدو خلق و ایجاد\r\nنماید مطلع اندر خفایش\r\nز خلق و امر و اصل و ابتدایش\r\nبخیرات مقدم اقتدا کرد\r\nباذن آنکه بر خیر ابتدا کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو عبدالمبدی آنرا دان که اشهاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدهد حقش ز بدو خلق و ایجاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنماید مطلع اندر خفایش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز خلق و امر و اصل و ابتدایش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبخیرات مقدم اقتدا کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباذن آنکه بر خیر ابتدا کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "اد",
       "PlainText": "تو عبدالمبدی آنرا دان که اشهاد\r\nدهد حقش ز بدو خلق و ایجاد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتو عبدالمبدی آنرا دان که اشهاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدهد حقش ز بدو خلق و ایجاد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ایش",
       "PlainText": "نماید مطلع اندر خفایش\r\nز خلق و امر و اصل و ابتدایش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنماید مطلع اندر خفایش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز خلق و امر و اصل و ابتدایش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "تداکرد",
       "PlainText": "بخیرات مقدم اقتدا کرد\r\nباذن آنکه بر خیر ابتدا کرد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبخیرات مقدم اقتدا کرد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eباذن آنکه بر خیر ابتدا کرد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -58,7 +65,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: تو بنده‌ای که باید بدانی که شهادت می‌دهد بر حقانیت او از زمان خلق و آغاز هستی."
+      "CoupletSummary": "هوش مصنوعی: عبدالمُبدی را کسی بدان که خداوند او را بر آغاز آفرینش و پدید آوردن خلق گواه و آگاه می‌سازد."
     },
     {
       "VOrder": 2,
@@ -75,7 +82,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: این بیت به این معناست که در خفا و پنهانی از مردم، ویژگی‌ها و شناسنامه‌ای از خود را نشان می‌دهد که به نوعی به ریشه، فرمان و آغاز وجودش ارتباط دارد."
+      "CoupletSummary": "هوش مصنوعی: حق او را در باطن و پنهانِ وجودش از آفرینش و امر الهی و اصل و سرآغاز هر چیز آگاه و مطلع می‌گرداند."
     },
     {
       "VOrder": 4,
@@ -92,7 +99,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: با نیکی‌ها پیشی گرفت و به اجازه‌ی کسی که خود به نیکی آغاز کرد، پیروی کرد."
+      "CoupletSummary": "هوش مصنوعی: این بنده در کارهای نیک پیش‌قدم شد و پیشوا گشت، به اذن و فرمان خدایی که آغازگر خیر است؛ یعنی آغازگری او در نیکی پرتوی از صفت «مُبدی» است."
     },
     {
       "VOrder": 6,

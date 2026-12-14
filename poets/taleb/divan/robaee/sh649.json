@@ -1,0 +1,56 @@
+{
+  "Id": 154272,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۴۹ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۴۹ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh649",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی خطاب شاعر به خود است. او خود را به رها کردن نظم و تعلقات دنیوی و پیوستن به جمع سرمستانِ راه طلب فرا می‌خواند. در بیت دوم با تصویری جنگی، ریا و زهد خشک را دشمنانی شکست‌خورده می‌داند که چون عقب نشستند، باید به سوی مشرب رندی و عرفان تاخت.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انزن",
+      "PlainText": "طالب سرپایی بسر و سامان زن\r\nمست طلبی بوادی مستان زن\r\nچون شید عنان کشید برمشرب تاز\r\nچون زهد سپر فکند برعرفان زن",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E«طالب» سرپائی بسر و سامان زن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمست طلبی بوادی مستان زن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون شید عنان کشید، برمشرب تاز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون زهد سپر فکند، برعرفان زن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "«طالب» سرپائی بسر و سامان زن",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر به خود («طالب») می‌گوید: به سر و سامان و نظم و تعلقات دنیوی پشت پا بزن و آن را رها کن. تو که سرمست طلب هستی، راه وادی سرمستان و رندان را در پیش بگیر."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "مست طلبی بوادی مستان زن",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چون شید عنان کشید، برمشرب تاز",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با تصویری از میدان جنگ می‌گوید: وقتی ریا و ظاهرسازی عقب نشست و عنان کشید، به سوی مشرب رندی و سرچشمهٔ معنا بتاز. و وقتی زهد خشک سپر انداخت و تسلیم شد، به عرفان روی آور و بر آن بتاز."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چون زهد سپر فکند، برعرفان زن",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

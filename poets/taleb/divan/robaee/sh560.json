@@ -1,0 +1,56 @@
+{
+  "Id": 154183,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۶۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۶۰",
+  "FullUrl": "/taleb/divan/robaee/sh560",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی خود را از اهل مهر و پاک‌دلان آینه‌صفت معرفی می‌کند. سپس خود را به شراب در حال جوشیدن تشبیه می‌کند که دُرد و کف را از دهانه بیرون می‌ریزد ولی درونش صاف است؛ یعنی ظاهر و گفتارش شاید آشفته و تند باشد، اما دلش زلال و بی‌غش است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "وشاندارم",
+      "PlainText": "آنم که سری بمهر کوشان دارم\r\nجادر صف آیینه فروشان دارم\r\nلب دردفشان و مغز دل صاف نهاد\r\nخاصیت بادهای جوشان دارم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که سری بمهر کوشان دارم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجادر صف آئینه فروشان دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلب دردفشان و مغز دل صاف نهاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخاصیت بادهای جوشان دارم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنم که سری بمهر کوشان دارم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که دل و سرم با اهل مهر و عشق و کوشندگان در راه محبت همراه است، و در میان آینه‌فروشان، یعنی پاک‌دلانی که دلشان چون آینه روشن است، جایی دارم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "جادر صف آئینه فروشان دارم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "لب دردفشان و مغز دل صاف نهاد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: لبم دُرد و تیرگی بیرون می‌ریزد، اما مغز دلم سرشتی صاف و پاک دارد. من خاصیت شراب در حال جوشیدن را دارم که دُرد و کفش را بیرون می‌ریزد و درونش زلال است؛ یعنی اگر سخنم تند و تلخ بنماید، باطنم پاک است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "خاصیت بادهای جوشان دارم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

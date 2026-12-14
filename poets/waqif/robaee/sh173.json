@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/robaee/sh173",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این رباعی در منقبت عثمان، خلیفهٔ سوم، است و او را کان حیا و حلم می‌خواند که به دست اهل ستم کشته شد. شاعر با حسن تعلیل، ریختن خون او بر قرآن را نشانهٔ آن می‌داند که قرآن در محشر خون‌خواه او خواهد بود.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "آن کان حیا و حلم یعنی عثمان\r\nکردندش شهید اهل جور و طغیان\r\nدانی که چرا ریخت به قرآن خونش\r\nتا خون خواهش کند به محشر قرآن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن کان حیا و حلم یعنی عثمان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکردندش شهید اهل جور و طغیان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدانی که چرا ریخت به قرآن خونش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا خون خواهش کند به محشر قرآن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "آن کان حیا و حلم یعنی عثمان",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عثمان، که معدن شرم و بردباری بود، به دست ستمگران و سرکشان به شهادت رسید."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "دانی که چرا ریخت به قرآن خونش",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: می‌دانی چرا خون او بر قرآن ریخت؟ برای آنکه در روز قیامت خود قرآن خون‌خواه او شود و از قاتلانش دادخواهی کند. این اشاره به روایتی است که عثمان هنگام کشته شدن قرآن می‌خواند و خونش بر مصحف ریخت."
     },
     {
       "VOrder": 4,

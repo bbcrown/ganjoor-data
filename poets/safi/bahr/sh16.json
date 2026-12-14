@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh16",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این شعر، از اصطلاح \u0022گر وله گویی\u0022 صحبت می‌شود که به نوعی حالت غالبی بر دل شخص اشاره دارد. وقتی این حالت در دل فرد ایجاد می‌شود، او از دنیای مادی و مشغله‌های آن فاصله می‌گیرد و به یک حالت معنوی و آرامش می‌رسد. در این حال، فرد همه چیز، حتی دو عالم، را فراموش می‌کند و از بحث و جدل‌های دنیوی دور می‌شود.",
+  "PoemSummary": "هوش مصنوعی: این بخش در تعریف اصطلاح صوفیانهٔ «اصطلام» است که شاعر آن را همان وله و شیفتگی می‌داند و به هیمنه و هیمان نزدیکش می‌شمارد. به گفتهٔ او وقتی این سرگشتگی بر دل غلبه کند، درویش از دنیا و آخرت بی‌خبر می‌شود و از گفت‌وگوی مردم کناره می‌گیرد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "یکی از اصطلاحات اصطلام است\r\nکه آنرا گر وله گویی بنام است\r\nوله بر هیمنه معنا قریب است\r\nکزان پس هیمنه بر دل نصیب است\r\nهیمان گر بدل گردید غالب\r\nشود درویش از کونین غایب\r\nنماید هر دو عالم را فراموش\r\nشود از قیل و قال خلق خاموش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی از اصطلاحات اصطلام است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه آنرا گر وله گوئی بنام است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوله بر هیمنه معنا قریب است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکزان پس هیمنه بر دل نصیب است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهیمان گر بدل گردید غالب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشود درویش از کونین غایب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنماید هر دو عالم را فراموش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشود از قیل و قال خلق خاموش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 4
+      "CoupletsCount": 4,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "اماست",
       "PlainText": "یکی از اصطلاحات اصطلام است\r\nکه آنرا گر وله گویی بنام است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیکی از اصطلاحات اصطلام است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه آنرا گر وله گوئی بنام است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "یباست",
       "PlainText": "وله بر هیمنه معنا قریب است\r\nکزان پس هیمنه بر دل نصیب است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوله بر هیمنه معنا قریب است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکزان پس هیمنه بر دل نصیب است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ب",
       "PlainText": "هیمان گر بدل گردید غالب\r\nشود درویش از کونین غایب",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهیمان گر بدل گردید غالب\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشود درویش از کونین غایب\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -57,7 +64,9 @@
       "RhymeLetters": "اموش",
       "PlainText": "نماید هر دو عالم را فراموش\r\nشود از قیل و قال خلق خاموش",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنماید هر دو عالم را فراموش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eشود از قیل و قال خلق خاموش\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -68,7 +77,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: این جمله به اشاره به یکی از شیوه‌های بیان در ادبیات یا زبان اشاره دارد که به \u0022گروله‌گویی\u0022 مشهور است، به نوعی که گویا به صورت خاص یا غیرمتعارف صحبت می‌شود."
+      "CoupletSummary": "هوش مصنوعی: یکی از اصطلاحات صوفیان «اصطلام» است که اگر آن را «وَلَه» (شیفتگی و سرگشتگی شدید) بنامی، نام درستی بر آن نهاده‌ای."
     },
     {
       "VOrder": 2,
@@ -85,7 +94,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: معنای این گفته این است که عظمت و شکوه معنا به ما نزدیک است، زیرا از آن پس، این عظمت در دل انسان اثر می‌گذارد و نصیب او می‌شود."
+      "CoupletSummary": "هوش مصنوعی: وله از نظر معنا به «هیمنه» (چیرگی و هیبتی که دل را فرامی‌گیرد) نزدیک است، زیرا پس از وله، هیمنه نصیب دل سالک می‌شود."
     },
     {
       "VOrder": 4,
@@ -102,7 +111,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: اگر انسان به تقوا و درستی درونی مبدل شود، در این صورت، حتی یک درویش می‌تواند بر تمام جهان غلبه کند و در میان آن‌ها ناپدید شود."
+      "CoupletSummary": "هوش مصنوعی: اگر هیمان (سرگشتگی و شیدایی عاشقانه) بر دل چیره شود، درویش از هر دو جهان غایب و بی‌خبر می‌گردد."
     },
     {
       "VOrder": 6,
@@ -119,7 +128,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: هر دو جهان را به فراموشی می‌سپارد و از صحبت‌های بی‌پایه و حاشیه‌های مردم ساکت می‌شود."
+      "CoupletSummary": "هوش مصنوعی: در این حال، درویش هر دو عالم را از یاد می‌برد و از گفت‌وگو و هیاهوی مردم خاموش و برکنار می‌شود."
     },
     {
       "VOrder": 8,

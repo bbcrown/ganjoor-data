@@ -6,7 +6,7 @@
   "FullUrl": "/khosro/gozide/masnaviatkh/sh59",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: در این شعر، آهویی با دم مشکین و شاخی بادکننده به تصویر کشیده شده است. هنگامی که نگاهش به گلی در باغ بختش می‌افتد، از شتابش کم می‌کند و به آرامی مانند گل از پشت باد به زمین می‌رسد. روی این آهو همانند گل است و زمین را با عطر سمن و یاسمن پر می‌کند.",
+  "PoemSummary": "هوش مصنوعی: این قطعه نمونه‌ای برای صنعت مراعات‌النظیر است و واژه‌های هم‌خانواده‌ای چون آهو، مشک، صحرا، گلشن، گل، باد، سمن و یاسمن را کنار هم آورده است. در آن سواری بر مرکبی آهووش و بادپا وصف می‌شود که با دیدن جایگاه بخت خود پیاده می‌شود و روی بر زمین می‌گذارد، و زمین از آن روی گل‌گون پر از گل می‌شود.",
   "Metre": {
     "Id": 19,
     "Rhythm": "مفتعلن مفتعلن فاعلن (سریع مطوی مکشوف)"
@@ -21,7 +21,8 @@
       "PlainText": "آهوی مشکین و سرش باد شاخ\r\nوز دم او مشک به صحرا فراخ\r\nچشم چو بر گلشن بختش فتاد\r\nگشت پیاده چو گل از پشت باد\r\nروی چو گل بود به پشت زمین\r\nگشت زمین پر سمن و یاسمین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآهوی مشکین و سرش باد شاخ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز دم او مشک به صحرا فراخ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچشم چو بر گلشن بختش فتاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگشت پیاده چو گل از پشت باد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروی چو گل بود به پشت زمین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگشت زمین پر سمن و یاسمین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 19
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "اخ",
       "PlainText": "آهوی مشکین و سرش باد شاخ\r\nوز دم او مشک به صحرا فراخ",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآهوی مشکین و سرش باد شاخ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز دم او مشک به صحرا فراخ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "اد",
       "PlainText": "چشم چو بر گلشن بختش فتاد\r\nگشت پیاده چو گل از پشت باد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچشم چو بر گلشن بختش فتاد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگشت پیاده چو گل از پشت باد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "مین",
       "PlainText": "روی چو گل بود به پشت زمین\r\nگشت زمین پر سمن و یاسمین",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروی چو گل بود به پشت زمین\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگشت زمین پر سمن و یاسمین\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -62,7 +69,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: آهوئی با پشمه‌ای تیره و زیباست که سرش به شاخی نرم و لطیف مزین شده و از دمی که دارد، عطر خوشی به دشت می‌پاشد."
+      "CoupletSummary": "هوش مصنوعی: مرکبی همچون آهوی مشک‌بو و تیزرو که گویی سر و شاخش از باد است، و از نفس او بوی مشک در دشت پهناور پراکنده شده است."
     },
     {
       "VOrder": 2,
@@ -79,7 +86,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: زمانی که چشمش به خوشبختی و سرنوشت خوبش افتاد، مانند گلی بود که از پشت باد به زمین افتاد و به زمین افتاد."
+      "CoupletSummary": "هوش مصنوعی: چون چشم سوار بر گلستانِ بخت و اقبالش افتاد، از پشت آن مرکبِ بادپا پیاده شد، همان‌گونه که گل با وزش باد از شاخه فرو می‌افتد."
     },
     {
       "VOrder": 4,
@@ -96,7 +103,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: صورتش مانند گل است و زمین به خاطر او پر از سمن و یاسمن شده است."
+      "CoupletSummary": "هوش مصنوعی: رخسار گل‌مانندش بر روی زمین نهاده شد و از آن، زمین پر از گل سمن و یاسمن گشت."
     },
     {
       "VOrder": 6,

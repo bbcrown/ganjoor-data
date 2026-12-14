@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh208",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این ابیات درباره حضرت عبد الرحمان (که اشاره به خداوند دارد) صحبت می‌کند و او را مظهر رحمتی برای جهان می‌داند. بیان می‌کند که نام رحمن نمایانگر رحمت بی‌پایان خداست و تمام جهان به برکت این رحمت برپاست. هیچ چیزی خارج از این رحمت وجود ندارد و همه چیز از فیض و فرصت‌های الهی بهره‌مند است.",
+  "PoemSummary": "هوش مصنوعی: این بخش کوتاه از بحرالحقایق در شرح مقام «عبدالرحمن» است، یعنی بنده‌ای که مظهر نام رحمان خداوند شده است. صفی‌علیشاه می‌گوید چنین بنده‌ای جلوهٔ «رحمه للعالمین» است، جهان به رحمت او برپاست و هیچ چیز بیرون از رحمت او نیست، چون فیض خود را از رحمت حق گرفته است.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "خود آن کو عبد رحمن از یقین است\r\nبجلوه رحمه  للعالمین است\r\nهمانا اسم رحمن راست مظهر\r\nجهان از رحمتش برپاست یکسر\r\nنباشد خارجش شییی ز رحمت\r\nبرحمت یافت از حق فیض و فرصت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخود آن کو عبد رحمن از یقین است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبجلوه رحمه‌ للعالمین است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمانا اسم رحمن راست مظهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجهان از رحمتش برپاست یکسر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنباشد خارجش شیئی ز رحمت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرحمت یافت از حق فیض و فرصت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "یناست",
       "PlainText": "خود آن کو عبد رحمن از یقین است\r\nبجلوه رحمه  للعالمین است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخود آن کو عبد رحمن از یقین است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبجلوه رحمه‌ للعالمین است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "ر",
       "PlainText": "همانا اسم رحمن راست مظهر\r\nجهان از رحمتش برپاست یکسر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمانا اسم رحمن راست مظهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eجهان از رحمتش برپاست یکسر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -47,7 +52,9 @@
       "RhymeLetters": "ت",
       "PlainText": "نباشد خارجش شییی ز رحمت\r\nبرحمت یافت از حق فیض و فرصت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنباشد خارجش شیئی ز رحمت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرحمت یافت از حق فیض و فرصت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -58,7 +65,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: آن که عبد الرحمن است، خود از روی یقین به جلوه‌ای از رحمت برای همه جهانیان تبدیل شده است."
+      "CoupletSummary": "هوش مصنوعی: کسی که از روی یقین به حقیقت «عبدالرحمن» (بندهٔ خدای رحمان) شده باشد، در جلوه و ظهورش رحمتی برای همهٔ جهانیان است."
     },
     {
       "VOrder": 2,
@@ -75,7 +82,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: خداوند رحمان نامی است که در واقع نمایانگر تمام عالم است و همه چیز در این جهان بر اساس رحمت او استوار است."
+      "CoupletSummary": "هوش مصنوعی: چنین کسی به‌راستی جلوه‌گاه و مظهر نام «رحمان» خداوند است و همهٔ جهان یکسره به رحمت او برپا و پایدار است."
     },
     {
       "VOrder": 4,
@@ -92,7 +99,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: در جهان هیچ چیز خارج از رحمت خدا وجود ندارد و همه چیز از فیض و فرصت الهی بهره‌مند است."
+      "CoupletSummary": "هوش مصنوعی: هیچ چیز از دایرهٔ رحمت او بیرون نیست، زیرا او به سبب همین رحمت از جانب حق فیض و توانایی یافته است."
     },
     {
       "VOrder": 6,

@@ -1,0 +1,56 @@
+{
+  "Id": 154300,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۶۷۷",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۶۷۷",
+  "FullUrl": "/taleb/divan/robaee/sh677",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی خود را خطاب می‌کند که اکنون که آمادهٔ سفر شده، درنگ نکند و بشتابد. با تمثیل گل و بوتهٔ گل می‌گوید باید مانند گل گذرا و رهسپار بود، نه مانند بوته که در باغ دنیا ریشه کرده و پابرجا مانده است. پیام آن وارستگی از دنیا و آمادگی برای کوچ است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "اشده",
+      "PlainText": "طالب چو بعزم ره مهیا شده\r\nبشتاب که خوش بادیه پیما شده\r\nچون گل سفری باش چرا چون گلبن\r\nدر گلشن دهر پای برجا شده",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003E(طالب) چو بعزم ره مهیا شدهٔ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبشتاب که خوش بادیه پیما شدهٔ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون گل سفری باش چرا چون گلبن\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر گلشن دهر پای برجا شدهٔ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "(طالب) چو بعزم ره مهیا شدهٔ",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای طالب، اکنون که برای سفر آماده و مهیا شده‌ای، شتاب کن؛ زیرا به‌خوبی رهنورد بیابان‌ها شده‌ای. شاعر خود را به رفتن و دل‌کندن تشویق می‌کند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "بشتاب که خوش بادیه پیما شدهٔ",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "چون گل سفری باش چرا چون گلبن",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: مانند گل که از شاخه جدا می‌شود و می‌رود، اهل سفر باش. چرا مانند بوتهٔ گل در باغ این جهان ریشه دوانده و پابند و ماندگار شده‌ای؟ مقصود دل‌بستن نکردن به دنیا و آمادهٔ رفتن بودن است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "در گلشن دهر پای برجا شدهٔ",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

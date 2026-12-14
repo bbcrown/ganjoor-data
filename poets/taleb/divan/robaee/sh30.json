@@ -1,0 +1,56 @@
+{
+  "Id": 153653,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۰",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۰",
+  "FullUrl": "/taleb/divan/robaee/sh30",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی دربارهٔ رنج عشق و هجران است. شاعر می‌گوید تا زمانی که از غم عشق فریاد می‌کند و تنش از دوری معشوقان آزار می‌بیند، هر آهش در صحرای جگر حکم مجنون را دارد و هر ناله‌اش در بیستون دل حکم فرهاد را. با این تشبیه، جگر به صحرای مجنون و دل به کوه بیستونِ فرهاد مانند شده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ادیست",
+      "PlainText": "تا از غم عشق بر زبان فریادیست\r\nوز هجر بتان بملک تن بیدادیست\r\nهر آه بصحرای جگر مجنونیست\r\nهر ناله به بیستون دل فرهادیست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا از غم عشق بر زبان فریادیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز هجر بتان بملک تن بیدادیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر آه بصحرای جگر مجنونیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر ناله به بیستون دل فرهادیست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "تا از غم عشق بر زبان فریادیست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا وقتی که از اندوه عشق فریادی بر زبان جاری است و از دوری زیبارویان بر سرزمین تن ستم و آزار می‌رود،"
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وز هجر بتان بملک تن بیدادیست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "هر آه بصحرای جگر مجنونیست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر آهی که می‌کشم مانند مجنونی است که در صحرای جگرم سرگردان است و هر ناله‌ام مانند فرهادی است که در کوه بیستونِ دلم کوه می‌کند. یعنی آه و ناله‌های عاشق خود عاشقانی رنج‌کشیده چون مجنون و فرهادند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "هر ناله به بیستون دل فرهادیست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

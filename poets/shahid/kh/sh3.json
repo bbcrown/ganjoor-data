@@ -6,6 +6,7 @@
   "FullUrl": "/shahid/kh/sh3",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این بیت پراکنده از مثنویی در بحر خفیف، در وصف نازکی تن معشوق است. شاعر با اغراق می‌گوید که تن یار حتی تاب سنگینی نگاه را ندارد و از آن، همچون لاله سرخ و خون‌رنگ می‌شود.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "تنش از نازکی ز بار نظر\r\nکسوت خون کشد چو لاله به بر",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتنش از نازکی ز بار نظر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکسوت خون کشد چو لاله به بر\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "تنش از نازکی ز بار نظر",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بدن معشوق چنان لطیف و نازک است که حتی از سنگینی نگاه دیگران آزرده می‌شود و مانند گل لاله جامه‌ای سرخ از خون بر تن می‌پوشد؛ یعنی از نگاه کردن به او، پوستش سرخ و گلگون می‌شود."
     },
     {
       "VOrder": 2,

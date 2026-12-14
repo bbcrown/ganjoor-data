@@ -6,6 +6,7 @@
   "FullUrl": "/emadi/ghazal/sh2",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل عاشقانه بر ردیف «بپرداخت» ساخته شده که به معنای تهی‌کردن و فارغ‌کردن است. عاشق می‌گوید عشق معشوق او را از جان و عقل و از دوست و دشمن فارغ کرده است. سنگ‌دلی و پیمان‌شکنی معشوق و کشندگی چشم و لب او را نیز وصف می‌کند. در پایان، شاعر عشق را مایهٔ پاکی خود می‌داند که او را فرشته‌خو کرده و از اهریمن رهانده است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "مرا عشق تو از من جان بپرداخت\r\nهمه تاریکی از روشن بپرداخت\r\nبه عشقت هر که چون من گشت مسرور\r\nز بار عقل و جان گردن بپرداخت\r\nدلت در لافگاه سست عهدی\r\nبه عشوه سخت از آهن بپرداخت\r\nغمت را دوست دارم زآن که مهرش\r\nمرا از دوست وز دشمن بپرداخت\r\nبه جزع از دیگران جان بر که لعلت\r\nبه یک خنده ز کار من بپرداخت\r\nعمادی تا به سودای تو پیوست\r\nفرشته گشت زاهریمن بپرداخت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرا عشق تو از من جان بپرداخت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه تاریکی از روشن بپرداخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه عشقت هر که چون من گشت مسرور\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز بار عقل و جان گردن بپرداخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدلت در لافگاه سست عهدی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه عشوه سخت از آهن بپرداخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغمت را دوست دارم زآن که مهرش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eمرا از دوست وز دشمن بپرداخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه جزع از دیگران جان بر که لعلت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه یک خنده ز کار من بپرداخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn6\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eعمادی تا به سودای تو پیوست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفرشته گشت زاهریمن بپرداخت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 6
+      "CoupletsCount": 6,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "مرا عشق تو از من جان بپرداخت",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عشق تو مرا از خودم تهی کرد و جانم را از من گرفت؛ و همهٔ تاریکی را از روشنی زدود و آن را پاک کرد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "به عشقت هر که چون من گشت مسرور",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر کس مانند من در عشق تو شادمان شد، گردنش را از بار عقل و جان رها کرد و از آن‌ها آسوده شد."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "دلت در لافگاه سست عهدی",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دل تو در میدان لاف‌زدن و پیمان‌شکنی، با ناز و عشوه سختی را از آهن گرفت؛ یعنی در سنگ‌دلی از آهن هم سخت‌تر شد."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "غمت را دوست دارم زآن که مهرش",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: غم عشق تو را دوست دارم، زیرا محبت آن مرا از دوست و دشمن فارغ کرد و به هیچ‌کس جز تو مشغول نگذاشت."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "به جزع از دیگران جان بر که لعلت",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: با چشم سیاه و زیبایت جان دیگران را بربا، زیرا لب سرخت با یک خنده کار مرا تمام کرد و از من فارغ شد."
     },
     {
       "VOrder": 10,
@@ -95,7 +102,8 @@
       "Position": "Right",
       "Text": "عمادی تا به سودای تو پیوست",
       "CoupletIndex": 5,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: عمادی از وقتی به سودای عشق تو پیوست، مانند فرشته شد و خود را از اهریمن و بدی رهانید."
     },
     {
       "VOrder": 12,

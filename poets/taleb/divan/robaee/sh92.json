@@ -1,0 +1,56 @@
+{
+  "Id": 153715,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۹۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۹۲",
+  "FullUrl": "/taleb/divan/robaee/sh92",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی از اندوه همیشگی خود می‌گوید: شب غمش به سحر نمی‌رسد و چشمش پیوسته اشکبار است. در پایان با تصویری نغز می‌گوید دلش بی آنکه چشم و زبان و گوش داشته باشد، کارش تنها گفتن و شنیدن و دیدن غم بوده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "مدیدست",
+      "PlainText": "آنم که شبم روی سحر کم دیدست\r\nتا دیده سحاب دیده ام نم دیدست\r\nبی چشم و زبان و گوش پیوسته دلم\r\nغم گفته و غم شنیده و غم دیدست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که شبم روی سحر کم دیدست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا دیده سحاب دیده‌ام نم دیدست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبی چشم و زبان و گوش پیوسته دلم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eغم گفته و غم شنیده و غم دیدست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنم که شبم روی سحر کم دیدست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که شبِ (غم) من کمتر به صبح رسیده و روی سحر را دیده است؛ از وقتی چشم من ابر را دیده، (یعنی از همان آغاز) چشمم همیشه خیس و گریان بوده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "تا دیده سحاب دیده‌ام نم دیدست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بی چشم و زبان و گوش پیوسته دلم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دلم که نه چشم دارد، نه زبان و نه گوش، همواره غم گفته، غم شنیده و غم دیده است؛ یعنی دل من سراسر با غم سروکار داشته است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "غم گفته و غم شنیده و غم دیدست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

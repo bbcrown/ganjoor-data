@@ -6,6 +6,7 @@
   "FullUrl": "/mahsati/dehghan/sh34",
   "SourceName": "مهدی دهقان",
   "SourceUrlSlug": "mdehghan",
+  "PoemSummary": "هوش مصنوعی: عاشق در لحظهٔ وداع از رنج‌ها و غم‌های عشق معشوق و آفت هجران شکایت می‌کند. سپس با فروتنی از معشوق می‌پرسد که آیا پیش از جدایی اجازهٔ یک ساعت دیدار دیگر به او می‌دهد یا نه.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "چندان که بخواهی غم و رنجوری هست\r\nدر دوستی ات و آفت مهجوری هست\r\nهنگام وداع است چه می فرمایی\r\nیک ساعته دیدار تو دستوری هست",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچندان که بخواهی غم و رنجوری هست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر دوستی اَت، و آفت مهجوری هست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهنگام وداع است، چه می‌فرمایی؟\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیک ساعته دیدار تو، دستوری هست؟\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "چندان که بخواهی غم و رنجوری هست",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در دوستی و عشق تو هر اندازه که بخواهی غم و بیماری و رنج هست، و بلای دوری و جدایی از تو نیز در آن وجود دارد."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "هنگام وداع است، چه می‌فرمایی؟",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اکنون هنگام خداحافظی و جدایی است؛ چه دستور می‌دهی؟ آیا اجازه می‌دهی که یک ساعت دیگر تو را ببینم؟"
     },
     {
       "VOrder": 4,

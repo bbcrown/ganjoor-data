@@ -6,7 +6,7 @@
   "FullUrl": "/khosro/gozide/masnaviatkh/sh34",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: این شعر به توصیف مسجد جامع و زیبایی‌های آن می‌پردازد. در اینجا به تاثیرات معنوی و روحانی خطبه‌های مذهبی و قرائت قرآن اشاره شده است. نویسنده به جلال و شکوه گنبد مسجد و صدای تسبیح که در فضای آن طنین‌انداز است، اشاره می‌کند و احساسات عمیق ناشی از این محیط مقدس را به تصویر می‌کشد.",
+  "PoemSummary": "هوش مصنوعی: این سه بیت در وصف مسجد جامع است و پس از وصف دهلی آمده است. شاعر با اغراق می‌گوید آوای خطبه به ماه می‌رسد، با خواندن قرآن رحمت آسمانی فرود می‌آید و بانگ تسبیح زیر گنبد مسجد از نُه فلک می‌گذرد. پیوند زمین و آسمان و رفت‌وآمد فیض الهی و ذکر بندگان، محور این وصف است.",
   "Metre": {
     "Id": 19,
     "Rhythm": "مفتعلن مفتعلن فاعلن (سریع مطوی مکشوف)"
@@ -21,7 +21,8 @@
       "PlainText": "مسجد جامع که ز فیض اله\r\nزمزمه خطبه او تا به ماه\r\nآمده دردی زسپهر کبود\r\nفیض ز یک خواندن قرآن فرود\r\nغلغل تسبیح بگنبد درون\r\nرفته زنه گنبد بالا برون",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمسجد جامع که ز فیض اله\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزمزمهٔ خطبهٔ او تا به ماه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآمده دردی زسپهر کبود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفیض ز یک خواندن قرآن فرود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغلغل تسبیح بگنبد درون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرفته زنه گنبد بالا برون\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 19
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "ه",
       "PlainText": "مسجد جامع که ز فیض اله\r\nزمزمه خطبه او تا به ماه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمسجد جامع که ز فیض اله\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزمزمهٔ خطبهٔ او تا به ماه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ود",
       "PlainText": "آمده دردی زسپهر کبود\r\nفیض ز یک خواندن قرآن فرود",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآمده دردی زسپهر کبود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفیض ز یک خواندن قرآن فرود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "رون",
       "PlainText": "غلغل تسبیح بگنبد درون\r\nرفته زنه گنبد بالا برون",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغلغل تسبیح بگنبد درون\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eرفته زنه گنبد بالا برون\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 19,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -62,7 +69,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: مسجد جامع از لطف و برکت خداوند پر از صدا و پژواک خطبهٔ اوست، تا جایی که صدایش به آسمان و ماه نیز می‌رسد."
+      "CoupletSummary": "هوش مصنوعی: مسجد جامع چنان از لطف و فیض خداوند برخوردار است که آوازهٔ خطبه‌ای که در آن خوانده می‌شود تا ماه بالا می‌رود."
     },
     {
       "VOrder": 2,
@@ -79,7 +86,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: دردی از آسمان آبی بر من نازل شده است که از خواندن یک قرآن به من رسیده است."
+      "CoupletSummary": "هوش مصنوعی: با هر بار خواندن قرآن در این مسجد، از آسمان کبود فیض و رحمتی فرو می‌آید؛ گویی آسمان بهره‌ای از برکت خود را به آنجا می‌فرستد."
     },
     {
       "VOrder": 4,
@@ -96,7 +103,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: صدای تسبیح در درون گنبد طنین‌انداز شده، انگار که از بالای گنبد بیرون می‌آید."
+      "CoupletSummary": "هوش مصنوعی: بانگ و همهمهٔ ذکر و تسبیح نمازگزاران در زیر گنبد مسجد چنان بلند است که از نُه گنبد آسمان نیز گذشته و بیرون رفته است."
     },
     {
       "VOrder": 6,

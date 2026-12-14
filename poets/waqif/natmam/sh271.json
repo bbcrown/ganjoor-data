@@ -6,6 +6,7 @@
   "FullUrl": "/waqif/natmam/sh271",
   "SourceName": "احمد علیپور",
   "SourceUrlSlug": "alipour",
+  "PoemSummary": "هوش مصنوعی: این غزل ناتمام با ردیف «دگر چه گویم» گفت‌وگوی عاشقی است که از شرح بیشترِ حال خود درمی‌ماند. او از جگرِ خون‌شده‌اش خبر می‌دهد، از معشوقی که به کلبه‌اش آمده می‌خواهد کمر بگشاید و بماند، و از کوه غمی می‌گوید که پشتش را شکسته است. بازی با واژهٔ «کمر» در دو بیت پایانی، یک بار به معنای کمربندِ مهمان و یک بار به معنای پشتِ شکسته‌شده زیر بار غم، نکتهٔ اصلی این چند بیت است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "خون گشت جگر دگر چه گویم\r\nاین است خبر دگر چه گویم\r\nچون آمده ای به کلبه من\r\nبگشای کمر دگر چه گویم\r\nآن کوه غمی که بر دلم بود\r\nبشکست کمر دگر چه گویم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخون گشت جگر دگر چه گویم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاین است خبر دگر چه گویم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچون آمده‌ای به کلبهٔ من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبگشای کمر دگر چه گویم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآن کوه غمی که بر دلم بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبشکست کمر دگر چه گویم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 13
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "خون گشت جگر دگر چه گویم",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: جگرم از غم و رنج خون شد؛ تمام خبر و حالم همین است و بیش از این چه بگویم."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "چون آمده‌ای به کلبهٔ من",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اکنون که به خانهٔ محقر من آمده‌ای، کمربندت را باز کن و بمان و شتاب رفتن نداشته باش؛ بیش از این چه بگویم."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "آن کوه غمی که بر دلم بود",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آن غم سنگینِ کوه‌مانندی که بر دلم بار بود، کمرم را شکست؛ دیگر چه بگویم."
     },
     {
       "VOrder": 6,

@@ -1,0 +1,56 @@
+{
+  "Id": 155249,
+  "CatId": 3534,
+  "Title": "شماره ۱۲۰",
+  "FullTitle": "رضی‌الدین نیشابوری » رضی نامه (اشعار نویافته) » رباعیات » شماره ۱۲۰",
+  "FullUrl": "/rn/raziname/robaee/sh120",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی صحنهٔ وداع با معشوق را وصف می‌کند. معشوق از ترسِ دشمن، گریان از محلِ وداع بازمی‌گردد و چشمِ عاشق در پیِ او خیره می‌ماند. شاعر این جدایی را به واپسین دمِ زندگی تشبیه می‌کند که جان از تن جدا می‌شود.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ان",
+      "PlainText": "دی چون ز وداع گاهم آن جان جهان\r\nبرگشت ز بیم خصم گریان گریان\r\nاو می شد و دیده از پس او نگران\r\nچون در نفس بازپسین از تن و جان",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدی چون ز وداع‌گاهم آن جان جهان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبرگشت ز بیم خصم گریان گریان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاو می‌شد و دیده از پس او نگران\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eچون در نفس بازپسین از تن و جان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دی چون ز وداع‌گاهم آن جان جهان",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دیروز که آن معشوقِ عزیز چون جانِ جهان، از جایِ وداع با من بازگشت، از ترسِ دشمن و رقیب، گریه‌کنان بازگشت."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "برگشت ز بیم خصم گریان گریان",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "او می‌شد و دیده از پس او نگران",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: او می‌رفت و چشمِ من نگران از پیِ او خیره مانده بود؛ درست مانند لحظهٔ آخرِ عمر که جان از تن جدا می‌شود و چشمِ محتضر به دنبالِ آن می‌ماند. جدایی از او برای شاعر همچون جان دادن بود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "چون در نفس بازپسین از تن و جان",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

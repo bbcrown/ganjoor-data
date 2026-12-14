@@ -7,7 +7,7 @@
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
   "Language": "ar",
-  "PoemSummary": "هوش مصنوعی: این شعر درباره عشق و محبت به اهل بیت و جایگاه ویژه آنان در دین اسلام صحبت می‌کند. شاعر به زیبایی و نور چهره معشوق اشاره می‌کند و از آتش شوق و محبتش به آن‌ها سخن می‌گوید. او اهل بیت را به عنوان نور هدایت معرفی می‌کند و بر این نکته تأکید دارد که فقط با پیروی از آن‌ها و سنّتشان می‌توان به هدایت واقعی رسید. در پایان، شاعر از خدا می‌خواهد که در این عشق و محبت موفق باشد و از درد دوری نجات یابد.",
+  "PoemSummary": "هوش مصنوعی: این غزل عربی ستایش و نیایشی خطاب به پیامبر اسلام است که او را تنها مقصود، خورشید هدایت و برترین آفریدگان می‌خواند. شاعر از آتش شوق خود سخن می‌گوید و تأکید می‌کند که طریقت بی‌شریعت کفر است و مرگ بر محبت خاندان پیامبر مرگ با ایمان است. در پایان، اسیری از او می‌خواهد که وی را در آتش فراق نسوزاند و پیش از مرگ به وصال برساند.",
   "Sections": [
     {
       "Index": 0,
@@ -29,7 +29,8 @@
       "RhymeLetters": "نیتی",
       "PlainText": "یاسیدی و یا سندی انت منیتی\r\nوالله لیس غیرک قصدی و نیتی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eیاسیدی و یا سندی انت منیتی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوالله لیس غیرک قصدی و نیتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -39,7 +40,8 @@
       "RhymeLetters": "ی",
       "PlainText": "ما خاب سایل لکریم من اجله\r\nوجهت نحو ساحتکم رکب حاجتی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eما خاب سائل لکریم من اجله\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوجهت نحو ساحتکم رکب حاجتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -49,7 +51,8 @@
       "RhymeLetters": "ی",
       "PlainText": "وردی لذکر حسنک یا املح الملاح\r\nما غیره بحبک فرضی و سنتی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوردی لذکر حسنک یا املح الملاح\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eما غیره بحبک فرضی و سنتی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -59,7 +62,8 @@
       "RhymeLetters": "ت",
       "PlainText": "من شوق نور وجهک فی القلب اضرمت\r\nنار تنار کل عشاء و غدوة",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن شوق نور وجهک فی القلب اضرمت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eنار تنار کل عشاء و غدوة\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -69,7 +73,8 @@
       "RhymeLetters": "ة",
       "PlainText": "انت الذی تنور من نوره الظلام\r\nلاغرو ذاک انک شمس الهدایة",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eانت الذی تنور من نوره الظلام\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eلاغرو ذاک انک شمس الهدایة\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 7,
@@ -79,7 +84,8 @@
       "RhymeLetters": "ة",
       "PlainText": "فی القرب و الکمال لقد کنت سابقا\r\nکل الوری لانک خیر البریة",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eفی القرب و الکمال لقد کنت سابقا\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکل الوری لانک خیر البریة\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 8,
@@ -89,7 +95,8 @@
       "RhymeLetters": "ة",
       "PlainText": "من یدعی الطریقة من غیر شرعکم\r\nدین الهدی یکفره فی الحقیقة",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن یدعی الطریقة من غیر شرعکم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدین الهدی یکفره فی الحقیقة\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 9,
@@ -99,7 +106,8 @@
       "RhymeLetters": "ة",
       "PlainText": "ان الذی یموت علی حب آلکم\r\nقدمات مؤمنا لکمال المحبة",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eان الذی یموت علی حب آلکم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eقدمات مؤمنا لکمال المحبة\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 10,
@@ -109,7 +117,8 @@
       "RhymeLetters": "ة",
       "PlainText": "لاتحرق الاسیری فی نار فرقة\r\nو اسمح له بوصلک قبل المنیة",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eلاتحرق الاسیری فی نار فرقة\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو اسمح له بوصلک قبل المنیة\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -120,7 +129,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: تو یاسید هستی و یا سند، و تنها تویی که در دل من جای داری و هیچ هدف و نیتی جز تو ندارم."
+      "CoupletSummary": "هوش مصنوعی: ای سرور من و ای تکیه‌گاه من، تو آرزوی منی؛ به خدا سوگند که جز تو مقصود و نیتی ندارم."
     },
     {
       "VOrder": 2,
@@ -137,7 +146,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: من برای برآورده کردن نیازم به سوی شما آمدم، زیرا شما بزرگوارانی هستید که همیشه به سؤالات و درخواست‌ها پاسخ مثبت می‌دهید."
+      "CoupletSummary": "هوش مصنوعی: هیچ خواهنده‌ای از درگاه بخشنده نومید بازنگشته است؛ از همین رو کاروان حاجت خود را به سوی آستان شما روانه کرده‌ام."
     },
     {
       "VOrder": 4,
@@ -154,7 +163,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: به خاطر زیبایی‌ات، من دائم ذکر تو را می‌گویم، ای زیباترین زیبایی‌ها. جز عشق تو، هیچ چیز دیگری برای من واجب و سنتی نیست."
+      "CoupletSummary": "هوش مصنوعی: ای زیباترین زیبارویان، ورد همیشگی من یاد زیبایی توست و در عشق تو جز این، فریضه و سنتی ندارم."
     },
     {
       "VOrder": 6,
@@ -171,7 +180,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: من به خاطر شوق دیدن چهره‌ات در دل خود آتش بزرگ و سوزانی روشن کرده‌ام که هر صبح و شام شعله‌ور است."
+      "CoupletSummary": "هوش مصنوعی: از اشتیاق نور روی تو آتشی در دلم افروخته شده که هر شام و بامداد شعله‌ور است."
     },
     {
       "VOrder": 8,
@@ -188,7 +197,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: تو کسی هستی که نور تو تاریکی‌ها را روشن می‌کند، و جا دارد که بگوییم تو خورشید راهنمایی هستی."
+      "CoupletSummary": "هوش مصنوعی: تو کسی هستی که تاریکی از نور او روشن می‌شود؛ شگفت نیست، زیرا تو خورشید هدایتی."
     },
     {
       "VOrder": 10,
@@ -205,7 +214,7 @@
       "CoupletIndex": 5,
       "SectionIndex1": 0,
       "SectionIndex2": 7,
-      "CoupletSummary": "هوش مصنوعی: در نزدیکی و کمال، تو از همه انسان‌ها برتر بوده‌ای، زیرا تو بهترین خلق خدا هستی."
+      "CoupletSummary": "هوش مصنوعی: در نزدیکی به خدا و در کمال، بر همهٔ آفریدگان پیشی گرفته‌ای، زیرا تو بهترین آفریدگانی؛ اشاره به پیامبر است."
     },
     {
       "VOrder": 12,
@@ -222,7 +231,7 @@
       "CoupletIndex": 6,
       "SectionIndex1": 0,
       "SectionIndex2": 8,
-      "CoupletSummary": "هوش مصنوعی: کسی که راهنمایی را بدون پیروی از دین شما جستجو کند، در حقیقت کافر است."
+      "CoupletSummary": "هوش مصنوعی: هر که بی‌پیروی از شریعت شما ادعای طریقت و سلوک کند، در حقیقت دین هدایت او را کافر می‌شمارد."
     },
     {
       "VOrder": 14,
@@ -239,7 +248,7 @@
       "CoupletIndex": 7,
       "SectionIndex1": 0,
       "SectionIndex2": 9,
-      "CoupletSummary": "هوش مصنوعی: هر کس که به خاطر عشق به خاندان شما بمیرد، با کمال ایمان و محبت خواهد مرد."
+      "CoupletSummary": "هوش مصنوعی: کسی که بر دوستی خاندان تو بمیرد، به سبب کمال محبت، مؤمن از دنیا رفته است؛ اشاره به حدیث مشهور دربارهٔ محبت آل محمد."
     },
     {
       "VOrder": 16,
@@ -256,7 +265,7 @@
       "CoupletIndex": 8,
       "SectionIndex1": 0,
       "SectionIndex2": 10,
-      "CoupletSummary": "هوش مصنوعی: مگذار که اسیر در آتش جدایی بسوزد و پیش از مرگ، اجازه برقراری ارتباط با تو را به او بده."
+      "CoupletSummary": "هوش مصنوعی: اسیری را در آتش جدایی مسوزان و پیش از مرگ، وصال خود را به او ارزانی دار؛ شاعر با تخلص خود از ممدوح درخواست وصال می‌کند."
     },
     {
       "VOrder": 18,

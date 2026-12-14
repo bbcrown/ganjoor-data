@@ -1,0 +1,56 @@
+{
+  "Id": 153901,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۷۸",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۷۸",
+  "FullUrl": "/taleb/divan/robaee/sh278",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی دربارهٔ رنج هجران معشوق است. شاعر می‌گوید از وقتی هجر یار در دلش پنهان مانده، حتی سحرش مانند زلف دراز یار به شبی طولانی بدل شده است. در پایان می‌گوید هرگاه با یاد معشوق به ناله درآید، هر موی تنش مانند تار ساز می‌شود و سراسر وجودش نوای غم سر می‌دهد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ازیگردد",
+      "PlainText": "تا در دلم از هجر تو رازی گردد\r\nزلف سحرم شب درازی گردد\r\nبر یاد تو چون قفل فغان بگشایم\r\nهر موی من ابریشم سازی گردد",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا در دلم از هجر تو رازی گردد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eزلف سحرم شب درازی گردد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبر یاد تو چون قفل فغان بگشایم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهر موی من ابریشم سازی گردد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "تا در دلم از هجر تو رازی گردد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از وقتی که دوری و هجران تو در دلم به رازی پنهان بدل شده است، حتی سحرِ من که باید روشن و کوتاه باشد، مانند زلفی دراز و سیاه، به شبی طولانی تبدیل می‌شود؛ یعنی رنج هجر روزم را هم شب کرده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "زلف سحرم شب درازی گردد",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بر یاد تو چون قفل فغان بگشایم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هرگاه با یاد تو قفل از ناله و فریادم برمی‌دارم و آه و فغان سر می‌دهم، هر تار موی من مانند سیم ابریشمینِ سازی می‌شود و نغمهٔ سوزناک می‌نوازد؛ یعنی سراپای وجودم ناله و نوای غم تو می‌شود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "هر موی من ابریشم سازی گردد",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "Id": 153986,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۳۶۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۳۶۳",
+  "FullUrl": "/taleb/divan/robaee/sh363",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی شکوه‌ای است از ناکامی در زندگی. شاعر می‌گوید هرگز به مقصود و مراد خود نرسیده است. سپس دنیا را به کشتزاری پرآفت مانند می‌کند که در آن سنبلِ امید کاشته اما افعیِ رنج درو کرده است. نکتهٔ اصلی رباعی این است که کوشش نیک در این دنیا بارها نتیجهٔ وارونه داده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ید",
+      "PlainText": "هرگز چشمم جمال مقصود ندید\r\nوین دست بدامان مرادی نرسید\r\nبسیار در این مزرعه آفت خیز\r\nسنبل کشتم که افعی از خاک دمید",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهرگز چشمم جمال مقصود ندید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوین دست بدامان مرادی نرسید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبسیار در این مزرعهٔ آفت خیز\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسنبل کشتم که افعی از خاک دمید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "هرگز چشمم جمال مقصود ندید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: شاعر می‌گوید چشمم هرگز روی مقصود و آرزویم را ندید و دستم هیچ‌گاه به دامن مرادی نرسید؛ یعنی در زندگی به هیچ خواسته‌ای دست نیافتم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وین دست بدامان مرادی نرسید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بسیار در این مزرعهٔ آفت خیز",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: در این کشتزارِ پرآفتِ دنیا بارها سنبل کاشتم، اما به جای آن افعی از خاک سر برآورد. یعنی هر بار به امید نتیجه‌ای خوش کوشیدم، حاصلش رنج و زیان شد. پیچ‌وتاب و سیاهی سنبل، شکل افعی را به ذهن می‌آورد و تناسب این دو را می‌سازد."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "سنبل کشتم که افعی از خاک دمید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

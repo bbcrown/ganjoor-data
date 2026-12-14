@@ -1,0 +1,56 @@
+{
+  "Id": 154140,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۵۱۷",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۵۱۷",
+  "FullUrl": "/taleb/divan/robaee/sh517",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی تصویری از عاشقی زخمی است که زخم‌های تنش چون ستاره شکفته و سوز آن به درونش رسیده است. در پایان، شاعر پاره‌های دل خود را گلزاری از لبخند می‌خواند، اما لبخندی که از دهانهٔ زخم است، نه از شادی. این پارادوکس، درد را در هیئت شکفتگی و خنده نشان می‌دهد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "بزخم",
+      "PlainText": "زآن دم که شگفت بر تنم کوکب زخم\r\nوز تن بدرون فتاد تاب و تب زخم\r\nهر لخت دلی که در نظر می آرم\r\nگلزار تبسمی است لیک از لب زخم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزآن دم که شگفت بر تنم کوکب زخم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز تن بدرون فتاد تاب و تب زخم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر لخت دلی که در نظر می‌آرم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eگلزار تبسمی است لیک از لب زخم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "زآن دم که شگفت بر تنم کوکب زخم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: از آن لحظه که زخم‌هایی چون ستاره بر تنم شکفت و درخشید، سوزش و تب آن زخم‌ها از تن به درون من (به دل و جان) راه یافت."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "وز تن بدرون فتاد تاب و تب زخم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "هر لخت دلی که در نظر می‌آرم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اکنون هر پارهٔ دلی که در نظر می‌آورم، باغی از لبخند است، اما این لبخند از لبِ زخم است؛ یعنی شکاف و دهان‌گشودگی زخم‌ها به لبخند و گل شکفته می‌ماند."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "گلزار تبسمی است لیک از لب زخم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

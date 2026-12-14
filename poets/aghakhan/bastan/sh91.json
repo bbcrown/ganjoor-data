@@ -6,7 +6,7 @@
   "FullUrl": "/aghakhan/bastan/sh91",
   "SourceName": "چکامه",
   "SourceUrlSlug": "chekameh",
-  "PoemSummary": "هوش مصنوعی: در این شعر، به شخصیت فرخ زاد از جهرم اشاره می‌شود که در خانواده‌ای از نسل شاپور شاه به دنیا آمده و در جهرم آرامگاهی دارد. پس از مدتی که او سلطنت کرد، به دست یکی از بندگانش کشته می‌شود.",
+  "PoemSummary": "هوش مصنوعی: این بخش کوتاه از «نامهٔ باستان» پادشاهی فرخ‌زاد را روایت می‌کند. او را چون از نسل شاپور بود از جهرم آوردند و بر تخت نشاندند. اما پس از یک ماه به دست یکی از بندگانش کشته شد. این داستان آشفتگی و ناپایداری پادشاهی ساسانی را در سال‌های پایانی آن نشان می‌دهد.",
   "Metre": {
     "Id": 23,
     "Rhythm": "فعولن فعولن فعولن فعل (متقارب مثمن محذوف یا وزن شاهنامه)"
@@ -21,7 +21,8 @@
       "PlainText": "زجهرم فرخ زاد را خوانده اند\r\nابر تخت شاهیش بنشانده اند\r\nکه او بود از تخم شاپور شاه\r\nبه جهرم همی داشت آرامگاه\r\nچو یک ماه بر شاهی او گذشت\r\nبه دست یکی بنده اش کشته گشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزجهرم فرخ زاد را خوانده اند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eابر تخت شاهیش بنشانده اند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه او بود از تخم شاپور شاه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه جهرم همی داشت آرامگاه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو یک ماه بر شاهی او گذشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه دست یکی بنده اش کشته گشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 3
+      "CoupletsCount": 3,
+      "MetreId": 23
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "اندهاند",
       "PlainText": "زجهرم فرخ زاد را خوانده اند\r\nابر تخت شاهیش بنشانده اند",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eزجهرم فرخ زاد را خوانده اند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eابر تخت شاهیش بنشانده اند\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "اه",
       "PlainText": "که او بود از تخم شاپور شاه\r\nبه جهرم همی داشت آرامگاه",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eکه او بود از تخم شاپور شاه\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه جهرم همی داشت آرامگاه\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "شت",
       "PlainText": "چو یک ماه بر شاهی او گذشت\r\nبه دست یکی بنده اش کشته گشت",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچو یک ماه بر شاهی او گذشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبه دست یکی بنده اش کشته گشت\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -62,7 +69,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: از زهره فرخ زاد، ستاره‌ای را می‌شناسند که ابرهای آسمان بر تخت پادشاهی‌اش نشسته‌اند."
+      "CoupletSummary": "هوش مصنوعی: بزرگان فرخ‌زاد را از شهر جهرم فراخواندند و او را بر تخت پادشاهی نشاندند."
     },
     {
       "VOrder": 2,
@@ -79,7 +86,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: او از نسل شاه شاپور است و در جهرم آرامگاهی برای خود دارد."
+      "CoupletSummary": "هوش مصنوعی: زیرا او از نسل شاپور شاه بود و در جهرم زندگی می‌کرد."
     },
     {
       "VOrder": 4,
@@ -96,7 +103,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: وقتی که یک ماه از سلطنت او گذشت، یکی از خدمتگزارانش او را به قتل رساند."
+      "CoupletSummary": "هوش مصنوعی: هنوز یک ماه از پادشاهی او نگذشته بود که به دست یکی از بندگانش کشته شد."
     },
     {
       "VOrder": 6,

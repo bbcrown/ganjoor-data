@@ -6,6 +6,7 @@
   "FullUrl": "/majzoob/divan/robaee/sh75",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی گلایهٔ عاشق از معشوق است و با تکرار «تا کی» و «تا چند» بی‌تابی او را نشان می‌دهد. عاشق از دل‌شکستن معشوق، سوختن در فراق و انتظار بی‌پایان شکایت می‌کند. در پایان، کار دو طرف را کنار هم می‌گذارد: عاشق دل می‌دهد و چشم‌به‌راه می‌ماند و معشوق دل می‌برد و دیدار خود را از او دریغ می‌کند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "جانا دل دوستان شکستن تا کی \r\nدر آتش دل بی تو نشستن تا کی \r\nدل دادن و انتظار بردن تا چند\r\nدل بردن و راه دیده بستن تا کی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eجانا دل دوستان شکستن تا کی‌\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر آتش دل بی‌تو نشستن تا کی‌\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدل دادن و انتظار بردن تا چند\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدل بردن و راه دیده بستن تا کی‌\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Robaee",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 24
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "جانا دل دوستان شکستن تا کی‌",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق، تا کی می‌خواهی دل دوستدارانت را بشکنی؟ و ما تا کی باید بی تو در آتش سوز دل بنشینیم؟"
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "دل دادن و انتظار بردن تا چند",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تا کی ما دل بدهیم و رنج انتظار بکشیم؟ و تو تا کی دل ببری و راه دیدارت را بر چشم ما ببندی و خود را از ما پنهان کنی؟"
     },
     {
       "VOrder": 4,

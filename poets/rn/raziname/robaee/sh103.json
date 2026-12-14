@@ -1,0 +1,56 @@
+{
+  "Id": 155232,
+  "CatId": 3534,
+  "Title": "شماره ۱۰۳",
+  "FullTitle": "رضی‌الدین نیشابوری » رضی نامه (اشعار نویافته) » رباعیات » شماره ۱۰۳",
+  "FullUrl": "/rn/raziname/robaee/sh103",
+  "SourceName": "امیر لطف زمان",
+  "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این رباعی خطاب به معشوقی سنگدل است که دل هزاران عاشق بینوا، از جمله دل شاعر، را ربوده است. شاعر می‌گوید هیچ‌کس به این شیوه دل نبرده است و در پایان با شگفتی و گلایه می‌پرسد که معشوق با این‌همه دل چه می‌کند و آن‌ها را به کجا می‌برد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "یندل",
+      "PlainText": "بردی تو هزار چون من مسکین دل\r\nاز خلق نبرد کس به این آیین دل\r\nمن در تو عجب بماندم ای سنگین دل\r\nتا خود چه کنی کجا بری چندین دل",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبردی تو هزار چون من مسکین دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاز خلق نبرد کس به این آیین دل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن در تو عجب بماندم ای سنگین‌دل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتا خود چه کنی کجا بری چندین دل\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "بردی تو هزار چون من مسکین دل",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: تو دل هزار بیچاره مانند مرا ربوده‌ای؛ هیچ‌کس تاکنون به این شیوه و با این مهارت دل مردم را نربوده است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "از خلق نبرد کس به این آیین دل",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "من در تو عجب بماندم ای سنگین‌دل",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق سنگدل، من از کار تو در شگفتم؛ نمی‌دانم این‌همه دل را برای چه می‌خواهی و آن‌ها را به کجا می‌بری."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "تا خود چه کنی کجا بری چندین دل",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

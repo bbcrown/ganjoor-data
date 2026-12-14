@@ -1,0 +1,56 @@
+{
+  "Id": 154087,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۴۶۴ - ۲",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۴۶۴ - ۲",
+  "FullUrl": "/taleb/divan/robaee/sh464",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: عاشق در این رباعی معشوق را خطاب می‌کند که پیوسته شمشیرش را برای کشتن او تیز می‌کند. سپس می‌گوید این همه تدارک بیهوده است، زیرا عاشقی چنین ضعیف و دل‌باخته با سایهٔ شمشیری که هنوز در غلاف است نیز جان می‌دهد. این مبالغه نشان‌دهندهٔ ناتوانی عاشق و قدرت بی‌اندازهٔ معشوق است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "انتیغ",
+      "PlainText": "تا چند کنی بکشتنم بر آن تیغ\r\nسازی زفسان نمودن آتش سان تیغ\r\nبتوان چو منی بسایه تیغی کشت\r\nورخود همه در نیام باشد آن تیغ",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eتا چند کنی بکشتنم بر آن تیغ\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eسازی زفسان نمودن آتش‌سان تیغ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبتوان چو منی بسایهٔ تیغی کشت\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eورخود همه در نیام باشد آن تیغ\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "تا چند کنی بکشتنم بر آن تیغ",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای معشوق، تا کی برای کشتن من شمشیرت را تیز و برّان می‌کنی و با ساییدن آن بر سنگ فسان، آن را چون آتش درخشان و سوزان می‌سازی؟"
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "سازی زفسان نمودن آتش‌سان تیغ",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "بتوان چو منی بسایهٔ تیغی کشت",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: کسی مانند من، که این‌قدر ناتوان و تسلیم است، با سایهٔ یک شمشیر هم کشته می‌شود، حتی اگر آن شمشیر سراسر در غلاف باشد. پس نیازی به تیز کردن تیغ نیست."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "ورخود همه در نیام باشد آن تیغ",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

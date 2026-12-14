@@ -1,0 +1,56 @@
+{
+  "Id": 153729,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۱۰۶",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۱۰۶",
+  "FullUrl": "/taleb/divan/robaee/sh106",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر در این رباعی با لحنی فخرآمیز خود را دلی سرشار از فیض و طاووسی آراسته در عالم تجرد می‌خواند. سپس خمیدگی قامت اقبالش را به کمان مانند می‌کند و می‌گوید این خمیدگی به‌زودی به خلخالی بر ساق عرش بدل می‌شود؛ یعنی آنچه ظاهراً نشانهٔ افتادگی است، مایهٔ رسیدن به بلندترین مرتبه خواهد شد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "الست",
+      "PlainText": "آنم که دلم ز فیض مالا مالست\r\nطاوس تجردم مرصع بالست\r\nخم گشته کمان قامت اقبالم\r\nفرداست که ساق عرش را خلخالست",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآنم که دلم ز فیض مالا مالست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eطاوس تجردم مرصع بالست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eخم گشته کمان قامت اقبالم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eفرداست که ساق عرش را خلخالست\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آنم که دلم ز فیض مالا مالست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که دلش از فیض و بخشش الهی لبریز است؛ در وارستگی و ترک تعلقات مانند طاووسی هستم که بال‌هایش جواهرنشان است، یعنی تجردم آراسته و پرشکوه است."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "طاوس تجردم مرصع بالست",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "خم گشته کمان قامت اقبالم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: قامت بخت و اقبال من مانند کمان خم شده است، اما این خمیدگی نشانهٔ زوال نیست؛ به‌زودی همین قامت خمیده چون حلقهٔ خلخالی بر ساق عرش خواهد نشست، یعنی اقبالم به بلندترین جایگاه خواهد رسید."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "فرداست که ساق عرش را خلخالست",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

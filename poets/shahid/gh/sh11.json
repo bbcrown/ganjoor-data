@@ -6,6 +6,7 @@
   "FullUrl": "/shahid/gh/sh11",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: شاعر دانش و ثروت را به نرگس و گل سرخ تشبیه می‌کند که در یک زمان و یک جا با هم نمی‌شکفند. نتیجه می‌گیرد که دانشمند معمولاً تهی‌دست است و ثروتمند کم‌دانش. این قطعهٔ کوتاه گلایه‌ای حکیمانه از ناهمخوانی دانش و مال در جهان است.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "دانش و خواسته  است نرگس و گل\r\nکه به یک جای نشکفند به هم\r\nهر که را دانش است خواسته نیست\r\nو آن که را خواسته است دانش کم",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدانش و خواسته‌ است نرگس و گل\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه به یک جای نشکفند به هم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهر که را دانش است خواسته نیست\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eو آن که را خواسته است دانش کم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghete",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 9
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "دانش و خواسته‌ است نرگس و گل",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دانش و ثروت مانند گل نرگس و گل سرخ‌اند که هرگز در یک جا و هم‌زمان با هم نمی‌شکفند. یعنی این دو معمولاً در یک فرد جمع نمی‌شوند."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "هر که را دانش است خواسته نیست",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: هر کس دانش دارد، از ثروت بی‌بهره است و آن کس که ثروت دارد، دانشش اندک است."
     },
     {
       "VOrder": 4,

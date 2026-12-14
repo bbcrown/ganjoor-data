@@ -6,7 +6,7 @@
   "FullUrl": "/rahi/manzoomeha/sh9",
   "SourceName": "تبیان",
   "SourceUrlSlug": "tebyan",
-  "PoemSummary": "هوش مصنوعی: این شعر درباره‌ی زیبایی و شادی بهار و ارتباط آن با عشق و دوستی است. شاعر به ارتباط عاطفی بین انسان‌ها اشاره می‌کند و می‌گوید که اگر در زندگی یاری و دوستی نباشد، زیبایی‌ها رنگ و بویی نخواهند داشت. بهار و گل‌های آن نمادی از عشق و زیبایی هستند و چمن و بوستان بدون دوستان، همچون زندان می‌مانند. در نهایت، شاعر تأکید می‌کند که بهار دل‌انگیز عاشقان به خاطر حضور یار است و هر جا که دوستی و عشق باشد، بهار وجود دارد.",
+  "PoemSummary": "هوش مصنوعی: این قطعهٔ کوتاه می‌گوید شادی و صفای بهار به حضور یار وابسته است. بی معشوق، لاله و خار یکسان است و باغ برای جان چون زندان است، و بی‌جانان گویی جانی در کار نیست. در پایان شاعر نتیجه می‌گیرد که بهار عاشق همان چهرهٔ یار است و هر جا معشوق باشد بهار همان‌جاست.",
   "Metre": {
     "Id": 12,
     "Rhythm": "مفاعیلن مفاعیلن فعولن (هزج مسدس محذوف یا وزن دوبیتی)"
@@ -21,7 +21,8 @@
       "PlainText": "روان پرور بود خرم بهاری\r\nکه گیری پای سروی دست یاری\r\nوگر یاری نداری لاله رخسار\r\nبود یکسان به چشمت لاله و خار\r\nچمن بی هم نشین زندان جان است\r\nصفای بوستان از دوستان است\r\nغمی در سایه جانان نداری\r\nوگر جانان نداری جان نداری\r\nبهار عاشقان رخسار یار است\r\nکه هرجا نوگلی باشد بهار است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروان‌پرور بود خرم‌بهاری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه گیری پای سروی دست یاری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوگر یاری نداری لاله‌رخسار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود یکسان به چشمت لاله و خار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچمن بی‌هم‌نشین زندان جان است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصفای بوستان از دوستان است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغمی در سایه جانان نداری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوگر جانان نداری جان نداری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبهار عاشقان رخسار یار است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه هرجا نوگلی باشد بهار است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -31,7 +32,9 @@
       "RhymeLetters": "اری",
       "PlainText": "روان پرور بود خرم بهاری\r\nکه گیری پای سروی دست یاری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eروان‌پرور بود خرم‌بهاری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه گیری پای سروی دست یاری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -41,7 +44,9 @@
       "RhymeLetters": "ار",
       "PlainText": "وگر یاری نداری لاله رخسار\r\nبود یکسان به چشمت لاله و خار",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eوگر یاری نداری لاله‌رخسار\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود یکسان به چشمت لاله و خار\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 4,
@@ -51,7 +56,9 @@
       "RhymeLetters": "اناست",
       "PlainText": "چمن بی هم نشین زندان جان است\r\nصفای بوستان از دوستان است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eچمن بی‌هم‌نشین زندان جان است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eصفای بوستان از دوستان است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 5,
@@ -61,7 +68,9 @@
       "RhymeLetters": "اننداری",
       "PlainText": "غمی در سایه جانان نداری\r\nوگر جانان نداری جان نداری",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eغمی در سایه جانان نداری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوگر جانان نداری جان نداری\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 6,
@@ -71,7 +80,9 @@
       "RhymeLetters": "اراست",
       "PlainText": "بهار عاشقان رخسار یار است\r\nکه هرجا نوگلی باشد بهار است",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبهار عاشقان رخسار یار است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه هرجا نوگلی باشد بهار است\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -82,7 +93,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: بهار خوش و زندگی‌بخش به مانند درختی است که در کنار آن، دوستی و یاری را به دست می‌آوری."
+      "CoupletSummary": "هوش مصنوعی: بهار سرسبز و شاد آنگاه جان را می‌پرورد که در کنار درخت سروی دست یاری را در دست بگیری."
     },
     {
       "VOrder": 2,
@@ -99,7 +110,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: اگر یاری در کار نباشد، برای تو فرقی ندارد که لاله را ببینی یا خار را؛ هر دو به یک چشم جلوه می‌کنند."
+      "CoupletSummary": "هوش مصنوعی: اما اگر یاری با چهرهٔ سرخ و زیبا چون لاله نداشته باشی، گل لاله و خار در چشمت یکسان و بی‌تفاوت است."
     },
     {
       "VOrder": 4,
@@ -116,7 +127,7 @@
       "CoupletIndex": 2,
       "SectionIndex1": 0,
       "SectionIndex2": 4,
-      "CoupletSummary": "هوش مصنوعی: چمن بدون همراهان، برای روح مانند زندان است و زیبایی باغ تنها از وجود دوستان نشأت می‌گیرد."
+      "CoupletSummary": "هوش مصنوعی: باغ و چمن بدون همدم برای جان مانند زندان است؛ زیبایی و صفای باغ از حضور دوستان است."
     },
     {
       "VOrder": 6,
@@ -133,7 +144,7 @@
       "CoupletIndex": 3,
       "SectionIndex1": 0,
       "SectionIndex2": 5,
-      "CoupletSummary": "هوش مصنوعی: اگر محبوبی در کنار نداشته باشی، پس هیچ غمی هم نخواهی داشت و اگر محبوبی نداشته باشی، زندگی‌ات بی‌معنا خواهد بود."
+      "CoupletSummary": "هوش مصنوعی: اگر در پناه معشوق باشی هیچ غمی نداری، و اگر معشوق نداشته باشی گویی جان و زندگی نداری."
     },
     {
       "VOrder": 8,
@@ -150,7 +161,7 @@
       "CoupletIndex": 4,
       "SectionIndex1": 0,
       "SectionIndex2": 6,
-      "CoupletSummary": "هوش مصنوعی: بهار فصل عشق و زیبایی است و چهره محبوبان در این فصل جلوه‌گری می‌کند؛ هر جا که گلی تازه و زیبا باشد، احساس بهار و زندگی در آنجا جاری است."
+      "CoupletSummary": "هوش مصنوعی: بهار واقعی عاشقان چهرهٔ یار است؛ هر جا گلی تازه، یعنی معشوقی زیبا، باشد همان‌جا بهار است."
     },
     {
       "VOrder": 10,

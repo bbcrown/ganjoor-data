@@ -6,6 +6,7 @@
   "FullUrl": "/shaker/parakande/sh21",
   "SourceName": "مجید امام‌وردی",
   "SourceUrlSlug": "imamverdi",
+  "PoemSummary": "هوش مصنوعی: این بیتِ پراکنده از شاکر بخارایی تقابلی میان عاشق و معشوق می‌سازد: همهٔ عشق در عاشق جمع شده و همهٔ زیبایی در معشوق. شاعر با تکرار «همه» و «انجمن» در دو مصراع، کمالِ عشق خود و کمالِ زیبایی معشوق را هم‌تراز نشان می‌دهد.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "همه عشق وی انجمن گرد من\r\nهمه نیکویی گرد وی انجمن",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eهمه عشق وی انجمن گرد من\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eهمه نیکویی گرد وی انجمن\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Generic",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 23
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "همه عشق وی انجمن گرد من",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: همهٔ عشقِ او در وجود من گرد آمده است و همهٔ زیبایی و نیکویی در وجود او جمع شده است؛ یعنی من سراپا عاشق اویم و او سراپا زیبایی و خوبی است."
     },
     {
       "VOrder": 2,

@@ -1,0 +1,56 @@
+{
+  "Id": 153836,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۱۳",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۱۳",
+  "FullUrl": "/taleb/divan/robaee/sh213",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: این رباعی در ستایش مناعت طبع و بی‌نیازی از منت دیگران است. شاعر لبی را که از جام جم ننوشیده و زخمی را که ناز مرهم نکشیده آسوده و خوشدل می‌داند. در پایان، خود را بلبل گلی می‌خواند که پژمردن را بر پذیرفتن منت شبنم ترجیح داد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "منکشید",
+      "PlainText": "آسوده لبی که ساغر جم نکشید\r\nخوشدل زخمی که ناز مرحم نکشید\r\nمن بلبل آن گلم که در گلشن دهر\r\nپژمرده شد و منت شبنم نکشید",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eآسوده لبی که ساغر جم نکشید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eخوشدل زخمی که ناز مرحم نکشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمن بلبل آن گلم که در گلشن دهر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eپژمرده شد و منت شبنم نکشید\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "آسوده لبی که ساغر جم نکشید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: آسوده آن لبی است که جام جم را ننوشید، یعنی منت بخشش و نعمت بزرگان را نکشید؛ و خوشدل آن زخمی است که ناز و منت مرهم را تحمل نکرد. شاعر بی‌نیازی از منت دیگران را، حتی به بهای محرومی، مایهٔ آسودگی می‌داند."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "خوشدل زخمی که ناز مرحم نکشید",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "من بلبل آن گلم که در گلشن دهر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من دلدادهٔ و ستایشگر آن گلی هستم که در باغ روزگار پژمرده شد، اما منت شبنم را برای تازه ماندن نپذیرفت. یعنی شاعر کسی را می‌ستاید که در سختی از میان برود، ولی زیر بار منت نرود."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "پژمرده شد و منت شبنم نکشید",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "Id": 153917,
+  "CatId": 3497,
+  "Title": "شمارهٔ  ۲۹۴",
+  "FullTitle": "طالب آملی » دیوان اشعار » رباعیات » شمارهٔ  ۲۹۴",
+  "FullUrl": "/taleb/divan/robaee/sh294",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: عاشق شبی را وصف می‌کند که از شدت خیال یار، دلش در خواب نیز بی‌قرار بود. با دیدن نوری از جا پرید و پنداشت یار آمده است، اما معلوم شد آفتاب برآمده و صبح شده است. نکتهٔ پایانی رباعی همین ناامیدی است و در آن چهرهٔ یار هم‌پایهٔ آفتاب دانسته شده است.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "ابامدهبود",
+      "PlainText": "دوشم که زبس خیال خواب آمده بود\r\nدر خواب دلم باضطراب آمده بود\r\nنوری دیدم ز جای جستم که مگر\r\nیار آمده باشد آفتاب آمده بود",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eدوشم که زبس خیال خواب آمده بود\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدر خواب دلم باضطراب آمده بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eنوری دیدم ز جای جستم که مگر\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eیار آمده باشد آفتاب آمده بود\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Robaee",
+      "CoupletsCount": 2,
+      "MetreId": 24
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "دوشم که زبس خیال خواب آمده بود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دیشب از بس که خیال و اندیشهٔ یار مرا فراگرفته بود، حتی در خواب هم دلم آشفته و بی‌قرار بود."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "در خواب دلم باضطراب آمده بود",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "نوری دیدم ز جای جستم که مگر",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: روشنایی‌ای دیدم و از جا پریدم به این گمان که شاید یار آمده است، اما آن روشنی تابش آفتاب صبح بود. یعنی یار نیامد و تنها صبح شد؛ و نیز به‌طور ضمنی روی یار را به آفتاب مانند کرده است."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "یار آمده باشد آفتاب آمده بود",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    }
+  ]
+}

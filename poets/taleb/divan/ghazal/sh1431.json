@@ -1,0 +1,70 @@
+{
+  "Id": 153360,
+  "CatId": 3496,
+  "Title": "شمارهٔ  ۱۴۳۱",
+  "FullTitle": "طالب آملی » دیوان اشعار » غزلیات » شمارهٔ  ۱۴۳۱",
+  "FullUrl": "/taleb/divan/ghazal/sh1431",
+  "SourceName": "تبدیلگر PDF",
+  "SourceUrlSlug": "pdf2gdb",
+  "PoemSummary": "هوش مصنوعی: شاعر زندگی را دریایی طوفانی می‌بیند و می‌کوشد خود را به ساحل امن برساند. راه نجات را در گوشه‌گیری، پرداختن به دل و دوری از درگاه صاحبان قدرت می‌داند. در پایان امید دارد با کاشتن مهر در دل دوستان، جایی در دل آنان بیابد و ثمری از این محبت ببرد.",
+  "Sections": [
+    {
+      "Index": 0,
+      "Number": 1,
+      "SectionType": "WholePoem",
+      "VerseType": "First",
+      "RhymeLetters": "لمیبرم",
+      "PlainText": "بحر طوفانیست کشتی سوی ساحل می برم\r\nدست و پایی می زنم رختی بمنزل می برم\r\nمی کشم خود را بکنجی می شوم مشغول خویش\r\nوز در دولت پناهی بر در دل می برم\r\nمی کنم جا در دل احباب طالب بر امید\r\nتخم مهری می فشانم تا چه حاصل می برم",
+      "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبحر طوفانیست، کشتی سوی ساحل می‌برم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eدست و پائی می‌زنم رختی بمنزل می‌برم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌کشم خود را بکنجی می‌شوم مشغول خویش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eوز در دولت پناهی بر در دل می‌برم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمی‌کنم جا در دل احباب «طالب» بر امید\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eتخم مهری می‌فشانم تا چه حاصل می‌برم\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
+      "PoemFormat": "Ghazal",
+      "CoupletsCount": 3
+    }
+  ],
+  "Verses": [
+    {
+      "VOrder": 1,
+      "Position": "Right",
+      "Text": "بحر طوفانیست، کشتی سوی ساحل می‌برم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: دریای زندگی طوفانی است و من کشتی خود را به سوی ساحل می‌رانم؛ تلاشی می‌کنم تا بار و رختم را به مقصد برسانم."
+    },
+    {
+      "VOrder": 2,
+      "Position": "Left",
+      "Text": "دست و پائی می‌زنم رختی بمنزل می‌برم",
+      "CoupletIndex": 0,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 3,
+      "Position": "Right",
+      "Text": "می‌کشم خود را بکنجی می‌شوم مشغول خویش",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: خود را به گوشه‌ای می‌کشم و به خود و درون خود مشغول می‌شوم؛ از درگاه دولت و بزرگان روی برمی‌گردانم و به درگاه دل پناه می‌برم."
+    },
+    {
+      "VOrder": 4,
+      "Position": "Left",
+      "Text": "وز در دولت پناهی بر در دل می‌برم",
+      "CoupletIndex": 1,
+      "SectionIndex1": 0
+    },
+    {
+      "VOrder": 5,
+      "Position": "Right",
+      "Text": "می‌کنم جا در دل احباب «طالب» بر امید",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: طالب، به امید در دل دوستان جا می‌گیرم و بذر محبت می‌پاشم تا ببینم چه ثمری از آن به دست می‌آورم."
+    },
+    {
+      "VOrder": 6,
+      "Position": "Left",
+      "Text": "تخم مهری می‌فشانم تا چه حاصل می‌برم",
+      "CoupletIndex": 2,
+      "SectionIndex1": 0
+    }
+  ]
+}

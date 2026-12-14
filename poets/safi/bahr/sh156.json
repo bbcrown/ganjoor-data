@@ -6,7 +6,7 @@
   "FullUrl": "/safi/bahr/sh156",
   "SourceName": "ویکی‌درج",
   "SourceUrlSlug": "wikidorj",
-  "PoemSummary": "هوش مصنوعی: شواهد حق باید یکسان و هماهنگ باشند تا حقیقت‌های موجود در عالم به درستی شناخته شوند. حقیقت‌های عالم بر اساس مشاهدات شکل می‌گیرند و در زبان علمی نیز به عنوان شواهد حق مطرح می‌شوند.",
+  "PoemSummary": "هوش مصنوعی: این بخش کوتاه، اصطلاح عرفانی «شواهد الحق» را تعریف می‌کند. به گفتهٔ شاعر، حقیقت موجودات وقتی بر اهل شهود آشکار شود، «شواهد حق» نام می‌گیرد. هر که به حقیقت اشیا راه یابد، همهٔ آن‌ها را گواهانی یکسان بر حق می‌یابد.",
   "Sections": [
     {
       "Index": 0,
@@ -17,7 +17,8 @@
       "PlainText": "شواهدهای حق باشند یکسان\r\nاگر یابی حقیقتهای اکوان\r\nحقیقتهای اکوان بر مشاهد\r\nبود در اصطلاح از حق شواهد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشواهدهای حق باشند یکسان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاگر یابی حقیقتهای اکوان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحقیقتهای اکوان بر مشاهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود در اصطلاح از حق شواهد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Masnavi",
-      "CoupletsCount": 2
+      "CoupletsCount": 2,
+      "MetreId": 12
     },
     {
       "Index": 2,
@@ -27,7 +28,9 @@
       "RhymeLetters": "ان",
       "PlainText": "شواهدهای حق باشند یکسان\r\nاگر یابی حقیقتهای اکوان",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eشواهدهای حق باشند یکسان\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eاگر یابی حقیقتهای اکوان\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     },
     {
       "Index": 3,
@@ -37,7 +40,9 @@
       "RhymeLetters": "اهد",
       "PlainText": "حقیقتهای اکوان بر مشاهد\r\nبود در اصطلاح از حق شواهد",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eحقیقتهای اکوان بر مشاهد\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود در اصطلاح از حق شواهد\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
-      "CoupletsCount": 1
+      "CoupletsCount": 1,
+      "MetreId": 12,
+      "MetreRefSectionIndex": 0
     }
   ],
   "Verses": [
@@ -48,7 +53,7 @@
       "CoupletIndex": 0,
       "SectionIndex1": 0,
       "SectionIndex2": 2,
-      "CoupletSummary": "هوش مصنوعی: اگر شواهد و نشانه‌های حقیقت یکی باشند، می‌توانی به درک عمیق‌تری از واقعیت‌های هستی دست یابی."
+      "CoupletSummary": "هوش مصنوعی: اگر حقیقت موجودات و کائنات را دریابی، می‌بینی که همهٔ آن‌ها گواهانی یکسان بر حق‌اند و همه به یک حقیقت گواهی می‌دهند."
     },
     {
       "VOrder": 2,
@@ -65,7 +70,7 @@
       "CoupletIndex": 1,
       "SectionIndex1": 0,
       "SectionIndex2": 3,
-      "CoupletSummary": "هوش مصنوعی: حقیقت‌های وجود در عالم قابل مشاهده است و در اصطلاح، شواهدی از حق وجود دارد."
+      "CoupletSummary": "هوش مصنوعی: در اصطلاح عارفان، «شواهد حق» همان حقیقت‌های موجودات است، آن‌گاه که برای اهل شهود آشکار شود؛ یعنی سالک در هر موجودی گواه و نشانهٔ حق را می‌بیند."
     },
     {
       "VOrder": 4,

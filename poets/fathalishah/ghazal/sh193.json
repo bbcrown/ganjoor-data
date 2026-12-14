@@ -6,6 +6,7 @@
   "FullUrl": "/fathalishah/ghazal/sh193",
   "SourceName": "امیر لطف زمان",
   "SourceUrlSlug": "lotfzaman",
+  "PoemSummary": "هوش مصنوعی: این غزل کوتاه در وصف معشوقی نیرومند و زیباست که زلفش کمند شکار دل‌هاست و لب شیرینش کام عاشق را تلخ کرده است. شاعر خود را دردمند عشق و خاک راه آن سوار چابک می‌داند. در بیت پایانی با تخلص «خاقان» بلندیِ بخت خود را به قامت بلند دلبرش پیوند می‌زند.",
   "Sections": [
     {
       "Index": 0,
@@ -16,7 +17,8 @@
       "PlainText": "مرا یاری ست یاران زورمندی\r\nبود زلفش کمند صیدبندی\r\nبه درد عشق تو چون دل نهادم\r\nندارم چاره ای جز دردمندی\r\nمنم آن کس که باشد تلخ کامش\r\nز نوشین لعل شوخ نوش خندی\r\nسرم خاک ره چابک سواری\r\nکه دارد زیر ران رعنا سمندی\r\nاز آن رو طالع خاقان بلند است\r\nکه دارد دلبر بالابلندی",
       "HtmlText": "\u003Cdiv class=\u0022b\u0022 id=\u0022bn1\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمرا یاری‌ست یاران زورمندی\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eبود زلفش کمند صیدبندی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn2\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eبه درد عشق تو چون دل نهادم\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eندارم چاره‌ای جز دردمندی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn3\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eمنم آن کس که باشد تلخ‌کامش\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eز نوشین لعل شوخ نوش‌خندی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn4\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eسرم خاک ره چابک‌سواری\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه دارد زیر ران رعنا‌سمندی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022b\u0022 id=\u0022bn5\u0022\u003E\u003Cdiv class=\u0022m1\u0022\u003E\u003Cp\u003Eاز آن رو طالع خاقان بلند است\u003C/p\u003E\u003C/div\u003E\r\n\u003Cdiv class=\u0022m2\u0022\u003E\u003Cp\u003Eکه دارد دلبر بالابلندی\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E",
       "PoemFormat": "Ghazal",
-      "CoupletsCount": 5
+      "CoupletsCount": 5,
+      "MetreId": 12
     }
   ],
   "Verses": [
@@ -25,7 +27,8 @@
       "Position": "Right",
       "Text": "مرا یاری‌ست یاران زورمندی",
       "CoupletIndex": 0,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: ای یاران، من یاری نیرومند دارم که زلفش همچون کمندی است که شکار را به بند می‌کشد. یعنی معشوق با زلف خود دل‌ها را اسیر می‌کند."
     },
     {
       "VOrder": 2,
@@ -39,7 +42,8 @@
       "Position": "Right",
       "Text": "به درد عشق تو چون دل نهادم",
       "CoupletIndex": 1,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: اکنون که دل به درد عشق تو سپرده‌ام، چاره‌ای جز دردمند بودن و تحمل این درد ندارم."
     },
     {
       "VOrder": 4,
@@ -53,7 +57,8 @@
       "Position": "Right",
       "Text": "منم آن کس که باشد تلخ‌کامش",
       "CoupletIndex": 2,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: من کسی هستم که از لب شیرین و سرخ آن معشوق شوخ و شیرین‌خنده، کامش تلخ شده است؛ یعنی از لبی که باید شیرینی ببخشد، نصیب من تلخی و محرومی است."
     },
     {
       "VOrder": 6,
@@ -67,7 +72,8 @@
       "Position": "Right",
       "Text": "سرم خاک ره چابک‌سواری",
       "CoupletIndex": 3,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: سرم خاک راه آن سوار چابکی است که اسبی زیبا و خوش‌اندام زیر ران دارد؛ یعنی در برابر معشوقِ سوار خود را خوار و فروتن می‌دانم."
     },
     {
       "VOrder": 8,
@@ -81,7 +87,8 @@
       "Position": "Right",
       "Text": "از آن رو طالع خاقان بلند است",
       "CoupletIndex": 4,
-      "SectionIndex1": 0
+      "SectionIndex1": 0,
+      "CoupletSummary": "هوش مصنوعی: بخت خاقان (خود شاعر) از آن رو بلند است که دلبری بلندقامت دارد؛ شاعر با بازی میان «طالع بلند» و «بالابلند» بخت نیک خود را به قامت معشوق نسبت می‌دهد."
     },
     {
       "VOrder": 10,
